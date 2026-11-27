@@ -1,0 +1,108 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.18014
+  ],
+  [
+   "skin",
+   0.628968
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Staphylococcus hominis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1290"
+   ],
+   "term": "Staphylococcus hominis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Caryophanales; Staphylococcaceae; Staphylococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Caryophanales",
+    "rank": "order",
+    "taxid": "1385"
+   },
+   {
+    "name": "Staphylococcaceae",
+    "rank": "family",
+    "taxid": "90964"
+   },
+   {
+    "name": "Staphylococcus",
+    "rank": "genus",
+    "taxid": "1279"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Staphylococcus hominis Kloos and Schleifer 1975 emend. Kloos et al. 1998",
+    "ATCC 27844",
+    "ATCC:27844",
+    "BCCM/LMG:13348",
+    "CCUG 35516",
+    "CCUG:35516",
+    "CIP 102258",
+    "CIP 81.57",
+    "CIP:102258",
+    "CIP:81.57",
+    "DM 122",
+    "DM:122",
+    "DSM 20328",
+    "DSM:20328",
+    "JCM 2419",
+    "JCM:2419",
+    "LMG 13348",
+    "LMG:13348",
+    "NCTC 11320",
+    "NCTC:11320",
+    "NRRL B-14737",
+    "NRRL:B-14737",
+    "NRRL:B:14737"
+   ]
+  },
+  "parent_taxid": "1279",
+  "rank": "species",
+  "scientific_name": "Staphylococcus hominis",
+  "taxid": "1290"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1290"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

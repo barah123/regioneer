@@ -1,0 +1,128 @@
+{
+ "habitats": "adult_gut",
+ "label": "Enterocloster citroniae",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Enterocloster citroniae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ225896.1",
+   "isolate_group": "Enterocloster citroniae|C3-N-0-2-6",
+   "label": "Enterocloster citroniae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b65c0344526ce9fde10b6aa1c0535821",
+   "strain_parsed": "C3-N-0-2-6",
+   "strand": "+",
+   "taxid": "358743"
+  },
+  {
+   "accession": "NR_043681.1",
+   "isolate_group": "Enterocloster citroniae|RMA 16102",
+   "label": "Enterocloster citroniae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46a8f26e9855e47ef2ba818560579413",
+   "strain_parsed": "RMA 16102",
+   "strand": "+",
+   "taxid": "358743"
+  },
+  {
+   "accession": "MT903085.1",
+   "isolate_group": "Enterocloster citroniae|4-DE-D45-79",
+   "label": "Enterocloster citroniae",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a0fe66274cf4fee88e3b19dfdb81b38",
+   "strain_parsed": "4-DE-D45-79",
+   "strand": "+",
+   "taxid": "358743"
+  },
+  {
+   "accession": "LC515593.1",
+   "isolate_group": "Enterocloster citroniae|LC515593.1",
+   "label": "Enterocloster citroniae",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "18600c9d6b048bb4cf19da5a9d7bca91",
+   "strain_parsed": null,
+   "taxid": "358743"
+  },
+  {
+   "accession": "DQ279737.1",
+   "isolate_group": "Enterocloster citroniae|RMA 16102",
+   "label": "Enterocloster citroniae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46a8f26e9855e47ef2ba818560579413",
+   "strain_parsed": "RMA 16102",
+   "strand": "+",
+   "taxid": "358743"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_358743.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "358743",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

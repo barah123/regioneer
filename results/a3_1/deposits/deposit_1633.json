@@ -1,0 +1,2522 @@
+{
+ "habitats": "vaginal_PROVISIONAL",
+ "label": "Limosilactobacillus vaginalis",
+ "n_declared": 125,
+ "n_failed_batches": 0,
+ "n_fetched": 125,
+ "n_listed": 125,
+ "n_pdb_excluded": 0,
+ "n_seq": 125,
+ "n_seq_passing_6_4_evaluated_dimensions": 114,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 118,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Limosilactobacillus vaginalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX486794.1",
+   "isolate_group": "Limosilactobacillus vaginalis|39LB",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "991376d97c8dbea7042122770f09aa35",
+   "strain_parsed": "39LB",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "PX486793.1",
+   "isolate_group": "Limosilactobacillus vaginalis|39LA",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8e1666a30c5472511b21a64a49cb6b0",
+   "strain_parsed": "39LA",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "PX486744.1",
+   "isolate_group": "Limosilactobacillus vaginalis|5LA",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bb1c34fdd1daa97f360b074fb70af2b",
+   "strain_parsed": "5LA",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OR240801.1",
+   "isolate_group": "Limosilactobacillus vaginalis|NWAFU 1628",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b8d626cd628e7d0608b8a18b3e1b236",
+   "strain_parsed": "NWAFU 1628",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OP890214.1",
+   "isolate_group": "Limosilactobacillus vaginalis|BCL_37",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5b578e000abae272c2674802353b9f3",
+   "strain_parsed": "BCL_37",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "ON974802.1",
+   "isolate_group": "Limosilactobacillus vaginalis|hhe67",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1486738dec50ca587e1ec162979ae79e",
+   "strain_parsed": "hhe67",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "ON974801.1",
+   "isolate_group": "Limosilactobacillus vaginalis|hhe66",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5a084229d7d4f6bdccc62c27c089f0d",
+   "strain_parsed": "hhe66",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "ON974800.1",
+   "isolate_group": "Limosilactobacillus vaginalis|hhe65",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a77a57618c99ea8684cf28b2811bf7b0",
+   "strain_parsed": "hhe65",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "ON974799.1",
+   "isolate_group": "Limosilactobacillus vaginalis|hhe64",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b7e6d69370a42091952a84b7fa2f972",
+   "strain_parsed": "hhe64",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "ON974796.1",
+   "isolate_group": "Limosilactobacillus vaginalis|hhe61",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b228fe8611e6a1932956ad0058ac1b9d",
+   "strain_parsed": "hhe61",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "ON974786.1",
+   "isolate_group": "Limosilactobacillus vaginalis|hhe51",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5318d535962149aeeb1ee534cf2f4ba",
+   "strain_parsed": "hhe51",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OM802816.1",
+   "isolate_group": "Limosilactobacillus vaginalis|21611",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b354350c3123b4b890f7e2109006331",
+   "strain_parsed": "21611",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OM802791.1",
+   "isolate_group": "Limosilactobacillus vaginalis|21096",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9153cb86e4dfde1e4075e028c25a2ca1",
+   "strain_parsed": "21096",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OM760901.1",
+   "isolate_group": "Limosilactobacillus vaginalis|21610",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9153cb86e4dfde1e4075e028c25a2ca1",
+   "strain_parsed": "21610",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OM760900.1",
+   "isolate_group": "Limosilactobacillus vaginalis|21609",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9187020158a28fb2ee3a99e4b6617be",
+   "strain_parsed": "21609",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OM760899.1",
+   "isolate_group": "Limosilactobacillus vaginalis|21608",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d6e02cf02ce0809eb7ed302928015e1",
+   "strain_parsed": "21608",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OM760521.1",
+   "isolate_group": "Limosilactobacillus vaginalis|TMPC34728",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1233,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1233,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a10a156109df83f711dc627760b6bc93",
+   "strain_parsed": "TMPC34728",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "NR_118977.1",
+   "isolate_group": "Limosilactobacillus vaginalis|NCTC 12197",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c83903b6a2f9b35a4b09868bf4f09574",
+   "strain_parsed": "NCTC 12197",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "NR_041796.1",
+   "isolate_group": "Limosilactobacillus vaginalis|ATCC 49540",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1541,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1541,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3349f685f187ec2ee4f8e8614b1a8337",
+   "strain_parsed": "ATCC 49540",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "OM736072.1",
+   "isolate_group": "Limosilactobacillus vaginalis|TMPC34823",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1270,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1270,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2419aa69a5cf19a82ce20b7d94db0069",
+   "strain_parsed": "TMPC34823",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW867056.1",
+   "isolate_group": "Limosilactobacillus vaginalis|14326",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecfdbef81e8139c2c48d8dee84402ccb",
+   "strain_parsed": "14326",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW866768.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20727",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "242980f5553a6b6a379030cd18afe159",
+   "strain_parsed": "20727",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW866765.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20719",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "157bf8c11508779fd9c9ef9d5c7126a7",
+   "strain_parsed": "20719",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW866755.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20686",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ee8c224680034ca4897ca385addd9f4",
+   "strain_parsed": "20686",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW866754.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20684",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4333bd3a7467f0ead0befce32f21ef39",
+   "strain_parsed": "20684",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW866753.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20681",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "504c39c5daf302299f1579309aa42b70",
+   "strain_parsed": "20681",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW714759.1",
+   "isolate_group": "Limosilactobacillus vaginalis|19080",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "322a3894399c39e181c61d1ba00d881d",
+   "strain_parsed": "19080",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW709461.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20562",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4deec4b4f459f15161883ebc458ab947",
+   "strain_parsed": "20562",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW692611.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20540",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50353de928b6cfb0273e5532fe7eede0",
+   "strain_parsed": "20540",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW692480.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20397",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ab33e72a2755a9c03a36df431ddc11c",
+   "strain_parsed": "20397",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW692479.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20396",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "043d33f56ad12989d11a35d91d446369",
+   "strain_parsed": "20396",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW692477.1",
+   "isolate_group": "Limosilactobacillus vaginalis|20394",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1859157f5a1ff73a2fc1d20041c438f",
+   "strain_parsed": "20394",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW674081.1",
+   "isolate_group": "Limosilactobacillus vaginalis|19079",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c277f0f61810f367d0283e66579f818b",
+   "strain_parsed": "19079",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW661572.1",
+   "isolate_group": "Limosilactobacillus vaginalis|18431",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18c8d987d8724dcfae630bd5a203c283",
+   "strain_parsed": "18431",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW527200.1",
+   "isolate_group": "Limosilactobacillus vaginalis|17465",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fbadf549438917d6cf76141c0631e5c",
+   "strain_parsed": "17465",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW504883.1",
+   "isolate_group": "Limosilactobacillus vaginalis|17337",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c724447a7c416a0aa569d2d171753ed9",
+   "strain_parsed": "17337",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW504833.1",
+   "isolate_group": "Limosilactobacillus vaginalis|16556",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "105811d576c56e1f95d66e3343128af9",
+   "strain_parsed": "16556",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW486854.1",
+   "isolate_group": "Limosilactobacillus vaginalis|16507",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81b5ff5c2f3e9e5322f3ae622a23c080",
+   "strain_parsed": "16507",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW467210.1",
+   "isolate_group": "Limosilactobacillus vaginalis|15703",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "213e1109885081f6c2c46cff2b60e765",
+   "strain_parsed": "15703",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW467209.1",
+   "isolate_group": "Limosilactobacillus vaginalis|15702",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7eb6ac5b7f3c9cd8bf4127842091efa",
+   "strain_parsed": "15702",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW450466.1",
+   "isolate_group": "Limosilactobacillus vaginalis|13886",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "77175d7245a717305a7fc1522bc9c6bd",
+   "strain_parsed": "13886",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW445469.1",
+   "isolate_group": "Limosilactobacillus vaginalis|13055",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6bc13e0585c8023403be65589f46111",
+   "strain_parsed": "13055",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW445468.1",
+   "isolate_group": "Limosilactobacillus vaginalis|13054",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee884e552e58226b8be077c574e2c25d",
+   "strain_parsed": "13054",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW445466.1",
+   "isolate_group": "Limosilactobacillus vaginalis|13052",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4347f369302da38c31e65adf86d0dd7",
+   "strain_parsed": "13052",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW445465.1",
+   "isolate_group": "Limosilactobacillus vaginalis|13051",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16bab86b3d5d0a6338572237758a342f",
+   "strain_parsed": "13051",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW115147.1",
+   "isolate_group": "Limosilactobacillus vaginalis|10147",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa71d17c896cbc7c0fe31892213a6f53",
+   "strain_parsed": "10147",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW080576.1",
+   "isolate_group": "Limosilactobacillus vaginalis|11519",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "974cf1acfe678c07f341c011b78beafe",
+   "strain_parsed": "11519",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW080037.1",
+   "isolate_group": "Limosilactobacillus vaginalis|11645",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4347f369302da38c31e65adf86d0dd7",
+   "strain_parsed": "11645",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW077271.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9382",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b249e72b2c1aab7f280402403e8b9329",
+   "strain_parsed": "9382",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW048881.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9260",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34f66d8d3ababcd00dd148f60896af6f",
+   "strain_parsed": "9260",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MW048877.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9255",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bba9dbf976eec86957ec2f5e2a64a5fb",
+   "strain_parsed": "9255",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT903057.1",
+   "isolate_group": "Limosilactobacillus vaginalis|Seq_ban1-V-X-D5-38",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf57e5fe180ab945042ca4c385543ab9",
+   "strain_parsed": "Seq_ban1-V-X-D5-38",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT845947.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9317",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6836c7deee74ec1313e0730adf035ed2",
+   "strain_parsed": "9317",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT810097.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9145",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37d434f04e97d187027e61378104e9b9",
+   "strain_parsed": "9145",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT810052.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9216",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5a8fe341beabdd13430c1ceb3c8f5d6",
+   "strain_parsed": "9216",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT810047.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9211",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21e2ed5a55efbc3efd7dc2e70d9c5288",
+   "strain_parsed": "9211",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT810046.1",
+   "isolate_group": "Limosilactobacillus vaginalis|9210",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "724d9f2cb9edc3a610fd1d50e765cc3f",
+   "strain_parsed": "9210",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT658630.1",
+   "isolate_group": "Limosilactobacillus vaginalis|437-2",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f756b872e11726734e1143efd4fdbc35",
+   "strain_parsed": "437-2",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT613603.1",
+   "isolate_group": "Limosilactobacillus vaginalis|3302",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ece43651be617a7d43b45a5c85b794f5",
+   "strain_parsed": "3302",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT613522.1",
+   "isolate_group": "Limosilactobacillus vaginalis|3149",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5c4cb7ed062ac0c5bbaffd4eb4cb39f",
+   "strain_parsed": "3149",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT613444.1",
+   "isolate_group": "Limosilactobacillus vaginalis|3027",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d4535ddbf6e3e3f09e4663a4f505d61",
+   "strain_parsed": "3027",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT613443.1",
+   "isolate_group": "Limosilactobacillus vaginalis|3026",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57e4ebc12a4d4d807908a7ce96b035ed",
+   "strain_parsed": "3026",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT597530.1",
+   "isolate_group": "Limosilactobacillus vaginalis|1649",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "819711de106f349bf619ac90adc37ff0",
+   "strain_parsed": "1649",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT573808.1",
+   "isolate_group": "Limosilactobacillus vaginalis|1389",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1faed76e29584f0c93be36462653d16f",
+   "strain_parsed": "1389",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT573089.1",
+   "isolate_group": "Limosilactobacillus vaginalis|435",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0da5e598b95d82fc171797dce6a6b01b",
+   "strain_parsed": "435",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT573080.1",
+   "isolate_group": "Limosilactobacillus vaginalis|417",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0731adf9b408a0da02e9aa0a800ac50e",
+   "strain_parsed": "417",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT573078.1",
+   "isolate_group": "Limosilactobacillus vaginalis|409",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "600b25a0e5c37d697ba1e5da846037d4",
+   "strain_parsed": "409",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT573076.1",
+   "isolate_group": "Limosilactobacillus vaginalis|404",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55709f018fdbf8c084ba90bb696bd897",
+   "strain_parsed": "404",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT573072.1",
+   "isolate_group": "Limosilactobacillus vaginalis|398",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9842ca996df7f68523ced88e80f098b6",
+   "strain_parsed": "398",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT538914.1",
+   "isolate_group": "Limosilactobacillus vaginalis|8164",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f344787eaea07129621cc43747397b91",
+   "strain_parsed": "8164",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT538397.1",
+   "isolate_group": "Limosilactobacillus vaginalis|3493",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d72475200af6c81d704932797d49cd30",
+   "strain_parsed": "3493",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT516193.1",
+   "isolate_group": "Limosilactobacillus vaginalis|7942",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a206ee01b298e19d02664952c798b420",
+   "strain_parsed": "7942",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT516141.1",
+   "isolate_group": "Limosilactobacillus vaginalis|7537",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a16e35ee474f7262883fd797bfbc0f56",
+   "strain_parsed": "7537",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT515937.1",
+   "isolate_group": "Limosilactobacillus vaginalis|6509",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1542606defc6afb5de39d6f4a4e932c7",
+   "strain_parsed": "6509",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT510272.1",
+   "isolate_group": "Limosilactobacillus vaginalis|5415",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6562c149136bb074a9cbe718c4d6c3a",
+   "strain_parsed": "5415",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT510271.1",
+   "isolate_group": "Limosilactobacillus vaginalis|5414",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0376bd8490739bf6866b1d233a471e8b",
+   "strain_parsed": "5414",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT510266.1",
+   "isolate_group": "Limosilactobacillus vaginalis|5211",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fbc8219463cb736f9b19e9d3fa4b1c36",
+   "strain_parsed": "5211",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT464418.1",
+   "isolate_group": "Limosilactobacillus vaginalis|8793",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdd122fc141a50765c63a470f2a576f7",
+   "strain_parsed": "8793",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT464406.1",
+   "isolate_group": "Limosilactobacillus vaginalis|8781",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14553ce83f01b7d8a97b9305e81f9a4b",
+   "strain_parsed": "8781",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT464403.1",
+   "isolate_group": "Limosilactobacillus vaginalis|8778",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac7fd24571d9cc50071cad245033723c",
+   "strain_parsed": "8778",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT464401.1",
+   "isolate_group": "Limosilactobacillus vaginalis|8776",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "daa8324095222fe836374e4c29e87365",
+   "strain_parsed": "8776",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT464400.1",
+   "isolate_group": "Limosilactobacillus vaginalis|8775",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74551746a4474ce9ab227537e6a6a301",
+   "strain_parsed": "8775",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT464297.1",
+   "isolate_group": "Limosilactobacillus vaginalis|8385",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74cf87d00942f0a43093969437f725ad",
+   "strain_parsed": "8385",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MT463693.1",
+   "isolate_group": "Limosilactobacillus vaginalis|6023",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7bf98aa0fcf24f573afe4e9a2791fa3d",
+   "strain_parsed": "6023",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN055931.1",
+   "isolate_group": "Limosilactobacillus vaginalis|ClaCZ13",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1246160deb54e9a45e8690a156b0cf38",
+   "strain_parsed": "ClaCZ13",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN913854.1",
+   "isolate_group": "Limosilactobacillus vaginalis|PCK154",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "644487d8b12e4b6495c5f294da01b5ca",
+   "strain_parsed": "PCK154",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN435834.1",
+   "isolate_group": "Limosilactobacillus vaginalis|SL21-3",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72b75ac8d817b32467b008b97661a7e1",
+   "strain_parsed": "SL21-3",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN435833.1",
+   "isolate_group": "Limosilactobacillus vaginalis|SL21-2",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72b75ac8d817b32467b008b97661a7e1",
+   "strain_parsed": "SL21-2",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN435832.1",
+   "isolate_group": "Limosilactobacillus vaginalis|SL21-1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72b75ac8d817b32467b008b97661a7e1",
+   "strain_parsed": "SL21-1",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN081705.1",
+   "isolate_group": "Limosilactobacillus vaginalis|CH2_D42_80",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a876ab79add89b98d12ecfb0101bfa47",
+   "strain_parsed": "CH2_D42_80",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN081704.1",
+   "isolate_group": "Limosilactobacillus vaginalis|0.1X_D21_13+45",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "61817f3ea1765a823ad8fc0ae48e1cc2",
+   "strain_parsed": "0.1X_D21_13+45",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN081703.1",
+   "isolate_group": "Limosilactobacillus vaginalis|CH2_D41_4",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9adfa2cce3b2a063f44db4958a4326ed",
+   "strain_parsed": "CH2_D41_4",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN081702.1",
+   "isolate_group": "Limosilactobacillus vaginalis|D2_Ch2_59",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20d5565e857341920092ba07dc5e8764",
+   "strain_parsed": "D2_Ch2_59",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MN030166.1",
+   "isolate_group": "Limosilactobacillus vaginalis|3",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85b955739d9fce6d82377030fe951937",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MK287640.1",
+   "isolate_group": "Limosilactobacillus vaginalis|0.1X-D8-27",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e40e25385b43c34f692ce7af3ad45ed7",
+   "strain_parsed": "0.1X-D8-27",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "MK045821.1",
+   "isolate_group": "Limosilactobacillus vaginalis|NWAFU1578",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe5d7dbd19f885d71fceab821bf2fcee",
+   "strain_parsed": "NWAFU1578",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "KY969263.1",
+   "isolate_group": "Limosilactobacillus vaginalis|AB",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "961e1daec5a429f4851371a42b7e48f8",
+   "strain_parsed": "AB",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "KX863516.1",
+   "isolate_group": "Limosilactobacillus vaginalis|MAR",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1541,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1541,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3349f685f187ec2ee4f8e8614b1a8337",
+   "strain_parsed": "MAR",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "AB976558.1",
+   "isolate_group": "Limosilactobacillus vaginalis|AB976558.1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "75990450bca11cf76b67ff22ad0e3fb1",
+   "strain_parsed": null,
+   "taxid": "1633"
+  },
+  {
+   "accession": "AB976557.1",
+   "isolate_group": "Limosilactobacillus vaginalis|AB976557.1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fdf549a4aebd812b2e2f99cbf46f91a3",
+   "strain_parsed": null,
+   "taxid": "1633"
+  },
+  {
+   "accession": "AB976556.1",
+   "isolate_group": "Limosilactobacillus vaginalis|AB976556.1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1532,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1532,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e7c21dd4849faa21b57589673ed4d4ce",
+   "strain_parsed": null,
+   "taxid": "1633"
+  },
+  {
+   "accession": "KU612267.1",
+   "isolate_group": "Limosilactobacillus vaginalis|7DT",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "36df0ff1f7d3edad5f5e45e841b32b19",
+   "strain_parsed": "7DT",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "KU612250.1",
+   "isolate_group": "Limosilactobacillus vaginalis|LGM5-3",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "NS",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "229c9139ddcdef40102cfc2c22e9dca5",
+   "strain_parsed": "LGM5-3",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "LC096217.1",
+   "isolate_group": "Limosilactobacillus vaginalis|LC096217.1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "354595bf7e2fdab5b8e56304c6e4b748",
+   "strain_parsed": null,
+   "taxid": "1633"
+  },
+  {
+   "accession": "KF933805.1",
+   "isolate_group": "Limosilactobacillus vaginalis|ChDC B751",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ceca4195fcd62c3f0ed84aefece02e8",
+   "strain_parsed": "ChDC B751",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "KF418829.1",
+   "isolate_group": "Limosilactobacillus vaginalis|FQ097",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "188c8844c5be060a310155edbfa1f9e7",
+   "strain_parsed": "FQ097",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "KF312691.1",
+   "isolate_group": "Limosilactobacillus vaginalis|TCP063",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "188c8844c5be060a310155edbfa1f9e7",
+   "strain_parsed": "TCP063",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "KC561131.1",
+   "isolate_group": "Limosilactobacillus vaginalis|m19",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "890633a512343c0822eafffc2ecd82d7",
+   "strain_parsed": "m19",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "KC561122.1",
+   "isolate_group": "Limosilactobacillus vaginalis|M2",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78773b86e804c95bf9fb70f920db92aa",
+   "strain_parsed": "M2",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "JQ805636.1",
+   "isolate_group": "Limosilactobacillus vaginalis|IMAUFB016",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "KSY",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "12ad281503e86023d056a598b390d25c",
+   "strain_parsed": "IMAUFB016",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "JN202928.1",
+   "isolate_group": "Limosilactobacillus vaginalis|C107",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "137b4b37519390248672900197621b4b",
+   "strain_parsed": "C107",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "HM534769.1",
+   "isolate_group": "Limosilactobacillus vaginalis|Akpoto9",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ced158216a7c9e82776ad890711b1436",
+   "strain_parsed": "Akpoto9",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "JF927769.1",
+   "isolate_group": "Limosilactobacillus vaginalis|LET 203",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53d69ade3f1108d0b6cdf41a837c3f9e",
+   "strain_parsed": "LET 203",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "JF927768.1",
+   "isolate_group": "Limosilactobacillus vaginalis|LET 202",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b129b18f92c81433dedd35a28d21fa4",
+   "strain_parsed": "LET 202",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "HQ293066.1",
+   "isolate_group": "Limosilactobacillus vaginalis|NWL43",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e0d46bc00e04c6757076d4c9738558f",
+   "strain_parsed": "NWL43",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "HQ293058.1",
+   "isolate_group": "Limosilactobacillus vaginalis|NWL35",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "006398b0384396d29e0a95677e08dd65",
+   "strain_parsed": "NWL35",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "EF460497.1",
+   "isolate_group": "Limosilactobacillus vaginalis|SR8",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "106c9994229e238dd0131ac32b705e48",
+   "strain_parsed": "SR8",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "EU547312.1",
+   "isolate_group": "Limosilactobacillus vaginalis|BCS154",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7c4993634203c5318e2a6f34826a9d5",
+   "strain_parsed": "BCS154",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "EU547302.1",
+   "isolate_group": "Limosilactobacillus vaginalis|BCS68",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "626691fbf6fe4a597809d4ed8756958c",
+   "strain_parsed": "BCS68",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "AF243177.1",
+   "isolate_group": "Limosilactobacillus vaginalis|ATCC49540",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1541,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1541,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3349f685f187ec2ee4f8e8614b1a8337",
+   "strain_parsed": "ATCC49540",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "AF243154.1",
+   "isolate_group": "Limosilactobacillus vaginalis|KC19",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4f0cda70d824b91f1c0f8cb85bdaa74",
+   "strain_parsed": "KC19",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "AB425934.1",
+   "isolate_group": "Limosilactobacillus vaginalis|AB425934.1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1ec0b5c65518662df3992740e0600ccf",
+   "strain_parsed": null,
+   "taxid": "1633"
+  },
+  {
+   "accession": "GQ422709.1",
+   "isolate_group": "Limosilactobacillus vaginalis|DoxG3",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1550,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1550,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e2ce3573175e9b100dde741077b2d01",
+   "strain_parsed": "DoxG3",
+   "strand": "+",
+   "taxid": "1633"
+  },
+  {
+   "accession": "AB158768.1",
+   "isolate_group": "Limosilactobacillus vaginalis|AB158768.1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3833a2194838d7c265718c6ed298337b",
+   "strain_parsed": null,
+   "taxid": "1633"
+  },
+  {
+   "accession": "AB158767.1",
+   "isolate_group": "Limosilactobacillus vaginalis|AB158767.1",
+   "label": "Limosilactobacillus vaginalis",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c0bc0e104d9c25cc0a77643b1688ad2d",
+   "strain_parsed": null,
+   "taxid": "1633"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1633.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1633",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

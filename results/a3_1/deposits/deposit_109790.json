@@ -1,0 +1,809 @@
+{
+ "habitats": "vaginal_PROVISIONAL",
+ "label": "Lactobacillus jensenii",
+ "n_declared": 39,
+ "n_failed_batches": 0,
+ "n_fetched": 39,
+ "n_listed": 39,
+ "n_pdb_excluded": 0,
+ "n_seq": 39,
+ "n_seq_passing_6_4_evaluated_dimensions": 37,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 39,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Lactobacillus jensenii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ742218.1",
+   "isolate_group": "Lactobacillus jensenii|sp2",
+   "label": "Lactobacillus jensenii",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b3d0506ae00f6f1c32e88d6da7fd695",
+   "strain_parsed": "sp2",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "PZ494939.1",
+   "isolate_group": "Lactobacillus jensenii|UGB",
+   "label": "Lactobacillus jensenii",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfa3df202a953152f33353302800ba95",
+   "strain_parsed": "UGB",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "PX765061.1",
+   "isolate_group": "Lactobacillus jensenii|ASM17",
+   "label": "Lactobacillus jensenii",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35acafa7f183bb6ab83df20593bd0c2e",
+   "strain_parsed": "ASM17",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "PV124052.1",
+   "isolate_group": "Lactobacillus jensenii|CH2",
+   "label": "Lactobacillus jensenii",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1483bf5b2127ab52096dae8d0ba7989",
+   "strain_parsed": "CH2",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "PQ764670.1",
+   "isolate_group": "Lactobacillus jensenii|ATCC 25258",
+   "label": "Lactobacillus jensenii",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfa3df202a953152f33353302800ba95",
+   "strain_parsed": "ATCC 25258",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "OR136178.1",
+   "isolate_group": "Lactobacillus jensenii|DCP6",
+   "label": "Lactobacillus jensenii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27098157ac9497b7dd469e5140261efb",
+   "strain_parsed": "DCP6",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "OM760697.1",
+   "isolate_group": "Lactobacillus jensenii|Ba17",
+   "label": "Lactobacillus jensenii",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6979076ab58d3b5bac36b8cf3487248",
+   "strain_parsed": "Ba17",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "OM265435.1",
+   "isolate_group": "Lactobacillus jensenii|TMPC 90217",
+   "label": "Lactobacillus jensenii",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf7b90652a1fa55ac686b244235ef735",
+   "strain_parsed": "TMPC 90217",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "OM265427.1",
+   "isolate_group": "Lactobacillus jensenii|TMPC 9023A",
+   "label": "Lactobacillus jensenii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed0c3426f23a85015d35f2db372a18a2",
+   "strain_parsed": "TMPC 9023A",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MW527158.1",
+   "isolate_group": "Lactobacillus jensenii|17051",
+   "label": "Lactobacillus jensenii",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54e846aa7aa24e43ae6908b0fe71deb8",
+   "strain_parsed": "17051",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MW527157.1",
+   "isolate_group": "Lactobacillus jensenii|17050",
+   "label": "Lactobacillus jensenii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ba86d4814be13ceb411142954b76c8f",
+   "strain_parsed": "17050",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MW504849.1",
+   "isolate_group": "Lactobacillus jensenii|17040",
+   "label": "Lactobacillus jensenii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e29725bd6637fbc61bca0534c8f2ab89",
+   "strain_parsed": "17040",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MW504848.1",
+   "isolate_group": "Lactobacillus jensenii|17039",
+   "label": "Lactobacillus jensenii",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80a14ad06fd292d3de9974113d6cfdf8",
+   "strain_parsed": "17039",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MW504847.1",
+   "isolate_group": "Lactobacillus jensenii|17036",
+   "label": "Lactobacillus jensenii",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2428a66291e8424f025100d2c5e07cb2",
+   "strain_parsed": "17036",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MT516134.1",
+   "isolate_group": "Lactobacillus jensenii|7530",
+   "label": "Lactobacillus jensenii",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82a326592e3c85464258e139af28eb26",
+   "strain_parsed": "7530",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MT510303.1",
+   "isolate_group": "Lactobacillus jensenii|5511",
+   "label": "Lactobacillus jensenii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be0307b029db326c97f6d78bdeba2907",
+   "strain_parsed": "5511",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MT464348.1",
+   "isolate_group": "Lactobacillus jensenii|8586",
+   "label": "Lactobacillus jensenii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68de33f3193dbcf489ba90f6ade23f60",
+   "strain_parsed": "8586",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MT463442.1",
+   "isolate_group": "Lactobacillus jensenii|5190",
+   "label": "Lactobacillus jensenii",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2f29f9d57c31042658afb746a3325df",
+   "strain_parsed": "5190",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MN030138.1",
+   "isolate_group": "Lactobacillus jensenii|2",
+   "label": "Lactobacillus jensenii",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f420b75ecaf419242e7cf04307ab0c36",
+   "strain_parsed": "2",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MK713563.1",
+   "isolate_group": "Lactobacillus jensenii|L8",
+   "label": "Lactobacillus jensenii",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79197278ce181f837f088cc54c5e0cb9",
+   "strain_parsed": "L8",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "NR_117072.1",
+   "isolate_group": "Lactobacillus jensenii|Gasser 62G",
+   "label": "Lactobacillus jensenii",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1483bf5b2127ab52096dae8d0ba7989",
+   "strain_parsed": "Gasser 62G",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "NR_025087.1",
+   "isolate_group": "Lactobacillus jensenii|ATCC 25258",
+   "label": "Lactobacillus jensenii",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfa3df202a953152f33353302800ba95",
+   "strain_parsed": "ATCC 25258",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MH790466.1",
+   "isolate_group": "Lactobacillus jensenii|6428",
+   "label": "Lactobacillus jensenii",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76c52a9d96ae4acb22fa4a44fd06667c",
+   "strain_parsed": "6428",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MH327507.1",
+   "isolate_group": "Lactobacillus jensenii|14",
+   "label": "Lactobacillus jensenii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12cad56e57a15f01bcd79686463bfcf6",
+   "strain_parsed": "14",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MH327506.1",
+   "isolate_group": "Lactobacillus jensenii|13",
+   "label": "Lactobacillus jensenii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f749411f11ceb294bbd0712a59e022f0",
+   "strain_parsed": "13",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MH327504.1",
+   "isolate_group": "Lactobacillus jensenii|11",
+   "label": "Lactobacillus jensenii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc28c2e705b202a3d41b804f91e25b99",
+   "strain_parsed": "11",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MH327501.1",
+   "isolate_group": "Lactobacillus jensenii|8",
+   "label": "Lactobacillus jensenii",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c346a260bac06ec03af413d1e07d6e09",
+   "strain_parsed": "8",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "MH327499.1",
+   "isolate_group": "Lactobacillus jensenii|6",
+   "label": "Lactobacillus jensenii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "487878ddb8552aa4361febc3526d1f66",
+   "strain_parsed": "6",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "KF740715.1",
+   "isolate_group": "Lactobacillus jensenii|A084",
+   "label": "Lactobacillus jensenii",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1ec941e6b75d11bd6acd8b2d7266a76",
+   "strain_parsed": "A084",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "KF661294.1",
+   "isolate_group": "Lactobacillus jensenii|A083",
+   "label": "Lactobacillus jensenii",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee846d4cf1288806d697e4e273b1532b",
+   "strain_parsed": "A083",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "EU559601.1",
+   "isolate_group": "Lactobacillus jensenii|ZDY161a",
+   "label": "Lactobacillus jensenii",
+   "length": 1567,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1567,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fb432189592f1dc1b90767211858fab",
+   "strain_parsed": "ZDY161a",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "EU559597.1",
+   "isolate_group": "Lactobacillus jensenii|ZDY46a",
+   "label": "Lactobacillus jensenii",
+   "length": 1563,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1563,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a08ca844b228b5ce11a298c79ac4c71",
+   "strain_parsed": "ZDY46a",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "AF243176.1",
+   "isolate_group": "Lactobacillus jensenii|ATCC25258",
+   "label": "Lactobacillus jensenii",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfa3df202a953152f33353302800ba95",
+   "strain_parsed": "ATCC25258",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "AF243162.1",
+   "isolate_group": "Lactobacillus jensenii|KC44",
+   "label": "Lactobacillus jensenii",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16f6bcdd097f7221f1393baffadf2a0f",
+   "strain_parsed": "KC44",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "AF243161.1",
+   "isolate_group": "Lactobacillus jensenii|KC39",
+   "label": "Lactobacillus jensenii",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "054ad7d4218de38e632ef37f31658a87",
+   "strain_parsed": "KC39",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "AF243159.1",
+   "isolate_group": "Lactobacillus jensenii|KC36b",
+   "label": "Lactobacillus jensenii",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d5df05bf872280e57a0ba8214521912",
+   "strain_parsed": "KC36b",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "AF243155.1",
+   "isolate_group": "Lactobacillus jensenii|KC23",
+   "label": "Lactobacillus jensenii",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34a26d34296b89f7851839a0bde6a8ec",
+   "strain_parsed": "KC23",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "AF243153.1",
+   "isolate_group": "Lactobacillus jensenii|KC13",
+   "label": "Lactobacillus jensenii",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bac4795c7ad39fe8700e4a99c5add958",
+   "strain_parsed": "KC13",
+   "strand": "+",
+   "taxid": "109790"
+  },
+  {
+   "accession": "AF243143.1",
+   "isolate_group": "Lactobacillus jensenii|BLB1a",
+   "label": "Lactobacillus jensenii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de52cc1147601915b145efc69b18d94d",
+   "strain_parsed": "BLB1a",
+   "strand": "+",
+   "taxid": "109790"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_109790.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "109790",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

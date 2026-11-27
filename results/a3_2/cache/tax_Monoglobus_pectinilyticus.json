@@ -1,0 +1,92 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.181852
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Monoglobus pectinilyticus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1981510"
+   ],
+   "term": "Monoglobus pectinilyticus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Monoglobales; Monoglobaceae; Monoglobus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Monoglobales",
+    "rank": "order",
+    "taxid": "3085656"
+   },
+   {
+    "name": "Monoglobaceae",
+    "rank": "family",
+    "taxid": "3085657"
+   },
+   {
+    "name": "Monoglobus",
+    "rank": "genus",
+    "taxid": "2039302"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Clostridiales bacterium 14"
+   ],
+   "Name": [
+    "Monoglobus pectinilyticus Kim et al. 2017",
+    "DSM 104782",
+    "DSM:104782",
+    "JCM 31914",
+    "JCM:31914",
+    "personal::14",
+    "strain 14",
+    "Fructococcus pectinolyticus"
+   ]
+  },
+  "parent_taxid": "2039302",
+  "rank": "species",
+  "scientific_name": "Monoglobus pectinilyticus",
+  "taxid": "1981510"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1981510"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

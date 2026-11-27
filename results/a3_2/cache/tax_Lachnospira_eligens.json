@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.768302
+  ],
+  [
+   "infant_gut",
+   0.223303
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Lachnospira eligens",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "39485"
+   ],
+   "term": "Lachnospira eligens"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Lachnospira",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Lachnospira",
+    "rank": "genus",
+    "taxid": "28050"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Lachnospira eligens TSDC10.2-1.1"
+   ],
+   "Name": [
+    "Eubacterium eligens Holdeman and Moore 1974 (Approved Lists 1980)",
+    "ATCC 27750",
+    "ATCC:27750",
+    "DSM 3376",
+    "DSM:3376",
+    "VPI C15-48"
+   ],
+   "Synonym": [
+    "Eubacterium eligens",
+    "Lachnospira eligens (Holdeman and Moore 1974) Garci\u0301a-Lo\u0301pez et al. 2020"
+   ]
+  },
+  "parent_taxid": "28050",
+  "rank": "species",
+  "scientific_name": "Lachnospira eligens",
+  "taxid": "39485"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39485"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,107 @@
+{
+ "habitats": "adult_gut",
+ "label": "Eubacterium ramulus",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 2,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Eubacterium ramulus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW398077.1",
+   "isolate_group": "Eubacterium ramulus|PC140",
+   "label": "Eubacterium ramulus",
+   "length": 1217,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1217,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffb05cae65779e3ffc2ac24735430b46",
+   "strain_parsed": "PC140",
+   "strand": "+",
+   "taxid": "39490"
+  },
+  {
+   "accession": "NR_118674.1",
+   "isolate_group": "Eubacterium ramulus|NR_118674.1",
+   "label": "Eubacterium ramulus",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "82da6ea4a04ba1b09fdb2834ddf2613a",
+   "strain_parsed": null,
+   "taxid": "39490"
+  },
+  {
+   "accession": "KT221541.1",
+   "isolate_group": "Eubacterium ramulus|DJF_CR50",
+   "label": "Eubacterium ramulus",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1864e7d689c5056d95886c57bd1958e5",
+   "strain_parsed": "DJF_CR50",
+   "strand": "+",
+   "taxid": "39490"
+  },
+  {
+   "accession": "L34623.2",
+   "isolate_group": "Eubacterium ramulus|L34623.2",
+   "label": "Eubacterium ramulus",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "82da6ea4a04ba1b09fdb2834ddf2613a",
+   "strain_parsed": null,
+   "taxid": "39490"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_39490.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "39490",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,127 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.207419
+  ],
+  [
+   "infant_gut",
+   0.429142
+  ],
+  [
+   "oral",
+   0.904317
+  ],
+  [
+   "skin",
+   0.603175
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus mitis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "28037"
+   ],
+   "term": "Streptococcus mitis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus; Streptococcus mitis group",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   },
+   {
+    "name": "Streptococcus mitis group",
+    "rank": "species group",
+    "taxid": "3409772"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "Streptococcus mitis biovar 1",
+    "Streptococcus mitis bv. 1"
+   ],
+   "Name": [
+    "Streptococcus mitis Andrewes and Horder 1906 (Approved Lists 1980)",
+    "Streptococcus mitis Andrewes and Horder 1906 (Approved Lists 1980) emend. Kilian et al. 1989",
+    "Streptococcus mitis Andrewes and Horder 1906 (Approved Lists 1980) emend. Kilian et al. 2025",
+    "Streptococcus mitis Andrewes and Horder 1906 emend. Judicial Commission 1993",
+    "ATCC 49456",
+    "ATCC:49456",
+    "BCCM/LMG:14557",
+    "CCUG 31611",
+    "CCUG 35790",
+    "CCUG:31611",
+    "CCUG:35790",
+    "CIP 103335",
+    "CIP:103335",
+    "DSM 12643",
+    "DSM:12643",
+    "JCM 12971",
+    "JCM:12971",
+    "LMG 14557",
+    "LMG:14557",
+    "NCTC 12261",
+    "NCTC:12261",
+    "personal::NS 51",
+    "personal::SK142",
+    "strain NS 51",
+    "strain SK142"
+   ]
+  },
+  "parent_taxid": "3409772",
+  "rank": "species",
+  "scientific_name": "Streptococcus mitis",
+  "taxid": "28037"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28037"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

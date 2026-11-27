@@ -1,0 +1,185 @@
+{
+ "habitats": "vaginal_PROVISIONAL",
+ "label": "Ureaplasma parvum",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Ureaplasma parvum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ757208.1",
+   "isolate_group": "Ureaplasma parvum|AL80",
+   "label": "Ureaplasma parvum",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95e401ce66976af60a6c0f79d7178e22",
+   "strain_parsed": "AL80",
+   "strand": "+",
+   "taxid": "134821"
+  },
+  {
+   "accession": "PQ498796.1",
+   "isolate_group": "Ureaplasma parvum|MBC133-UPA-16S",
+   "label": "Ureaplasma parvum",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0828dbc1bc09b57d2fb0cf5dc541b3e8",
+   "strain_parsed": "MBC133-UPA-16S",
+   "strand": "+",
+   "taxid": "134821"
+  },
+  {
+   "accession": "NR_074762.2",
+   "isolate_group": "Ureaplasma parvum|ATCC 27815",
+   "label": "Ureaplasma parvum",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81d059e8a52d6e1f765bf08aff063ad2",
+   "strain_parsed": "ATCC 27815",
+   "strand": "+",
+   "taxid": "134821"
+  },
+  {
+   "accession": "NR_027532.1",
+   "isolate_group": "Ureaplasma parvum|ATCC 27815",
+   "label": "Ureaplasma parvum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6783436b71a247e8b4275da82fad312b",
+   "strain_parsed": "ATCC 27815",
+   "strand": "+",
+   "taxid": "134821"
+  },
+  {
+   "accession": "AF073459.1",
+   "isolate_group": "Ureaplasma parvum|AF073459.1",
+   "label": "Ureaplasma parvum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6783436b71a247e8b4275da82fad312b",
+   "strain_parsed": null,
+   "taxid": "134821"
+  },
+  {
+   "accession": "AF073458.1",
+   "isolate_group": "Ureaplasma parvum|AF073458.1",
+   "label": "Ureaplasma parvum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0d6e464e2e3bdd40295ac51e6376696e",
+   "strain_parsed": null,
+   "taxid": "134821"
+  },
+  {
+   "accession": "AF073457.1",
+   "isolate_group": "Ureaplasma parvum|AF073457.1",
+   "label": "Ureaplasma parvum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f6d8417914884f0e3110d4d535f74da5",
+   "strain_parsed": null,
+   "taxid": "134821"
+  },
+  {
+   "accession": "AF073456.1",
+   "isolate_group": "Ureaplasma parvum|AF073456.1",
+   "label": "Ureaplasma parvum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6783436b71a247e8b4275da82fad312b",
+   "strain_parsed": null,
+   "taxid": "134821"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_134821.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "134821",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,5965 @@
+{
+ "habitats": "skin",
+ "label": "Acinetobacter radioresistens",
+ "n_declared": 298,
+ "n_failed_batches": 0,
+ "n_fetched": 298,
+ "n_listed": 298,
+ "n_pdb_excluded": 0,
+ "n_seq": 298,
+ "n_seq_passing_6_4_evaluated_dimensions": 260,
+ "n_strand_flipped": 11,
+ "n_strand_plus": 263,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 24,
+ "ncbi_name": "Acinetobacter radioresistens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX803323.1",
+   "isolate_group": "Acinetobacter radioresistens|AcW802",
+   "label": "Acinetobacter radioresistens",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ca69312bf0ac17f7e0303089c697060",
+   "strain_parsed": "AcW802",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ888573.1",
+   "isolate_group": "Acinetobacter radioresistens|SDKGW81",
+   "label": "Acinetobacter radioresistens",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b61dcc424dde9efeaddced5eaca5e898",
+   "strain_parsed": "SDKGW81",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298995.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDEHP16",
+   "label": "Acinetobacter radioresistens",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af16250e87a9cf9418c3e86c39dcfb35",
+   "strain_parsed": "SWLYDEHP16",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298994.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDEHP15",
+   "label": "Acinetobacter radioresistens",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12fb61de58fd5f735e5e6a988caa3a2c",
+   "strain_parsed": "SWLYDEHP15",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298993.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDEHP14",
+   "label": "Acinetobacter radioresistens",
+   "length": 1206,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1206,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26179fe954754edaf3916ebe7a33a9ea",
+   "strain_parsed": "SWLYDEHP14",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298978.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDBP50",
+   "label": "Acinetobacter radioresistens",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a16f8c2f585526c75c4d02546f9579e",
+   "strain_parsed": "SWLYDBP50",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298976.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDBP48",
+   "label": "Acinetobacter radioresistens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7889db179c4ae8a73f2869bd281210c7",
+   "strain_parsed": "SWLYDBP48",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298910.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDMP18",
+   "label": "Acinetobacter radioresistens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "380180c352159c0bd965c3e5776f7dbe",
+   "strain_parsed": "SWLYDMP18",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298909.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDMP17",
+   "label": "Acinetobacter radioresistens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c4d172bf1090c8d40ea9957027372bc",
+   "strain_parsed": "SWLYDMP17",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298908.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDMP16",
+   "label": "Acinetobacter radioresistens",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dcf0fbfbae21cc3d8c739507ee93ff8",
+   "strain_parsed": "SWLYDMP16",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ298907.1",
+   "isolate_group": "Acinetobacter radioresistens|SWLYDMP15",
+   "label": "Acinetobacter radioresistens",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "247435b52cb45b9e909224276fcfff4c",
+   "strain_parsed": "SWLYDMP15",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ567368.1",
+   "isolate_group": "Acinetobacter radioresistens|S2AcR25",
+   "label": "Acinetobacter radioresistens",
+   "length": 1232,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1232,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7b23b60adafe7de15fb9af7d02d0dd5",
+   "strain_parsed": "S2AcR25",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ528376.1",
+   "isolate_group": "Acinetobacter radioresistens|NIOT.SSOB7Z2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99a3f8ec94a8275f22b3ebe75545558d",
+   "strain_parsed": "NIOT.SSOB7Z2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ528364.1",
+   "isolate_group": "Acinetobacter radioresistens|NIOT.SSOB2Z6",
+   "label": "Acinetobacter radioresistens",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc69e7663a5e5a059385b1752296585f",
+   "strain_parsed": "NIOT.SSOB2Z6",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ205426.1",
+   "isolate_group": "Acinetobacter radioresistens|6-PC1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "568814e5751da8083335825bf4e805a7",
+   "strain_parsed": "6-PC1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ327568.1",
+   "isolate_group": "Acinetobacter radioresistens|GUSSEN3",
+   "label": "Acinetobacter radioresistens",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd48bfc37b235f7ad18b08d1fe60e239",
+   "strain_parsed": "GUSSEN3",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ317664.1",
+   "isolate_group": "Acinetobacter radioresistens|QH1_1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7bc21e36ab9e5cac43e77292e657fa63",
+   "strain_parsed": "QH1_1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ092929.1",
+   "isolate_group": "Acinetobacter radioresistens|4924",
+   "label": "Acinetobacter radioresistens",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66da365c59dafba92d226293921e9b1b",
+   "strain_parsed": "4924",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ092923.1",
+   "isolate_group": "Acinetobacter radioresistens|4920",
+   "label": "Acinetobacter radioresistens",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "19f67c0f8e0a803a636f8eaf1ecae753",
+   "strain_parsed": "4920",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PZ059414.1",
+   "isolate_group": "Acinetobacter radioresistens|R27",
+   "label": "Acinetobacter radioresistens",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d7de46d4d5c169a7e19fb78f95f9c91",
+   "strain_parsed": "R27",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ844591.1",
+   "isolate_group": "Acinetobacter radioresistens|WF-10",
+   "label": "Acinetobacter radioresistens",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "439a4a0e940c98ff97c26f7c2fbc4cd1",
+   "strain_parsed": "WF-10",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ844590.1",
+   "isolate_group": "Acinetobacter radioresistens|WF-8",
+   "label": "Acinetobacter radioresistens",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8cd16d9f6212656555a0f4fc3d046297",
+   "strain_parsed": "WF-8",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ844589.1",
+   "isolate_group": "Acinetobacter radioresistens|WF-2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50440064349c9bd8ef972c9bd2fd1cc0",
+   "strain_parsed": "WF-2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ844588.1",
+   "isolate_group": "Acinetobacter radioresistens|YC-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79142ea3ffd2db17d4f9ac373796288c",
+   "strain_parsed": "YC-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ844586.1",
+   "isolate_group": "Acinetobacter radioresistens|WF-9",
+   "label": "Acinetobacter radioresistens",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b89c28fe89d569773ae6ae4efd620ec",
+   "strain_parsed": "WF-9",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ844582.1",
+   "isolate_group": "Acinetobacter radioresistens|SL-6",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3c1cdd5c5ded6c73b029ebc5792d675",
+   "strain_parsed": "SL-6",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ901415.1",
+   "isolate_group": "Acinetobacter radioresistens|BM4.12",
+   "label": "Acinetobacter radioresistens",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "00e1b8245363e0e93ab10ec0e4ac886a",
+   "strain_parsed": "BM4.12",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PX643160.1",
+   "isolate_group": "Acinetobacter radioresistens|W21",
+   "label": "Acinetobacter radioresistens",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c28fc6c050ad2c1eda67c937518e483a",
+   "strain_parsed": "W21",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PX489829.1",
+   "isolate_group": "Acinetobacter radioresistens|TR",
+   "label": "Acinetobacter radioresistens",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f701b149382c40102bf510c76063238",
+   "strain_parsed": "TR",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PX488483.1",
+   "isolate_group": "Acinetobacter radioresistens|TE32",
+   "label": "Acinetobacter radioresistens",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d80b804d5e58d719d2e215df5e09ad2e",
+   "strain_parsed": "TE32",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PX063796.1",
+   "isolate_group": "Acinetobacter radioresistens|2b 5g",
+   "label": "Acinetobacter radioresistens",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1ae6530bdfcc0d2eefe6f11eb0d3a56",
+   "strain_parsed": "2b 5g",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PV942146.1",
+   "isolate_group": "Acinetobacter radioresistens|SCT-B10",
+   "label": "Acinetobacter radioresistens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2588d68f80b35df9ca07c70075cf150",
+   "strain_parsed": "SCT-B10",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK431777.1",
+   "isolate_group": "Acinetobacter radioresistens|B051",
+   "label": "Acinetobacter radioresistens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d124dad0aab4c37457b43a4eaa4955d",
+   "strain_parsed": "B051",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PV755407.1",
+   "isolate_group": "Acinetobacter radioresistens|3a 5g",
+   "label": "Acinetobacter radioresistens",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "817071290bc7fd5d73aa295a81a39856",
+   "strain_parsed": "3a 5g",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PV652724.1",
+   "isolate_group": "Acinetobacter radioresistens|M4",
+   "label": "Acinetobacter radioresistens",
+   "length": 1231,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1231,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abaac93d83a3197088fcd5ce2c568acc",
+   "strain_parsed": "M4",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PV488031.1",
+   "isolate_group": "Acinetobacter radioresistens|M2Cr10",
+   "label": "Acinetobacter radioresistens",
+   "length": 1315,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1315,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5937c7936c442e21d43ae3607e5ba583",
+   "strain_parsed": "M2Cr10",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PV134980.1",
+   "isolate_group": "Acinetobacter radioresistens|P5824",
+   "label": "Acinetobacter radioresistens",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf152b78df421bc054d789b14f9f5f10",
+   "strain_parsed": "P5824",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ845691.1",
+   "isolate_group": "Acinetobacter radioresistens|109060",
+   "label": "Acinetobacter radioresistens",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32117487c77a6ee9a29daa9bac354c84",
+   "strain_parsed": "109060",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ554688.1",
+   "isolate_group": "Acinetobacter radioresistens|HBB113",
+   "label": "Acinetobacter radioresistens",
+   "length": 1252,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1252,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3418baa427d6013f17c1d1a0357ce4b",
+   "strain_parsed": "HBB113",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PQ142315.1",
+   "isolate_group": "Acinetobacter radioresistens|FMJ 2402",
+   "label": "Acinetobacter radioresistens",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a632f646638e47dc5adc3a7e39555cd",
+   "strain_parsed": "FMJ 2402",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OR821312.1",
+   "isolate_group": "Acinetobacter radioresistens|20STR626",
+   "label": "Acinetobacter radioresistens",
+   "length": 1239,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1239,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28b8bf04f206fae794875d5a2b0c8a5a",
+   "strain_parsed": "20STR626",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PP990354.1",
+   "isolate_group": "Acinetobacter radioresistens|S2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2123f7b9fff3ec736dba698c8a1d677e",
+   "strain_parsed": "S2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PP737859.1",
+   "isolate_group": "Acinetobacter radioresistens|L-13",
+   "label": "Acinetobacter radioresistens",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "841a03c74ae92825c2bf72b0092e2124",
+   "strain_parsed": "L-13",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PP581744.1",
+   "isolate_group": "Acinetobacter radioresistens|NIOT.M2S2SZ5",
+   "label": "Acinetobacter radioresistens",
+   "length": 1218,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1218,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4083413f2e0a793242b5113a41bf1f3a",
+   "strain_parsed": "NIOT.M2S2SZ5",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PP422299.1",
+   "isolate_group": "Acinetobacter radioresistens|DSM 6976(T)",
+   "label": "Acinetobacter radioresistens",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7eb0d0244799a6aa51e87c74fd2cb947",
+   "strain_parsed": "DSM 6976(T)",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "PP301778.1",
+   "isolate_group": "Acinetobacter radioresistens|MRC2759",
+   "label": "Acinetobacter radioresistens",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25f36a543b2630af69d81deb397b1776",
+   "strain_parsed": "MRC2759",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OR816102.1",
+   "isolate_group": "Acinetobacter radioresistens|PEB1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99238c100a56749c44d5e3a0b1bd8ec8",
+   "strain_parsed": "PEB1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OQ456380.1",
+   "isolate_group": "Acinetobacter radioresistens|QRe_PRA_31",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6db05380079fd172f7531e3180a979b",
+   "strain_parsed": "QRe_PRA_31",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OQ456378.1",
+   "isolate_group": "Acinetobacter radioresistens|QRe_PNB_53",
+   "label": "Acinetobacter radioresistens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4696eb0a0fbbe8ff4bd412d4a9d5da62",
+   "strain_parsed": "QRe_PNB_53",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OR101917.1",
+   "isolate_group": "Acinetobacter radioresistens|AR2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c52ebb31868292d27e328b21b4cbc56e",
+   "strain_parsed": "AR2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OR101916.1",
+   "isolate_group": "Acinetobacter radioresistens|AR1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebc5855b28d6dd417c7af2d50879974f",
+   "strain_parsed": "AR1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OQ927058.1",
+   "isolate_group": "Acinetobacter radioresistens|xp3_1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed3b50ea5e9b10cc750542a02f8855bd",
+   "strain_parsed": "xp3_1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OQ923932.1",
+   "isolate_group": "Acinetobacter radioresistens|5-8",
+   "label": "Acinetobacter radioresistens",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "535281d8a543308abbcfa4eb1a929298",
+   "strain_parsed": "5-8",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OQ851934.1",
+   "isolate_group": "Acinetobacter radioresistens|CEMTC_4116",
+   "label": "Acinetobacter radioresistens",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "994324ac35f689b970f4a0e273d79cfb",
+   "strain_parsed": "CEMTC_4116",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OQ836724.1",
+   "isolate_group": "Acinetobacter radioresistens|T19",
+   "label": "Acinetobacter radioresistens",
+   "length": 1303,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1303,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b72c4955554169a75c67cdbbdb050582",
+   "strain_parsed": "T19",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OP108686.1",
+   "isolate_group": "Acinetobacter radioresistens|2-5-822-24r",
+   "label": "Acinetobacter radioresistens",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67d2115643a3f5204105e94971e45ab7",
+   "strain_parsed": "2-5-822-24r",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OP750229.1",
+   "isolate_group": "Acinetobacter radioresistens|PNQW20150330007",
+   "label": "Acinetobacter radioresistens",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eecae7c17b80d8d3bc14f3a17123ec24",
+   "strain_parsed": "PNQW20150330007",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OP615122.1",
+   "isolate_group": "Acinetobacter radioresistens|FBC709",
+   "label": "Acinetobacter radioresistens",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5464809e0450d2de452d24f69ac20690",
+   "strain_parsed": "FBC709",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OP595644.1",
+   "isolate_group": "Acinetobacter radioresistens|isolate 40",
+   "label": "Acinetobacter radioresistens",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "22c172d5d72c451ab85dba190fec75e5",
+   "strain_parsed": "isolate 40",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OP402862.1",
+   "isolate_group": "Acinetobacter radioresistens|Dg-E14",
+   "label": "Acinetobacter radioresistens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecf7cd47065aee9dec825bc38000c416",
+   "strain_parsed": "Dg-E14",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ707665.1",
+   "isolate_group": "Acinetobacter radioresistens|A4",
+   "label": "Acinetobacter radioresistens",
+   "length": 1231,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1231,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2120aace518d54e6f8fc69a7de2acdaa",
+   "strain_parsed": "A4",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "ON619809.1",
+   "isolate_group": "Acinetobacter radioresistens|F1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75f7c0858ac0e076c01238742fc8acb9",
+   "strain_parsed": "F1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "ON365729.1",
+   "isolate_group": "Acinetobacter radioresistens|MY.e",
+   "label": "Acinetobacter radioresistens",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ee3c04df88e9fe580913467b888bb41",
+   "strain_parsed": "MY.e",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OM756723.1",
+   "isolate_group": "Acinetobacter radioresistens|TBA-B37",
+   "label": "Acinetobacter radioresistens",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f41730edb3210f2160967abee6032ef",
+   "strain_parsed": "TBA-B37",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OM756721.1",
+   "isolate_group": "Acinetobacter radioresistens|TBA-B32",
+   "label": "Acinetobacter radioresistens",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa0bb14178771956b5e4b14db09423c8",
+   "strain_parsed": "TBA-B32",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OM617838.1",
+   "isolate_group": "Acinetobacter radioresistens|T19",
+   "label": "Acinetobacter radioresistens",
+   "length": 1303,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1303,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b72c4955554169a75c67cdbbdb050582",
+   "strain_parsed": "T19",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OM189535.1",
+   "isolate_group": "Acinetobacter radioresistens|ECT7",
+   "label": "Acinetobacter radioresistens",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d97ee9fba96d48e6a7d62ee571ea8645",
+   "strain_parsed": "ECT7",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OL468342.1",
+   "isolate_group": "Acinetobacter radioresistens|DXFD9",
+   "label": "Acinetobacter radioresistens",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21ebab8c7bd077f8683c6794f2232e23",
+   "strain_parsed": "DXFD9",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OL468336.1",
+   "isolate_group": "Acinetobacter radioresistens|DXFD3",
+   "label": "Acinetobacter radioresistens",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c72e9f2b4f1aae22644de965128ba7f6",
+   "strain_parsed": "DXFD3",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "OK662612.1",
+   "isolate_group": "Acinetobacter radioresistens|FadSat-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "edd193fcc06c449173d096e84451419b",
+   "strain_parsed": "FadSat-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203818.1",
+   "isolate_group": "Acinetobacter radioresistens|334B",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5c127566878d5577123639a7fa761d0",
+   "strain_parsed": "334B",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203815.1",
+   "isolate_group": "Acinetobacter radioresistens|272Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2a6b5032c6ab25a2a5a8ab269a6c8d0",
+   "strain_parsed": "272Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203814.1",
+   "isolate_group": "Acinetobacter radioresistens|294",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "817dcf0e9a609565aa8057e59d8cb363",
+   "strain_parsed": "294",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203810.1",
+   "isolate_group": "Acinetobacter radioresistens|319Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a7b3968237d1464a055a932d8d3c615",
+   "strain_parsed": "319Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203809.1",
+   "isolate_group": "Acinetobacter radioresistens|318Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7bdaa20c198a59ce4ac20a9e90f7072",
+   "strain_parsed": "318Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203808.1",
+   "isolate_group": "Acinetobacter radioresistens|337Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5844a5fa62cd4196c674215535e59982",
+   "strain_parsed": "337Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203806.1",
+   "isolate_group": "Acinetobacter radioresistens|330rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb786b8b35da00de3c8d3fb8715baa10",
+   "strain_parsed": "330rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203803.1",
+   "isolate_group": "Acinetobacter radioresistens|326Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ac68a96e019db47ff6bfb8bd5fd0674",
+   "strain_parsed": "326Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203802.1",
+   "isolate_group": "Acinetobacter radioresistens|339Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "759f66b444ba92c26d0e2d494901961f",
+   "strain_parsed": "339Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203800.1",
+   "isolate_group": "Acinetobacter radioresistens|350",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c03c84e07b36813d60cb6e80942604ca",
+   "strain_parsed": "350",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203799.1",
+   "isolate_group": "Acinetobacter radioresistens|343Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e7f73f12ebdda76e4a9b14dc4a1d32c",
+   "strain_parsed": "343Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203798.1",
+   "isolate_group": "Acinetobacter radioresistens|291Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7884e0599740d401961f356dc26cf828",
+   "strain_parsed": "291Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203797.1",
+   "isolate_group": "Acinetobacter radioresistens|185Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e516872c1d28e8a2e3b6837fc86fa0c1",
+   "strain_parsed": "185Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203794.1",
+   "isolate_group": "Acinetobacter radioresistens|364",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3712eaaef98cc758339973d54086f0c",
+   "strain_parsed": "364",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203654.1",
+   "isolate_group": "Acinetobacter radioresistens|250rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ad13c3db36366eccd47034c49c311cd",
+   "strain_parsed": "250rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203653.1",
+   "isolate_group": "Acinetobacter radioresistens|18A",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "212947223536b9954e2994282bd7a57a",
+   "strain_parsed": "18A",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203652.1",
+   "isolate_group": "Acinetobacter radioresistens|20Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a91feba026666ba68d79277e17b689cc",
+   "strain_parsed": "20Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203651.1",
+   "isolate_group": "Acinetobacter radioresistens|21C",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b472bd33a2842b2e250e7e27445d8e5d",
+   "strain_parsed": "21C",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203650.1",
+   "isolate_group": "Acinetobacter radioresistens|22Crev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "212947223536b9954e2994282bd7a57a",
+   "strain_parsed": "22Crev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203649.1",
+   "isolate_group": "Acinetobacter radioresistens|16B",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "83bebbe1dc64766fcb43c51056433b37",
+   "strain_parsed": "16B",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203648.1",
+   "isolate_group": "Acinetobacter radioresistens|368rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e41b7f0e075ae147f951b347063af4dc",
+   "strain_parsed": "368rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203647.1",
+   "isolate_group": "Acinetobacter radioresistens|194Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d3414c5838ebe9e3c0eec4e4441bc47",
+   "strain_parsed": "194Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203646.1",
+   "isolate_group": "Acinetobacter radioresistens|15Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "212947223536b9954e2994282bd7a57a",
+   "strain_parsed": "15Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203645.1",
+   "isolate_group": "Acinetobacter radioresistens|5Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "212947223536b9954e2994282bd7a57a",
+   "strain_parsed": "5Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203644.1",
+   "isolate_group": "Acinetobacter radioresistens|190rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9deb8290539c9d24bd81321a5454935d",
+   "strain_parsed": "190rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203643.1",
+   "isolate_group": "Acinetobacter radioresistens|370Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc355800f8b8bc2625ecdf94f8a8aab2",
+   "strain_parsed": "370Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203642.1",
+   "isolate_group": "Acinetobacter radioresistens|180A",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bad797bc986c8fd7ad980aad30f7bc6",
+   "strain_parsed": "180A",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203641.1",
+   "isolate_group": "Acinetobacter radioresistens|195rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9deb8290539c9d24bd81321a5454935d",
+   "strain_parsed": "195rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203640.1",
+   "isolate_group": "Acinetobacter radioresistens|187Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae1007d05b2bc81a1ba01c2e1d624adf",
+   "strain_parsed": "187Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203639.1",
+   "isolate_group": "Acinetobacter radioresistens|70Drev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "337e12620e62a92aba5733795f1afd74",
+   "strain_parsed": "70Drev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203638.1",
+   "isolate_group": "Acinetobacter radioresistens|243Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0187deb18d8b23e1f1c360d8ddd83dab",
+   "strain_parsed": "243Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203637.1",
+   "isolate_group": "Acinetobacter radioresistens|249rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2428f40a96d3e9c7715d66ec315828b7",
+   "strain_parsed": "249rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203636.1",
+   "isolate_group": "Acinetobacter radioresistens|290Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ab1b62cfedb490b435cd4c280ce07e2",
+   "strain_parsed": "290Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203635.1",
+   "isolate_group": "Acinetobacter radioresistens|19Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "212947223536b9954e2994282bd7a57a",
+   "strain_parsed": "19Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203634.1",
+   "isolate_group": "Acinetobacter radioresistens|238Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12f76935d77c035c336bd4d9829601e3",
+   "strain_parsed": "238Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203633.1",
+   "isolate_group": "Acinetobacter radioresistens|239Arev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a1cd8143d36a5946f6dd7e1a9a7d43a",
+   "strain_parsed": "239Arev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203632.1",
+   "isolate_group": "Acinetobacter radioresistens|260rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4846f4fc0a54efae50be1f50ab47e32",
+   "strain_parsed": "260rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203631.1",
+   "isolate_group": "Acinetobacter radioresistens|255Brev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "838e50a0f6fb5f8e8e27c1abac9a0f2b",
+   "strain_parsed": "255Brev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203630.1",
+   "isolate_group": "Acinetobacter radioresistens|256rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5c6caecec1b57aca5bc1b3e7d17393a",
+   "strain_parsed": "256rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MZ203629.1",
+   "isolate_group": "Acinetobacter radioresistens|235rev",
+   "label": "Acinetobacter radioresistens",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2a6b5032c6ab25a2a5a8ab269a6c8d0",
+   "strain_parsed": "235rev",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MW805343.1",
+   "isolate_group": "Acinetobacter radioresistens|HBU30111",
+   "label": "Acinetobacter radioresistens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59795d8b2c0eaa9741540ac1c5215e3c",
+   "strain_parsed": "HBU30111",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MW548667.1",
+   "isolate_group": "Acinetobacter radioresistens|RB",
+   "label": "Acinetobacter radioresistens",
+   "length": 1314,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1314,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e67ace24d8d6f3faab96edfff032bce",
+   "strain_parsed": "RB",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MW485941.1",
+   "isolate_group": "Acinetobacter radioresistens|PB3",
+   "label": "Acinetobacter radioresistens",
+   "length": 1315,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1315,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49b5b7733c2dd298f5dc5f65ab7de422",
+   "strain_parsed": "PB3",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MW467598.1",
+   "isolate_group": "Acinetobacter radioresistens|HBU654031",
+   "label": "Acinetobacter radioresistens",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ffdc5302698a0af4a2b97dce3f63bb1",
+   "strain_parsed": "HBU654031",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MW435527.1",
+   "isolate_group": "Acinetobacter radioresistens|gall224",
+   "label": "Acinetobacter radioresistens",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc9edbdde1548c03f5c9cca00b0efd40",
+   "strain_parsed": "gall224",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MW362498.1",
+   "isolate_group": "Acinetobacter radioresistens|BS64",
+   "label": "Acinetobacter radioresistens",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "510f56f35b17557936e2fe894d6bb3ce",
+   "strain_parsed": "BS64",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MT994670.1",
+   "isolate_group": "Acinetobacter radioresistens|PI-3",
+   "label": "Acinetobacter radioresistens",
+   "length": 1273,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1273,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a992e207612b3f36a279282db34dc9f5",
+   "strain_parsed": "PI-3",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MT645886.1",
+   "isolate_group": "Acinetobacter radioresistens|MCTG183(2b2)",
+   "label": "Acinetobacter radioresistens",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8676e81add4c997cd6f413296165135c",
+   "strain_parsed": "MCTG183(2b2)",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MT272073.1",
+   "isolate_group": "Acinetobacter radioresistens|2A",
+   "label": "Acinetobacter radioresistens",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "KMNRSWY",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d01fafbc7103c361e7c3e8efd88d746",
+   "strain_parsed": "2A",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MT367790.1",
+   "isolate_group": "Acinetobacter radioresistens|OsEp_Plm_15B15",
+   "label": "Acinetobacter radioresistens",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71eec0b5e540a45f1ce6cf3438fbf772",
+   "strain_parsed": "OsEp_Plm_15B15",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MT258988.1",
+   "isolate_group": "Acinetobacter radioresistens|SRSU4",
+   "label": "Acinetobacter radioresistens",
+   "length": 1231,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1231,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b715327b762bbefbe46afb3f3eb8886",
+   "strain_parsed": "SRSU4",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "LC515575.1",
+   "isolate_group": "Acinetobacter radioresistens|LC515575.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "54cab6b777118249a3a40ad6714e631f",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "MH130301.1",
+   "isolate_group": "Acinetobacter radioresistens|EB14",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71f6eb5111bbd63293457ac6a0ba6fba",
+   "strain_parsed": "EB14",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MT071626.1",
+   "isolate_group": "Acinetobacter radioresistens|NBH",
+   "label": "Acinetobacter radioresistens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b3ec637fcff7953e0a0e60a12c299224",
+   "strain_parsed": "NBH",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MN833494.1",
+   "isolate_group": "Acinetobacter radioresistens|DHL1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "101db6c2f38e5e24821ea64ae1edd3da",
+   "strain_parsed": "DHL1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MN589589.1",
+   "isolate_group": "Acinetobacter radioresistens|NRKAR-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56793a1966850e842811ef722d757c63",
+   "strain_parsed": "NRKAR-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "LC506134.1",
+   "isolate_group": "Acinetobacter radioresistens|LC506134.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fbf9e57848d937719dea772c48b1eebb",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "LC506133.1",
+   "isolate_group": "Acinetobacter radioresistens|LC506133.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fbf9e57848d937719dea772c48b1eebb",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "MN515152.1",
+   "isolate_group": "Acinetobacter radioresistens|SE2C2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1303,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1303,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54ef7fc789840dfa069764569ebd68fc",
+   "strain_parsed": "SE2C2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MG996840.1",
+   "isolate_group": "Acinetobacter radioresistens|BMBLN13_2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "KRWY",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8841893f58426daf6cd50dacc0076817",
+   "strain_parsed": "BMBLN13_2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MG996812.1",
+   "isolate_group": "Acinetobacter radioresistens|BMYN20_2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "873f71ae674e2ea7009b0d9f60ee9e95",
+   "strain_parsed": "BMYN20_2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MN421082.1",
+   "isolate_group": "Acinetobacter radioresistens|SSK2-13(1)M",
+   "label": "Acinetobacter radioresistens",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "030d812e4260a4015ab32de4c9a3fb08",
+   "strain_parsed": "SSK2-13(1)M",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK465384.1",
+   "isolate_group": "Acinetobacter radioresistens|43",
+   "label": "Acinetobacter radioresistens",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a687cb0b5c7e3bd7ebd2b45d0d14f41",
+   "strain_parsed": "43",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK955373.1",
+   "isolate_group": "Acinetobacter radioresistens|B-Ace4",
+   "label": "Acinetobacter radioresistens",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9b2f9c458af01c997ffefb3393a5f63",
+   "strain_parsed": "B-Ace4",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK955372.1",
+   "isolate_group": "Acinetobacter radioresistens|B-Ace2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75023d7517f22847a515c67fa52af2af",
+   "strain_parsed": "B-Ace2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MN208156.1",
+   "isolate_group": "Acinetobacter radioresistens|209-a etp",
+   "label": "Acinetobacter radioresistens",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f28631433398302997acf9e537545cf0",
+   "strain_parsed": "209-a etp",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MH393515.1",
+   "isolate_group": "Acinetobacter radioresistens|Fop 176",
+   "label": "Acinetobacter radioresistens",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d87c14aa4fa1af7b1644b3d98b07e40",
+   "strain_parsed": "Fop 176",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MN080402.1",
+   "isolate_group": "Acinetobacter radioresistens|K4",
+   "label": "Acinetobacter radioresistens",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e38f73f036472fdf08a8c38f7908e420",
+   "strain_parsed": "K4",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MN027913.1",
+   "isolate_group": "Acinetobacter radioresistens|APH1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3055a3f6e57469957cacd924052c2dc0",
+   "strain_parsed": "APH1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK190282.1",
+   "isolate_group": "Acinetobacter radioresistens|A617",
+   "label": "Acinetobacter radioresistens",
+   "length": 1555,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1555,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cddacc8840e9e79457e3d1ab8458a20",
+   "strain_parsed": "A617",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK834821.1",
+   "isolate_group": "Acinetobacter radioresistens|ABTRI02",
+   "label": "Acinetobacter radioresistens",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d825ca2cca87809338760fed172f5e3",
+   "strain_parsed": "ABTRI02",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK780049.1",
+   "isolate_group": "Acinetobacter radioresistens|SKRHX2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d80b804d5e58d719d2e215df5e09ad2e",
+   "strain_parsed": "SKRHX2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK736816.1",
+   "isolate_group": "Acinetobacter radioresistens|TR-BLS-S1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdf73fefb378a63db0b24d4053bd61d7",
+   "strain_parsed": "TR-BLS-S1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "NR_114074.1",
+   "isolate_group": "Acinetobacter radioresistens|NBRC 102413",
+   "label": "Acinetobacter radioresistens",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5217aaecda960ca459e34bc7736e05a6",
+   "strain_parsed": "NBRC 102413",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "NR_026210.1",
+   "isolate_group": "Acinetobacter radioresistens|FO-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5faaa7eda38136a87f07a76a3b199484",
+   "strain_parsed": "FO-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK334657.1",
+   "isolate_group": "Acinetobacter radioresistens|NS-MIE",
+   "label": "Acinetobacter radioresistens",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb55c524b291f5956d54caa78385971a",
+   "strain_parsed": "NS-MIE",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MH790137.1",
+   "isolate_group": "Acinetobacter radioresistens|K2NRBAO003",
+   "label": "Acinetobacter radioresistens",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71cc22992c4fe74e0acd17e9d968107a",
+   "strain_parsed": "K2NRBAO003",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY194758.1",
+   "isolate_group": "Acinetobacter radioresistens|SA 188",
+   "label": "Acinetobacter radioresistens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7b94fcc9b9b5efdbd99f00653616fcb",
+   "strain_parsed": "SA 188",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MG819287.1",
+   "isolate_group": "Acinetobacter radioresistens|AL2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5faaa7eda38136a87f07a76a3b199484",
+   "strain_parsed": "AL2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK127547.1",
+   "isolate_group": "Acinetobacter radioresistens|KA5",
+   "label": "Acinetobacter radioresistens",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "564bab242384aced68c81acd3f667ecc",
+   "strain_parsed": "KA5",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MK127544.1",
+   "isolate_group": "Acinetobacter radioresistens|KA2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5c875296c65368cdcb0c9e769f16a6c",
+   "strain_parsed": "KA2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MH828326.1",
+   "isolate_group": "Acinetobacter radioresistens|RUH5",
+   "label": "Acinetobacter radioresistens",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "999e6882f9a579b68b64a298f8d32dc3",
+   "strain_parsed": "RUH5",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MG972996.1",
+   "isolate_group": "Acinetobacter radioresistens|S5AF-4",
+   "label": "Acinetobacter radioresistens",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbc2434f48075ee2d295b575ed8349f0",
+   "strain_parsed": "S5AF-4",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MF478978.1",
+   "isolate_group": "Acinetobacter radioresistens|NT-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62c6ccdd07c5e893d161ccdba9664423",
+   "strain_parsed": "NT-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KU525642.1",
+   "isolate_group": "Acinetobacter radioresistens|XJ-5",
+   "label": "Acinetobacter radioresistens",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f9c42dafa08d9a63972b93ed02980b2",
+   "strain_parsed": "XJ-5",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY742775.1",
+   "isolate_group": "Acinetobacter radioresistens|384.12.2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "445ce5f5480fd3afe0b2608c95ee242f",
+   "strain_parsed": "384.12.2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MG203880.1",
+   "isolate_group": "Acinetobacter radioresistens|noha907",
+   "label": "Acinetobacter radioresistens",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18817615e731c683785dd680f7379f82",
+   "strain_parsed": "noha907",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "MF113273.1",
+   "isolate_group": "Acinetobacter radioresistens|PN-BP-H-10(C)",
+   "label": "Acinetobacter radioresistens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "957412e653f9c31342542a6ee83a5f4b",
+   "strain_parsed": "PN-BP-H-10(C)",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767537.1",
+   "isolate_group": "Acinetobacter radioresistens|GH16093",
+   "label": "Acinetobacter radioresistens",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa4bea26836f0561dc8130aecc283646",
+   "strain_parsed": "GH16093",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767535.1",
+   "isolate_group": "Acinetobacter radioresistens|TN16101",
+   "label": "Acinetobacter radioresistens",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "baac812e8a903ccaf780930b112fc82f",
+   "strain_parsed": "TN16101",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767534.1",
+   "isolate_group": "Acinetobacter radioresistens|NX16101",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4574fd1f58ac5fe320ca40d4aca587f1",
+   "strain_parsed": "NX16101",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767533.1",
+   "isolate_group": "Acinetobacter radioresistens|LJ16107",
+   "label": "Acinetobacter radioresistens",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f82457eced8b6e17f6ffb9f3e41d653",
+   "strain_parsed": "LJ16107",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767532.1",
+   "isolate_group": "Acinetobacter radioresistens|CC16102",
+   "label": "Acinetobacter radioresistens",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a26ef68e05569bfa711099c04037bf1",
+   "strain_parsed": "CC16102",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767531.1",
+   "isolate_group": "Acinetobacter radioresistens|YH16104",
+   "label": "Acinetobacter radioresistens",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a26ef68e05569bfa711099c04037bf1",
+   "strain_parsed": "YH16104",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767530.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16091",
+   "label": "Acinetobacter radioresistens",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca68f839fe65985172c1907d1dce2e19",
+   "strain_parsed": "JX16091",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767529.1",
+   "isolate_group": "Acinetobacter radioresistens|WA16091",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4574fd1f58ac5fe320ca40d4aca587f1",
+   "strain_parsed": "WA16091",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767525.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16911",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "KMRSW",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b34af43b7c3d7b19391c1e015e280fca",
+   "strain_parsed": "JX16911",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767524.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16916",
+   "label": "Acinetobacter radioresistens",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f113c9731e2ecb1d79df6b156bf9e615",
+   "strain_parsed": "JX16916",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767523.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16914",
+   "label": "Acinetobacter radioresistens",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "KMSWY",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0f4e6ac2adc23fefba379a1c87a00c1",
+   "strain_parsed": "JX16914",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767522.1",
+   "isolate_group": "Acinetobacter radioresistens|JX19915",
+   "label": "Acinetobacter radioresistens",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "df0e56cb6eb2e39400cb69ee969daeb8",
+   "strain_parsed": "JX19915",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767521.1",
+   "isolate_group": "Acinetobacter radioresistens|WA16095",
+   "label": "Acinetobacter radioresistens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "KMRS",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c994c7c93e89a2fa77a5a48af0b0ef1",
+   "strain_parsed": "WA16095",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767520.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16913",
+   "label": "Acinetobacter radioresistens",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c339f8f07735bad5e8f3dbbec409d219",
+   "strain_parsed": "JX16913",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767516.1",
+   "isolate_group": "Acinetobacter radioresistens|GH16091",
+   "label": "Acinetobacter radioresistens",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5a58cacf63c22fd2c9ad6d32c07e0dc",
+   "strain_parsed": "GH16091",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767515.1",
+   "isolate_group": "Acinetobacter radioresistens|LJ16091",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0275f62ea3246b68a0f5009c5af82f7b",
+   "strain_parsed": "LJ16091",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767514.1",
+   "isolate_group": "Acinetobacter radioresistens|GH16092",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67e69112de273272532886956d292309",
+   "strain_parsed": "GH16092",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767511.1",
+   "isolate_group": "Acinetobacter radioresistens|TN16104",
+   "label": "Acinetobacter radioresistens",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc3a9e9fa251e3a30413d7ddfceaa15b",
+   "strain_parsed": "TN16104",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767510.1",
+   "isolate_group": "Acinetobacter radioresistens|TN16103",
+   "label": "Acinetobacter radioresistens",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85ea4ade0dde5809c83990067059545f",
+   "strain_parsed": "TN16103",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767509.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16096",
+   "label": "Acinetobacter radioresistens",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31d7ff264b6e88a1d5cc07048f8a0a7b",
+   "strain_parsed": "JX16096",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767508.1",
+   "isolate_group": "Acinetobacter radioresistens|NX16103",
+   "label": "Acinetobacter radioresistens",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c29fd2f5ee89148dae4f36c2ba64d1d",
+   "strain_parsed": "NX16103",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767506.1",
+   "isolate_group": "Acinetobacter radioresistens|NX16102",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68fab8d412e8884010500edcaa8baa55",
+   "strain_parsed": "NX16102",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767505.1",
+   "isolate_group": "Acinetobacter radioresistens|TN16102",
+   "label": "Acinetobacter radioresistens",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "136483dbdd52b218133a1723f665345e",
+   "strain_parsed": "TN16102",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767504.1",
+   "isolate_group": "Acinetobacter radioresistens|LJ16103",
+   "label": "Acinetobacter radioresistens",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b69fca47ec836d6c1efa9a774fe4efa",
+   "strain_parsed": "LJ16103",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767503.1",
+   "isolate_group": "Acinetobacter radioresistens|LJ16104",
+   "label": "Acinetobacter radioresistens",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10f370ac62a9aa71c495edf6c677cf03",
+   "strain_parsed": "LJ16104",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767502.1",
+   "isolate_group": "Acinetobacter radioresistens|LJ16105",
+   "label": "Acinetobacter radioresistens",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e1b85cfbb89d8422ca9209fe2c66c44",
+   "strain_parsed": "LJ16105",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767501.1",
+   "isolate_group": "Acinetobacter radioresistens|LJ16106",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5315d9fc07ea7576794efb2db9f6efdf",
+   "strain_parsed": "LJ16106",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767500.1",
+   "isolate_group": "Acinetobacter radioresistens|LJ16108",
+   "label": "Acinetobacter radioresistens",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58e8eb1e9162cb39559db69b69ae018e",
+   "strain_parsed": "LJ16108",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767492.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16095",
+   "label": "Acinetobacter radioresistens",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21103d9b412294978b451e32a75159c2",
+   "strain_parsed": "JX16095",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767491.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16090",
+   "label": "Acinetobacter radioresistens",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "678c0d4b6fc74b8562ab53ae1aa5fe50",
+   "strain_parsed": "JX16090",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767488.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16097",
+   "label": "Acinetobacter radioresistens",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f7475e26bec9b4ba63efc0f57061fe7",
+   "strain_parsed": "JX16097",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767487.1",
+   "isolate_group": "Acinetobacter radioresistens|JX16094",
+   "label": "Acinetobacter radioresistens",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be82a957c011251b1fe7b56b4b8a9a97",
+   "strain_parsed": "JX16094",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767484.1",
+   "isolate_group": "Acinetobacter radioresistens|WA16094",
+   "label": "Acinetobacter radioresistens",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68c7591d46000084fa5fe15d39877451",
+   "strain_parsed": "WA16094",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY767483.1",
+   "isolate_group": "Acinetobacter radioresistens|WA16092",
+   "label": "Acinetobacter radioresistens",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b69fca47ec836d6c1efa9a774fe4efa",
+   "strain_parsed": "WA16092",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY608154.1",
+   "isolate_group": "Acinetobacter radioresistens|PSTJ-109",
+   "label": "Acinetobacter radioresistens",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8bcc1cc08fd15950a857c11c01821b6",
+   "strain_parsed": "PSTJ-109",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY608142.1",
+   "isolate_group": "Acinetobacter radioresistens|PSTJ-97",
+   "label": "Acinetobacter radioresistens",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "929bc3f692a812f10f7b2fcd055a2acf",
+   "strain_parsed": "PSTJ-97",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY608104.1",
+   "isolate_group": "Acinetobacter radioresistens|PSTJ-59",
+   "label": "Acinetobacter radioresistens",
+   "length": 1211,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1211,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cc1d0843bcd6c1fa84fc75217129c81",
+   "strain_parsed": "PSTJ-59",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY608103.1",
+   "isolate_group": "Acinetobacter radioresistens|PSTJ-58",
+   "label": "Acinetobacter radioresistens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "344bb27018d5539fdda4a3b45d91b49f",
+   "strain_parsed": "PSTJ-58",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY608101.1",
+   "isolate_group": "Acinetobacter radioresistens|PSTJ-56",
+   "label": "Acinetobacter radioresistens",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "KS",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f941771a6a01d1fdd28b0f802c69bf40",
+   "strain_parsed": "PSTJ-56",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY608098.1",
+   "isolate_group": "Acinetobacter radioresistens|PSTJ-53",
+   "label": "Acinetobacter radioresistens",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0cd11a9edef5f6d668b8a4f86ef8ee6",
+   "strain_parsed": "PSTJ-53",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KX977571.1",
+   "isolate_group": "Acinetobacter radioresistens|a2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1532,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1532,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7689886fc0681013f0833a255c9bf2d5",
+   "strain_parsed": "a2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY575129.1",
+   "isolate_group": "Acinetobacter radioresistens|TJ37",
+   "label": "Acinetobacter radioresistens",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5993661cee75df7707fb3f8dce08cae",
+   "strain_parsed": "TJ37",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KY575128.1",
+   "isolate_group": "Acinetobacter radioresistens|TJ36",
+   "label": "Acinetobacter radioresistens",
+   "length": 1318,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1318,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64d6de3221c48427430652cfd25d5da3",
+   "strain_parsed": "TJ36",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KU922212.1",
+   "isolate_group": "Acinetobacter radioresistens|D45",
+   "label": "Acinetobacter radioresistens",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fb1179f56756bdbe25e926d8506d57a",
+   "strain_parsed": "D45",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KU922210.1",
+   "isolate_group": "Acinetobacter radioresistens|D43",
+   "label": "Acinetobacter radioresistens",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "634319fae1c1126bc9c60e05498d0cb2",
+   "strain_parsed": "D43",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KU922209.1",
+   "isolate_group": "Acinetobacter radioresistens|D42",
+   "label": "Acinetobacter radioresistens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e44a63fbf0f640da077bada0007d7300",
+   "strain_parsed": "D42",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KX058422.1",
+   "isolate_group": "Acinetobacter radioresistens|B-BS2bb",
+   "label": "Acinetobacter radioresistens",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc7f6cec3102fba6cc40262a3e10f74d",
+   "strain_parsed": "B-BS2bb",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KX058421.1",
+   "isolate_group": "Acinetobacter radioresistens|b-BS2bb",
+   "label": "Acinetobacter radioresistens",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "feac1e4213ff058f6d6985fca481a005",
+   "strain_parsed": "b-BS2bb",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KT949414.1",
+   "isolate_group": "Acinetobacter radioresistens|GC-A6",
+   "label": "Acinetobacter radioresistens",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "904ba7bdd8cf13de8e213c676f5339f2",
+   "strain_parsed": "GC-A6",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KF150372.1",
+   "isolate_group": "Acinetobacter radioresistens|JN64",
+   "label": "Acinetobacter radioresistens",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8999f643c916003d146c7d0e9c3f762",
+   "strain_parsed": "JN64",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KF150371.1",
+   "isolate_group": "Acinetobacter radioresistens|JN62",
+   "label": "Acinetobacter radioresistens",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4f8d7142be46b5c442b48fb5dc16084",
+   "strain_parsed": "JN62",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KM437884.1",
+   "isolate_group": "Acinetobacter radioresistens|SDS15",
+   "label": "Acinetobacter radioresistens",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "822748b39cc36decf41fb11142654e51",
+   "strain_parsed": "SDS15",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KJ401079.1",
+   "isolate_group": "Acinetobacter radioresistens|MTB-7-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a466ab5118bd40707c2ac6bc1d7a7316",
+   "strain_parsed": "MTB-7-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KJ018232.1",
+   "isolate_group": "Acinetobacter radioresistens|CPSM13",
+   "label": "Acinetobacter radioresistens",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6adc274014717af2de51d1ae59fc0281",
+   "strain_parsed": "CPSM13",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KF963620.1",
+   "isolate_group": "Acinetobacter radioresistens|wx3",
+   "label": "Acinetobacter radioresistens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7b11bfceb0b0bc878890bd5e7351f51",
+   "strain_parsed": "wx3",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN644591.1",
+   "isolate_group": "Acinetobacter radioresistens|LEH7_3A",
+   "label": "Acinetobacter radioresistens",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3d764d9d05c306baffe9e286d4d60d7",
+   "strain_parsed": "LEH7_3A",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AB859674.1",
+   "isolate_group": "Acinetobacter radioresistens|AB859674.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "51372a4a6609445a433c81100616a24d",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "KF003374.1",
+   "isolate_group": "Acinetobacter radioresistens|ABAC5",
+   "label": "Acinetobacter radioresistens",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66efd5c57562f3c6ba293b4dbc147e8f",
+   "strain_parsed": "ABAC5",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "KC107828.1",
+   "isolate_group": "Acinetobacter radioresistens|MMC5",
+   "label": "Acinetobacter radioresistens",
+   "length": 1247,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1247,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "409039f5e7351f51ed4a6a9034bc691d",
+   "strain_parsed": "MMC5",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX849115.1",
+   "isolate_group": "Acinetobacter radioresistens|H67",
+   "label": "Acinetobacter radioresistens",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2b4620b9c1650874d61251af4842ada",
+   "strain_parsed": "H67",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX849114.1",
+   "isolate_group": "Acinetobacter radioresistens|H66",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9041919dc38f6db556ada4356b5c3b2c",
+   "strain_parsed": "H66",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX849045.1",
+   "isolate_group": "Acinetobacter radioresistens|M23",
+   "label": "Acinetobacter radioresistens",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b64beca1b7f30513b11295cc792a1e6a",
+   "strain_parsed": "M23",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX849035.1",
+   "isolate_group": "Acinetobacter radioresistens|M13",
+   "label": "Acinetobacter radioresistens",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dac38bbaf78d116b95a4da462d648043",
+   "strain_parsed": "M13",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "GU145275.1",
+   "isolate_group": "Acinetobacter radioresistens|S13",
+   "label": "Acinetobacter radioresistens",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dac38bbaf78d116b95a4da462d648043",
+   "strain_parsed": "S13",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "HQ671075.1",
+   "isolate_group": "Acinetobacter radioresistens|JKR65",
+   "label": "Acinetobacter radioresistens",
+   "length": 1218,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1218,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fef681ad586cc7b72dad1af501c22962",
+   "strain_parsed": "JKR65",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX898001.1",
+   "isolate_group": "Acinetobacter radioresistens|Dst04",
+   "label": "Acinetobacter radioresistens",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab8068b4c3fac58c64f8e61c900484f7",
+   "strain_parsed": "Dst04",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX522472.1",
+   "isolate_group": "Acinetobacter radioresistens|DLA87",
+   "label": "Acinetobacter radioresistens",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54e2b4b76f8a09c2ec17eae45cb303b5",
+   "strain_parsed": "DLA87",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX293335.1",
+   "isolate_group": "Acinetobacter radioresistens|S67",
+   "label": "Acinetobacter radioresistens",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2b4620b9c1650874d61251af4842ada",
+   "strain_parsed": "S67",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX293334.1",
+   "isolate_group": "Acinetobacter radioresistens|S66",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9041919dc38f6db556ada4356b5c3b2c",
+   "strain_parsed": "S66",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX293299.1",
+   "isolate_group": "Acinetobacter radioresistens|G28",
+   "label": "Acinetobacter radioresistens",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8aa8c9e351ee6f02274f5fd5668ec12",
+   "strain_parsed": "G28",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX293298.1",
+   "isolate_group": "Acinetobacter radioresistens|G23",
+   "label": "Acinetobacter radioresistens",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b64beca1b7f30513b11295cc792a1e6a",
+   "strain_parsed": "G23",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX293293.1",
+   "isolate_group": "Acinetobacter radioresistens|G16",
+   "label": "Acinetobacter radioresistens",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bbfb69e5acc3e8da52813cf7b3ed347",
+   "strain_parsed": "G16",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX293285.1",
+   "isolate_group": "Acinetobacter radioresistens|D157",
+   "label": "Acinetobacter radioresistens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04d224a884a737147d9a173d72618173",
+   "strain_parsed": "D157",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JX195186.1",
+   "isolate_group": "Acinetobacter radioresistens|UPMLH19",
+   "label": "Acinetobacter radioresistens",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29736ca751b30d0b9c44a68ba2f1db25",
+   "strain_parsed": "UPMLH19",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "HQ406757.1",
+   "isolate_group": "Acinetobacter radioresistens|TY37SsD",
+   "label": "Acinetobacter radioresistens",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e780fefddeec2d4ba811eeb31125546",
+   "strain_parsed": "TY37SsD",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661248.1",
+   "isolate_group": "Acinetobacter radioresistens|7m36-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab8068b4c3fac58c64f8e61c900484f7",
+   "strain_parsed": "7m36-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661247.1",
+   "isolate_group": "Acinetobacter radioresistens|7m7",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b4b7158d0d0a1a9de7000b4345df340",
+   "strain_parsed": "7m7",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661246.1",
+   "isolate_group": "Acinetobacter radioresistens|7m34",
+   "label": "Acinetobacter radioresistens",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99238c100a56749c44d5e3a0b1bd8ec8",
+   "strain_parsed": "7m34",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661242.1",
+   "isolate_group": "Acinetobacter radioresistens|7m12-1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "689af4d38ab7812e37f3fbcd4fbf8de6",
+   "strain_parsed": "7m12-1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661241.1",
+   "isolate_group": "Acinetobacter radioresistens|5m80w",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f071f77b5bfa67dbc1fcbaf475daa8bf",
+   "strain_parsed": "5m80w",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661240.1",
+   "isolate_group": "Acinetobacter radioresistens|5m74w",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48e47fe6dc70b5a59ac1f1c628af4fc4",
+   "strain_parsed": "5m74w",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661237.1",
+   "isolate_group": "Acinetobacter radioresistens|4m124",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f071f77b5bfa67dbc1fcbaf475daa8bf",
+   "strain_parsed": "4m124",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661232.1",
+   "isolate_group": "Acinetobacter radioresistens|12m1w",
+   "label": "Acinetobacter radioresistens",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67d2115643a3f5204105e94971e45ab7",
+   "strain_parsed": "12m1w",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661228.1",
+   "isolate_group": "Acinetobacter radioresistens|7m6",
+   "label": "Acinetobacter radioresistens",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79bd8fdc381a84982f56e0c986a99582",
+   "strain_parsed": "7m6",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661217.1",
+   "isolate_group": "Acinetobacter radioresistens|12m2a",
+   "label": "Acinetobacter radioresistens",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4b7e06ae65e4147e5d764a28c8b8d35",
+   "strain_parsed": "12m2a",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661208.1",
+   "isolate_group": "Acinetobacter radioresistens|8m2",
+   "label": "Acinetobacter radioresistens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b440612208e2ace3af6672f615323d2f",
+   "strain_parsed": "8m2",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661202.1",
+   "isolate_group": "Acinetobacter radioresistens|6m27",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48e47fe6dc70b5a59ac1f1c628af4fc4",
+   "strain_parsed": "6m27",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661201.1",
+   "isolate_group": "Acinetobacter radioresistens|7m1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48e47fe6dc70b5a59ac1f1c628af4fc4",
+   "strain_parsed": "7m1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661200.1",
+   "isolate_group": "Acinetobacter radioresistens|7m3",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48e47fe6dc70b5a59ac1f1c628af4fc4",
+   "strain_parsed": "7m3",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661199.1",
+   "isolate_group": "Acinetobacter radioresistens|7m8",
+   "label": "Acinetobacter radioresistens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48e47fe6dc70b5a59ac1f1c628af4fc4",
+   "strain_parsed": "7m8",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661179.1",
+   "isolate_group": "Acinetobacter radioresistens|7m36",
+   "label": "Acinetobacter radioresistens",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3e9d90fb8b1330254255300037513cd",
+   "strain_parsed": "7m36",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661178.1",
+   "isolate_group": "Acinetobacter radioresistens|12m5",
+   "label": "Acinetobacter radioresistens",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcc539c606d297f19d34f2e5c8301469",
+   "strain_parsed": "12m5",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ661003.1",
+   "isolate_group": "Acinetobacter radioresistens|g111",
+   "label": "Acinetobacter radioresistens",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b3510a2ade728c37955e5382ad469bc",
+   "strain_parsed": "g111",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ618289.1",
+   "isolate_group": "Acinetobacter radioresistens|SMA4",
+   "label": "Acinetobacter radioresistens",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2dcd8fd18df49c76e1fa90691c2c49b0",
+   "strain_parsed": "SMA4",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JQ397280.1",
+   "isolate_group": "Acinetobacter radioresistens|Abadan",
+   "label": "Acinetobacter radioresistens",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "26e244b03c135de7c41e2db450a1c8f6",
+   "strain_parsed": "Abadan",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669165.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669165.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "08a7640da269f3b4438d18f875fd0c8a",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669157.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669157.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "56d3b17d00a71b106ce5c799c48be98c",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669147.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669147.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1290,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1290,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "052539407ed8590eb52cc27431044c34",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669146.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669146.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "157574f422aba329d0482c366b6659ef",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669145.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669145.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d9d081b0094c38d3c0f6337934c23f3a",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669142.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669142.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1267,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1267,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b198709fe8d129bcd9258cdfe6098446",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669134.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669134.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8f91fb1c4c3c9d89174dce0b11c44440",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669125.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669125.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "176220cf708899cf6caf2a49e9003045",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669124.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669124.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "44934dc80e9134797fbe444b92dcdbc3",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669123.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669123.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b90717c70f481b9836c8b4a8c0526616",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669117.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669117.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1a4e18705bbef4029d0676fb51eb8145",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669115.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669115.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b95d0e5d8a423cddcf1024dc96cb96b1",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669114.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669114.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "42c38e6dc7d36a7242ee78a2b802e89d",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669112.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669112.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "283c773015d519993deb7c8920d07486",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669109.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669109.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1c6deef11f010c72126a9007870ae862",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669103.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669103.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4316e6bf7dde65f4c3e3fc41245387cc",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669100.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669100.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1271,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1271,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "62ae07cdcb21828746bf62f5705695e9",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669097.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669097.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ad9d3ad313b25e496133e798b2eeb868",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669096.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669096.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1013e150b04826fc4d0fa849432f915d",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JN669095.1",
+   "isolate_group": "Acinetobacter radioresistens|JN669095.1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e43d7da2a0d589bfbc7546c3879f6111",
+   "strain_parsed": null,
+   "taxid": "40216"
+  },
+  {
+   "accession": "JF775420.1",
+   "isolate_group": "Acinetobacter radioresistens|YCY7",
+   "label": "Acinetobacter radioresistens",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "377ceeb3de3dd544e348eb3bf0a4b003",
+   "strain_parsed": "YCY7",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "HQ908727.1",
+   "isolate_group": "Acinetobacter radioresistens|F71005",
+   "label": "Acinetobacter radioresistens",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "019b6fb1f025059f42734269e62e0d40",
+   "strain_parsed": "F71005",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "FJ263931.1",
+   "isolate_group": "Acinetobacter radioresistens|BA50",
+   "label": "Acinetobacter radioresistens",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38e061ca769f8c623bfef34256e02e52",
+   "strain_parsed": "BA50",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "HM355649.1",
+   "isolate_group": "Acinetobacter radioresistens|BAC3058",
+   "label": "Acinetobacter radioresistens",
+   "length": 1293,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1293,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8be8a744e66004253d57526079e061de",
+   "strain_parsed": "BAC3058",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "EU867307.1",
+   "isolate_group": "Acinetobacter radioresistens|CCGE2019",
+   "label": "Acinetobacter radioresistens",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5c1ae6d6c57470053bfbac6da8fdfd4",
+   "strain_parsed": "CCGE2019",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568480.2",
+   "isolate_group": "Acinetobacter radioresistens|SW2-45",
+   "label": "Acinetobacter radioresistens",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80d647f72c62782795360722366ab1a9",
+   "strain_parsed": "SW2-45",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568479.2",
+   "isolate_group": "Acinetobacter radioresistens|SW2-37",
+   "label": "Acinetobacter radioresistens",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e38857bcb382972c188066b663d7d6eb",
+   "strain_parsed": "SW2-37",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568478.2",
+   "isolate_group": "Acinetobacter radioresistens|SW2-33",
+   "label": "Acinetobacter radioresistens",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b0c94f54b42eba55b44f8d1c5c1c70a",
+   "strain_parsed": "SW2-33",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568475.2",
+   "isolate_group": "Acinetobacter radioresistens|SE2-125",
+   "label": "Acinetobacter radioresistens",
+   "length": 1264,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1264,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86264f1932c7aa9e71d4ceda17d461d2",
+   "strain_parsed": "SE2-125",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568474.2",
+   "isolate_group": "Acinetobacter radioresistens|SE2-122",
+   "label": "Acinetobacter radioresistens",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c6abb2e317faa03118e2b12cd7576a1",
+   "strain_parsed": "SE2-122",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568473.2",
+   "isolate_group": "Acinetobacter radioresistens|SE2-114",
+   "label": "Acinetobacter radioresistens",
+   "length": 1230,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1230,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae46455f5b3a242de83da4d7970ea138",
+   "strain_parsed": "SE2-114",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568470.2",
+   "isolate_group": "Acinetobacter radioresistens|NW2-6",
+   "label": "Acinetobacter radioresistens",
+   "length": 1232,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1232,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9bb6bb6832fece5e5aba1e28fd40cc1",
+   "strain_parsed": "NW2-6",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568501.1",
+   "isolate_group": "Acinetobacter radioresistens|SW3-94",
+   "label": "Acinetobacter radioresistens",
+   "length": 1257,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1257,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9aef06e1a945f3faad3fe500122bfd47",
+   "strain_parsed": "SW3-94",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568500.1",
+   "isolate_group": "Acinetobacter radioresistens|SW3-84",
+   "label": "Acinetobacter radioresistens",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9af7f306e9527e2070872cf5605f644",
+   "strain_parsed": "SW3-84",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568497.1",
+   "isolate_group": "Acinetobacter radioresistens|C3-68",
+   "label": "Acinetobacter radioresistens",
+   "length": 1228,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1228,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edb2db4071001882bed989eb7c04df58",
+   "strain_parsed": "C3-68",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568494.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-49",
+   "label": "Acinetobacter radioresistens",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad198bb4dcad138c391361ea336d6aeb",
+   "strain_parsed": "NW3-49",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568493.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-44",
+   "label": "Acinetobacter radioresistens",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "278776b8a6658d397497f34507207bd9",
+   "strain_parsed": "NW3-44",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568491.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-38",
+   "label": "Acinetobacter radioresistens",
+   "length": 1228,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1228,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "320bef98cdb24a49665004a483a9b3ad",
+   "strain_parsed": "NW3-38",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568490.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-37",
+   "label": "Acinetobacter radioresistens",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "256350719857a7d13d476ab80acd4120",
+   "strain_parsed": "NW3-37",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568489.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-34",
+   "label": "Acinetobacter radioresistens",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a27d91d0096526fa101d57f3f03fe0f",
+   "strain_parsed": "NW3-34",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568487.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-3",
+   "label": "Acinetobacter radioresistens",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df9628297ec30b80bf2101ea7a35e1dd",
+   "strain_parsed": "NW3-3",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568486.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-28",
+   "label": "Acinetobacter radioresistens",
+   "length": 1228,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1228,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4536ac5720d6d8fbd6d05dc8a9e0678d",
+   "strain_parsed": "NW3-28",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AY568485.1",
+   "isolate_group": "Acinetobacter radioresistens|NW3-17",
+   "label": "Acinetobacter radioresistens",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb90bcd991e1ae4d308f6766dfb06177",
+   "strain_parsed": "NW3-17",
+   "strand": "-",
+   "taxid": "40216"
+  },
+  {
+   "accession": "AF526908.2",
+   "isolate_group": "Acinetobacter radioresistens|50v1",
+   "label": "Acinetobacter radioresistens",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0acf9c49225cc99d335ada4a14660579",
+   "strain_parsed": "50v1",
+   "strand": "+",
+   "taxid": "40216"
+  },
+  {
+   "accession": "EF446895.1",
+   "isolate_group": "Acinetobacter radioresistens|Philippines-11",
+   "label": "Acinetobacter radioresistens",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "347386f6c0f8622606b1a40105fa5ed0",
+   "strain_parsed": "Philippines-11",
+   "strand": "+",
+   "taxid": "40216"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_40216.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "40216",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

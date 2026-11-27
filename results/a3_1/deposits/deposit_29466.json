@@ -1,0 +1,1359 @@
+{
+ "habitats": "adult_gut;infant_gut;oral;skin",
+ "label": "Veillonella parvula",
+ "n_declared": 67,
+ "n_failed_batches": 0,
+ "n_fetched": 67,
+ "n_listed": 67,
+ "n_pdb_excluded": 0,
+ "n_seq": 67,
+ "n_seq_passing_6_4_evaluated_dimensions": 48,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 57,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Veillonella parvula",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977870.1",
+   "isolate_group": "Veillonella parvula|CLA-AA-H2",
+   "label": "Veillonella parvula",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "132c29063a50cc1b54e0ee03df10d91b",
+   "strain_parsed": "CLA-AA-H2",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "PQ222948.1",
+   "isolate_group": "Veillonella parvula|D4-N-10-24",
+   "label": "Veillonella parvula",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7baa0908eae7ca2d281422bb57253b67",
+   "strain_parsed": "D4-N-10-24",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "PQ222526.1",
+   "isolate_group": "Veillonella parvula|D12-N-7-42",
+   "label": "Veillonella parvula",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "RW",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bfee9a2c8ffc55a5f7466c533957058",
+   "strain_parsed": "D12-N-7-42",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294510.1",
+   "isolate_group": "Veillonella parvula|OMI1375-C5",
+   "label": "Veillonella parvula",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec819f0558774e96fe9b4cb4d9f73c83",
+   "strain_parsed": "OMI1375-C5",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294509.1",
+   "isolate_group": "Veillonella parvula|OMI1287-P1",
+   "label": "Veillonella parvula",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85642ee4f6ece302b3c1d0c4d5fb6e2d",
+   "strain_parsed": "OMI1287-P1",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294508.1",
+   "isolate_group": "Veillonella parvula|OMI1206-P7",
+   "label": "Veillonella parvula",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c684ce66c83d5b550b74ab748ca86281",
+   "strain_parsed": "OMI1206-P7",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294507.1",
+   "isolate_group": "Veillonella parvula|OMI1228-P15",
+   "label": "Veillonella parvula",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbfe542696f58ab637d13198144d37df",
+   "strain_parsed": "OMI1228-P15",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294506.1",
+   "isolate_group": "Veillonella parvula|OMI1290-P9",
+   "label": "Veillonella parvula",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "609d0a2a1168614cd29aa4d6f2fa77c9",
+   "strain_parsed": "OMI1290-P9",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294505.1",
+   "isolate_group": "Veillonella parvula|OMI1338-C6",
+   "label": "Veillonella parvula",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a822effabc2378d32a62c3ce3d75dff4",
+   "strain_parsed": "OMI1338-C6",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294504.1",
+   "isolate_group": "Veillonella parvula|OMI1197-P18",
+   "label": "Veillonella parvula",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80af5df7b4f4f4a1f0532183c2a74625",
+   "strain_parsed": "OMI1197-P18",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294503.1",
+   "isolate_group": "Veillonella parvula|OMI1343-C11",
+   "label": "Veillonella parvula",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee059417b39619a5da69523b792085ae",
+   "strain_parsed": "OMI1343-C11",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294502.1",
+   "isolate_group": "Veillonella parvula|OMI1336-C10",
+   "label": "Veillonella parvula",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18ff4e7e8a947f982550496bd3d5c305",
+   "strain_parsed": "OMI1336-C10",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294501.1",
+   "isolate_group": "Veillonella parvula|OMI1293-C3",
+   "label": "Veillonella parvula",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f33560bd211f9256ed6e15c1602d2ea7",
+   "strain_parsed": "OMI1293-C3",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294500.1",
+   "isolate_group": "Veillonella parvula|OMI1266-P5",
+   "label": "Veillonella parvula",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d834a2dbf589340a75f86af15351342",
+   "strain_parsed": "OMI1266-P5",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294498.1",
+   "isolate_group": "Veillonella parvula|OMI1333-C13",
+   "label": "Veillonella parvula",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71e60fb3aacbcfb2e6db0b7d00c9c3e2",
+   "strain_parsed": "OMI1333-C13",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294496.1",
+   "isolate_group": "Veillonella parvula|OMI1212-P12",
+   "label": "Veillonella parvula",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0c1c861b198c72d7918f52b3ee15405",
+   "strain_parsed": "OMI1212-P12",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294495.1",
+   "isolate_group": "Veillonella parvula|OMI1278-C2",
+   "label": "Veillonella parvula",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae90c957ac3b74e07fc9cc1b399824ad",
+   "strain_parsed": "OMI1278-C2",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294489.1",
+   "isolate_group": "Veillonella parvula|OMI1264-P16",
+   "label": "Veillonella parvula",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5976089b1c359c59135e10df5646213",
+   "strain_parsed": "OMI1264-P16",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294478.1",
+   "isolate_group": "Veillonella parvula|OMI1269-P10",
+   "label": "Veillonella parvula",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd384671376a4f3bcf1e7ffd54177f0d",
+   "strain_parsed": "OMI1269-P10",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OR294477.1",
+   "isolate_group": "Veillonella parvula|OMI1234-P21",
+   "label": "Veillonella parvula",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f4773bf882842b09a8d7fe52341d64f",
+   "strain_parsed": "OMI1234-P21",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OP432291.1",
+   "isolate_group": "Veillonella parvula|Granada",
+   "label": "Veillonella parvula",
+   "length": 1303,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1303,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "33ef8195c5956aa6cd133b42316b8513",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "OM838404.1",
+   "isolate_group": "Veillonella parvula|BFLJL4",
+   "label": "Veillonella parvula",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f9ccf9154513d883a6f69b7e762dcc9",
+   "strain_parsed": "BFLJL4",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MW485745.1",
+   "isolate_group": "Veillonella parvula|KCOM 3512 (=ChDC P021-4)",
+   "label": "Veillonella parvula",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09a979a1efd3fcc6891ec098af11ad18",
+   "strain_parsed": "KCOM 3512 (=ChDC P021-4)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MW444890.1",
+   "isolate_group": "Veillonella parvula|KCOM 3489 (=ChDC P017-Td5)",
+   "label": "Veillonella parvula",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "efee9c4c382b8f578b9df3587e4f03e9",
+   "strain_parsed": "KCOM 3489 (=ChDC P017-Td5)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT903184.1",
+   "isolate_group": "Veillonella parvula|28_7",
+   "label": "Veillonella parvula",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c4ea60b6d125fba6409e64c5ef48a5c",
+   "strain_parsed": "28_7",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT807780.1",
+   "isolate_group": "Veillonella parvula|94.1T",
+   "label": "Veillonella parvula",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "KMWY",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e44169d1dcade62e9dfb917b87a55c3",
+   "strain_parsed": "94.1T",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT807540.1",
+   "isolate_group": "Veillonella parvula|483.1",
+   "label": "Veillonella parvula",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "44ac1c92ff0908fcf0800ef8d3eca8a8",
+   "strain_parsed": "483.1",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT807539.1",
+   "isolate_group": "Veillonella parvula|482.6",
+   "label": "Veillonella parvula",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "MNRSWY",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca5519813ff59ecb70b672c14da8dc80",
+   "strain_parsed": "482.6",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT791364.1",
+   "isolate_group": "Veillonella parvula|KCOM 2557 (= ChDC F303)",
+   "label": "Veillonella parvula",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "10e2463e69f9370cdda9d3f84d397f25",
+   "strain_parsed": "KCOM 2557 (= ChDC F303)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT664062.1",
+   "isolate_group": "Veillonella parvula|KCOM 2445 (= ChDC F172)",
+   "label": "Veillonella parvula",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27802d9f8d1187e3fc5273a458e00541",
+   "strain_parsed": "KCOM 2445 (= ChDC F172)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT658619.1",
+   "isolate_group": "Veillonella parvula|KCOM 2399 (= ChDC F118)",
+   "label": "Veillonella parvula",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b3089474d499dbddb2fd28b4ac176388",
+   "strain_parsed": "KCOM 2399 (= ChDC F118)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT658575.1",
+   "isolate_group": "Veillonella parvula|KCOM 2398 (= ChDC F117)",
+   "label": "Veillonella parvula",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bc8e730649385a460c11d26d07cccd0",
+   "strain_parsed": "KCOM 2398 (= ChDC F117)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT498453.1",
+   "isolate_group": "Veillonella parvula|KCOM 2313 (= ChDC PV-F8)",
+   "label": "Veillonella parvula",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "397a04d0f60f0362951ce630fe99786f",
+   "strain_parsed": "KCOM 2313 (= ChDC PV-F8)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT436845.1",
+   "isolate_group": "Veillonella parvula|KCOM 3213 (=JS320)",
+   "label": "Veillonella parvula",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2767c1190c9c3907c0d9f3ce1865ea89",
+   "strain_parsed": "KCOM 3213 (=JS320)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT328716.1",
+   "isolate_group": "Veillonella parvula|KCOM 3183 (=JS290)",
+   "label": "Veillonella parvula",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe51cf46caba150ac94a6ff2e5721871",
+   "strain_parsed": "KCOM 3183 (=JS290)",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT242532.1",
+   "isolate_group": "Veillonella parvula|KCOM 1303",
+   "label": "Veillonella parvula",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bbcc6da1492b61ad2059144e6a81811",
+   "strain_parsed": "KCOM 1303",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "MT239539.1",
+   "isolate_group": "Veillonella parvula|KCOM 2956",
+   "label": "Veillonella parvula",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8adc105ca2841a78c038f5ae3a1d659f",
+   "strain_parsed": "KCOM 2956",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "NR_119168.1",
+   "isolate_group": "Veillonella parvula|NR_119168.1",
+   "label": "Veillonella parvula",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c5cfe0622ed32d88bd6e82d19e5edd78",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "NR_117759.1",
+   "isolate_group": "Veillonella parvula|NR_117759.1",
+   "label": "Veillonella parvula",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e6c3e2768354f5ec0b62f04c8e6908ac",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "NR_113031.1",
+   "isolate_group": "Veillonella parvula|JCM 12972",
+   "label": "Veillonella parvula",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78f2801f35a3fcefc209ed58f2399ff0",
+   "strain_parsed": "JCM 12972",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "NR_074980.1",
+   "isolate_group": "Veillonella parvula|NR_074980.1",
+   "label": "Veillonella parvula",
+   "length": 1551,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1551,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fec91c54b60a3ed3d6f96cebfb0b4f42",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "NR_043332.1",
+   "isolate_group": "Veillonella parvula|ATCC 10790",
+   "label": "Veillonella parvula",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "603c8e6ef2c9952692c8cc0c77b9971c",
+   "strain_parsed": "ATCC 10790",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KX108934.1",
+   "isolate_group": "Veillonella parvula|IR-TUMS/BPG10",
+   "label": "Veillonella parvula",
+   "length": 1555,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1555,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "887b4204081a3888b0cdbc7d1b7ae66c",
+   "strain_parsed": "IR-TUMS/BPG10",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KU550132.1",
+   "isolate_group": "Veillonella parvula|TUMS-BPGH1",
+   "label": "Veillonella parvula",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2be050c531a737dd28e0b41c755ef72",
+   "strain_parsed": "TUMS-BPGH1",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KU321270.1",
+   "isolate_group": "Veillonella parvula|VTT E-001737",
+   "label": "Veillonella parvula",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "KN",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4116f840861f4e3036675e7c4609fea9",
+   "strain_parsed": "VTT E-001737",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "EU728725.1",
+   "isolate_group": "Veillonella parvula|EU728725.1",
+   "label": "Veillonella parvula",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3fb41a4fa26af216778b77f9c66fa389",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "KP944175.1",
+   "isolate_group": "Veillonella parvula|1010-16111",
+   "label": "Veillonella parvula",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbb1c9725d966648a1c806fd92e94393",
+   "strain_parsed": "1010-16111",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KP944174.1",
+   "isolate_group": "Veillonella parvula|W10359C",
+   "label": "Veillonella parvula",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1bad76b1843a25d7fe9565ec2845a22",
+   "strain_parsed": "W10359C",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KP944173.1",
+   "isolate_group": "Veillonella parvula|1004-13187",
+   "label": "Veillonella parvula",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15bfc5e87bdba75f4f9f5e837109a9df",
+   "strain_parsed": "1004-13187",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KF933810.1",
+   "isolate_group": "Veillonella parvula|ChDC PV-A112",
+   "label": "Veillonella parvula",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43c0e319550a4158e83884edd208cefc",
+   "strain_parsed": "ChDC PV-A112",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KF933808.1",
+   "isolate_group": "Veillonella parvula|ChDC KB85",
+   "label": "Veillonella parvula",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "695c8e72ca812bef11f7638850fb0532",
+   "strain_parsed": "ChDC KB85",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KF933787.1",
+   "isolate_group": "Veillonella parvula|ChDC B597",
+   "label": "Veillonella parvula",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "937f5976c6ee2c607d0946445ede8523",
+   "strain_parsed": "ChDC B597",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KF933774.1",
+   "isolate_group": "Veillonella parvula|ChDC B271",
+   "label": "Veillonella parvula",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "708fbb36538c19cd69b2391e0973645b",
+   "strain_parsed": "ChDC B271",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KF933770.1",
+   "isolate_group": "Veillonella parvula|ChDC B235",
+   "label": "Veillonella parvula",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a8941b9f0a95caccecefe44ac0f263f",
+   "strain_parsed": "ChDC B235",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KJ082045.1",
+   "isolate_group": "Veillonella parvula|DNF00876",
+   "label": "Veillonella parvula",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2602e8c77365791b037fefe7b0233f9",
+   "strain_parsed": "DNF00876",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "KF052121.1",
+   "isolate_group": "Veillonella parvula|ML1",
+   "label": "Veillonella parvula",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f4cab2a68b16c517d39d641641af59f",
+   "strain_parsed": "ML1",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "AB538437.1",
+   "isolate_group": "Veillonella parvula|AB538437.1",
+   "label": "Veillonella parvula",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "78f2801f35a3fcefc209ed58f2399ff0",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "HM007566.1",
+   "isolate_group": "Veillonella parvula|HM007566.1",
+   "label": "Veillonella parvula",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e6c3e2768354f5ec0b62f04c8e6908ac",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "GU406116.1",
+   "isolate_group": "Veillonella parvula|GU406116.1",
+   "label": "Veillonella parvula",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "eecc4c00d6f3c6de6aed699f9d70b180",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "GU406115.1",
+   "isolate_group": "Veillonella parvula|GU406115.1",
+   "label": "Veillonella parvula",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "55a53de37d85b6e234a13e06cf5fb428",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "GU404633.1",
+   "isolate_group": "Veillonella parvula|GU404633.1",
+   "label": "Veillonella parvula",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6dd67370d44ea9b740fbc0ffbf7aeb6b",
+   "strain_parsed": null,
+   "taxid": "29466"
+  },
+  {
+   "accession": "GU350451.1",
+   "isolate_group": "Veillonella parvula|X002",
+   "label": "Veillonella parvula",
+   "length": 1540,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1540,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8cda40c6c00f1a58dc45500afc2382e",
+   "strain_parsed": "X002",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "AY995769.1",
+   "isolate_group": "Veillonella parvula|ATCC 17745",
+   "label": "Veillonella parvula",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d948d9c1c4d99dc21b654f2a255bfa8",
+   "strain_parsed": "ATCC 17745",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "AY995767.1",
+   "isolate_group": "Veillonella parvula|ATCC 10790",
+   "label": "Veillonella parvula",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "603c8e6ef2c9952692c8cc0c77b9971c",
+   "strain_parsed": "ATCC 10790",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "GU574206.1",
+   "isolate_group": "Veillonella parvula|GRT2",
+   "label": "Veillonella parvula",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0341bc580e7174cec915ffe44b8d785",
+   "strain_parsed": "GRT2",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "GU574205.1",
+   "isolate_group": "Veillonella parvula|H1_5",
+   "label": "Veillonella parvula",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ddcf8d0487a43f2f4bf3ef28a29d0eae",
+   "strain_parsed": "H1_5",
+   "strand": "+",
+   "taxid": "29466"
+  },
+  {
+   "accession": "AF439640.1",
+   "isolate_group": "Veillonella parvula|AF439640.1",
+   "label": "Veillonella parvula",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "063c64c0f23db42532c372ffde0362ff",
+   "strain_parsed": null,
+   "taxid": "29466"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_29466.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "29466",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

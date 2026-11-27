@@ -1,0 +1,36 @@
+{
+ "ambiguous": false,
+ "candidates": [],
+ "family": null,
+ "genus": "Sphaerophorus",
+ "n_prokaryotic_candidates": 0,
+ "note": "no prokaryotic record under this name; 1 non-prokaryotic candidate(s) rejected",
+ "order": null,
+ "phylum": null,
+ "rank": null,
+ "rejected_non_prokaryotic": [
+  {
+   "class": "Lecanoromycetes",
+   "division": "Plants and Fungi",
+   "family": "Sphaerophoraceae",
+   "order": "Lecanorales",
+   "phylum": "Ascomycota",
+   "rank": "genus",
+   "scientific_name": "Sphaerophorus",
+   "taxid": "40599"
+  }
+ ],
+ "resolution_pass": "all_candidates",
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "scientific_name": null,
+ "superseded": {
+  "family": "Sphaerophoraceae",
+  "note": "division Plants and Fungi is not prokaryotic",
+  "phylum": "Ascomycota",
+  "rank": "genus",
+  "resolver": "datasets_v2_taxonomy_name",
+  "taxid": "40599"
+ },
+ "taxid": null
+}

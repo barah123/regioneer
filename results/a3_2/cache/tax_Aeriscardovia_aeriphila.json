@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.149908
+  ],
+  [
+   "infant_gut",
+   0.236277
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Aeriscardovia aeriphila",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "218139"
+   ],
+   "term": "Aeriscardovia aeriphila"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Bifidobacteriales; Bifidobacteriaceae; Aeriscardovia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Bifidobacteriales",
+    "rank": "order",
+    "taxid": "85004"
+   },
+   {
+    "name": "Bifidobacteriaceae",
+    "rank": "family",
+    "taxid": "31953"
+   },
+   {
+    "name": "Aeriscardovia",
+    "rank": "genus",
+    "taxid": "240233"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Aeriscardovia aeriphila Simpson et al. 2004",
+    "BCCM/LMG:21773",
+    "DSM 22365",
+    "DSM:22365",
+    "JCM 15959",
+    "JCM:15959",
+    "LMG 21773",
+    "LMG:21773",
+    "NCIMB 13939",
+    "NCIMB:13939",
+    "personal::T6",
+    "strain T6",
+    "Aeroscardovia aerophilum",
+    "Mooreparkense aerophilum"
+   ],
+   "Synonym": [
+    "\"Bifidobacterium aerophilum\" Simpson et al. 2003"
+   ]
+  },
+  "parent_taxid": "240233",
+  "rank": "species",
+  "scientific_name": "Aeriscardovia aeriphila",
+  "taxid": "218139"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "218139"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

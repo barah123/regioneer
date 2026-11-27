@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_025149285.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2514928v1",
+   "biosample": "SAMN20222677",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_059728135.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5972813v1",
+   "biosample": "SAMD00845129",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_005886215.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM588621v1",
+   "biosample": "SAMN02463855",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut;infant_gut",
+ "label": "Hungatella hathewayi",
+ "metadata_file": "meta_154046.json",
+ "n_16s": 15,
+ "n_16s_passing_6_4": 15,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Hungatella hathewayi",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_154046.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "154046",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

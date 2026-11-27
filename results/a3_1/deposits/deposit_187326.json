@@ -1,0 +1,248 @@
+{
+ "habitats": "oral",
+ "label": "Megasphaera micronuciformis",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Megasphaera micronuciformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ223288.1",
+   "isolate_group": "Megasphaera micronuciformis|D11-N-7-121",
+   "label": "Megasphaera micronuciformis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c14f60f833f68edd3841ddb8fffdae45",
+   "strain_parsed": "D11-N-7-121",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "PQ223181.1",
+   "isolate_group": "Megasphaera micronuciformis|D8-N-11-45",
+   "label": "Megasphaera micronuciformis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ae322fb760b878317c9c22d0429ff21",
+   "strain_parsed": "D8-N-11-45",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "PQ223174.1",
+   "isolate_group": "Megasphaera micronuciformis|D8-N-11-16",
+   "label": "Megasphaera micronuciformis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bb86b9cd5b389002c1dc23813380288",
+   "strain_parsed": "D8-N-11-16",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "MW581854.1",
+   "isolate_group": "Megasphaera micronuciformis|KCOM 3724 (= JS588)",
+   "label": "Megasphaera micronuciformis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9ba986ba01bea9e807c2aad59cce92a",
+   "strain_parsed": "KCOM 3724 (= JS588)",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "NR_025230.1",
+   "isolate_group": "Megasphaera micronuciformis|AIP 412.00",
+   "label": "Megasphaera micronuciformis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "756e9792cfec06d82ebbd6e3fd152b06",
+   "strain_parsed": "AIP 412.00",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "KF280303.1",
+   "isolate_group": "Megasphaera micronuciformis|DNF00954",
+   "label": "Megasphaera micronuciformis",
+   "length": 1257,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1257,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff849c4d04fd99de834f2dc716705a02",
+   "strain_parsed": "DNF00954",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "KC632239.1",
+   "isolate_group": "Megasphaera micronuciformis|OTFN 20.2",
+   "label": "Megasphaera micronuciformis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd7a0f2aeb51751876902e5009aa07e9",
+   "strain_parsed": "OTFN 20.2",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "GU470904.1",
+   "isolate_group": "Megasphaera micronuciformis|F0359",
+   "label": "Megasphaera micronuciformis",
+   "length": 1546,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1546,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd15c5f3c879802bfaf35b3269b15fb9",
+   "strain_parsed": "F0359",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "AF385566.1",
+   "isolate_group": "Megasphaera micronuciformis|AF385566.1",
+   "label": "Megasphaera micronuciformis",
+   "length": 1527,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1527,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f1136c1fd1ad4ee52e4967d65d6b0edf",
+   "strain_parsed": null,
+   "taxid": "187326"
+  },
+  {
+   "accession": "AF473834.1",
+   "isolate_group": "Megasphaera micronuciformis|AIP 412.00",
+   "label": "Megasphaera micronuciformis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "756e9792cfec06d82ebbd6e3fd152b06",
+   "strain_parsed": "AIP 412.00",
+   "strand": "+",
+   "taxid": "187326"
+  },
+  {
+   "accession": "AF473833.1",
+   "isolate_group": "Megasphaera micronuciformis|AIP 49.01",
+   "label": "Megasphaera micronuciformis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "807a0a6e1abbb38136a47ae460c28177",
+   "strain_parsed": "AIP 49.01",
+   "strand": "+",
+   "taxid": "187326"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_187326.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "187326",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

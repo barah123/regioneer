@@ -1,0 +1,415 @@
+{
+ "habitats": "oral",
+ "label": "Treponema socranskii",
+ "n_declared": 20,
+ "n_failed_batches": 0,
+ "n_fetched": 20,
+ "n_listed": 20,
+ "n_pdb_excluded": 0,
+ "n_seq": 20,
+ "n_seq_passing_6_4_evaluated_dimensions": 17,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 14,
+ "ncbi_name": "Treponema socranskii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_028690.1",
+   "isolate_group": "Treponema socranskii|D56BRIII6",
+   "label": "Treponema socranskii",
+   "length": 1527,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1527,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58f82ca5e0e719b5f0c74835895341e8",
+   "strain_parsed": "D56BRIII6",
+   "strand": "+",
+   "taxid": "53419"
+  },
+  {
+   "accession": "NR_024869.1",
+   "isolate_group": "Treponema socranskii|ATCC 35535",
+   "label": "Treponema socranskii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad91a7ec6a40e8ea083015d087690a5b",
+   "strain_parsed": "ATCC 35535",
+   "strand": "+",
+   "taxid": "53419"
+  },
+  {
+   "accession": "NR_024868.1",
+   "isolate_group": "Treponema socranskii|ATCC 35534",
+   "label": "Treponema socranskii",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "93750c7613fabc94fb175c5eb38cc989",
+   "strain_parsed": "ATCC 35534",
+   "strand": "+",
+   "taxid": "53419"
+  },
+  {
+   "accession": "LC007111.1",
+   "isolate_group": "Treponema socranskii|LC007111.1",
+   "label": "Treponema socranskii",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f41498e411b4a62309b686c95dec275c",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "AB971814.1",
+   "isolate_group": "Treponema socranskii|AB971814.1",
+   "label": "Treponema socranskii",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8ac363dcd1eec6985f84677636728cdd",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "AB910735.1",
+   "isolate_group": "Treponema socranskii|AB910735.1",
+   "label": "Treponema socranskii",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a9e0139f4fb325ba711f1067e6e285fc",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "JN713252.1",
+   "isolate_group": "Treponema socranskii|JN713252.1",
+   "label": "Treponema socranskii",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "70669182e091f3e32a4a10ea32d3b05d",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "JN713251.1",
+   "isolate_group": "Treponema socranskii|JN713251.1",
+   "label": "Treponema socranskii",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "61e4041dc5b1274694e4a0ba1eb467f7",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "GU427481.1",
+   "isolate_group": "Treponema socranskii|GU427481.1",
+   "label": "Treponema socranskii",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "58e1e1719526823c5154a3e5a9489ef2",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "GU427479.1",
+   "isolate_group": "Treponema socranskii|GU427479.1",
+   "label": "Treponema socranskii",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e90f1d47c483d25dafe40e14dd434b9d",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "GU427469.1",
+   "isolate_group": "Treponema socranskii|GU427469.1",
+   "label": "Treponema socranskii",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1aa008fa605be1fb54ea9a2876698767",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "GU427453.1",
+   "isolate_group": "Treponema socranskii|GU427453.1",
+   "label": "Treponema socranskii",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "158511be6283b80493c4d0725ea241c7",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "GU427452.1",
+   "isolate_group": "Treponema socranskii|GU427452.1",
+   "label": "Treponema socranskii",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c5f599b0d4a41e61d54b48c75685e6d3",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "AF033308.1",
+   "isolate_group": "Treponema socranskii|AF033308.1",
+   "label": "Treponema socranskii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "519ed485643cfefda0819e90859cba84",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "AF033307.1",
+   "isolate_group": "Treponema socranskii|AF033307.1",
+   "label": "Treponema socranskii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ad91a7ec6a40e8ea083015d087690a5b",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "AF033306.1",
+   "isolate_group": "Treponema socranskii|AF033306.1",
+   "label": "Treponema socranskii",
+   "length": 1543,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1543,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "91bfa3c3e2c61a35e9a0291349e23dce",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "AF033305.1",
+   "isolate_group": "Treponema socranskii|AF033305.1",
+   "label": "Treponema socranskii",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "93750c7613fabc94fb175c5eb38cc989",
+   "strain_parsed": null,
+   "taxid": "53419"
+  },
+  {
+   "accession": "AY369255.1",
+   "isolate_group": "Treponema socranskii|OMZ 884",
+   "label": "Treponema socranskii",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "522b94b8ea35e9d3969cf7da880d857d",
+   "strain_parsed": "OMZ 884",
+   "strand": "+",
+   "taxid": "53419"
+  },
+  {
+   "accession": "AY369254.1",
+   "isolate_group": "Treponema socranskii|OMZ 882",
+   "label": "Treponema socranskii",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3eeeb2589d3832ff564b3d9eb00cf06d",
+   "strain_parsed": "OMZ 882",
+   "strand": "+",
+   "taxid": "53419"
+  },
+  {
+   "accession": "AY369246.1",
+   "isolate_group": "Treponema socranskii|D40DR-2",
+   "label": "Treponema socranskii",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e772e8243f606c9edf642ebff297ead",
+   "strain_parsed": "D40DR-2",
+   "strand": "+",
+   "taxid": "53419"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_53419.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "53419",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

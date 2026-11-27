@@ -1,0 +1,93 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.206534
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Selenomonas artemidis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "671224"
+   ],
+   "term": "Selenomonas artemidis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Selenomonadales; Selenomonadaceae; Centipeda",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Selenomonadales",
+    "rank": "order",
+    "taxid": "909929"
+   },
+   {
+    "name": "Selenomonadaceae",
+    "rank": "family",
+    "taxid": "1843491"
+   },
+   {
+    "name": "Centipeda",
+    "rank": "genus",
+    "taxid": "82202"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Centipeda artemidis (Moore et al. 1987) Heng and Kittelmann 2026",
+    "Selenomonas artemidis Moore et al. 1987",
+    "ATCC 43528",
+    "ATCC:43528",
+    "DSM 19719",
+    "DSM:19719",
+    "JCM 8543",
+    "JCM:8543",
+    "VPI D22B-14"
+   ],
+   "Synonym": [
+    "Selenomonas artemidis"
+   ]
+  },
+  "parent_taxid": "82202",
+  "rank": "species",
+  "scientific_name": "Centipeda artemidis",
+  "taxid": "671224"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "671224"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

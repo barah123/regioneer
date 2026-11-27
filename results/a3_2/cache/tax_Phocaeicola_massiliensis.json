@@ -1,0 +1,114 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.352115
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Phocaeicola massiliensis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "204516"
+   ],
+   "term": "Phocaeicola massiliensis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Phocaeicola",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Bacteroidaceae",
+    "rank": "family",
+    "taxid": "815"
+   },
+   {
+    "name": "Phocaeicola",
+    "rank": "genus",
+    "taxid": "909656"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Bacteroidaceae bacterium UO.H1004"
+   ],
+   "Name": [
+    "\"Candidatus Bacteroides massiliensis\" corrig. Drancourt et al. 2004",
+    "Bacteroides massiliensis Fenner et al. 2005 emend. Hahnke et al. 2016",
+    "CCUG 48901",
+    "CCUG:48901",
+    "CIP 107942",
+    "CIP:107942",
+    "DSM 17679",
+    "DSM:17679",
+    "JCM 13223",
+    "JCM:13223",
+    "personal::B84634",
+    "strain B84634",
+    "Bacteroides fimicolonus",
+    "Bacteroides sp. UO.H1004"
+   ],
+   "Synonym": [
+    "\"Candidatus Bacteroides massiliae\" Drancourt et al. 2004",
+    "Bacteroides massiliensis",
+    "Bacteroides massiliensis Fenner et al. 2005",
+    "Phocaeicola massiliensis (Fenner et al. 2005) Garci\u0301a-Lo\u0301pez et al. 2020"
+   ]
+  },
+  "parent_taxid": "909656",
+  "rank": "species",
+  "scientific_name": "Phocaeicola massiliensis",
+  "taxid": "204516"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "204516"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

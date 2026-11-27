@@ -1,0 +1,228 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella salivae",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Segatella salivae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR294539.1",
+   "isolate_group": "Prevotella salivae|OMI1311-C3",
+   "label": "Prevotella salivae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b920d50eb21a19c96ed9d95d4e16778",
+   "strain_parsed": "OMI1311-C3",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "OR294538.1",
+   "isolate_group": "Prevotella salivae|OMI1349-P1",
+   "label": "Prevotella salivae",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f77770c8c95cb3c0f736868079a6b979",
+   "strain_parsed": "OMI1349-P1",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "OR294537.1",
+   "isolate_group": "Prevotella salivae|OMI1400-C5",
+   "label": "Prevotella salivae",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ff8c118901cd02a3c3c4d959cda547f",
+   "strain_parsed": "OMI1400-C5",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "OR294536.1",
+   "isolate_group": "Prevotella salivae|OMI1399-P16",
+   "label": "Prevotella salivae",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a5042bb5210a3a68c044cec594ef9a3",
+   "strain_parsed": "OMI1399-P16",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "MW563756.1",
+   "isolate_group": "Prevotella salivae|KCOM 3650 (=JS528)",
+   "label": "Prevotella salivae",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b09eb2be91db14ea1332c67e9d4ffeea",
+   "strain_parsed": "KCOM 3650 (=JS528)",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "NR_024816.1",
+   "isolate_group": "Prevotella salivae|EPSA11",
+   "label": "Prevotella salivae",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2046e71cba6dd7eab75742baa214ad4b",
+   "strain_parsed": "EPSA11",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "JN867237.1",
+   "isolate_group": "Prevotella salivae|SEQ071",
+   "label": "Prevotella salivae",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "KSWY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "73be88777c9fc10191486d30ebc4a17b",
+   "strain_parsed": "SEQ071",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "JN867233.1",
+   "isolate_group": "Prevotella salivae|SEQ064",
+   "label": "Prevotella salivae",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "KMRWY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea6f773bf77efa2edf2b4d850b463658",
+   "strain_parsed": "SEQ064",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "GU561348.1",
+   "isolate_group": "Prevotella salivae|SG20",
+   "label": "Prevotella salivae",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d396af3f05ba141c5a2385efbcb70ac",
+   "strain_parsed": "SG20",
+   "strand": "+",
+   "taxid": "228604"
+  },
+  {
+   "accession": "GU409596.1",
+   "isolate_group": "Prevotella salivae|GU409596.1",
+   "label": "Prevotella salivae",
+   "length": 1218,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1218,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6afd7ad6024ebb969efec470488a7c81",
+   "strain_parsed": null,
+   "taxid": "228604"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_228604.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "228604",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

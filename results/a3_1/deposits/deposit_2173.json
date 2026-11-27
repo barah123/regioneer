@@ -1,0 +1,284 @@
+{
+ "habitats": "adult_gut",
+ "label": "Methanobrevibacter smithii",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Methanobrevibacter smithii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MZ646008.1",
+   "isolate_group": "Methanobrevibacter smithii|ZK1",
+   "label": "Methanobrevibacter smithii",
+   "length": 1298,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1298,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "821a175293a380f7692105f76d9cfee3",
+   "strain_parsed": "ZK1",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "NR_115169.1",
+   "isolate_group": "Methanobrevibacter smithii|PS",
+   "label": "Methanobrevibacter smithii",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e64837eebd274f30c592aa1af6241a",
+   "strain_parsed": "PS",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "NR_118367.1",
+   "isolate_group": "Methanobrevibacter smithii|PS",
+   "label": "Methanobrevibacter smithii",
+   "length": 1268,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1268,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0f60237075421dd8b589708c481a818",
+   "strain_parsed": "PS",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "NR_074235.1",
+   "isolate_group": "Methanobrevibacter smithii|PS",
+   "label": "Methanobrevibacter smithii",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5a0d3d349c9c4f748d722021c52b898",
+   "strain_parsed": "PS",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "NR_044786.1",
+   "isolate_group": "Methanobrevibacter smithii|PS",
+   "label": "Methanobrevibacter smithii",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65e930e2b77854361fcb4af0551c2c36",
+   "strain_parsed": "PS",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "JQ346750.1",
+   "isolate_group": "Methanobrevibacter smithii|JQ346750.1",
+   "label": "Methanobrevibacter smithii",
+   "length": 1268,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1268,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a0f60237075421dd8b589708c481a818",
+   "strain_parsed": null,
+   "taxid": "2173"
+  },
+  {
+   "accession": "U55233.1",
+   "isolate_group": "Methanobrevibacter smithii|U55233.1",
+   "label": "Methanobrevibacter smithii",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "65e930e2b77854361fcb4af0551c2c36",
+   "strain_parsed": null,
+   "taxid": "2173"
+  },
+  {
+   "accession": "AY196669.1",
+   "isolate_group": "Methanobrevibacter smithii|PS",
+   "label": "Methanobrevibacter smithii",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e64837eebd274f30c592aa1af6241a",
+   "strain_parsed": "PS",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "AY196668.1",
+   "isolate_group": "Methanobrevibacter smithii|B181",
+   "label": "Methanobrevibacter smithii",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e64837eebd274f30c592aa1af6241a",
+   "strain_parsed": "B181",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "U55235.1",
+   "isolate_group": "Methanobrevibacter smithii|U55235.1",
+   "label": "Methanobrevibacter smithii",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9f5c32a0cc5cc78432c9fcb6b4003768",
+   "strain_parsed": null,
+   "taxid": "2173"
+  },
+  {
+   "accession": "AY196667.1",
+   "isolate_group": "Methanobrevibacter smithii|ALI-A",
+   "label": "Methanobrevibacter smithii",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e64837eebd274f30c592aa1af6241a",
+   "strain_parsed": "ALI-A",
+   "strand": "+",
+   "taxid": "2173"
+  },
+  {
+   "accession": "U55234.1",
+   "isolate_group": "Methanobrevibacter smithii|U55234.1",
+   "label": "Methanobrevibacter smithii",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c07e8b5fad9c3373ae66fb3223178651",
+   "strain_parsed": null,
+   "taxid": "2173"
+  },
+  {
+   "accession": "AF054208.1",
+   "isolate_group": "Methanobrevibacter smithii|AF054208.1",
+   "label": "Methanobrevibacter smithii",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "add7170e0b9d9f955dd3e6d61ed5d70a",
+   "strain_parsed": null,
+   "taxid": "2173"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_2173.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "2173",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

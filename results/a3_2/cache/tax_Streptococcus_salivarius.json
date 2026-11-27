@@ -1,0 +1,129 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.740405
+  ],
+  [
+   "infant_gut",
+   0.608034
+  ],
+  [
+   "oral",
+   0.604434
+  ],
+  [
+   "skin",
+   0.210317
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus salivarius",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1304"
+   ],
+   "term": "Streptococcus salivarius"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Streptococcus sp. FStet12",
+    "Streptococcus sp. HSISS4"
+   ],
+   "Name": [
+    "Streptococcus salivarius Andrewes and Horder 1906 (Approved Lists 1980)",
+    "Streptococcus salivarius subsp. salivarius Andrewes and Horder 1906 (Approved Lists 1980)",
+    "ATCC 7073",
+    "ATCC:7073",
+    "BCCM/LMG:11489",
+    "CCUG 11878",
+    "CCUG 17825",
+    "CCUG 50207",
+    "CCUG:11878",
+    "CCUG:17825",
+    "CCUG:50207",
+    "CIP 102503",
+    "CIP:102503",
+    "DSM 20560",
+    "DSM:20560",
+    "HAMBI 1716",
+    "HAMBI:1716",
+    "JCM 5707",
+    "JCM:5707",
+    "LMG 11489",
+    "LMG:11489",
+    "NCDO 1779",
+    "NCFB 1779",
+    "NCFB:1779",
+    "NCIMB 701779",
+    "NCIMB:701779",
+    "NCTC 8618",
+    "NCTC:8618",
+    "Streptococcus salivarus"
+   ],
+   "Synonym": [
+    "Streptococcus salivarius subsp. salivarius"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus salivarius",
+  "taxid": "1304"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1304"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

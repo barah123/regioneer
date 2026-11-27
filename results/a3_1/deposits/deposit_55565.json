@@ -1,0 +1,129 @@
+{
+ "habitats": "oral",
+ "label": "Actinomyces graevenitzii",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Actinomyces graevenitzii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT256276.1",
+   "isolate_group": "Actinomyces graevenitzii|KCOM 1424 (= ChDC B301)",
+   "label": "Actinomyces graevenitzii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "acc5339d54a9445aa0736e8bca6226c0",
+   "strain_parsed": "KCOM 1424 (= ChDC B301)",
+   "strand": "+",
+   "taxid": "55565"
+  },
+  {
+   "accession": "NR_119241.1",
+   "isolate_group": "Actinomyces graevenitzii|CCUG 27294",
+   "label": "Actinomyces graevenitzii",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "72dd2e81e203138c2327113b6294f2bc",
+   "strain_parsed": "CCUG 27294",
+   "strand": "+",
+   "taxid": "55565"
+  },
+  {
+   "accession": "NR_042167.1",
+   "isolate_group": "Actinomyces graevenitzii|CCUG 27294",
+   "label": "Actinomyces graevenitzii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b2973b0215ddac3b3b90a5bb6e8dcb3",
+   "strain_parsed": "CCUG 27294",
+   "strand": "+",
+   "taxid": "55565"
+  },
+  {
+   "accession": "KU726653.1",
+   "isolate_group": "Actinomyces graevenitzii|DNF00361",
+   "label": "Actinomyces graevenitzii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "KW",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c57865b180c96f489315f6bb3f4e145",
+   "strain_parsed": "DNF00361",
+   "strand": "+",
+   "taxid": "55565"
+  },
+  {
+   "accession": "JF803550.1",
+   "isolate_group": "Actinomyces graevenitzii|C549",
+   "label": "Actinomyces graevenitzii",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a4c3719d3b256b33ba69a40873259e4",
+   "strain_parsed": "C549",
+   "strand": "+",
+   "taxid": "55565"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_55565.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "55565",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

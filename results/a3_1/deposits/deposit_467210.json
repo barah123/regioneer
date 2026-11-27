@@ -1,0 +1,226 @@
+{
+ "habitats": "oral",
+ "label": "Lachnoanaerobaculum saburreum",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Lachnoanaerobaculum saburreum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT807536.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|482.3",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a716e7f10bc8e5e64174417967391247",
+   "strain_parsed": "482.3",
+   "strand": "+",
+   "taxid": "467210"
+  },
+  {
+   "accession": "MT807242.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|309.4",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad037681166f4da61f3abaf9865a9db2",
+   "strain_parsed": "309.4",
+   "strand": "+",
+   "taxid": "467210"
+  },
+  {
+   "accession": "MT807120.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|268.4AE",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7bf326a5ef40d8f2e92731ab2e05bbc",
+   "strain_parsed": "268.4AE",
+   "strand": "+",
+   "taxid": "467210"
+  },
+  {
+   "accession": "MT525344.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|KCOM 3417 (=JS385)",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac70a57b0d876a2f5006842919958fd3",
+   "strain_parsed": "KCOM 3417 (=JS385)",
+   "strand": "+",
+   "taxid": "467210"
+  },
+  {
+   "accession": "MT330245.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|MT330245.1",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e7c47f3236ad8bb8a802bfa978aa018e",
+   "strain_parsed": null,
+   "taxid": "467210"
+  },
+  {
+   "accession": "MT299742.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|KCOM 3114 (=JS221)",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c504d54e1a6afc20eb346c9d1bc19ff9",
+   "strain_parsed": "KCOM 3114 (=JS221)",
+   "strand": "+",
+   "taxid": "467210"
+  },
+  {
+   "accession": "NR_104684.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|JCM 11021",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6246f562a42fc0e9b3bba028e8161763",
+   "strain_parsed": "JCM 11021",
+   "strand": "+",
+   "taxid": "467210"
+  },
+  {
+   "accession": "KJ082046.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|DNF00896",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cffa782865b132586b41dd87c1e006d",
+   "strain_parsed": "DNF00896",
+   "strand": "+",
+   "taxid": "467210"
+  },
+  {
+   "accession": "AB525414.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|AB525414.1",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6246f562a42fc0e9b3bba028e8161763",
+   "strain_parsed": null,
+   "taxid": "467210"
+  },
+  {
+   "accession": "GU413542.1",
+   "isolate_group": "Lachnoanaerobaculum saburreum|GU413542.1",
+   "label": "Lachnoanaerobaculum saburreum",
+   "length": 1220,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1220,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "636f2d28aae75c7db46ecb407d225c55",
+   "strain_parsed": null,
+   "taxid": "467210"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_467210.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "467210",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

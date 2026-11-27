@@ -1,0 +1,3270 @@
+{
+ "habitats": "skin",
+ "label": "Moraxella osloensis",
+ "n_declared": 163,
+ "n_failed_batches": 0,
+ "n_fetched": 163,
+ "n_listed": 163,
+ "n_pdb_excluded": 0,
+ "n_seq": 163,
+ "n_seq_passing_6_4_evaluated_dimensions": 139,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 144,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 19,
+ "ncbi_name": "Faucicola osloensis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB131039.1",
+   "isolate_group": "Moraxella osloensis|MBLB6102",
+   "label": "Moraxella osloensis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3c085208ac482968245242ceab5d047",
+   "strain_parsed": "MBLB6102",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ712130.1",
+   "isolate_group": "Moraxella osloensis|A11547-WD24-2379-X101",
+   "label": "Moraxella osloensis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d1ee115dc13ef8b475c0ccc0a224b04",
+   "strain_parsed": "A11547-WD24-2379-X101",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ712115.1",
+   "isolate_group": "Moraxella osloensis|A11454-WD24-2379-X8",
+   "label": "Moraxella osloensis",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "662a0f511e70f1fc00980f3c340c7a18",
+   "strain_parsed": "A11454-WD24-2379-X8",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ675603.1",
+   "isolate_group": "Moraxella osloensis|KJU0072",
+   "label": "Moraxella osloensis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7139432b84dfd785cb276ebd1d253e7d",
+   "strain_parsed": "KJU0072",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ652969.1",
+   "isolate_group": "Moraxella osloensis|KJU0024",
+   "label": "Moraxella osloensis",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8f2be9d4518e2fe649ea3e61d142ca5",
+   "strain_parsed": "KJU0024",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ574332.1",
+   "isolate_group": "Moraxella osloensis|A11511-WD24-2379-X65",
+   "label": "Moraxella osloensis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a448d14d16c490ec65909c98e678a173",
+   "strain_parsed": "A11511-WD24-2379-X65",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ574299.1",
+   "isolate_group": "Moraxella osloensis|A11461-WD24-2379-X15",
+   "label": "Moraxella osloensis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62c62c4aa5e0dc55eaa296c9e22482bb",
+   "strain_parsed": "A11461-WD24-2379-X15",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ368843.1",
+   "isolate_group": "Moraxella osloensis|IK-3",
+   "label": "Moraxella osloensis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd4c0978e436c4bf76db34948c7a9923",
+   "strain_parsed": "IK-3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ244062.1",
+   "isolate_group": "Moraxella osloensis|PKV1D15",
+   "label": "Moraxella osloensis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "837b74f065f39cbaf6f268bc0f2331c9",
+   "strain_parsed": "PKV1D15",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ225469.1",
+   "isolate_group": "Moraxella osloensis|KN22",
+   "label": "Moraxella osloensis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "239a7a0b09a5beb2a2177d52ff0027a9",
+   "strain_parsed": "KN22",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ121335.1",
+   "isolate_group": "Moraxella osloensis|EB-4",
+   "label": "Moraxella osloensis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2317d85a92bf8dd57ec30b25fcd2eac7",
+   "strain_parsed": "EB-4",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ008467.1",
+   "isolate_group": "Moraxella osloensis|AGU_DB2_3",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "959a8769a61646cc07867b98f8746e33",
+   "strain_parsed": "AGU_DB2_3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PZ008451.1",
+   "isolate_group": "Moraxella osloensis|AGU_AS1_3",
+   "label": "Moraxella osloensis",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3c115af31b6f6a0135c255190ae754c",
+   "strain_parsed": "AGU_AS1_3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PX760525.1",
+   "isolate_group": "Moraxella osloensis|ERUVET-S17",
+   "label": "Moraxella osloensis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "40d8971576ebb806335d96ca36b9cf42",
+   "strain_parsed": "ERUVET-S17",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PX678491.1",
+   "isolate_group": "Moraxella osloensis|EGI(W)-82",
+   "label": "Moraxella osloensis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed7bb7afff28cb8d718a034d750f98f0",
+   "strain_parsed": "EGI(W)-82",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PX588336.1",
+   "isolate_group": "Moraxella osloensis|TRBS5",
+   "label": "Moraxella osloensis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ede4a06a7dd7245641f44103c58d634",
+   "strain_parsed": "TRBS5",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PX588118.1",
+   "isolate_group": "Moraxella osloensis|KB11",
+   "label": "Moraxella osloensis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "420443cc1efad2a10a1fe99a7a4e7627",
+   "strain_parsed": "KB11",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PX219872.1",
+   "isolate_group": "Moraxella osloensis|BS5C",
+   "label": "Moraxella osloensis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "KMSWY",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "74d6ee3dcadd9c912e0fde322d2af359",
+   "strain_parsed": "BS5C",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PV162844.1",
+   "isolate_group": "Moraxella osloensis|13MA72",
+   "label": "Moraxella osloensis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed5649a5748dbf31c0f5c88e961cbe40",
+   "strain_parsed": "13MA72",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PV162829.1",
+   "isolate_group": "Moraxella osloensis|1BA37",
+   "label": "Moraxella osloensis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb06210555a26fceef6ed083e421e24d",
+   "strain_parsed": "1BA37",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PP783839.1",
+   "isolate_group": "Moraxella osloensis|ZXD-1",
+   "label": "Moraxella osloensis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cd886f2425b98bb1b716eadc6ee959f",
+   "strain_parsed": "ZXD-1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PQ285191.1",
+   "isolate_group": "Moraxella osloensis|YHT4-1",
+   "label": "Moraxella osloensis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "753849bcc45b95a5cfb7ee6a8936cac2",
+   "strain_parsed": "YHT4-1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PQ270438.1",
+   "isolate_group": "Moraxella osloensis|GYUN-424",
+   "label": "Moraxella osloensis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2970c5367c7234aac842b7cfa1d402cf",
+   "strain_parsed": "GYUN-424",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PQ160480.1",
+   "isolate_group": "Moraxella osloensis|AMSKM3007",
+   "label": "Moraxella osloensis",
+   "length": 1248,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1248,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65b63abd5bea460d46ad1173781b8186",
+   "strain_parsed": "AMSKM3007",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PQ118664.1",
+   "isolate_group": "Moraxella osloensis|51",
+   "label": "Moraxella osloensis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f8164b3bf51490042d3f6b55c844fb4",
+   "strain_parsed": "51",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PP928359.1",
+   "isolate_group": "Moraxella osloensis|DK84B",
+   "label": "Moraxella osloensis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e67f09f316d29e21f0704ee78413fb4",
+   "strain_parsed": "DK84B",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PP693046.1",
+   "isolate_group": "Moraxella osloensis|TS5",
+   "label": "Moraxella osloensis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1e7374bbdef5c4c7855110fa6ce3259",
+   "strain_parsed": "TS5",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT537956.1",
+   "isolate_group": "Moraxella osloensis|KT4.1",
+   "label": "Moraxella osloensis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66ef5fc589c3d2c280c5773cba047030",
+   "strain_parsed": "KT4.1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PP587427.1",
+   "isolate_group": "Moraxella osloensis|2-C-39",
+   "label": "Moraxella osloensis",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2ecf0b7d98567b0b22d27e492d243e7",
+   "strain_parsed": "2-C-39",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PP111722.1",
+   "isolate_group": "Moraxella osloensis|CPO_34_2A3",
+   "label": "Moraxella osloensis",
+   "length": 1534,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1534,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d05eaf9889847d67a735aba488cbf95",
+   "strain_parsed": "CPO_34_2A3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "PP033691.1",
+   "isolate_group": "Moraxella osloensis|OW7",
+   "label": "Moraxella osloensis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d730416bf4f67c0bc4342ff65d664cd",
+   "strain_parsed": "OW7",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR855898.1",
+   "isolate_group": "Moraxella osloensis|W1P2D8",
+   "label": "Moraxella osloensis",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3ff36f78994ce648f8c28f5af14a691",
+   "strain_parsed": "W1P2D8",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR855871.1",
+   "isolate_group": "Moraxella osloensis|T1P2G9",
+   "label": "Moraxella osloensis",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4f3537182f5c8e89a72083bc177d265",
+   "strain_parsed": "T1P2G9",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR789528.1",
+   "isolate_group": "Moraxella osloensis|HPD4",
+   "label": "Moraxella osloensis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "033bab075e33af94390dda1a6b498ccf",
+   "strain_parsed": "HPD4",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR648328.1",
+   "isolate_group": "Moraxella osloensis|051001A-3",
+   "label": "Moraxella osloensis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ace310ce8af6179e7c6ee2e6866c7c9e",
+   "strain_parsed": "051001A-3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR253476.1",
+   "isolate_group": "Moraxella osloensis|PCU12",
+   "label": "Moraxella osloensis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06a9e42bd99ec44e03db396c92336fad",
+   "strain_parsed": "PCU12",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR234379.1",
+   "isolate_group": "Moraxella osloensis|H7",
+   "label": "Moraxella osloensis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ad858c4345a002daa7f3bb5a3e859eb",
+   "strain_parsed": "H7",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR166246.1",
+   "isolate_group": "Moraxella osloensis|BGRI_EBC_SC23-T1",
+   "label": "Moraxella osloensis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88c6304dab032226b686cd069865a4b7",
+   "strain_parsed": "BGRI_EBC_SC23-T1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OR166236.1",
+   "isolate_group": "Moraxella osloensis|BGRI_EBC_SS23-W2",
+   "label": "Moraxella osloensis",
+   "length": 1272,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1272,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd40a750842686daf39f9a1e141c5ae1",
+   "strain_parsed": "BGRI_EBC_SS23-W2",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OQ062580.1",
+   "isolate_group": "Moraxella osloensis|DICA-176",
+   "label": "Moraxella osloensis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bad20a992580a59d8cc25813d95184af",
+   "strain_parsed": "DICA-176",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OQ851943.1",
+   "isolate_group": "Moraxella osloensis|CEMTC_3891",
+   "label": "Moraxella osloensis",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ef91f45a9afa3c95f6cb8fb299c1349",
+   "strain_parsed": "CEMTC_3891",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OQ851935.1",
+   "isolate_group": "Moraxella osloensis|CEMTC_4177",
+   "label": "Moraxella osloensis",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0580874acf5bc1932e8a959f587216d7",
+   "strain_parsed": "CEMTC_4177",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OP108698.1",
+   "isolate_group": "Moraxella osloensis|2-8-821-12",
+   "label": "Moraxella osloensis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35fccbe5e376ded803a9e45440098ad0",
+   "strain_parsed": "2-8-821-12",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OQ661907.1",
+   "isolate_group": "Moraxella osloensis|MKN3",
+   "label": "Moraxella osloensis",
+   "length": 1249,
+   "qc": {
+    "ambiguous_bases": "SW",
+    "chimera_evaluated": false,
+    "length": 1249,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e97f2b99e847396b97126fe8a645f79c",
+   "strain_parsed": "MKN3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KY753204.1",
+   "isolate_group": "Moraxella osloensis|MR-5",
+   "label": "Moraxella osloensis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ef39a27861af32387985b266012b8b0",
+   "strain_parsed": "MR-5",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OQ295936.1",
+   "isolate_group": "Moraxella osloensis|P2.16",
+   "label": "Moraxella osloensis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e9ccbeaacfb48742387e5840933aa2e",
+   "strain_parsed": "P2.16",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OQ295924.1",
+   "isolate_group": "Moraxella osloensis|P1.18",
+   "label": "Moraxella osloensis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad31d3195174410cbe43221507af7716",
+   "strain_parsed": "P1.18",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OP583893.1",
+   "isolate_group": "Moraxella osloensis|WCS1",
+   "label": "Moraxella osloensis",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2dd8e597402f25091183c22c29647012",
+   "strain_parsed": "WCS1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OP583890.1",
+   "isolate_group": "Moraxella osloensis|WRS2",
+   "label": "Moraxella osloensis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9da060fcef7ff4d1fdc0c4342785a026",
+   "strain_parsed": "WRS2",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MZ222258.1",
+   "isolate_group": "Moraxella osloensis|T9H2_7",
+   "label": "Moraxella osloensis",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3065c65ffda21f766e2ae3f6972cf08a",
+   "strain_parsed": "T9H2_7",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OP389208.1",
+   "isolate_group": "Moraxella osloensis|CICR-B5",
+   "label": "Moraxella osloensis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05c3c1ff4f17f2825a901b01ba734924",
+   "strain_parsed": "CICR-B5",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OP379331.1",
+   "isolate_group": "Moraxella osloensis|OS117",
+   "label": "Moraxella osloensis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f553b04e3b2f3e091654d8697a09a109",
+   "strain_parsed": "OS117",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "ON759854.1",
+   "isolate_group": "Moraxella osloensis|CFLB-7",
+   "label": "Moraxella osloensis",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aaf3617c35c5dee53f4ac951c64c4d88",
+   "strain_parsed": "CFLB-7",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "ON514234.1",
+   "isolate_group": "Moraxella osloensis|GFR11",
+   "label": "Moraxella osloensis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eda462a4d1b7d58fa455f96a240333e2",
+   "strain_parsed": "GFR11",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "ON340571.1",
+   "isolate_group": "Moraxella osloensis|L3",
+   "label": "Moraxella osloensis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2aee6fd594092e2ac79ef7c8836f492",
+   "strain_parsed": "L3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OM909481.1",
+   "isolate_group": "Moraxella osloensis|IITA-TZ232",
+   "label": "Moraxella osloensis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e815c12f3c47cbaf410e270d9d3fda43",
+   "strain_parsed": "IITA-TZ232",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OM909476.1",
+   "isolate_group": "Moraxella osloensis|IITA-TZ227",
+   "label": "Moraxella osloensis",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0cbc06a3ef751de51c7ef629125c50b",
+   "strain_parsed": "IITA-TZ227",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OM827400.1",
+   "isolate_group": "Moraxella osloensis|PDD-76b-1",
+   "label": "Moraxella osloensis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4da143e765bf699dccb0cc4ffc2a0f6a",
+   "strain_parsed": "PDD-76b-1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW578397.1",
+   "isolate_group": "Moraxella osloensis|CCUG 350",
+   "label": "Moraxella osloensis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25c17f76240dfd348fdc0556e53a8bf6",
+   "strain_parsed": "CCUG 350",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "OK103772.1",
+   "isolate_group": "Moraxella osloensis|LT-015",
+   "label": "Moraxella osloensis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47ee2901152e272a2355b6df01d343d6",
+   "strain_parsed": "LT-015",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MZ768612.1",
+   "isolate_group": "Moraxella osloensis|AM278",
+   "label": "Moraxella osloensis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89ba45c22022b4a89e6653acbf4b8551",
+   "strain_parsed": "AM278",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MZ452132.1",
+   "isolate_group": "Moraxella osloensis|14a108",
+   "label": "Moraxella osloensis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7345b98c27c605dc12240dba3f25f3a9",
+   "strain_parsed": "14a108",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MZ452131.1",
+   "isolate_group": "Moraxella osloensis|14a107",
+   "label": "Moraxella osloensis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb6b482126ee2c629cdc3e16abc0099c",
+   "strain_parsed": "14a107",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MZ452115.1",
+   "isolate_group": "Moraxella osloensis|9a19",
+   "label": "Moraxella osloensis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ea3b0d119d77fc0c5fb23b387bf5a37",
+   "strain_parsed": "9a19",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MZ452111.1",
+   "isolate_group": "Moraxella osloensis|3b58",
+   "label": "Moraxella osloensis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "eda95db43ee75f28d41676457dfcd4ca",
+   "strain_parsed": "3b58",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MZ396602.1",
+   "isolate_group": "Moraxella osloensis|TAE3-ERU21",
+   "label": "Moraxella osloensis",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "623004af40163d5cff0bfc98a9375f6c",
+   "strain_parsed": "TAE3-ERU21",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT320117.1",
+   "isolate_group": "Moraxella osloensis|S-1-7",
+   "label": "Moraxella osloensis",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df1778a32434e2e408e5ca86932b89f5",
+   "strain_parsed": "S-1-7",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW031806.1",
+   "isolate_group": "Moraxella osloensis|LT-1",
+   "label": "Moraxella osloensis",
+   "length": 1209,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1209,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0dade42e5b54dd7e5c7d21752f160850",
+   "strain_parsed": "LT-1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK491122.1",
+   "isolate_group": "Moraxella osloensis|BF356",
+   "label": "Moraxella osloensis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36e534fc4654c981e14dff8fe735a2a0",
+   "strain_parsed": "BF356",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW692141.1",
+   "isolate_group": "Moraxella osloensis|MR3-qm",
+   "label": "Moraxella osloensis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2200e9da47efb9101c3ea7a186a80193",
+   "strain_parsed": "MR3-qm",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW391766.1",
+   "isolate_group": "Moraxella osloensis|NFZ15",
+   "label": "Moraxella osloensis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a7148ba230def29e46dccd94d975845",
+   "strain_parsed": "NFZ15",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW391765.1",
+   "isolate_group": "Moraxella osloensis|NFZ14",
+   "label": "Moraxella osloensis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "00c5787889ee86f93adfe8c464bcc2f6",
+   "strain_parsed": "NFZ14",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW356798.1",
+   "isolate_group": "Moraxella osloensis|A-SD12",
+   "label": "Moraxella osloensis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "182baf3e547c7db5b08ee58913a24123",
+   "strain_parsed": "A-SD12",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW349989.1",
+   "isolate_group": "Moraxella osloensis|A-SD1",
+   "label": "Moraxella osloensis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25be1e7438e438f5362f12b7e231db6c",
+   "strain_parsed": "A-SD1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW282892.1",
+   "isolate_group": "Moraxella osloensis|NRCC 1",
+   "label": "Moraxella osloensis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "afafdb6f41b8e7b32ab413e9d717ef82",
+   "strain_parsed": "NRCC 1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MW131517.1",
+   "isolate_group": "Moraxella osloensis|TZ1804",
+   "label": "Moraxella osloensis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c64ee1891d1f4821d98e4ec07f33578b",
+   "strain_parsed": "TZ1804",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT998229.1",
+   "isolate_group": "Moraxella osloensis|KS452",
+   "label": "Moraxella osloensis",
+   "length": 1201,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1201,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0e2c6233b913bcf64bfdb78eae7b218",
+   "strain_parsed": "KS452",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK967089.1",
+   "isolate_group": "Moraxella osloensis|115",
+   "label": "Moraxella osloensis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c0886916978dc3ea9f9b4599780f42c",
+   "strain_parsed": "115",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT225715.1",
+   "isolate_group": "Moraxella osloensis|190306H2471",
+   "label": "Moraxella osloensis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b901ca6c2bbc8f083738471d5e96c618",
+   "strain_parsed": "190306H2471",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT225646.1",
+   "isolate_group": "Moraxella osloensis|1910ICU124",
+   "label": "Moraxella osloensis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26824835c4cea7faa713cea0efd5f5fe",
+   "strain_parsed": "1910ICU124",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT225645.1",
+   "isolate_group": "Moraxella osloensis|1910ICU156",
+   "label": "Moraxella osloensis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98423485d4f4b35ee028c10f4f5a3a87",
+   "strain_parsed": "1910ICU156",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT225644.1",
+   "isolate_group": "Moraxella osloensis|1910ICU268",
+   "label": "Moraxella osloensis",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77365f3762da76a56df829b21a8cebbc",
+   "strain_parsed": "1910ICU268",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT093343.1",
+   "isolate_group": "Moraxella osloensis|XJX5",
+   "label": "Moraxella osloensis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2f8a2654637865538327d0640ae970d",
+   "strain_parsed": "XJX5",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MT072195.1",
+   "isolate_group": "Moraxella osloensis|CG3",
+   "label": "Moraxella osloensis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d0b254942285cb6d385ae5966199c81",
+   "strain_parsed": "CG3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN758821.1",
+   "isolate_group": "Moraxella osloensis|JM61",
+   "label": "Moraxella osloensis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37f03efd746329dea7914d78f4f333ff",
+   "strain_parsed": "JM61",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN865171.1",
+   "isolate_group": "Moraxella osloensis|FJ1911",
+   "label": "Moraxella osloensis",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74c30082b1d2b20540ca182aab34bf50",
+   "strain_parsed": "FJ1911",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN826468.1",
+   "isolate_group": "Moraxella osloensis|KMC41",
+   "label": "Moraxella osloensis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "934e0155527bbea558d172b4738c06a8",
+   "strain_parsed": "KMC41",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MG996830.1",
+   "isolate_group": "Moraxella osloensis|BMC2N24",
+   "label": "Moraxella osloensis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c04c17a5fa76f0c0d7dd67bc009a5d5",
+   "strain_parsed": "BMC2N24",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN428202.1",
+   "isolate_group": "Moraxella osloensis|PK5-15.3",
+   "label": "Moraxella osloensis",
+   "length": 1266,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1266,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30211ff56bfbca7a004c999b9c24bcce",
+   "strain_parsed": "PK5-15.3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN428170.1",
+   "isolate_group": "Moraxella osloensis|PK2-16.2",
+   "label": "Moraxella osloensis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a146b41ac11ddf45a8870d92c99f1de",
+   "strain_parsed": "PK2-16.2",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN428159.1",
+   "isolate_group": "Moraxella osloensis|PK1-22.2",
+   "label": "Moraxella osloensis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d29baba62c6af2bef0291686b706b7f",
+   "strain_parsed": "PK1-22.2",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN421472.1",
+   "isolate_group": "Moraxella osloensis|SR3-3",
+   "label": "Moraxella osloensis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc294026acedd3fe68948bca134cc984",
+   "strain_parsed": "SR3-3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN421115.1",
+   "isolate_group": "Moraxella osloensis|SK3-22.2.4",
+   "label": "Moraxella osloensis",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e42af1bc17089ff59df2a1be3ad276c1",
+   "strain_parsed": "SK3-22.2.4",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN421066.1",
+   "isolate_group": "Moraxella osloensis|SK3-22.2.4(1)",
+   "label": "Moraxella osloensis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4187217a63c49dea0aca2226a56764a2",
+   "strain_parsed": "SK3-22.2.4(1)",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN421053.1",
+   "isolate_group": "Moraxella osloensis|SK5-1.2",
+   "label": "Moraxella osloensis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f5880ac12e1c0bf753f48cb2549e8e8",
+   "strain_parsed": "SK5-1.2",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN421042.1",
+   "isolate_group": "Moraxella osloensis|SK3-22.2.3",
+   "label": "Moraxella osloensis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a15537b6ab4f1598dcee4db2d6ea83c6",
+   "strain_parsed": "SK3-22.2.3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MN421033.1",
+   "isolate_group": "Moraxella osloensis|SK2-16.4",
+   "label": "Moraxella osloensis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36feac92b8bc1acd4739b011c1ded819",
+   "strain_parsed": "SK2-16.4",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK465385.1",
+   "isolate_group": "Moraxella osloensis|44",
+   "label": "Moraxella osloensis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e6ca1e0d4f933d09b10e1a635f88441",
+   "strain_parsed": "44",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK283753.1",
+   "isolate_group": "Moraxella osloensis|CFP312",
+   "label": "Moraxella osloensis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cd4e3e48610b2a35603cd187edd3096",
+   "strain_parsed": "CFP312",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MH011939.1",
+   "isolate_group": "Moraxella osloensis|T9H27",
+   "label": "Moraxella osloensis",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3065c65ffda21f766e2ae3f6972cf08a",
+   "strain_parsed": "T9H27",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MG997086.1",
+   "isolate_group": "Moraxella osloensis|BMCPN20_1",
+   "label": "Moraxella osloensis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0910ee470aa70d24dddcbfa99717fa19",
+   "strain_parsed": "BMCPN20_1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK618625.1",
+   "isolate_group": "Moraxella osloensis|CF76",
+   "label": "Moraxella osloensis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "40147827b4b10273c27cc5188dc0cdac",
+   "strain_parsed": "CF76",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MH050412.1",
+   "isolate_group": "Moraxella osloensis|BMC3N2_24",
+   "label": "Moraxella osloensis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cffd83f99d624dd941c89ccc4be585e6",
+   "strain_parsed": "BMC3N2_24",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "NR_113392.1",
+   "isolate_group": "Moraxella osloensis|DSM 6998",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "959a8769a61646cc07867b98f8746e33",
+   "strain_parsed": "DSM 6998",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "NR_113391.1",
+   "isolate_group": "Moraxella osloensis|ATCC 19976",
+   "label": "Moraxella osloensis",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f5b96a009fb020c5e35bbc39d86bd11",
+   "strain_parsed": "ATCC 19976",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "NR_104936.1",
+   "isolate_group": "Moraxella osloensis|A1920",
+   "label": "Moraxella osloensis",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3c115af31b6f6a0135c255190ae754c",
+   "strain_parsed": "A1920",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK571189.1",
+   "isolate_group": "Moraxella osloensis|NT4",
+   "label": "Moraxella osloensis",
+   "length": 1541,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1541,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cd35fa01dc35fb77657a917b11b1a6f",
+   "strain_parsed": "NT4",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK571171.1",
+   "isolate_group": "Moraxella osloensis|NT4",
+   "label": "Moraxella osloensis",
+   "length": 1543,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1543,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "637d6090a90123f46db475d45968d9ed",
+   "strain_parsed": "NT4",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK516281.1",
+   "isolate_group": "Moraxella osloensis|HSC-2F18",
+   "label": "Moraxella osloensis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42fb7697716db6465f737b755c8f260b",
+   "strain_parsed": "HSC-2F18",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MH050710.1",
+   "isolate_group": "Moraxella osloensis|BMC5N24",
+   "label": "Moraxella osloensis",
+   "length": 1240,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1240,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a9d185110fccb35fafda36cd05436db",
+   "strain_parsed": "BMC5N24",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MK014201.1",
+   "isolate_group": "Moraxella osloensis|NA-10",
+   "label": "Moraxella osloensis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27558d06ce2199bbdf752af1e4b90bc6",
+   "strain_parsed": "NA-10",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JQ659514.1",
+   "isolate_group": "Moraxella osloensis|L9-782",
+   "label": "Moraxella osloensis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f799ee43c23c9e0fda5bb13bbe10069",
+   "strain_parsed": "L9-782",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MG719558.1",
+   "isolate_group": "Moraxella osloensis|L31",
+   "label": "Moraxella osloensis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3dc117a149d9b08a388e0a2f1ca402db",
+   "strain_parsed": "L31",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MH398523.1",
+   "isolate_group": "Moraxella osloensis|ARM5",
+   "label": "Moraxella osloensis",
+   "length": 1255,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1255,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1aa1007ee830d0937e21bcc0f471ffa",
+   "strain_parsed": "ARM5",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MF467811.1",
+   "isolate_group": "Moraxella osloensis|A-9",
+   "label": "Moraxella osloensis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb01d91989df1cc98abeda0d44409dbe",
+   "strain_parsed": "A-9",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "MF423090.1",
+   "isolate_group": "Moraxella osloensis|S2",
+   "label": "Moraxella osloensis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe819b29c6f6cbce81a35901505309c4",
+   "strain_parsed": "S2",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KY363399.1",
+   "isolate_group": "Moraxella osloensis|UFLA ARC037 isolate B7",
+   "label": "Moraxella osloensis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff67382d282b90c5c03151bd2ec075dc",
+   "strain_parsed": "UFLA ARC037 isolate B7",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KY501225.1",
+   "isolate_group": "Moraxella osloensis|JH8",
+   "label": "Moraxella osloensis",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2b0bfe94e9636702e4ed43d5d952494",
+   "strain_parsed": "JH8",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KY501219.1",
+   "isolate_group": "Moraxella osloensis|JH1",
+   "label": "Moraxella osloensis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef243e11a25e60be7bfa246868fb7df1",
+   "strain_parsed": "JH1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KX527667.1",
+   "isolate_group": "Moraxella osloensis|sMM16",
+   "label": "Moraxella osloensis",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e4ee9a87138a34019ec628616e7b9ef",
+   "strain_parsed": "sMM16",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KX082883.1",
+   "isolate_group": "Moraxella osloensis|SR-11",
+   "label": "Moraxella osloensis",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ec84902a9a2b5f51223e2f0396a3648",
+   "strain_parsed": "SR-11",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KX082845.1",
+   "isolate_group": "Moraxella osloensis|SC-01",
+   "label": "Moraxella osloensis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9211d8fa0a3ac6f840f2c93b6c83423",
+   "strain_parsed": "SC-01",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KT989843.1",
+   "isolate_group": "Moraxella osloensis|NCTC 10465",
+   "label": "Moraxella osloensis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d7f28cb7066058a3ac98ef11a7466a7",
+   "strain_parsed": "NCTC 10465",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KR780375.1",
+   "isolate_group": "Moraxella osloensis|CS20",
+   "label": "Moraxella osloensis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cd97961e985473218bf506c0e78c1e8",
+   "strain_parsed": "CS20",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KP240954.1",
+   "isolate_group": "Moraxella osloensis|MFB CIFT 10119(5)",
+   "label": "Moraxella osloensis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b501826888fef42dbaed65c0d1f6b21d",
+   "strain_parsed": "MFB CIFT 10119(5)",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB931117.1",
+   "isolate_group": "Moraxella osloensis|AB931117.1",
+   "label": "Moraxella osloensis",
+   "length": 1308,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1308,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "13b6bbeb2794ea2b555d4bd515f53de1",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "KJ589468.1",
+   "isolate_group": "Moraxella osloensis|TX2B1",
+   "label": "Moraxella osloensis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93178b2f383dc6ee5cbcc8cd652408ef",
+   "strain_parsed": "TX2B1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KF891346.1",
+   "isolate_group": "Moraxella osloensis|JU-WE3",
+   "label": "Moraxella osloensis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3fa9b81eef696fc59cb12e7f44ba232",
+   "strain_parsed": "JU-WE3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KF891343.1",
+   "isolate_group": "Moraxella osloensis|JU-SC3",
+   "label": "Moraxella osloensis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c9488e507306aa577117938a5b74eb0",
+   "strain_parsed": "JU-SC3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JN084136.1",
+   "isolate_group": "Moraxella osloensis|CE12",
+   "label": "Moraxella osloensis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6156f9ba9422b717c106080bfb410e99",
+   "strain_parsed": "CE12",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JQ348021.1",
+   "isolate_group": "Moraxella osloensis|MSU11",
+   "label": "Moraxella osloensis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b584dfeecb0b54008010da3288747275",
+   "strain_parsed": "MSU11",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "KC456542.1",
+   "isolate_group": "Moraxella osloensis|ALK412",
+   "label": "Moraxella osloensis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b67274498be52631f432e0ee96674e6",
+   "strain_parsed": "ALK412",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JX849037.1",
+   "isolate_group": "Moraxella osloensis|M15",
+   "label": "Moraxella osloensis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b80cd291fb03fdb2ad2f64a540f8402",
+   "strain_parsed": "M15",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JX485814.1",
+   "isolate_group": "Moraxella osloensis|Ds11",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ccc2a24da8bd95ae54f50aced77bc98",
+   "strain_parsed": "Ds11",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JX293292.1",
+   "isolate_group": "Moraxella osloensis|G15",
+   "label": "Moraxella osloensis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b80cd291fb03fdb2ad2f64a540f8402",
+   "strain_parsed": "G15",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JQ762446.1",
+   "isolate_group": "Moraxella osloensis|EP-ABA2",
+   "label": "Moraxella osloensis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d17d48e312365b242f00b757b617ea00",
+   "strain_parsed": "EP-ABA2",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643599.1",
+   "isolate_group": "Moraxella osloensis|AB643599.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "959a8769a61646cc07867b98f8746e33",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643598.1",
+   "isolate_group": "Moraxella osloensis|AB643598.1",
+   "label": "Moraxella osloensis",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2f5b96a009fb020c5e35bbc39d86bd11",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643597.1",
+   "isolate_group": "Moraxella osloensis|AB643597.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ee127262bf8d8cec265f37d9790affb2",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643596.1",
+   "isolate_group": "Moraxella osloensis|AB643596.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "464c48b8393f2ff59343516abc33e692",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643595.1",
+   "isolate_group": "Moraxella osloensis|AB643595.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1925825a0e5ff5c791cab3b08e9def80",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643594.1",
+   "isolate_group": "Moraxella osloensis|AB643594.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "32a7e8518333253d988d77733693856f",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643593.1",
+   "isolate_group": "Moraxella osloensis|AB643593.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "32a7e8518333253d988d77733693856f",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643592.1",
+   "isolate_group": "Moraxella osloensis|AB643592.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2ccc2a24da8bd95ae54f50aced77bc98",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643591.1",
+   "isolate_group": "Moraxella osloensis|AB643591.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "18ea2b17dff1ade6beee1b22c0770a9f",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643590.1",
+   "isolate_group": "Moraxella osloensis|AB643590.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "18ea2b17dff1ade6beee1b22c0770a9f",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643589.1",
+   "isolate_group": "Moraxella osloensis|AB643589.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "HRY",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b3fe077a245bea8db581600795694d72",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643588.1",
+   "isolate_group": "Moraxella osloensis|AB643588.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "KMY",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "64faef932ddcd8d97473305d31caf64d",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643587.1",
+   "isolate_group": "Moraxella osloensis|AB643587.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "HK",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "44016a637ef5c53a0cd01feda31fedc7",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AB643586.1",
+   "isolate_group": "Moraxella osloensis|AB643586.1",
+   "label": "Moraxella osloensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1925825a0e5ff5c791cab3b08e9def80",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "JN175341.1",
+   "isolate_group": "Moraxella osloensis|CIP 68.35",
+   "label": "Moraxella osloensis",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3c115af31b6f6a0135c255190ae754c",
+   "strain_parsed": "CIP 68.35",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JF411307.1",
+   "isolate_group": "Moraxella osloensis|KM7-1",
+   "label": "Moraxella osloensis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dba711242f9078298c7ff3e15cd1837",
+   "strain_parsed": "KM7-1",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "JF411306.1",
+   "isolate_group": "Moraxella osloensis|KM7",
+   "label": "Moraxella osloensis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39775e45e4c811969b64d046a9847318",
+   "strain_parsed": "KM7",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "HM217989.1",
+   "isolate_group": "Moraxella osloensis|S44-4",
+   "label": "Moraxella osloensis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "008c0dd3559dbd0de5e84e0d7a467a77",
+   "strain_parsed": "S44-4",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "HQ130446.1",
+   "isolate_group": "Moraxella osloensis|AKAV 10",
+   "label": "Moraxella osloensis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54bc9f2c8387705779db6d94090d57e6",
+   "strain_parsed": "AKAV 10",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "EU373514.1",
+   "isolate_group": "Moraxella osloensis|FR1_63",
+   "label": "Moraxella osloensis",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dea1addaafca8cc20cf5b82593c3a531",
+   "strain_parsed": "FR1_63",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "AF005190.1",
+   "isolate_group": "Moraxella osloensis|AF005190.1",
+   "label": "Moraxella osloensis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bf3daae194eec2991c14fd5a801bddd6",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "EU400648.1",
+   "isolate_group": "Moraxella osloensis|LBS6",
+   "label": "Moraxella osloensis",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f40bb3003609fcb8e399c411cd131dd",
+   "strain_parsed": "LBS6",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "GQ284472.1",
+   "isolate_group": "Moraxella osloensis|PCWCW3",
+   "label": "Moraxella osloensis",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91b6787b33e15ad824d511c7762a492d",
+   "strain_parsed": "PCWCW3",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "AY730714.1",
+   "isolate_group": "Moraxella osloensis|AY730714.1",
+   "label": "Moraxella osloensis",
+   "length": 1317,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1317,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e1fb245b0829d061a6aaaa10c3c7a82a",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "AY545637.1",
+   "isolate_group": "Moraxella osloensis|AHID8007",
+   "label": "Moraxella osloensis",
+   "length": 1298,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1298,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f06a9b500fc4ffdc086dafb6e990ad23",
+   "strain_parsed": "AHID8007",
+   "strand": "+",
+   "taxid": "34062"
+  },
+  {
+   "accession": "AY043376.1",
+   "isolate_group": "Moraxella osloensis|AY043376.1",
+   "label": "Moraxella osloensis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "40b198a3d2e919730e988ae16e9aca80",
+   "strain_parsed": null,
+   "taxid": "34062"
+  },
+  {
+   "accession": "X95304.1",
+   "isolate_group": "Moraxella osloensis|X95304.1",
+   "label": "Moraxella osloensis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b8ca32a560d1ed1961b0514f59923ad",
+   "strain_parsed": null,
+   "taxid": "34062"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_34062.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "34062",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

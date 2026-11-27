@@ -1,0 +1,566 @@
+{
+ "habitats": "infant_gut;oral;skin",
+ "label": "Gemella haemolysans",
+ "n_declared": 27,
+ "n_failed_batches": 0,
+ "n_fetched": 27,
+ "n_listed": 27,
+ "n_pdb_excluded": 0,
+ "n_seq": 27,
+ "n_seq_passing_6_4_evaluated_dimensions": 21,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 24,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Gemella haemolysans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "KP192305.1",
+   "isolate_group": "Gemella haemolysans|DNF01167",
+   "label": "Gemella haemolysans",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f166c0f6dd3da57786efc889b84f0bc",
+   "strain_parsed": "DNF01167",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "PV554888.1",
+   "isolate_group": "Gemella haemolysans|Nir2",
+   "label": "Gemella haemolysans",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0236b6d16a96c9bfd05cbee1abec6489",
+   "strain_parsed": "Nir2",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807555.1",
+   "isolate_group": "Gemella haemolysans|8.4T",
+   "label": "Gemella haemolysans",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "296f1d520a4318c511b953d6e06526d2",
+   "strain_parsed": "8.4T",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807554.1",
+   "isolate_group": "Gemella haemolysans|8.3T",
+   "label": "Gemella haemolysans",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4217ea988d0c5e124d1c08f122d24a58",
+   "strain_parsed": "8.3T",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807506.1",
+   "isolate_group": "Gemella haemolysans|469.3",
+   "label": "Gemella haemolysans",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09728bac401187d17071bce1fe0311de",
+   "strain_parsed": "469.3",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807476.1",
+   "isolate_group": "Gemella haemolysans|457.1",
+   "label": "Gemella haemolysans",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19ac96219ecb71786d8011b3202b4395",
+   "strain_parsed": "457.1",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807448.1",
+   "isolate_group": "Gemella haemolysans|435.1",
+   "label": "Gemella haemolysans",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "116fc2c19b6058c7be7650ecac30a5f1",
+   "strain_parsed": "435.1",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807447.1",
+   "isolate_group": "Gemella haemolysans|434.4",
+   "label": "Gemella haemolysans",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20e4f6e23b2de4a0d67a0d762a442f7a",
+   "strain_parsed": "434.4",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807424.1",
+   "isolate_group": "Gemella haemolysans|423.1M",
+   "label": "Gemella haemolysans",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be4d3a1795d743ff124a065a7ea8a3c9",
+   "strain_parsed": "423.1M",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807415.1",
+   "isolate_group": "Gemella haemolysans|419.1",
+   "label": "Gemella haemolysans",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "548fccdaa5363132e45768a27189c0d8",
+   "strain_parsed": "419.1",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807391.1",
+   "isolate_group": "Gemella haemolysans|394.1",
+   "label": "Gemella haemolysans",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b1414f904bcc677ca267a0419fd1f86",
+   "strain_parsed": "394.1",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807390.1",
+   "isolate_group": "Gemella haemolysans|393.2",
+   "label": "Gemella haemolysans",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2f26da19f2c5ff15615a46dba240700",
+   "strain_parsed": "393.2",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807360.1",
+   "isolate_group": "Gemella haemolysans|377.1",
+   "label": "Gemella haemolysans",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9fa9bc3e12fa3d61fc849b275674bf5",
+   "strain_parsed": "377.1",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807356.1",
+   "isolate_group": "Gemella haemolysans|376.2",
+   "label": "Gemella haemolysans",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "30e22152ba2b09899e83054cb71dc602",
+   "strain_parsed": "376.2",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT807292.1",
+   "isolate_group": "Gemella haemolysans|335.2",
+   "label": "Gemella haemolysans",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e16cf5f8a44b241845b8709f88c01ede",
+   "strain_parsed": "335.2",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MT256207.1",
+   "isolate_group": "Gemella haemolysans|KCOM 1381 (= ChDC B233)",
+   "label": "Gemella haemolysans",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e19af07ef3ff364cf8d81955a4a19e0d",
+   "strain_parsed": "KCOM 1381 (= ChDC B233)",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "KF733715.1",
+   "isolate_group": "Gemella haemolysans|ChDC B522",
+   "label": "Gemella haemolysans",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fbab990feeca0a9463121ae3cedcc5b",
+   "strain_parsed": "ChDC B522",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "KF733713.1",
+   "isolate_group": "Gemella haemolysans|ChDC B518",
+   "label": "Gemella haemolysans",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58674e9e96c0e6cfe8fb42cc103fa67f",
+   "strain_parsed": "ChDC B518",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "NR_025903.1",
+   "isolate_group": "Gemella haemolysans|ATCC 25563",
+   "label": "Gemella haemolysans",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76aab79a2f9e8a4a2927cc6d9eedbe44",
+   "strain_parsed": "ATCC 25563",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "MH196336.1",
+   "isolate_group": "Gemella haemolysans|UCC 152",
+   "label": "Gemella haemolysans",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01dd58be74f15c81789169a9b4ae2662",
+   "strain_parsed": "UCC 152",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "LC125159.1",
+   "isolate_group": "Gemella haemolysans|LC125159.1",
+   "label": "Gemella haemolysans",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0db631f53562c6444b4fcfcd19aeef36",
+   "strain_parsed": null,
+   "taxid": "1379"
+  },
+  {
+   "accession": "L14326.1",
+   "isolate_group": "Gemella haemolysans|L14326.1",
+   "label": "Gemella haemolysans",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "76aab79a2f9e8a4a2927cc6d9eedbe44",
+   "strain_parsed": null,
+   "taxid": "1379"
+  },
+  {
+   "accession": "JF803540.1",
+   "isolate_group": "Gemella haemolysans|M347",
+   "label": "Gemella haemolysans",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66868c0782956f31fb03413886e6d874",
+   "strain_parsed": "M347",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "GU561408.1",
+   "isolate_group": "Gemella haemolysans|GumJ21A",
+   "label": "Gemella haemolysans",
+   "length": 1297,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1297,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "144e83d304394a62b3adacd7cfc98f90",
+   "strain_parsed": "GumJ21A",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "GU561407.1",
+   "isolate_group": "Gemella haemolysans|TG5",
+   "label": "Gemella haemolysans",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "71733727be48b29e856692f54391fae5",
+   "strain_parsed": "TG5",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "HM103935.1",
+   "isolate_group": "Gemella haemolysans|NTUH_6138",
+   "label": "Gemella haemolysans",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "105a5b140a90ae53077c1ce550ebda3a",
+   "strain_parsed": "NTUH_6138",
+   "strand": "+",
+   "taxid": "1379"
+  },
+  {
+   "accession": "M58799.1",
+   "isolate_group": "Gemella haemolysans|M58799.1",
+   "label": "Gemella haemolysans",
+   "length": 1560,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1560,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "179d1fbad6c4c32b1803c71f9f977322",
+   "strain_parsed": null,
+   "taxid": "1379"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1379.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1379",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

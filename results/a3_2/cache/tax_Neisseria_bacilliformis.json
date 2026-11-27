@@ -1,0 +1,91 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.133022
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Neisseria bacilliformis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "267212"
+   ],
+   "term": "Neisseria bacilliformis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Neisseria",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Neisseria",
+    "rank": "genus",
+    "taxid": "482"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Neisseria bacilliformis Han et al. 2006",
+    "ATCC BAA-1200",
+    "ATCC:BAA-1200",
+    "ATCC:BAA:1200",
+    "CCUG 50858",
+    "CCUG:50858",
+    "DSM 23338",
+    "DSM:23338",
+    "personal::MDA2833",
+    "strain MDA2833"
+   ]
+  },
+  "parent_taxid": "482",
+  "rank": "species",
+  "scientific_name": "Neisseria bacilliformis",
+  "taxid": "267212"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "267212"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

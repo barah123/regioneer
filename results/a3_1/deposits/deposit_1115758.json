@@ -1,0 +1,89 @@
+{
+ "habitats": "adult_gut",
+ "label": "Romboutsia ilealis",
+ "n_declared": 3,
+ "n_failed_batches": 0,
+ "n_fetched": 3,
+ "n_listed": 3,
+ "n_pdb_excluded": 0,
+ "n_seq": 3,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Romboutsia ilealis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT903114.1",
+   "isolate_group": "Romboutsia ilealis|1AT-D2-15",
+   "label": "Romboutsia ilealis",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82713e3b18d44e99132fe393eaf17227",
+   "strain_parsed": "1AT-D2-15",
+   "strand": "+",
+   "taxid": "1115758"
+  },
+  {
+   "accession": "NR_125597.1",
+   "isolate_group": "Romboutsia ilealis|CRIB",
+   "label": "Romboutsia ilealis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69951fc3e415757513879aecdd11f80e",
+   "strain_parsed": "CRIB",
+   "strand": "+",
+   "taxid": "1115758"
+  },
+  {
+   "accession": "JN381505.1",
+   "isolate_group": "Romboutsia ilealis|CRIB",
+   "label": "Romboutsia ilealis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69951fc3e415757513879aecdd11f80e",
+   "strain_parsed": "CRIB",
+   "strand": "+",
+   "taxid": "1115758"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1115758.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1115758",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

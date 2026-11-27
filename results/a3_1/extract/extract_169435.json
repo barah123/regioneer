@@ -1,0 +1,44 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_025146135.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2514613v1",
+   "biosample": "SAMN20222640",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_023008305.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2300830v1",
+   "biosample": "SAMN20819810",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Anaerotruncus colihominis",
+ "metadata_file": "meta_169435.json",
+ "n_16s": 6,
+ "n_16s_passing_6_4": 6,
+ "n_assemblies_declared": 2,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 2,
+ "n_assemblies_ok": 2,
+ "ncbi_name": "Anaerotruncus colihominis",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_169435.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "169435",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

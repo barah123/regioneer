@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.1897
+  ],
+  [
+   "infant_gut",
+   0.315868
+  ],
+  [
+   "oral",
+   0.660443
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Veillonella infantium",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1911679"
+   ],
+   "term": "Veillonella infantium"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Veillonellales; Veillonellaceae; Veillonella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Veillonellales",
+    "rank": "order",
+    "taxid": "1843489"
+   },
+   {
+    "name": "Veillonellaceae",
+    "rank": "family",
+    "taxid": "31977"
+   },
+   {
+    "name": "Veillonella",
+    "rank": "genus",
+    "taxid": "29465"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Veillonella sp. T11011-4"
+   ],
+   "Name": [
+    "Veillonella infantium Mashima et al. 2018",
+    "ATCC TSD-88",
+    "ATCC:TSD-88",
+    "ATCC:TSD:88",
+    "JCM 31738",
+    "JCM:31738",
+    "personal::T11011-4",
+    "strain T11011-4",
+    "Veillonella childrensis"
+   ]
+  },
+  "parent_taxid": "29465",
+  "rank": "species",
+  "scientific_name": "Veillonella infantium",
+  "taxid": "1911679"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1911679"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

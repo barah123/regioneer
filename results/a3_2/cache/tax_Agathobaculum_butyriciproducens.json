@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.850153
+  ],
+  [
+   "infant_gut",
+   0.188373
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Agathobaculum butyriciproducens",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1628085"
+   ],
+   "term": "Agathobaculum butyriciproducens"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Butyricicoccaceae; Agathobaculum",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Butyricicoccaceae",
+    "rank": "family",
+    "taxid": "3085642"
+   },
+   {
+    "name": "Agathobaculum",
+    "rank": "genus",
+    "taxid": "2048137"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Eubacterium sp. SR79"
+   ],
+   "Name": [
+    "Agathobaculum butyriciproducens Ahn et al. 2016",
+    "DSM 100391",
+    "DSM:100391",
+    "KCTC 15532",
+    "KCTC:15532",
+    "personal::SR79",
+    "strain SR79",
+    "Argathobaculum butyriciproducens"
+   ]
+  },
+  "parent_taxid": "2048137",
+  "rank": "species",
+  "scientific_name": "Agathobaculum butyriciproducens",
+  "taxid": "1628085"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1628085"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

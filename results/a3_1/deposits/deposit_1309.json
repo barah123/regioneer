@@ -1,0 +1,6864 @@
+{
+ "habitats": "oral",
+ "label": "Streptococcus mutans",
+ "n_declared": 342,
+ "n_failed_batches": 0,
+ "n_fetched": 342,
+ "n_listed": 342,
+ "n_pdb_excluded": 0,
+ "n_seq": 342,
+ "n_seq_passing_6_4_evaluated_dimensions": 313,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 337,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Streptococcus mutans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB200042.1",
+   "isolate_group": "Streptococcus mutans|B1",
+   "label": "Streptococcus mutans",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b40d3446c65fced60180952c78756871",
+   "strain_parsed": "B1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PZ984216.1",
+   "isolate_group": "Streptococcus mutans|SM22",
+   "label": "Streptococcus mutans",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fca3e7751b2dead685dbf8ffa2f4b24e",
+   "strain_parsed": "SM22",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PZ785097.1",
+   "isolate_group": "Streptococcus mutans|SM1",
+   "label": "Streptococcus mutans",
+   "length": 1531,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1531,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8697e8b25409015371e87d13799b159",
+   "strain_parsed": "SM1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PZ596702.1",
+   "isolate_group": "Streptococcus mutans|CP1",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4551af49514a74eaab152c8f4df75feb",
+   "strain_parsed": "CP1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PZ013375.1",
+   "isolate_group": "Streptococcus mutans|OB62",
+   "label": "Streptococcus mutans",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fbf9ff3716f468c19c362b8c7fd0b31c",
+   "strain_parsed": "OB62",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PZ008368.1",
+   "isolate_group": "Streptococcus mutans|CMAR9",
+   "label": "Streptococcus mutans",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53109e853b6910f7e7d41473c2942070",
+   "strain_parsed": "CMAR9",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PZ006307.1",
+   "isolate_group": "Streptococcus mutans|ANRFB3",
+   "label": "Streptococcus mutans",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4da651659605d44f43e44e25a7e48f0",
+   "strain_parsed": "ANRFB3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PX631445.1",
+   "isolate_group": "Streptococcus mutans|IS3",
+   "label": "Streptococcus mutans",
+   "length": 1257,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1257,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "314678db6f68d318b3105cfb963724e6",
+   "strain_parsed": "IS3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PV262412.1",
+   "isolate_group": "Streptococcus mutans|Cervam01",
+   "label": "Streptococcus mutans",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dde7a37107a77edc674b3add6e995b93",
+   "strain_parsed": "Cervam01",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PV162622.1",
+   "isolate_group": "Streptococcus mutans|SM1",
+   "label": "Streptococcus mutans",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "436a3390a2b0c7cbe4a979bd6b2293f0",
+   "strain_parsed": "SM1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PQ805343.1",
+   "isolate_group": "Streptococcus mutans|RS11",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c73cc5ef4cd8ae38ddfdfc262648abb4",
+   "strain_parsed": "RS11",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PQ425902.1",
+   "isolate_group": "Streptococcus mutans|GDP048",
+   "label": "Streptococcus mutans",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe80a38bdbb42c02659d06e7f11076e8",
+   "strain_parsed": "GDP048",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PQ060504.1",
+   "isolate_group": "Streptococcus mutans|HSMT01",
+   "label": "Streptococcus mutans",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb1c883ca8f0f8edb41c8f606e533283",
+   "strain_parsed": "HSMT01",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PP825764.1",
+   "isolate_group": "Streptococcus mutans|MP21-1",
+   "label": "Streptococcus mutans",
+   "length": 1277,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1277,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c54b7f4086876f224347f5563ced41f6",
+   "strain_parsed": "MP21-1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PP593889.1",
+   "isolate_group": "Streptococcus mutans|Ab.SH37",
+   "label": "Streptococcus mutans",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "89f8ef9b1fa4162be305d4e2b9f004d5",
+   "strain_parsed": "Ab.SH37",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PP593816.1",
+   "isolate_group": "Streptococcus mutans|NFEL_900",
+   "label": "Streptococcus mutans",
+   "length": 1570,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1570,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aaa71536dd4fa8eae04a7ef8c14a5249",
+   "strain_parsed": "NFEL_900",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "PP412038.1",
+   "isolate_group": "Streptococcus mutans|SG-1",
+   "label": "Streptococcus mutans",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89535d517c56bc544b70f7f169e7c307",
+   "strain_parsed": "SG-1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976225.1",
+   "isolate_group": "Streptococcus mutans|YT10",
+   "label": "Streptococcus mutans",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "261f18ba560cedc387e6b728ff583bc3",
+   "strain_parsed": "YT10",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976224.1",
+   "isolate_group": "Streptococcus mutans|YT9",
+   "label": "Streptococcus mutans",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5fc552a84c72b9d86ed18ebd82c1b5b",
+   "strain_parsed": "YT9",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976223.1",
+   "isolate_group": "Streptococcus mutans|YT8",
+   "label": "Streptococcus mutans",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb354c3461d944168e87faf8465492cc",
+   "strain_parsed": "YT8",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976222.1",
+   "isolate_group": "Streptococcus mutans|YT7",
+   "label": "Streptococcus mutans",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "56a4b900bed2a848f94c7e93aa12ae41",
+   "strain_parsed": "YT7",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976221.1",
+   "isolate_group": "Streptococcus mutans|YT6",
+   "label": "Streptococcus mutans",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f0a32f358724d533d925f4934dbc7ae",
+   "strain_parsed": "YT6",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976220.1",
+   "isolate_group": "Streptococcus mutans|YT5",
+   "label": "Streptococcus mutans",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6737b7ee6a3142c8d2ab6feaa63c7a65",
+   "strain_parsed": "YT5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976219.1",
+   "isolate_group": "Streptococcus mutans|YT4",
+   "label": "Streptococcus mutans",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc0c82d9f7bf5b783ee184886523057e",
+   "strain_parsed": "YT4",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976218.1",
+   "isolate_group": "Streptococcus mutans|YT3",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7dc742f72a923b96711d7278e40d9978",
+   "strain_parsed": "YT3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976217.1",
+   "isolate_group": "Streptococcus mutans|YT2",
+   "label": "Streptococcus mutans",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "739f0fc9f62945f78142ab8d389c2bac",
+   "strain_parsed": "YT2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR976216.1",
+   "isolate_group": "Streptococcus mutans|YT1",
+   "label": "Streptococcus mutans",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b968dfa24e05eed80171c3a7a9234c2",
+   "strain_parsed": "YT1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR501339.1",
+   "isolate_group": "Streptococcus mutans|OR501339.1",
+   "label": "Streptococcus mutans",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "38a54a444b94ad1b734a89fbc6b62d61",
+   "strain_parsed": null,
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR563799.1",
+   "isolate_group": "Streptococcus mutans|UBRL",
+   "label": "Streptococcus mutans",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48d03fea83e9395f22f1a9c90a682768",
+   "strain_parsed": "UBRL",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR533659.1",
+   "isolate_group": "Streptococcus mutans|Y7",
+   "label": "Streptococcus mutans",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "07e9def3c15b76a5f61eb863f584848f",
+   "strain_parsed": "Y7",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR533658.1",
+   "isolate_group": "Streptococcus mutans|Y6",
+   "label": "Streptococcus mutans",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "KS",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7034c06c5aa1295afb61ed4ae88fd1ee",
+   "strain_parsed": "Y6",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR533657.1",
+   "isolate_group": "Streptococcus mutans|Y5",
+   "label": "Streptococcus mutans",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1bfb3ee7a93c0bb65da16cc358fca54",
+   "strain_parsed": "Y5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR533656.1",
+   "isolate_group": "Streptococcus mutans|Y4",
+   "label": "Streptococcus mutans",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23ce9672eb6ef874f471983ac2ee3575",
+   "strain_parsed": "Y4",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR533655.1",
+   "isolate_group": "Streptococcus mutans|Y3",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f11975aa552947419362fcd29816634f",
+   "strain_parsed": "Y3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR533654.1",
+   "isolate_group": "Streptococcus mutans|Y2",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "faa136735513a7890238f62b0fe11e15",
+   "strain_parsed": "Y2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR533653.1",
+   "isolate_group": "Streptococcus mutans|Y1",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a741a0d71314fd1d3ceedfe9059c9582",
+   "strain_parsed": "Y1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR271935.1",
+   "isolate_group": "Streptococcus mutans|S10",
+   "label": "Streptococcus mutans",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d871e4856e13a7b2844320fca40fc82",
+   "strain_parsed": "S10",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR271934.1",
+   "isolate_group": "Streptococcus mutans|S9",
+   "label": "Streptococcus mutans",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfb9bac857564aeea3ba45931c002ea3",
+   "strain_parsed": "S9",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR271933.1",
+   "isolate_group": "Streptococcus mutans|S7",
+   "label": "Streptococcus mutans",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0d8b52bf3142e967cff2109d83dca77",
+   "strain_parsed": "S7",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR271932.1",
+   "isolate_group": "Streptococcus mutans|S5",
+   "label": "Streptococcus mutans",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d871e4856e13a7b2844320fca40fc82",
+   "strain_parsed": "S5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR271931.1",
+   "isolate_group": "Streptococcus mutans|S2",
+   "label": "Streptococcus mutans",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a31a07c256560827dd10eb1c2aaeb639",
+   "strain_parsed": "S2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR271930.1",
+   "isolate_group": "Streptococcus mutans|S1",
+   "label": "Streptococcus mutans",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7edb77d27a508aede550c5f4e4e18be4",
+   "strain_parsed": "S1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OQ099796.1",
+   "isolate_group": "Streptococcus mutans|S.1",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a27626c5fff5d1bfde08860c99f86cd6",
+   "strain_parsed": "S.1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030437.1",
+   "isolate_group": "Streptococcus mutans|hk1.21",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94d46152255ed7d277c0c24822d36f37",
+   "strain_parsed": "hk1.21",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030436.1",
+   "isolate_group": "Streptococcus mutans|hk1.20",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a27626c5fff5d1bfde08860c99f86cd6",
+   "strain_parsed": "hk1.20",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030435.1",
+   "isolate_group": "Streptococcus mutans|hk1.19",
+   "label": "Streptococcus mutans",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e98047264c0ea865877a3919b5855610",
+   "strain_parsed": "hk1.19",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030434.1",
+   "isolate_group": "Streptococcus mutans|hk1.18",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e0b8700cfeb15f299e25f6f94b14c22",
+   "strain_parsed": "hk1.18",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030433.1",
+   "isolate_group": "Streptococcus mutans|hk1.17",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87b12e52f18d27634f67474739882111",
+   "strain_parsed": "hk1.17",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030432.1",
+   "isolate_group": "Streptococcus mutans|hk1.16",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb1792927efc4918781e27c0a74bca4b",
+   "strain_parsed": "hk1.16",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030431.1",
+   "isolate_group": "Streptococcus mutans|hk1.15",
+   "label": "Streptococcus mutans",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c137a3b5f4293c727f207271180625d8",
+   "strain_parsed": "hk1.15",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030430.1",
+   "isolate_group": "Streptococcus mutans|hk1.14",
+   "label": "Streptococcus mutans",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e98047264c0ea865877a3919b5855610",
+   "strain_parsed": "hk1.14",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030429.1",
+   "isolate_group": "Streptococcus mutans|hk1.13",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac78e86e38cb3c2fb9d006b5d7179624",
+   "strain_parsed": "hk1.13",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030428.1",
+   "isolate_group": "Streptococcus mutans|hk1.12",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e4ee478c7e7e67bec3b1c9ff0ae7920",
+   "strain_parsed": "hk1.12",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR030427.1",
+   "isolate_group": "Streptococcus mutans|hk1.11",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81eb742ef33f3c1f6c40d1bad92d5206",
+   "strain_parsed": "hk1.11",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016527.1",
+   "isolate_group": "Streptococcus mutans|hk1.10",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae5f106099a29fa0777e99dcf7703167",
+   "strain_parsed": "hk1.10",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016526.1",
+   "isolate_group": "Streptococcus mutans|hk1.9",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7d419b2bc6dc53b4bace9b1491f92d1",
+   "strain_parsed": "hk1.9",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016525.1",
+   "isolate_group": "Streptococcus mutans|hk1.8",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b07c86d25c0a30a9d350a7c9fea06f8",
+   "strain_parsed": "hk1.8",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016524.1",
+   "isolate_group": "Streptococcus mutans|hk1.7",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b942348254c1b8e0d7d6ce4dbb5c8f17",
+   "strain_parsed": "hk1.7",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016523.1",
+   "isolate_group": "Streptococcus mutans|hk1.6",
+   "label": "Streptococcus mutans",
+   "length": 1543,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1543,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe22a5cf5b78f721f67277d855021f64",
+   "strain_parsed": "hk1.6",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016522.1",
+   "isolate_group": "Streptococcus mutans|hk1.5",
+   "label": "Streptococcus mutans",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a188c262261e3614564b6e0cd05b1b4",
+   "strain_parsed": "hk1.5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016521.1",
+   "isolate_group": "Streptococcus mutans|hk1.4",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "573b74e77ec34e946bca4cca101f1524",
+   "strain_parsed": "hk1.4",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016520.1",
+   "isolate_group": "Streptococcus mutans|hk1.3",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "573b74e77ec34e946bca4cca101f1524",
+   "strain_parsed": "hk1.3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016434.1",
+   "isolate_group": "Streptococcus mutans|hk1.2",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a27626c5fff5d1bfde08860c99f86cd6",
+   "strain_parsed": "hk1.2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OR016433.1",
+   "isolate_group": "Streptococcus mutans|hk1.1",
+   "label": "Streptococcus mutans",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b785885b2bc4f93efef6c6899fcf31c5",
+   "strain_parsed": "hk1.1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OQ947767.1",
+   "isolate_group": "Streptococcus mutans|Sdc_ortho5",
+   "label": "Streptococcus mutans",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ea15cba04edb933c783d6f7ee38680d",
+   "strain_parsed": "Sdc_ortho5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OQ947753.1",
+   "isolate_group": "Streptococcus mutans|Sdc_ortho1",
+   "label": "Streptococcus mutans",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c64336b61f813d5a2c0247b7f8e074e5",
+   "strain_parsed": "Sdc_ortho1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OQ608657.1",
+   "isolate_group": "Streptococcus mutans|SU_NSB_07",
+   "label": "Streptococcus mutans",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "873d234609b2021cb2a86c47e81e076d",
+   "strain_parsed": "SU_NSB_07",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OP456622.1",
+   "isolate_group": "Streptococcus mutans|DS1",
+   "label": "Streptococcus mutans",
+   "length": 1223,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1223,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d178a73934c871d73a4fb898f5ac560",
+   "strain_parsed": "DS1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "OK560697.1",
+   "isolate_group": "Streptococcus mutans|OBB2",
+   "label": "Streptococcus mutans",
+   "length": 1546,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1546,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1683cd0efd9fda3f8931e1df280119e9",
+   "strain_parsed": "OBB2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW717451.1",
+   "isolate_group": "Streptococcus mutans|KCOM 3946",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f4931fb96415e36d7e4f7bc1737c065",
+   "strain_parsed": "KCOM 3946",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW709575.1",
+   "isolate_group": "Streptococcus mutans|KCOM 3936 (=ChDC P038-Aa)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc0f919ffc54c3aa0c7774b2c92888d7",
+   "strain_parsed": "KCOM 3936 (=ChDC P038-Aa)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW560204.1",
+   "isolate_group": "Streptococcus mutans|SCF35",
+   "label": "Streptococcus mutans",
+   "length": 1593,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1593,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1da77072c8742977b9f6f5115bb2451e",
+   "strain_parsed": "SCF35",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW560195.1",
+   "isolate_group": "Streptococcus mutans|SCF12",
+   "label": "Streptococcus mutans",
+   "length": 1566,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1566,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2175c2b2875143f1d02f8197e05ff8c9",
+   "strain_parsed": "SCF12",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW560189.1",
+   "isolate_group": "Streptococcus mutans|SCF01",
+   "label": "Streptococcus mutans",
+   "length": 1536,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1536,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c097c0c34e6b65516e9c336e4652dce9",
+   "strain_parsed": "SCF01",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW559549.1",
+   "isolate_group": "Streptococcus mutans|KCOM 3671 (=ChDC P027-Aa)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4854e5a987c9f82e2234911c12eecc35",
+   "strain_parsed": "KCOM 3671 (=ChDC P027-Aa)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263101.1",
+   "isolate_group": "Streptococcus mutans|SCA108",
+   "label": "Streptococcus mutans",
+   "length": 1578,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1578,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b65bd833e36c1022c7fda9127761b4fd",
+   "strain_parsed": "SCA108",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263100.1",
+   "isolate_group": "Streptococcus mutans|SCA105",
+   "label": "Streptococcus mutans",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d97eddf25297a50f6282283b44936ec1",
+   "strain_parsed": "SCA105",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263099.1",
+   "isolate_group": "Streptococcus mutans|SCA103",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e04a8a002da78a0cdbf957376b1548e8",
+   "strain_parsed": "SCA103",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263098.1",
+   "isolate_group": "Streptococcus mutans|SCA100",
+   "label": "Streptococcus mutans",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "688bd0cfc4c3d58717f7630a36b7fc80",
+   "strain_parsed": "SCA100",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263097.1",
+   "isolate_group": "Streptococcus mutans|SCA99",
+   "label": "Streptococcus mutans",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b8524dafb31f64ac81bbd121aff302d",
+   "strain_parsed": "SCA99",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263096.1",
+   "isolate_group": "Streptococcus mutans|SCA95",
+   "label": "Streptococcus mutans",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "905d6305f3dfef8c26d2278f12c05007",
+   "strain_parsed": "SCA95",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263095.1",
+   "isolate_group": "Streptococcus mutans|SCA93",
+   "label": "Streptococcus mutans",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f23f6ad0e77994994a489be9205b156",
+   "strain_parsed": "SCA93",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263094.1",
+   "isolate_group": "Streptococcus mutans|SCA91",
+   "label": "Streptococcus mutans",
+   "length": 1550,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1550,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95dfe696398299477b7be7950a8a5675",
+   "strain_parsed": "SCA91",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263093.1",
+   "isolate_group": "Streptococcus mutans|SCA88",
+   "label": "Streptococcus mutans",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d59ef97a2745a4f9cd52387b181fdca",
+   "strain_parsed": "SCA88",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263092.1",
+   "isolate_group": "Streptococcus mutans|SCA84",
+   "label": "Streptococcus mutans",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc64bd3e6ad402628461fe441230fff1",
+   "strain_parsed": "SCA84",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263091.1",
+   "isolate_group": "Streptococcus mutans|SCA81",
+   "label": "Streptococcus mutans",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11b94426c92a4f66a81747fc08d79a2d",
+   "strain_parsed": "SCA81",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263090.1",
+   "isolate_group": "Streptococcus mutans|SCA78",
+   "label": "Streptococcus mutans",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f62e38dbb594a8f1f314a8cd593d57e4",
+   "strain_parsed": "SCA78",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263089.1",
+   "isolate_group": "Streptococcus mutans|SCA75",
+   "label": "Streptococcus mutans",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "154a007f0910b4af8ed8992028271566",
+   "strain_parsed": "SCA75",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263088.1",
+   "isolate_group": "Streptococcus mutans|SCA74",
+   "label": "Streptococcus mutans",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2895bbe313f7af1aa9f1b31204960570",
+   "strain_parsed": "SCA74",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263087.1",
+   "isolate_group": "Streptococcus mutans|SCA73",
+   "label": "Streptococcus mutans",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f54ebe7e0a1602edc04a4ae35ffdfb7c",
+   "strain_parsed": "SCA73",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263086.1",
+   "isolate_group": "Streptococcus mutans|SCA72",
+   "label": "Streptococcus mutans",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a94e03a6a4af8e4408903d92a66ca285",
+   "strain_parsed": "SCA72",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263085.1",
+   "isolate_group": "Streptococcus mutans|SCA70",
+   "label": "Streptococcus mutans",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f62e38dbb594a8f1f314a8cd593d57e4",
+   "strain_parsed": "SCA70",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263084.1",
+   "isolate_group": "Streptococcus mutans|SCA66",
+   "label": "Streptococcus mutans",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "993108fe59d9396136f90b83a3bc5d8b",
+   "strain_parsed": "SCA66",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263083.1",
+   "isolate_group": "Streptococcus mutans|SCA63",
+   "label": "Streptococcus mutans",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d97fbe6a82ed5b54cc0b243ccaf3e47f",
+   "strain_parsed": "SCA63",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263082.1",
+   "isolate_group": "Streptococcus mutans|SCA61",
+   "label": "Streptococcus mutans",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21e76dec9f3b263b458610c57c672e40",
+   "strain_parsed": "SCA61",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263081.1",
+   "isolate_group": "Streptococcus mutans|SCA60",
+   "label": "Streptococcus mutans",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37c01f11fc92881d7d0f045eb9eb29a1",
+   "strain_parsed": "SCA60",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263080.1",
+   "isolate_group": "Streptococcus mutans|SCA57",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02c7e7b93e90d5eade3c0e778d274be0",
+   "strain_parsed": "SCA57",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263079.1",
+   "isolate_group": "Streptococcus mutans|SCA54",
+   "label": "Streptococcus mutans",
+   "length": 1574,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1574,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df34bd0218a5e16882d1def26a247fda",
+   "strain_parsed": "SCA54",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW263078.1",
+   "isolate_group": "Streptococcus mutans|SCA46",
+   "label": "Streptococcus mutans",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cf583f7f2451ab8c7be026ea6117d63",
+   "strain_parsed": "SCA46",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092764.1",
+   "isolate_group": "Streptococcus mutans|SCA45",
+   "label": "Streptococcus mutans",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7229dd63b7c996acf436a8c5c4f9c2b4",
+   "strain_parsed": "SCA45",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092763.1",
+   "isolate_group": "Streptococcus mutans|SCA41",
+   "label": "Streptococcus mutans",
+   "length": 1553,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1553,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afb8b2bde453708dd4457aff21f4b8f5",
+   "strain_parsed": "SCA41",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092762.1",
+   "isolate_group": "Streptococcus mutans|SCA39",
+   "label": "Streptococcus mutans",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e44c4e035a11b44ec59ddad5f8453da",
+   "strain_parsed": "SCA39",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092761.1",
+   "isolate_group": "Streptococcus mutans|SCA37",
+   "label": "Streptococcus mutans",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17ff493069dc025033579fc2b3bb418a",
+   "strain_parsed": "SCA37",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092760.1",
+   "isolate_group": "Streptococcus mutans|SCA34",
+   "label": "Streptococcus mutans",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "076baa2fc095f9f0b2ac99aa8fbfde1a",
+   "strain_parsed": "SCA34",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092759.1",
+   "isolate_group": "Streptococcus mutans|SCA31",
+   "label": "Streptococcus mutans",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cde7d28f6a964b91660decb67ab9ebe",
+   "strain_parsed": "SCA31",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092758.1",
+   "isolate_group": "Streptococcus mutans|SCA29",
+   "label": "Streptococcus mutans",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55da69680c9619e839d000f25b5dff53",
+   "strain_parsed": "SCA29",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092757.1",
+   "isolate_group": "Streptococcus mutans|SCA24",
+   "label": "Streptococcus mutans",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c0217797bb400f9375c3451dc6b07cf",
+   "strain_parsed": "SCA24",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092756.1",
+   "isolate_group": "Streptococcus mutans|SCA20",
+   "label": "Streptococcus mutans",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5918ebb14599770e74ff52e7546d3481",
+   "strain_parsed": "SCA20",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MW092755.1",
+   "isolate_group": "Streptococcus mutans|SCA15",
+   "label": "Streptococcus mutans",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3dc2341dba24ccacb56ea4382f3963df",
+   "strain_parsed": "SCA15",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MT903071.1",
+   "isolate_group": "Streptococcus mutans|1_NG_D13_23",
+   "label": "Streptococcus mutans",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f0012201a8783b41160194626d71ff7",
+   "strain_parsed": "1_NG_D13_23",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK330534.1",
+   "isolate_group": "Streptococcus mutans|593_09",
+   "label": "Streptococcus mutans",
+   "length": 1288,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1288,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdc289bbd279a3ab753f1fec3b89ef31",
+   "strain_parsed": "593_09",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MT585481.1",
+   "isolate_group": "Streptococcus mutans|749",
+   "label": "Streptococcus mutans",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "478aac7d2383fdb303e7d68b3f28e23e",
+   "strain_parsed": "749",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MT457477.1",
+   "isolate_group": "Streptococcus mutans|KCOM 3223 (=JS330)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e82faedd171ecf116b90703d36172fc",
+   "strain_parsed": "KCOM 3223 (=JS330)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MT270429.1",
+   "isolate_group": "Streptococcus mutans|KCOM 3052",
+   "label": "Streptococcus mutans",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "265e688312c20eeb08575c462a35b02d",
+   "strain_parsed": "KCOM 3052",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MT239500.1",
+   "isolate_group": "Streptococcus mutans|KCOM 1078",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77a50ca44cfde34f929e64af675bd246",
+   "strain_parsed": "KCOM 1078",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MT233343.1",
+   "isolate_group": "Streptococcus mutans|KCOM 1075",
+   "label": "Streptococcus mutans",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c137a3b5f4293c727f207271180625d8",
+   "strain_parsed": "KCOM 1075",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MN587960.1",
+   "isolate_group": "Streptococcus mutans|DP3",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a27626c5fff5d1bfde08860c99f86cd6",
+   "strain_parsed": "DP3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MN340036.1",
+   "isolate_group": "Streptococcus mutans|RMSA",
+   "label": "Streptococcus mutans",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf4806f97e66d7227072f4514c8b9ef4",
+   "strain_parsed": "RMSA",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MN192107.1",
+   "isolate_group": "Streptococcus mutans|SKVGD11",
+   "label": "Streptococcus mutans",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7caf03a15b7a6afb040ab3e32404b48",
+   "strain_parsed": "SKVGD11",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK851043.1",
+   "isolate_group": "Streptococcus mutans|KCOM 2084",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6199e477efade68153031badb8fa84e0",
+   "strain_parsed": "KCOM 2084",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK813413.1",
+   "isolate_group": "Streptococcus mutans|JS143 (= KCOM 2966)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0530711bdec8d611872863731f96dde",
+   "strain_parsed": "JS143 (= KCOM 2966)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811442.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM212 (= KCOM 1218)",
+   "label": "Streptococcus mutans",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ec7bca8f482c2177ef3ea22ec48d7d1",
+   "strain_parsed": "ChDC YM212 (= KCOM 1218)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811441.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM39 (= KCOM 1096)",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5ede0f6f9139adfe29be8cd8ee1b3f0",
+   "strain_parsed": "ChDC YM39 (= KCOM 1096)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811438.1",
+   "isolate_group": "Streptococcus mutans|ChDC P017-Aa1S (= KCOM 3483)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f4931fb96415e36d7e4f7bc1737c065",
+   "strain_parsed": "ChDC P017-Aa1S (= KCOM 3483)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811435.1",
+   "isolate_group": "Streptococcus mutans|ChDC P002-Tf1 (= KCOM 3280)",
+   "label": "Streptococcus mutans",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad66367717e64b865d1cdea32d4bc2cb",
+   "strain_parsed": "ChDC P002-Tf1 (= KCOM 3280)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811434.1",
+   "isolate_group": "Streptococcus mutans|ChDC P017-2 (= KCOM 3478)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0530711bdec8d611872863731f96dde",
+   "strain_parsed": "ChDC P017-2 (= KCOM 3478)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811433.1",
+   "isolate_group": "Streptococcus mutans|ChDC P002-Aa1 (= KCOM 3287)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4a4e08f6600214431e228b7464ec767",
+   "strain_parsed": "ChDC P002-Aa1 (= KCOM 3287)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811431.1",
+   "isolate_group": "Streptococcus mutans|ChDC P001-Aa3 (= KCOM 3286)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac79f89e4884437922d039bf61a76700",
+   "strain_parsed": "ChDC P001-Aa3 (= KCOM 3286)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811428.1",
+   "isolate_group": "Streptococcus mutans|ChDC 26Pg1 (= KCOM 3052)",
+   "label": "Streptococcus mutans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e82faedd171ecf116b90703d36172fc",
+   "strain_parsed": "ChDC 26Pg1 (= KCOM 3052)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK811423.1",
+   "isolate_group": "Streptococcus mutans|ChDC 26Pg1 (= KCOM 3052)",
+   "label": "Streptococcus mutans",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "265e688312c20eeb08575c462a35b02d",
+   "strain_parsed": "ChDC 26Pg1 (= KCOM 3052)",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "NR_118933.1",
+   "isolate_group": "Streptococcus mutans|NCTC 10449",
+   "label": "Streptococcus mutans",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cfbec49c4e36f53c4c33f3297f60fb2",
+   "strain_parsed": "NCTC 10449",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "NR_116208.1",
+   "isolate_group": "Streptococcus mutans|ATCC 25175",
+   "label": "Streptococcus mutans",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bca66f610512c2f5b3acf1449f10543",
+   "strain_parsed": "ATCC 25175",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "NR_115733.1",
+   "isolate_group": "Streptococcus mutans|ATCC 25175",
+   "label": "Streptococcus mutans",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a188c262261e3614564b6e0cd05b1b4",
+   "strain_parsed": "ATCC 25175",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "NR_114726.1",
+   "isolate_group": "Streptococcus mutans|NCTC 10449",
+   "label": "Streptococcus mutans",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a27626c5fff5d1bfde08860c99f86cd6",
+   "strain_parsed": "NCTC 10449",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "NR_113641.1",
+   "isolate_group": "Streptococcus mutans|NBRC 13955",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "573b74e77ec34e946bca4cca101f1524",
+   "strain_parsed": "NBRC 13955",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "NR_042772.1",
+   "isolate_group": "Streptococcus mutans|ATCC 25175",
+   "label": "Streptococcus mutans",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b785885b2bc4f93efef6c6899fcf31c5",
+   "strain_parsed": "ATCC 25175",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK367806.1",
+   "isolate_group": "Streptococcus mutans|YBH1",
+   "label": "Streptococcus mutans",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16323fe3e665bd2fdf48ca25735b6f80",
+   "strain_parsed": "YBH1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK026978.1",
+   "isolate_group": "Streptococcus mutans|3",
+   "label": "Streptococcus mutans",
+   "length": 1200,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1200,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da600fbecabc1d8b1436a00b61957db9",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MK024215.1",
+   "isolate_group": "Streptococcus mutans|P2-1",
+   "label": "Streptococcus mutans",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "801e06a557141c14bb81ea8104835600",
+   "strain_parsed": "P2-1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MH930444.1",
+   "isolate_group": "Streptococcus mutans|LPB0225",
+   "label": "Streptococcus mutans",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4136a689d74fc7cc6bc1555dc23f171a",
+   "strain_parsed": "LPB0225",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MH814731.1",
+   "isolate_group": "Streptococcus mutans|MC",
+   "label": "Streptococcus mutans",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b609c168bca295e1559e31f915a6d59c",
+   "strain_parsed": "MC",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MF578808.1",
+   "isolate_group": "Streptococcus mutans|K51",
+   "label": "Streptococcus mutans",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfbdbd0e70d394ac69bd7c9688c08f17",
+   "strain_parsed": "K51",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "MG675046.1",
+   "isolate_group": "Streptococcus mutans|BM29",
+   "label": "Streptococcus mutans",
+   "length": 1297,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1297,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc8df38b9b15d226e1aa36e6dc870d65",
+   "strain_parsed": "BM29",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "LC311064.1",
+   "isolate_group": "Streptococcus mutans|LC311064.1",
+   "label": "Streptococcus mutans",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "895706e5ee0f5c85e63aadd3f17e5818",
+   "strain_parsed": null,
+   "taxid": "1309"
+  },
+  {
+   "accession": "LC144557.1",
+   "isolate_group": "Streptococcus mutans|LC144557.1",
+   "label": "Streptococcus mutans",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "987f47d655f684e60704e0dd3297189e",
+   "strain_parsed": null,
+   "taxid": "1309"
+  },
+  {
+   "accession": "KX173845.1",
+   "isolate_group": "Streptococcus mutans|SK01",
+   "label": "Streptococcus mutans",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfad2f1e78afd7dd4dc16b7a6ee86df7",
+   "strain_parsed": "SK01",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KU936829.1",
+   "isolate_group": "Streptococcus mutans|BNM13",
+   "label": "Streptococcus mutans",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2881c6e7acf95277de624621c3ca5f5",
+   "strain_parsed": "BNM13",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KT722811.1",
+   "isolate_group": "Streptococcus mutans|25E2",
+   "label": "Streptococcus mutans",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34d3a1dcaa86d480cbc355717121a806",
+   "strain_parsed": "25E2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KR815863.1",
+   "isolate_group": "Streptococcus mutans|SM-9",
+   "label": "Streptococcus mutans",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fe9ade3a055a571e092b53d27e4f283",
+   "strain_parsed": "SM-9",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KR815862.1",
+   "isolate_group": "Streptococcus mutans|SM-5",
+   "label": "Streptococcus mutans",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fa271a98204680b6c9a5738c0cd5e93",
+   "strain_parsed": "SM-5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KR815861.1",
+   "isolate_group": "Streptococcus mutans|SM-3",
+   "label": "Streptococcus mutans",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "098042eba15a91acc74c8530a55ff3cb",
+   "strain_parsed": "SM-3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KR815860.1",
+   "isolate_group": "Streptococcus mutans|SM-1",
+   "label": "Streptococcus mutans",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ababfb4f80a01b2ab0d5204477aebf2",
+   "strain_parsed": "SM-1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "LC071816.1",
+   "isolate_group": "Streptococcus mutans|LC071816.1",
+   "label": "Streptococcus mutans",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5ebebf6c951a9027d35c9c69de0b6c44",
+   "strain_parsed": null,
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975210.1",
+   "isolate_group": "Streptococcus mutans|H60",
+   "label": "Streptococcus mutans",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a59665b073276d4cde5bc8ae2c15432",
+   "strain_parsed": "H60",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975209.1",
+   "isolate_group": "Streptococcus mutans|H58",
+   "label": "Streptococcus mutans",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe443578f0c163093a3b3b1901f53ae",
+   "strain_parsed": "H58",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975208.1",
+   "isolate_group": "Streptococcus mutans|H56",
+   "label": "Streptococcus mutans",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ebf75c40b896b824b035b9a23cc008e",
+   "strain_parsed": "H56",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975207.1",
+   "isolate_group": "Streptococcus mutans|H52",
+   "label": "Streptococcus mutans",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c665c37fcd48394e5697aa1ac9358b6",
+   "strain_parsed": "H52",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975202.1",
+   "isolate_group": "Streptococcus mutans|H42",
+   "label": "Streptococcus mutans",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "269f257782ba0779366b2488b245a1b0",
+   "strain_parsed": "H42",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975201.1",
+   "isolate_group": "Streptococcus mutans|H41",
+   "label": "Streptococcus mutans",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be421ec0e5daed33d015faa8a2ece5a9",
+   "strain_parsed": "H41",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975200.1",
+   "isolate_group": "Streptococcus mutans|H40",
+   "label": "Streptococcus mutans",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ee74aa309213991d4746f825c8cd97b",
+   "strain_parsed": "H40",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975199.1",
+   "isolate_group": "Streptococcus mutans|H39",
+   "label": "Streptococcus mutans",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0309ec804b44bbd6f55757d529f6178",
+   "strain_parsed": "H39",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975198.1",
+   "isolate_group": "Streptococcus mutans|H38",
+   "label": "Streptococcus mutans",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e3af8a9ef9d6a144088a00417e9f8f9",
+   "strain_parsed": "H38",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975197.1",
+   "isolate_group": "Streptococcus mutans|H37",
+   "label": "Streptococcus mutans",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "995861acebfcf0b83b0b2e95e3be3f04",
+   "strain_parsed": "H37",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975196.1",
+   "isolate_group": "Streptococcus mutans|H36",
+   "label": "Streptococcus mutans",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7047f387d37d3ae9f035f540c42ec5b",
+   "strain_parsed": "H36",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975195.1",
+   "isolate_group": "Streptococcus mutans|H35",
+   "label": "Streptococcus mutans",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "817c6d0db5db8927a143f05f1f4de0c3",
+   "strain_parsed": "H35",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975194.1",
+   "isolate_group": "Streptococcus mutans|H34",
+   "label": "Streptococcus mutans",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e51e333bde077031f403e2fb571a5c2",
+   "strain_parsed": "H34",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975193.1",
+   "isolate_group": "Streptococcus mutans|H33",
+   "label": "Streptococcus mutans",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "711dc97f632b3a3148fe717a6419ecc6",
+   "strain_parsed": "H33",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975192.1",
+   "isolate_group": "Streptococcus mutans|H32",
+   "label": "Streptococcus mutans",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c7aceb501856a7bc5683947fb2724d5",
+   "strain_parsed": "H32",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975190.1",
+   "isolate_group": "Streptococcus mutans|H28",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77ecf486420b145697a3f948f2166bb6",
+   "strain_parsed": "H28",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975189.1",
+   "isolate_group": "Streptococcus mutans|H27",
+   "label": "Streptococcus mutans",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36e1cd688c41df26d840e682d468de55",
+   "strain_parsed": "H27",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975188.1",
+   "isolate_group": "Streptococcus mutans|H26",
+   "label": "Streptococcus mutans",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "837e759057b094a353032fc04a9e88c2",
+   "strain_parsed": "H26",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975187.1",
+   "isolate_group": "Streptococcus mutans|H25",
+   "label": "Streptococcus mutans",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6cca78e6d306d6263860f56ee9a4c8b",
+   "strain_parsed": "H25",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975186.1",
+   "isolate_group": "Streptococcus mutans|H24",
+   "label": "Streptococcus mutans",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38629911faee122d2ab560db34eef0ba",
+   "strain_parsed": "H24",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975185.1",
+   "isolate_group": "Streptococcus mutans|H23",
+   "label": "Streptococcus mutans",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8201b851c1cbbab83448efd0ea5a4cdf",
+   "strain_parsed": "H23",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975183.1",
+   "isolate_group": "Streptococcus mutans|H20",
+   "label": "Streptococcus mutans",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfe02a0125fb2c5bdda48cd9eb1fe1f2",
+   "strain_parsed": "H20",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975182.1",
+   "isolate_group": "Streptococcus mutans|H19",
+   "label": "Streptococcus mutans",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af4f66c0324c3c1fbc56cc41ae1c70d4",
+   "strain_parsed": "H19",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975181.1",
+   "isolate_group": "Streptococcus mutans|H18",
+   "label": "Streptococcus mutans",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d69fb595dbb339901af48097c5a68f15",
+   "strain_parsed": "H18",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975180.1",
+   "isolate_group": "Streptococcus mutans|H17",
+   "label": "Streptococcus mutans",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7827daac7e1f9fdf2436cde3f9e4999c",
+   "strain_parsed": "H17",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975176.1",
+   "isolate_group": "Streptococcus mutans|H13",
+   "label": "Streptococcus mutans",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad41d7453166c6a477c9ca4873f4876f",
+   "strain_parsed": "H13",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975175.1",
+   "isolate_group": "Streptococcus mutans|H11",
+   "label": "Streptococcus mutans",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae6bf9af434c85cf9c5ed0a4db9cf59f",
+   "strain_parsed": "H11",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975174.1",
+   "isolate_group": "Streptococcus mutans|H10",
+   "label": "Streptococcus mutans",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14dcbb84057a8811b02108646b51ee15",
+   "strain_parsed": "H10",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975173.1",
+   "isolate_group": "Streptococcus mutans|H9",
+   "label": "Streptococcus mutans",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee822566914659dde31dbeff4af8607d",
+   "strain_parsed": "H9",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975172.1",
+   "isolate_group": "Streptococcus mutans|H8",
+   "label": "Streptococcus mutans",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc84e0f0e92c769466514bca79f92e7b",
+   "strain_parsed": "H8",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975171.1",
+   "isolate_group": "Streptococcus mutans|H7",
+   "label": "Streptococcus mutans",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26af0b5f89ac67039a99104120a301cc",
+   "strain_parsed": "H7",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975170.1",
+   "isolate_group": "Streptococcus mutans|H6",
+   "label": "Streptococcus mutans",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30071cd551fd50faafbebc0d7b6369ce",
+   "strain_parsed": "H6",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975169.1",
+   "isolate_group": "Streptococcus mutans|H5",
+   "label": "Streptococcus mutans",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f419a42fc4d788bdb8062e9241e760eb",
+   "strain_parsed": "H5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975168.1",
+   "isolate_group": "Streptococcus mutans|H3",
+   "label": "Streptococcus mutans",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd44a83b1ee9741386ac288c3a49fdd6",
+   "strain_parsed": "H3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KP975167.1",
+   "isolate_group": "Streptococcus mutans|H2",
+   "label": "Streptococcus mutans",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70fe1c92accb660f405921fd83116189",
+   "strain_parsed": "H2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM225740.1",
+   "isolate_group": "Streptococcus mutans|A13",
+   "label": "Streptococcus mutans",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70dd7f2c302eccb27d3a85e17d4b9ba0",
+   "strain_parsed": "A13",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052317.1",
+   "isolate_group": "Streptococcus mutans|2",
+   "label": "Streptococcus mutans",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "KS",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "76e78999f61d88f01c20c6ba500712d8",
+   "strain_parsed": "2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052315.1",
+   "isolate_group": "Streptococcus mutans|3.2",
+   "label": "Streptococcus mutans",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e557b1d65298a9163214a72c3164c6db",
+   "strain_parsed": "3.2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052314.1",
+   "isolate_group": "Streptococcus mutans|17",
+   "label": "Streptococcus mutans",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "KMRS",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e00d81801e0b6df545656f5ca971abdf",
+   "strain_parsed": "17",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052313.1",
+   "isolate_group": "Streptococcus mutans|20",
+   "label": "Streptococcus mutans",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d688508f523f6355b240504a53c942d8",
+   "strain_parsed": "20",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052307.1",
+   "isolate_group": "Streptococcus mutans|44A",
+   "label": "Streptococcus mutans",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "07e9def3c15b76a5f61eb863f584848f",
+   "strain_parsed": "44A",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052306.1",
+   "isolate_group": "Streptococcus mutans|45",
+   "label": "Streptococcus mutans",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "KS",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6861905e3b65177487ce0ac2ef602146",
+   "strain_parsed": "45",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052304.1",
+   "isolate_group": "Streptococcus mutans|73",
+   "label": "Streptococcus mutans",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6074b47c2cbc83687fda25e6cb4ec8cf",
+   "strain_parsed": "73",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052303.1",
+   "isolate_group": "Streptococcus mutans|13K",
+   "label": "Streptococcus mutans",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "217177845a431a5e6a0d8259dceb0124",
+   "strain_parsed": "13K",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052302.1",
+   "isolate_group": "Streptococcus mutans|15K",
+   "label": "Streptococcus mutans",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c5327af22f034c9fc6341c689745113",
+   "strain_parsed": "15K",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052299.1",
+   "isolate_group": "Streptococcus mutans|19",
+   "label": "Streptococcus mutans",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f39069614836613b4925755391b37af",
+   "strain_parsed": "19",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052297.1",
+   "isolate_group": "Streptococcus mutans|22K",
+   "label": "Streptococcus mutans",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "071f091b766b64958b6d00f80412b3cf",
+   "strain_parsed": "22K",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052294.1",
+   "isolate_group": "Streptococcus mutans|26A",
+   "label": "Streptococcus mutans",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "KMS",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bef20f57f9e3896564815ceb8c82eef6",
+   "strain_parsed": "26A",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052293.1",
+   "isolate_group": "Streptococcus mutans|26B",
+   "label": "Streptococcus mutans",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "MS",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "140dda91101a6ab9bdb8368e1ab3a6d5",
+   "strain_parsed": "26B",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052291.1",
+   "isolate_group": "Streptococcus mutans|28",
+   "label": "Streptococcus mutans",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "KSY",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce6d2553f55af1d3abbc418e7875edf3",
+   "strain_parsed": "28",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052287.1",
+   "isolate_group": "Streptococcus mutans|34",
+   "label": "Streptococcus mutans",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a756dc14726f2a664ce2caecbe5d9481",
+   "strain_parsed": "34",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052285.1",
+   "isolate_group": "Streptococcus mutans|42",
+   "label": "Streptococcus mutans",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b733c364416f6fffb826a8e3fbc61dfb",
+   "strain_parsed": "42",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052284.1",
+   "isolate_group": "Streptococcus mutans|39A",
+   "label": "Streptococcus mutans",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "521240ce3f3dbb3cfd9ecc3319e21e5e",
+   "strain_parsed": "39A",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052283.1",
+   "isolate_group": "Streptococcus mutans|44B",
+   "label": "Streptococcus mutans",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ce7b1e01b2c03bc74666c286d7e0750",
+   "strain_parsed": "44B",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052282.1",
+   "isolate_group": "Streptococcus mutans|51",
+   "label": "Streptococcus mutans",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5769bd65cab65341ec652f2c38f5e869",
+   "strain_parsed": "51",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052281.1",
+   "isolate_group": "Streptococcus mutans|53",
+   "label": "Streptococcus mutans",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "KS",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bb169e23cfd327d855fd98fce715eb0",
+   "strain_parsed": "53",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052280.1",
+   "isolate_group": "Streptococcus mutans|54",
+   "label": "Streptococcus mutans",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b571abf7da9d0676d3f15318816d3c8",
+   "strain_parsed": "54",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052279.1",
+   "isolate_group": "Streptococcus mutans|69",
+   "label": "Streptococcus mutans",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "217177845a431a5e6a0d8259dceb0124",
+   "strain_parsed": "69",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052278.1",
+   "isolate_group": "Streptococcus mutans|71",
+   "label": "Streptococcus mutans",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d688508f523f6355b240504a53c942d8",
+   "strain_parsed": "71",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KM052277.1",
+   "isolate_group": "Streptococcus mutans|74",
+   "label": "Streptococcus mutans",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1e0636610201c49ad28554c415d041c",
+   "strain_parsed": "74",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KJ626365.1",
+   "isolate_group": "Streptococcus mutans|SAA5",
+   "label": "Streptococcus mutans",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3512a5442cb0c8affd694cb17aae09ad",
+   "strain_parsed": "SAA5",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KC505240.1",
+   "isolate_group": "Streptococcus mutans|D1",
+   "label": "Streptococcus mutans",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c0ec5a60c28f3ecdb8e453e89cabde0",
+   "strain_parsed": "D1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KC628748.1",
+   "isolate_group": "Streptococcus mutans|D2",
+   "label": "Streptococcus mutans",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a5599250972ddeff65c5c5d32fc9ef2",
+   "strain_parsed": "D2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KC119390.1",
+   "isolate_group": "Streptococcus mutans|C3",
+   "label": "Streptococcus mutans",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e53bb3bcb5c40c56830f7702ff5802d3",
+   "strain_parsed": "C3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KC119389.1",
+   "isolate_group": "Streptococcus mutans|C2",
+   "label": "Streptococcus mutans",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fac26dcf6885876701554a3346af4b14",
+   "strain_parsed": "C2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "KC119388.1",
+   "isolate_group": "Streptococcus mutans|C1",
+   "label": "Streptococcus mutans",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7058d0fd5040d4c4ec55e9f583b3597c",
+   "strain_parsed": "C1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678703.1",
+   "isolate_group": "Streptococcus mutans|P36",
+   "label": "Streptococcus mutans",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1dfcb1fa8ed3284760dfd43b6e8c850e",
+   "strain_parsed": "P36",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678701.1",
+   "isolate_group": "Streptococcus mutans|P34",
+   "label": "Streptococcus mutans",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66a937d7bbd9171de1a7aba5997b2a7a",
+   "strain_parsed": "P34",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678699.1",
+   "isolate_group": "Streptococcus mutans|P32",
+   "label": "Streptococcus mutans",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3705370f4dd1442bf5838ac650ed26d9",
+   "strain_parsed": "P32",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678698.1",
+   "isolate_group": "Streptococcus mutans|P31",
+   "label": "Streptococcus mutans",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c339de3d78f7386dfe17878524058db9",
+   "strain_parsed": "P31",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678697.1",
+   "isolate_group": "Streptococcus mutans|P30",
+   "label": "Streptococcus mutans",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08a11fa6a77a8ad1294d32e476489a50",
+   "strain_parsed": "P30",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678696.1",
+   "isolate_group": "Streptococcus mutans|P29",
+   "label": "Streptococcus mutans",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cecc53cbd5af6570c932cfa508ec3c9",
+   "strain_parsed": "P29",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678695.1",
+   "isolate_group": "Streptococcus mutans|P28",
+   "label": "Streptococcus mutans",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e26d142b83371608dc75d90af3c08fbc",
+   "strain_parsed": "P28",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678693.1",
+   "isolate_group": "Streptococcus mutans|P26",
+   "label": "Streptococcus mutans",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d079b4a529d7ad401c0b7eb49c33e31",
+   "strain_parsed": "P26",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678692.1",
+   "isolate_group": "Streptococcus mutans|P25",
+   "label": "Streptococcus mutans",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ff3a4971c988266c00342ccf7c50173",
+   "strain_parsed": "P25",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678691.1",
+   "isolate_group": "Streptococcus mutans|P24",
+   "label": "Streptococcus mutans",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5f5a8d5a90229891a3bea7b2bfb9086",
+   "strain_parsed": "P24",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678690.1",
+   "isolate_group": "Streptococcus mutans|P23",
+   "label": "Streptococcus mutans",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a16969b0a8f1bfec864d916c07de4883",
+   "strain_parsed": "P23",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678689.1",
+   "isolate_group": "Streptococcus mutans|P22",
+   "label": "Streptococcus mutans",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cc4cb43f53c0e64651dc7e3ec38eb2d",
+   "strain_parsed": "P22",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678688.1",
+   "isolate_group": "Streptococcus mutans|P21",
+   "label": "Streptococcus mutans",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d1d91bf55de6dabc3f5b56ae7ab2bf7",
+   "strain_parsed": "P21",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678687.1",
+   "isolate_group": "Streptococcus mutans|P20",
+   "label": "Streptococcus mutans",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2eea77ece86a13fae72d7c5e4f4e730f",
+   "strain_parsed": "P20",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678686.1",
+   "isolate_group": "Streptococcus mutans|P19",
+   "label": "Streptococcus mutans",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0ce82ac1d73a32366e273348ad8f08e",
+   "strain_parsed": "P19",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678685.1",
+   "isolate_group": "Streptococcus mutans|P18",
+   "label": "Streptococcus mutans",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da18c78e326624b28bc185553f9eb583",
+   "strain_parsed": "P18",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678684.1",
+   "isolate_group": "Streptococcus mutans|P17",
+   "label": "Streptococcus mutans",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "050433ddc13d36ff5e427d518306991c",
+   "strain_parsed": "P17",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678683.1",
+   "isolate_group": "Streptococcus mutans|P16",
+   "label": "Streptococcus mutans",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e4bd9f50e41f55a4e341650bae23817",
+   "strain_parsed": "P16",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678682.1",
+   "isolate_group": "Streptococcus mutans|P15",
+   "label": "Streptococcus mutans",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e91367e272735de81d0d351112374e8c",
+   "strain_parsed": "P15",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678680.1",
+   "isolate_group": "Streptococcus mutans|P13",
+   "label": "Streptococcus mutans",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28e36c4a7852b040912553a9e4b00bef",
+   "strain_parsed": "P13",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678679.1",
+   "isolate_group": "Streptococcus mutans|P12",
+   "label": "Streptococcus mutans",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a927cfd41baf97e60a61ed8390d36324",
+   "strain_parsed": "P12",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678678.1",
+   "isolate_group": "Streptococcus mutans|P11",
+   "label": "Streptococcus mutans",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80bf33bb580c5fdbc03c0a479800ca9f",
+   "strain_parsed": "P11",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678674.1",
+   "isolate_group": "Streptococcus mutans|P7",
+   "label": "Streptococcus mutans",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "874f4559e476206d9f972ed2785ad965",
+   "strain_parsed": "P7",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "JX678668.1",
+   "isolate_group": "Streptococcus mutans|P1",
+   "label": "Streptococcus mutans",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a9c2dd76bb59de22c871696f001e459",
+   "strain_parsed": "P1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "EU156766.1",
+   "isolate_group": "Streptococcus mutans|ATCC 25175",
+   "label": "Streptococcus mutans",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bca66f610512c2f5b3acf1449f10543",
+   "strain_parsed": "ATCC 25175",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "GU561376.1",
+   "isolate_group": "Streptococcus mutans|ST10",
+   "label": "Streptococcus mutans",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5283e22b0cc86b1296085fc6e6601bc",
+   "strain_parsed": "ST10",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "GU561375.1",
+   "isolate_group": "Streptococcus mutans|MTE10",
+   "label": "Streptococcus mutans",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8177aa8c193a268ef7e4b604c4ff10ed",
+   "strain_parsed": "MTE10",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "GU561374.1",
+   "isolate_group": "Streptococcus mutans|GEJ11",
+   "label": "Streptococcus mutans",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b3f8d8158dc398c778239153bb147dfd",
+   "strain_parsed": "GEJ11",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AF077836.1",
+   "isolate_group": "Streptococcus mutans|UA140",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d997a590e1e429fc09e766481ac62886",
+   "strain_parsed": "UA140",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AF077835.1",
+   "isolate_group": "Streptococcus mutans|UA96",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fc9990b041370d3c00854d11016beb6",
+   "strain_parsed": "UA96",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AF077834.1",
+   "isolate_group": "Streptococcus mutans|669",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e75f3d86c6b54dc68a36697fd7fca1a",
+   "strain_parsed": "669",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AF077833.1",
+   "isolate_group": "Streptococcus mutans|AF199",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e75f3d86c6b54dc68a36697fd7fca1a",
+   "strain_parsed": "AF199",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AF077832.1",
+   "isolate_group": "Streptococcus mutans|LM7",
+   "label": "Streptococcus mutans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e75f3d86c6b54dc68a36697fd7fca1a",
+   "strain_parsed": "LM7",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "GU907522.1",
+   "isolate_group": "Streptococcus mutans|C169",
+   "label": "Streptococcus mutans",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8e519403b9e34e83541288361cacbbb",
+   "strain_parsed": "C169",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677788.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM15",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae5f106099a29fa0777e99dcf7703167",
+   "strain_parsed": "ChDC YM15",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677787.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM16",
+   "label": "Streptococcus mutans",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2dfd8a95a55bb3221614979e5178563",
+   "strain_parsed": "ChDC YM16",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677786.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM20",
+   "label": "Streptococcus mutans",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e53c5d3933c867ac824322683d3a8f74",
+   "strain_parsed": "ChDC YM20",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677785.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM22",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "023f215af120fd8ffc480b498eaa3591",
+   "strain_parsed": "ChDC YM22",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677784.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM25",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fcce3428fb738dba163e902f879bab1",
+   "strain_parsed": "ChDC YM25",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677783.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM29",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d99a8d31343360eab409108115df9d39",
+   "strain_parsed": "ChDC YM29",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677782.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM26",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04ed7c7b40c3ea62ed699c810863ab0f",
+   "strain_parsed": "ChDC YM26",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677781.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM31",
+   "label": "Streptococcus mutans",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e17cf8d24d1ccf15f7917f691d9cc60d",
+   "strain_parsed": "ChDC YM31",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677780.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM30",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9876abf1af73e621da6cf93849cb2995",
+   "strain_parsed": "ChDC YM30",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677779.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM34",
+   "label": "Streptococcus mutans",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "83d633a10c5e6bb52fb17fbe48d1f74b",
+   "strain_parsed": "ChDC YM34",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677778.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM37",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db17152c2289fa6dc544cc616a0765cf",
+   "strain_parsed": "ChDC YM37",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677777.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM6",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a9a6aa08956882e698cca4a3ac24aae",
+   "strain_parsed": "ChDC YM6",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677776.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM42",
+   "label": "Streptococcus mutans",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e98047264c0ea865877a3919b5855610",
+   "strain_parsed": "ChDC YM42",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677775.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM44",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81eb742ef33f3c1f6c40d1bad92d5206",
+   "strain_parsed": "ChDC YM44",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677774.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM40",
+   "label": "Streptococcus mutans",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9740d6458f4e9cc33c409748df26158d",
+   "strain_parsed": "ChDC YM40",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677773.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM41",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b07c86d25c0a30a9d350a7c9fea06f8",
+   "strain_parsed": "ChDC YM41",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677772.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM45",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88b28cda1d3794f07d59f7b6f0be5c45",
+   "strain_parsed": "ChDC YM45",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677771.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM47",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81eb742ef33f3c1f6c40d1bad92d5206",
+   "strain_parsed": "ChDC YM47",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677770.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM49",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7d419b2bc6dc53b4bace9b1491f92d1",
+   "strain_parsed": "ChDC YM49",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677769.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM51",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a25b40e00e3e8cbb266377e92feb9fd1",
+   "strain_parsed": "ChDC YM51",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677768.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM53",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12fd4e3b2204064b27f41f95b260229b",
+   "strain_parsed": "ChDC YM53",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677767.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM54",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fcce3428fb738dba163e902f879bab1",
+   "strain_parsed": "ChDC YM54",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677766.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM55",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ebafdf3c570ea86fe30d00227011959",
+   "strain_parsed": "ChDC YM55",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677765.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM57",
+   "label": "Streptococcus mutans",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e741d9a17e77d4e1047762ed89662abd",
+   "strain_parsed": "ChDC YM57",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677764.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM60",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b48009b05f90330ead32a53fa6126bc6",
+   "strain_parsed": "ChDC YM60",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677763.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM61",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f96b3708ee04aaea60a1b637eee3390",
+   "strain_parsed": "ChDC YM61",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677762.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM62",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55fdd220c65881779b0931fe01f81cf5",
+   "strain_parsed": "ChDC YM62",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677761.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM63",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d0e8e79d5986f2ad53f92bc008919cf",
+   "strain_parsed": "ChDC YM63",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677760.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM64",
+   "label": "Streptococcus mutans",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a02eb9c83e6727beb44a4df3a4581a1",
+   "strain_parsed": "ChDC YM64",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677759.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM67",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1596890335fec3888af4b5a2a3faee2e",
+   "strain_parsed": "ChDC YM67",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677758.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM1",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "625d4798f4c9385d5b129d48f246b607",
+   "strain_parsed": "ChDC YM1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677757.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM69",
+   "label": "Streptococcus mutans",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31a87897b04930b185b16c2649ebc57d",
+   "strain_parsed": "ChDC YM69",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677756.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM12",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "eccdf37a8e159865361b683a14f0f557",
+   "strain_parsed": "ChDC YM12",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677755.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM14",
+   "label": "Streptococcus mutans",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcdd6c316ae21148673d4a065de499b2",
+   "strain_parsed": "ChDC YM14",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677754.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM70",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae5f106099a29fa0777e99dcf7703167",
+   "strain_parsed": "ChDC YM70",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677753.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM72",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94d46152255ed7d277c0c24822d36f37",
+   "strain_parsed": "ChDC YM72",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677752.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM75",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f472a56ed9119de474e56848669e2766",
+   "strain_parsed": "ChDC YM75",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677751.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM77",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81eb742ef33f3c1f6c40d1bad92d5206",
+   "strain_parsed": "ChDC YM77",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677750.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM79",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12e37af90de2196cfe171672fc543888",
+   "strain_parsed": "ChDC YM79",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677749.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM81",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac78e86e38cb3c2fb9d006b5d7179624",
+   "strain_parsed": "ChDC YM81",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677748.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM82",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e4ee478c7e7e67bec3b1c9ff0ae7920",
+   "strain_parsed": "ChDC YM82",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677747.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM85",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92ff64ac675a0fa0abeb1f4b07e23bbe",
+   "strain_parsed": "ChDC YM85",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677746.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM87",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2fc9a69633b0b4abd681ae3342c38f0",
+   "strain_parsed": "ChDC YM87",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677745.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM90",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f31718d2aeaa7061a3f49f99675f87d",
+   "strain_parsed": "ChDC YM90",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677744.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM89",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5555ab3481adf8c66527aabf413d9d4c",
+   "strain_parsed": "ChDC YM89",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677743.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM93",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87a2d992f879fe422849a5a9c8b36d9f",
+   "strain_parsed": "ChDC YM93",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677742.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM95",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0747aea575067ba48120a8138aa8bb45",
+   "strain_parsed": "ChDC YM95",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677741.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM96",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a4e22eb21599f8d6d5f1e2d936c0cd0",
+   "strain_parsed": "ChDC YM96",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677740.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM99",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9535d424f12c0026ffec235672b81d4",
+   "strain_parsed": "ChDC YM99",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677739.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM101",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81eb742ef33f3c1f6c40d1bad92d5206",
+   "strain_parsed": "ChDC YM101",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677738.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM102",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f359097a68d3e44435835d1d4b187356",
+   "strain_parsed": "ChDC YM102",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677737.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM201",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b68a09fc00ff0630cfb92869c8c76bb",
+   "strain_parsed": "ChDC YM201",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677736.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM202",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2afc33dea621150bf9d0183890e61b26",
+   "strain_parsed": "ChDC YM202",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677735.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM203",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9535d424f12c0026ffec235672b81d4",
+   "strain_parsed": "ChDC YM203",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677734.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM204",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "902adec49f0e5d3761da3d6b7fd26277",
+   "strain_parsed": "ChDC YM204",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677733.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM205",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88d6f2863df9d1c120fd40227e022c1e",
+   "strain_parsed": "ChDC YM205",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677732.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM206",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a34724773ef157643d5e0fef81b3175d",
+   "strain_parsed": "ChDC YM206",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677731.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM207",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87b12e52f18d27634f67474739882111",
+   "strain_parsed": "ChDC YM207",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677730.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM209",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fa7979ff8b2ec7ce775ea7f83add997",
+   "strain_parsed": "ChDC YM209",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677729.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM210",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3a1b2a5c7cb996cc9d44951af318839",
+   "strain_parsed": "ChDC YM210",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677728.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM211",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6706591165d28850ba8f9153d2c0cc9",
+   "strain_parsed": "ChDC YM211",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677727.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM212",
+   "label": "Streptococcus mutans",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ec7bca8f482c2177ef3ea22ec48d7d1",
+   "strain_parsed": "ChDC YM212",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677726.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM213",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d7d95d2f8488dcc6b9e8d078379e9e2",
+   "strain_parsed": "ChDC YM213",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677725.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM214",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "376aaf615ca1fc27e417f907aec0d9e3",
+   "strain_parsed": "ChDC YM214",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677724.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM215",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f0b9052676ea78ba0e21ea7a5de53c4",
+   "strain_parsed": "ChDC YM215",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677723.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM216",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db17152c2289fa6dc544cc616a0765cf",
+   "strain_parsed": "ChDC YM216",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677722.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM217",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84f8c94815c479bf9ceaa801c813ad50",
+   "strain_parsed": "ChDC YM217",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677721.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM218",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09b3ea3bf8699811353577dfa7baa053",
+   "strain_parsed": "ChDC YM218",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677720.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM219",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5dd0fb05e24f7676ea8bde49182e2b1d",
+   "strain_parsed": "ChDC YM219",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677719.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM220",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae5f106099a29fa0777e99dcf7703167",
+   "strain_parsed": "ChDC YM220",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677718.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM222",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c9425043cc5fcc6caf2bbad11be2b61",
+   "strain_parsed": "ChDC YM222",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677717.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM223",
+   "label": "Streptococcus mutans",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfbb618e924c3f24516ee570b709acbf",
+   "strain_parsed": "ChDC YM223",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677716.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM225",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62291fdb231a6f1785f6f46049aa6f34",
+   "strain_parsed": "ChDC YM225",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677715.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM226",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fcce3428fb738dba163e902f879bab1",
+   "strain_parsed": "ChDC YM226",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677714.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM228",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72c5199970cd59d6f5fccacf0e179a40",
+   "strain_parsed": "ChDC YM228",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677713.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM229",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb1792927efc4918781e27c0a74bca4b",
+   "strain_parsed": "ChDC YM229",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ677712.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM230",
+   "label": "Streptococcus mutans",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5c4f6022c863ae65ede6db5e9eabb38",
+   "strain_parsed": "ChDC YM230",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691532.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM97",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b07c86d25c0a30a9d350a7c9fea06f8",
+   "strain_parsed": "ChDC YM97",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691531.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM88",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c359828ea430d2b502d3744b1e8d47a0",
+   "strain_parsed": "ChDC YM88",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691530.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM86",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa3c45dbd65cf132e9dee3b524ff4a02",
+   "strain_parsed": "ChDC YM86",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691529.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM83",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fcce3428fb738dba163e902f879bab1",
+   "strain_parsed": "ChDC YM83",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691528.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM71",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3576cd6b3430cf6068e23d9974f6850",
+   "strain_parsed": "ChDC YM71",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691527.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM9",
+   "label": "Streptococcus mutans",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c0f26dbea4346e44c3dbe905c3da3c4",
+   "strain_parsed": "ChDC YM9",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691526.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM3",
+   "label": "Streptococcus mutans",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e0b8700cfeb15f299e25f6f94b14c22",
+   "strain_parsed": "ChDC YM3",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY691525.1",
+   "isolate_group": "Streptococcus mutans|ChDC YM2",
+   "label": "Streptococcus mutans",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a8722dea7112dfbe29b5f6f46b7ced0",
+   "strain_parsed": "ChDC YM2",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AB294730.1",
+   "isolate_group": "Streptococcus mutans|AB294730.1",
+   "label": "Streptococcus mutans",
+   "length": 1543,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1543,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fe22a5cf5b78f721f67277d855021f64",
+   "strain_parsed": null,
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ462439.1",
+   "isolate_group": "Streptococcus mutans|DJ1",
+   "label": "Streptococcus mutans",
+   "length": 1552,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1552,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "09416b2076bec975c74431bf5f3373e6",
+   "strain_parsed": "DJ1",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "DQ303189.1",
+   "isolate_group": "Streptococcus mutans|ATCC 25175",
+   "label": "Streptococcus mutans",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a188c262261e3614564b6e0cd05b1b4",
+   "strain_parsed": "ATCC 25175",
+   "strand": "+",
+   "taxid": "1309"
+  },
+  {
+   "accession": "AY188348.1",
+   "isolate_group": "Streptococcus mutans|ATCC 25175",
+   "label": "Streptococcus mutans",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b785885b2bc4f93efef6c6899fcf31c5",
+   "strain_parsed": "ATCC 25175",
+   "strand": "+",
+   "taxid": "1309"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1309.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1309",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

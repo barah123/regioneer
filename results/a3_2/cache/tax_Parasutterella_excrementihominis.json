@@ -1,0 +1,92 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.521091
+  ],
+  [
+   "infant_gut",
+   0.119261
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Parasutterella excrementihominis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "487175"
+   ],
+   "term": "Parasutterella excrementihominis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Burkholderiales; Sutterellaceae; Parasutterella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Burkholderiales",
+    "rank": "order",
+    "taxid": "80840"
+   },
+   {
+    "name": "Sutterellaceae",
+    "rank": "family",
+    "taxid": "995019"
+   },
+   {
+    "name": "Parasutterella",
+    "rank": "genus",
+    "taxid": "577310"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Parasutterella excrementihominis Nagai et al. 2009",
+    "DSM 21040",
+    "DSM:21040",
+    "JCM 15078",
+    "JCM:15078",
+    "personal::YIT 11859",
+    "strain YIT 11859"
+   ]
+  },
+  "parent_taxid": "577310",
+  "rank": "species",
+  "scientific_name": "Parasutterella excrementihominis",
+  "taxid": "487175"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "487175"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

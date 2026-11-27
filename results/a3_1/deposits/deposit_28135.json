@@ -1,0 +1,446 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella oris",
+ "n_declared": 21,
+ "n_failed_batches": 0,
+ "n_fetched": 21,
+ "n_listed": 21,
+ "n_pdb_excluded": 0,
+ "n_seq": 21,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 18,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Segatella oris",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OM909079.1",
+   "isolate_group": "Prevotella oris|Granada",
+   "label": "Prevotella oris",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "addb413ca8c1f872c47ad1d9e9e04d7b",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "OM321549.1",
+   "isolate_group": "Prevotella oris|Granada",
+   "label": "Prevotella oris",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c26b8b8b28acca562eaf0fedb2edc628",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MW686927.1",
+   "isolate_group": "Prevotella oris|KCOM 3932 (=ChDC P038-Pg2)",
+   "label": "Prevotella oris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcb00bc8b4fa0625ff734e0e8631ffeb",
+   "strain_parsed": "KCOM 3932 (=ChDC P038-Pg2)",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MW647718.1",
+   "isolate_group": "Prevotella oris|KCOM 3762 (= JS618)",
+   "label": "Prevotella oris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d60ed220d15282029fc7c3cc7841aff",
+   "strain_parsed": "KCOM 3762 (= JS618)",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MW599792.1",
+   "isolate_group": "Prevotella oris|KCOM 3819 (=ChDC P033-Pg2)",
+   "label": "Prevotella oris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eaed65d6ea6120e9df78bb68b1779917",
+   "strain_parsed": "KCOM 3819 (=ChDC P033-Pg2)",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MW599790.1",
+   "isolate_group": "Prevotella oris|KCOM 3818 (=ChDC P033-Pg2)",
+   "label": "Prevotella oris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7a103829da406792da153c65553da2d",
+   "strain_parsed": "KCOM 3818 (=ChDC P033-Pg2)",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MW559493.1",
+   "isolate_group": "Prevotella oris|KCOM 3647 (=JS525)",
+   "label": "Prevotella oris",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a580170f1fcba5a68989cb8f68cb0989",
+   "strain_parsed": "KCOM 3647 (=JS525)",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MW412585.1",
+   "isolate_group": "Prevotella oris|KCOM 2872 (= JS53)",
+   "label": "Prevotella oris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e291b84d6193b7d124dc5e16e9647d5",
+   "strain_parsed": "KCOM 2872 (= JS53)",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MT498470.1",
+   "isolate_group": "Prevotella oris|KCOM 3339 (=ChDC P007-Pg2)",
+   "label": "Prevotella oris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97c470d39623f888680e795bbd8dd7fe",
+   "strain_parsed": "KCOM 3339 (=ChDC P007-Pg2)",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "MT239532.1",
+   "isolate_group": "Prevotella oris|KCOM 2954",
+   "label": "Prevotella oris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e62372374db65ff43211846537502917",
+   "strain_parsed": "KCOM 2954",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "NR_113119.1",
+   "isolate_group": "Prevotella oris|JCM 8540",
+   "label": "Prevotella oris",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c644644fdabb6a72f924b7532dc31b5e",
+   "strain_parsed": "JCM 8540",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "NR_113118.1",
+   "isolate_group": "Prevotella oris|JCM 12252",
+   "label": "Prevotella oris",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c644644fdabb6a72f924b7532dc31b5e",
+   "strain_parsed": "JCM 12252",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "NR_044628.1",
+   "isolate_group": "Prevotella oris|ATCC 33573",
+   "label": "Prevotella oris",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "MNS",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c42732f2f68f61ae84c32f6b30e0397",
+   "strain_parsed": "ATCC 33573",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "L16474.1",
+   "isolate_group": "Prevotella oris|ATCC 33573",
+   "label": "Prevotella oris",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "MNS",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c42732f2f68f61ae84c32f6b30e0397",
+   "strain_parsed": "ATCC 33573",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "AB547701.1",
+   "isolate_group": "Prevotella oris|AB547701.1",
+   "label": "Prevotella oris",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c644644fdabb6a72f924b7532dc31b5e",
+   "strain_parsed": null,
+   "taxid": "28135"
+  },
+  {
+   "accession": "AB547700.1",
+   "isolate_group": "Prevotella oris|AB547700.1",
+   "label": "Prevotella oris",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c644644fdabb6a72f924b7532dc31b5e",
+   "strain_parsed": null,
+   "taxid": "28135"
+  },
+  {
+   "accession": "JN867292.1",
+   "isolate_group": "Prevotella oris|SEQ217",
+   "label": "Prevotella oris",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "KRWY",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "65e23c6521395d044a2a39ec5ab038e3",
+   "strain_parsed": "SEQ217",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "JN867287.1",
+   "isolate_group": "Prevotella oris|SEQ212",
+   "label": "Prevotella oris",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ed3724b3cfddd961b8bb3c6bc0b6758",
+   "strain_parsed": "SEQ212",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "JN867229.1",
+   "isolate_group": "Prevotella oris|SEQ060",
+   "label": "Prevotella oris",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "MRWY",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "344e6e2564294c6c7eece755a216dc41",
+   "strain_parsed": "SEQ060",
+   "strand": "+",
+   "taxid": "28135"
+  },
+  {
+   "accession": "GU409727.1",
+   "isolate_group": "Prevotella oris|GU409727.1",
+   "label": "Prevotella oris",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d13af743a2ed249ebfdebc5c8e7375e0",
+   "strain_parsed": null,
+   "taxid": "28135"
+  },
+  {
+   "accession": "GQ131410.1",
+   "isolate_group": "Prevotella oris|F0302",
+   "label": "Prevotella oris",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33df6b9c3089d0033809d08ce958dac6",
+   "strain_parsed": "F0302",
+   "strand": "+",
+   "taxid": "28135"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28135.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28135",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,986 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bifidobacterium dentium",
+ "n_declared": 48,
+ "n_failed_batches": 0,
+ "n_fetched": 48,
+ "n_listed": 48,
+ "n_pdb_excluded": 0,
+ "n_seq": 48,
+ "n_seq_passing_6_4_evaluated_dimensions": 39,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 45,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Bifidobacterium dentium",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ543433.1",
+   "isolate_group": "Bifidobacterium dentium|OSD_154",
+   "label": "Bifidobacterium dentium",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fef4d4ed2d9e2be9887487a921b7fc4b",
+   "strain_parsed": "OSD_154",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443645.1",
+   "isolate_group": "Bifidobacterium dentium|OSD_29",
+   "label": "Bifidobacterium dentium",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "93adab813e9724397f70ad9d8b13ea30",
+   "strain_parsed": "OSD_29",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443625.1",
+   "isolate_group": "Bifidobacterium dentium|N105",
+   "label": "Bifidobacterium dentium",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c975cdbc05ad1af69122cc521bf813e",
+   "strain_parsed": "N105",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443613.1",
+   "isolate_group": "Bifidobacterium dentium|OSD_120",
+   "label": "Bifidobacterium dentium",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "85a26fa6e458341c5aca90d75dd27941",
+   "strain_parsed": "OSD_120",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443612.1",
+   "isolate_group": "Bifidobacterium dentium|J55",
+   "label": "Bifidobacterium dentium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "KWY",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5794ecc917df582f3c4f66368ae82e2",
+   "strain_parsed": "J55",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443610.1",
+   "isolate_group": "Bifidobacterium dentium|762",
+   "label": "Bifidobacterium dentium",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a86c288b3973d45ef24e02b41d0855b",
+   "strain_parsed": "762",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443611.1",
+   "isolate_group": "Bifidobacterium dentium|759",
+   "label": "Bifidobacterium dentium",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "013f89d469f0048960eb069d9e842518",
+   "strain_parsed": "759",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443603.1",
+   "isolate_group": "Bifidobacterium dentium|578",
+   "label": "Bifidobacterium dentium",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60b82aa91584fb2006f46fbb4fbe56cc",
+   "strain_parsed": "578",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443602.1",
+   "isolate_group": "Bifidobacterium dentium|78",
+   "label": "Bifidobacterium dentium",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad7fe63b4b2601425b44987120109328",
+   "strain_parsed": "78",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443462.1",
+   "isolate_group": "Bifidobacterium dentium|SDII_43",
+   "label": "Bifidobacterium dentium",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dee01ef4da60724ca8b6b3ebf978886f",
+   "strain_parsed": "SDII_43",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PX443459.1",
+   "isolate_group": "Bifidobacterium dentium|PX443459.1",
+   "label": "Bifidobacterium dentium",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7ef38780673fbfba78fd9e41604d8c79",
+   "strain_parsed": null,
+   "taxid": "1689"
+  },
+  {
+   "accession": "PQ722490.1",
+   "isolate_group": "Bifidobacterium dentium|TP_c1",
+   "label": "Bifidobacterium dentium",
+   "length": 1216,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1216,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a9b99a694ed15f7a60f203424da101e",
+   "strain_parsed": "TP_c1",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PQ223338.1",
+   "isolate_group": "Bifidobacterium dentium|D15-N-12-56",
+   "label": "Bifidobacterium dentium",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb4a5087408901d5528bcc7fb7f62680",
+   "strain_parsed": "D15-N-12-56",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PQ223225.1",
+   "isolate_group": "Bifidobacterium dentium|D9-N-30-72",
+   "label": "Bifidobacterium dentium",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22cc8881991556c1eaad3b9f3934c256",
+   "strain_parsed": "D9-N-30-72",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "PQ222874.1",
+   "isolate_group": "Bifidobacterium dentium|D19-N-20-10",
+   "label": "Bifidobacterium dentium",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05639684b7b32559bfd75828b575e0a5",
+   "strain_parsed": "D19-N-20-10",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MZ323910.1",
+   "isolate_group": "Bifidobacterium dentium|Y521",
+   "label": "Bifidobacterium dentium",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ef1d8943911bf5a1c3976bafe20d780",
+   "strain_parsed": "Y521",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MZ323909.1",
+   "isolate_group": "Bifidobacterium dentium|Y510",
+   "label": "Bifidobacterium dentium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30abdf861c3c6342d9f68de8e235c61a",
+   "strain_parsed": "Y510",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MZ723757.1",
+   "isolate_group": "Bifidobacterium dentium|MUS37",
+   "label": "Bifidobacterium dentium",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30f724f7c8b6d960c97cb481416c39f3",
+   "strain_parsed": "MUS37",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT902942.1",
+   "isolate_group": "Bifidobacterium dentium|4-GAMF-DE-D3-31",
+   "label": "Bifidobacterium dentium",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e44b6aad7f38e77cc82e7e77be024d",
+   "strain_parsed": "4-GAMF-DE-D3-31",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT613684.1",
+   "isolate_group": "Bifidobacterium dentium|KCOM 3447 (=JS415)",
+   "label": "Bifidobacterium dentium",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7928c6f2fd9b0f1c95217dc6c66e9ba",
+   "strain_parsed": "KCOM 3447 (=JS415)",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT611807.1",
+   "isolate_group": "Bifidobacterium dentium|2835",
+   "label": "Bifidobacterium dentium",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87e84c341f37f565ba7c3688ab865a3a",
+   "strain_parsed": "2835",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT604795.1",
+   "isolate_group": "Bifidobacterium dentium|2337",
+   "label": "Bifidobacterium dentium",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4999f3e3f3ad9753c3a7487bd93f7e9",
+   "strain_parsed": "2337",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT597612.1",
+   "isolate_group": "Bifidobacterium dentium|1764",
+   "label": "Bifidobacterium dentium",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a71ac59ee800811e97d80a37582cfa46",
+   "strain_parsed": "1764",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT597594.1",
+   "isolate_group": "Bifidobacterium dentium|1734",
+   "label": "Bifidobacterium dentium",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef18111f3a60665d5c9c297adeea62cf",
+   "strain_parsed": "1734",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT597581.1",
+   "isolate_group": "Bifidobacterium dentium|1712",
+   "label": "Bifidobacterium dentium",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "222806dcacf0f99f64d6ef048d01908c",
+   "strain_parsed": "1712",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MT597580.1",
+   "isolate_group": "Bifidobacterium dentium|1711",
+   "label": "Bifidobacterium dentium",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b03e8182fc383653e9866ddcc78af15",
+   "strain_parsed": "1711",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MN372124.1",
+   "isolate_group": "Bifidobacterium dentium|MXY-2",
+   "label": "Bifidobacterium dentium",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "47836c23a3b50bc531eeb4410c82e141",
+   "strain_parsed": "MXY-2",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MN372123.1",
+   "isolate_group": "Bifidobacterium dentium|MXY-1",
+   "label": "Bifidobacterium dentium",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "KMSWY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1732bd5724b6f0a6f8596cc334747cb7",
+   "strain_parsed": "MXY-1",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MN482709.1",
+   "isolate_group": "Bifidobacterium dentium|BRDF 24",
+   "label": "Bifidobacterium dentium",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6e49a2a6651981add7c455a05443efe",
+   "strain_parsed": "BRDF 24",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MN482708.1",
+   "isolate_group": "Bifidobacterium dentium|BRDF 23",
+   "label": "Bifidobacterium dentium",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d41b5a23b166556dc462235dfb05d4bf",
+   "strain_parsed": "BRDF 23",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MN482707.1",
+   "isolate_group": "Bifidobacterium dentium|BRDF 5",
+   "label": "Bifidobacterium dentium",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d41b5a23b166556dc462235dfb05d4bf",
+   "strain_parsed": "BRDF 5",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MN736370.1",
+   "isolate_group": "Bifidobacterium dentium|N77",
+   "label": "Bifidobacterium dentium",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afcfe6b9136e820945a44ccd9a415a94",
+   "strain_parsed": "N77",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MN736340.1",
+   "isolate_group": "Bifidobacterium dentium|N12",
+   "label": "Bifidobacterium dentium",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b33057a4788df066246504474d6e93ca",
+   "strain_parsed": "N12",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "NR_037115.2",
+   "isolate_group": "Bifidobacterium dentium|B764",
+   "label": "Bifidobacterium dentium",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce2b1c75b747432451cde10c37334772",
+   "strain_parsed": "B764",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MH685128.1",
+   "isolate_group": "Bifidobacterium dentium|HBUAS55012",
+   "label": "Bifidobacterium dentium",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ea61251a61c93206bf45e441db22eeb",
+   "strain_parsed": "HBUAS55012",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MH685121.1",
+   "isolate_group": "Bifidobacterium dentium|HBUAS55005",
+   "label": "Bifidobacterium dentium",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c517440d2868a251d66b4bfff3defdb2",
+   "strain_parsed": "HBUAS55005",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MH685120.1",
+   "isolate_group": "Bifidobacterium dentium|HBUAS55004",
+   "label": "Bifidobacterium dentium",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "413bb637be622ec738f3b8a3cde3ea67",
+   "strain_parsed": "HBUAS55004",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MH681644.1",
+   "isolate_group": "Bifidobacterium dentium|HBUAS55055",
+   "label": "Bifidobacterium dentium",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "784abb182843701595591ec698b7a9f0",
+   "strain_parsed": "HBUAS55055",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "MH681643.1",
+   "isolate_group": "Bifidobacterium dentium|HBUAS55054",
+   "label": "Bifidobacterium dentium",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20152d2052f9a5c47889cd9facf59034",
+   "strain_parsed": "HBUAS55054",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "KY996467.1",
+   "isolate_group": "Bifidobacterium dentium|VB-J16",
+   "label": "Bifidobacterium dentium",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b2816cf955fb5c934d7e03db0159795",
+   "strain_parsed": "VB-J16",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "LC071795.1",
+   "isolate_group": "Bifidobacterium dentium|LC071795.1",
+   "label": "Bifidobacterium dentium",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "df3b79d5cfed3b4457d02f5d9d47be80",
+   "strain_parsed": null,
+   "taxid": "1689"
+  },
+  {
+   "accession": "KF933800.1",
+   "isolate_group": "Bifidobacterium dentium|ChDC B701",
+   "label": "Bifidobacterium dentium",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b1007e703350f2d7aa12ee1756ade95",
+   "strain_parsed": "ChDC B701",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "KF933786.1",
+   "isolate_group": "Bifidobacterium dentium|ChDC B562",
+   "label": "Bifidobacterium dentium",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "505e933670c8c88aba3d7e6a3a6ffad8",
+   "strain_parsed": "ChDC B562",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "JN004065.1",
+   "isolate_group": "Bifidobacterium dentium|22_4",
+   "label": "Bifidobacterium dentium",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b7f4a060d9c1aa3092c9c4d2cf849f9",
+   "strain_parsed": "22_4",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "JN004064.1",
+   "isolate_group": "Bifidobacterium dentium|22_2",
+   "label": "Bifidobacterium dentium",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d7e54e53c268f268798d230393ac888",
+   "strain_parsed": "22_2",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "HQ259718.1",
+   "isolate_group": "Bifidobacterium dentium|LCR1",
+   "label": "Bifidobacterium dentium",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e29f384047809bc0f847d9c6925dd26",
+   "strain_parsed": "LCR1",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "GU361819.1",
+   "isolate_group": "Bifidobacterium dentium|KCTC 3222",
+   "label": "Bifidobacterium dentium",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c23779c56880abb40edc37059218bef9",
+   "strain_parsed": "KCTC 3222",
+   "strand": "+",
+   "taxid": "1689"
+  },
+  {
+   "accession": "M58735.1",
+   "isolate_group": "Bifidobacterium dentium|M58735.1",
+   "label": "Bifidobacterium dentium",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0804e403d3269f77e971c4e73c5720ac",
+   "strain_parsed": null,
+   "taxid": "1689"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1689.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1689",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,227 @@
+{
+ "habitats": "oral",
+ "label": "Neisseria macacae",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Neisseria macacae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ093129.1",
+   "isolate_group": "Neisseria macacae|BM31",
+   "label": "Neisseria macacae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2025e2e3ea773bc7a4afbd1f5939f9cc",
+   "strain_parsed": "BM31",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "ON055678.1",
+   "isolate_group": "Neisseria macacae|RMB083",
+   "label": "Neisseria macacae",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cbd4fe3c7c01ac3949437e9d52e8d759",
+   "strain_parsed": "RMB083",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "NR_117701.1",
+   "isolate_group": "Neisseria macacae|M-740",
+   "label": "Neisseria macacae",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3e36a4eadf0dc966390fca3aafdc94f",
+   "strain_parsed": "M-740",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "NR_118659.1",
+   "isolate_group": "Neisseria macacae|NR_118659.1",
+   "label": "Neisseria macacae",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ad506df0e401bb90af30c3577f5d1cbb",
+   "strain_parsed": null,
+   "taxid": "496"
+  },
+  {
+   "accession": "KT581584.1",
+   "isolate_group": "Neisseria macacae|OZK7",
+   "label": "Neisseria macacae",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f3a36211dc9fa3689cda89f7d947584",
+   "strain_parsed": "OZK7",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "KC178519.1",
+   "isolate_group": "Neisseria macacae|4818a",
+   "label": "Neisseria macacae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "061c0807d63066f395163f13ae5233fa",
+   "strain_parsed": "4818a",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "KC178522.1",
+   "isolate_group": "Neisseria macacae|5556b",
+   "label": "Neisseria macacae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f864e0d5e949eae3288a81aee7e8960",
+   "strain_parsed": "5556b",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "KC178520.1",
+   "isolate_group": "Neisseria macacae|6250",
+   "label": "Neisseria macacae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f864e0d5e949eae3288a81aee7e8960",
+   "strain_parsed": "6250",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "KC178518.1",
+   "isolate_group": "Neisseria macacae|3767c",
+   "label": "Neisseria macacae",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "603bd5b166db920f2f53068671f3a4d3",
+   "strain_parsed": "3767c",
+   "strand": "+",
+   "taxid": "496"
+  },
+  {
+   "accession": "L06169.1",
+   "isolate_group": "Neisseria macacae|L06169.1",
+   "label": "Neisseria macacae",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ad506df0e401bb90af30c3577f5d1cbb",
+   "strain_parsed": null,
+   "taxid": "496"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_496.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "496",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

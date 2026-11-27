@@ -1,0 +1,104 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.470877
+  ],
+  [
+   "infant_gut",
+   0.379741
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Ruminococcus] gnavus",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Ruminococcus] gnavus"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "33038"
+   ],
+   "term": "Ruminococcus gnavus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Mediterraneibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Mediterraneibacter",
+    "rank": "genus",
+    "taxid": "2316020"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Hominicoccus gnavus\" (Moore et al. 1976) Krause et al. 2024",
+    "Ruminococcus gnavus Moore et al. 1976 (Approved Lists 1980)",
+    "ATCC 29149",
+    "ATCC:29149",
+    "JCM 6515",
+    "JCM:6515",
+    "VPI C7-9",
+    "Ruminococcus gravus"
+   ],
+   "Synonym": [
+    "Hominicoccus gnavus",
+    "Mediterraneibacter gnavus (Moore et al. 1976) Togo et al. 2023",
+    "Ruminococcus gnavus"
+   ]
+  },
+  "parent_taxid": "2316020",
+  "rank": "species",
+  "scientific_name": "Mediterraneibacter gnavus",
+  "taxid": "33038"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "33038"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

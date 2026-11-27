@@ -1,0 +1,149 @@
+{
+ "habitats": "skin",
+ "label": "Brevibacterium paucivorans",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Brevibacterium paucivorans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ444086.1",
+   "isolate_group": "Brevibacterium paucivorans|14BB2",
+   "label": "Brevibacterium paucivorans",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74d82123553fc1aefd7bf7ea2d2feb91",
+   "strain_parsed": "14BB2",
+   "strand": "+",
+   "taxid": "170994"
+  },
+  {
+   "accession": "QB012341.1",
+   "isolate_group": "Brevibacterium paucivorans|533",
+   "label": "Brevibacterium paucivorans",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1248143e1378fbc4a09f329cfc09885d",
+   "strain_parsed": "533",
+   "strand": "+",
+   "taxid": "170994"
+  },
+  {
+   "accession": "OQ931835.1",
+   "isolate_group": "Brevibacterium paucivorans|BP1",
+   "label": "Brevibacterium paucivorans",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5166ecccc6dcf23ff3e7bb4b390af60",
+   "strain_parsed": "BP1",
+   "strand": "+",
+   "taxid": "170994"
+  },
+  {
+   "accession": "NR_025375.1",
+   "isolate_group": "Brevibacterium paucivorans|CF 62",
+   "label": "Brevibacterium paucivorans",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "befb5ea608e6f2a061a08240fcba0409",
+   "strain_parsed": "CF 62",
+   "strand": "+",
+   "taxid": "170994"
+  },
+  {
+   "accession": "MK574866.1",
+   "isolate_group": "Brevibacterium paucivorans|SG001",
+   "label": "Brevibacterium paucivorans",
+   "length": 1228,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1228,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18a18a439fc2b86917aeedb51793a43a",
+   "strain_parsed": "SG001",
+   "strand": "+",
+   "taxid": "170994"
+  },
+  {
+   "accession": "EU086796.1",
+   "isolate_group": "Brevibacterium paucivorans|28",
+   "label": "Brevibacterium paucivorans",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4e2c3d1c97a8556d7dc7af98c1ffb97",
+   "strain_parsed": "28",
+   "strand": "+",
+   "taxid": "170994"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_170994.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "170994",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

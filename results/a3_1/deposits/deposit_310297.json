@@ -1,0 +1,149 @@
+{
+ "habitats": "adult_gut",
+ "label": "Phocaeicola plebeius",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Phocaeicola plebeius",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ566045.1",
+   "isolate_group": "Phocaeicola plebeius|31172",
+   "label": "Phocaeicola plebeius",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89cdba98ae6088f656dea916113728b2",
+   "strain_parsed": "31172",
+   "strand": "+",
+   "taxid": "310297"
+  },
+  {
+   "accession": "PZ543131.1",
+   "isolate_group": "Phocaeicola plebeius|31172",
+   "label": "Phocaeicola plebeius",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8cf19589ddb567726bda2824907ccea",
+   "strain_parsed": "31172",
+   "strand": "+",
+   "taxid": "310297"
+  },
+  {
+   "accession": "OQ645442.1",
+   "isolate_group": "Phocaeicola plebeius|2436",
+   "label": "Phocaeicola plebeius",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac4c674b72e8849a66a5a3bc64719d3a",
+   "strain_parsed": "2436",
+   "strand": "+",
+   "taxid": "310297"
+  },
+  {
+   "accession": "NR_041277.1",
+   "isolate_group": "Phocaeicola plebeius|M12",
+   "label": "Phocaeicola plebeius",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dda941e7a26818a113583fac3008d89",
+   "strain_parsed": "M12",
+   "strand": "+",
+   "taxid": "310297"
+  },
+  {
+   "accession": "MT902982.1",
+   "isolate_group": "Phocaeicola plebeius|1-YM-FAB-03-5",
+   "label": "Phocaeicola plebeius",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c11b144142619f63f32091d4e915e525",
+   "strain_parsed": "1-YM-FAB-03-5",
+   "strand": "+",
+   "taxid": "310297"
+  },
+  {
+   "accession": "MT749279.1",
+   "isolate_group": "Phocaeicola plebeius|PB-SLKZP",
+   "label": "Phocaeicola plebeius",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a8798c9226882bc00af5167ef0a8f07",
+   "strain_parsed": "PB-SLKZP",
+   "strand": "+",
+   "taxid": "310297"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_310297.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "310297",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

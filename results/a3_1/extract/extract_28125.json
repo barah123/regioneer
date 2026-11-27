@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_055390655.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5539065v1",
+   "biosample": "SAMD00746874",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_055387895.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5538789v1",
+   "biosample": "SAMD00855378",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_030219305.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM3021930v1",
+   "biosample": "SAMN35450423",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "skin;vaginal_PROVISIONAL",
+ "label": "Prevotella bivia",
+ "metadata_file": "meta_28125.json",
+ "n_16s": 12,
+ "n_16s_passing_6_4": 12,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Prevotella bivia",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_28125.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "28125",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

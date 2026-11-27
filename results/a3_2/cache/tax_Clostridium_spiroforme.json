@@ -1,0 +1,105 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.250092
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Clostridium] spiroforme",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Clostridium] spiroforme"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "29348"
+   ],
+   "term": "Clostridium spiroforme"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Coprobacillaceae; Thomasclavelia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Coprobacillaceae",
+    "rank": "family",
+    "taxid": "2810280"
+   },
+   {
+    "name": "Thomasclavelia",
+    "rank": "genus",
+    "taxid": "3025755"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium spiroforme Kaneuchi et al. 1979 (Approved Lists 1980)",
+    "Thomasclavelia spiroformis (Kaneuchi et al. 1979) Lawson et al. 2023",
+    "ATCC 29900",
+    "ATCC:29900",
+    "CCUG 46510",
+    "CCUG:46510",
+    "CIP 106966",
+    "CIP:106966",
+    "DSM 1552",
+    "DSM:1552",
+    "JCM 1432",
+    "JCM:1432",
+    "NCTC 11211",
+    "NCTC:11211",
+    "VPI C28-23-1A"
+   ],
+   "Synonym": [
+    "Clostridium spiroforme"
+   ]
+  },
+  "parent_taxid": "3025755",
+  "rank": "species",
+  "scientific_name": "Thomasclavelia spiroformis",
+  "taxid": "29348"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "29348"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,10 @@
+.DS_Store
+*.Rcheck/
+*.tar.gz
+.Rhistory
+.RData
+.Rproj.user/
+
+# Per-machine Claude Code settings, including API keys - never shared or committed.
+.claude/settings.local.json
+.claude/settings.local.json.bak

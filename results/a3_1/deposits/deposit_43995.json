@@ -1,0 +1,47 @@
+{
+ "habitats": "oral",
+ "label": "Johnsonella ignava",
+ "n_declared": 1,
+ "n_failed_batches": 0,
+ "n_fetched": 1,
+ "n_listed": 1,
+ "n_pdb_excluded": 0,
+ "n_seq": 1,
+ "n_seq_passing_6_4_evaluated_dimensions": 0,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 0,
+ "n_strand_unresolved": 0,
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Johnsonella ignava",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_119188.1",
+   "isolate_group": "Johnsonella ignava|NR_119188.1",
+   "label": "Johnsonella ignava",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fd7303f773f00c3d2851a5a5e8ef08cd",
+   "strain_parsed": null,
+   "taxid": "43995"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_43995.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "43995",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

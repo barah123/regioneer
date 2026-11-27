@@ -1,0 +1,229 @@
+{
+ "habitats": "adult_gut",
+ "label": "Lacrimispora saccharolytica",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Lacrimispora saccharolytica",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB151526.1",
+   "isolate_group": "Lacrimispora saccharolytica|26KS-3P2-11",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3be78d9c016d11d8e97448bfbaa59d70",
+   "strain_parsed": "26KS-3P2-11",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "OR342402.1",
+   "isolate_group": "Lacrimispora saccharolytica|YSNML14",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bee771f15aee6c70626b8c345c45f957",
+   "strain_parsed": "YSNML14",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "NR_102852.1",
+   "isolate_group": "Lacrimispora saccharolytica|WM1",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e280266a24febd9b4ac202f7e455c8ac",
+   "strain_parsed": "WM1",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "NR_026494.1",
+   "isolate_group": "Lacrimispora saccharolytica|WM1",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96f331dbb3873c1867940fb3ee821dfe",
+   "strain_parsed": "WM1",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "MK910287.1",
+   "isolate_group": "Lacrimispora saccharolytica|AnMV2",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "372f3e741b1dc447eda8ef8298888ee7",
+   "strain_parsed": "AnMV2",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "MF188190.1",
+   "isolate_group": "Lacrimispora saccharolytica|BN-24",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "20d567ddde7cde3724568c82b5817791",
+   "strain_parsed": "BN-24",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "MF188178.1",
+   "isolate_group": "Lacrimispora saccharolytica|BN-2",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1297,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1297,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82700829a271d04c3136057fd79f179d",
+   "strain_parsed": "BN-2",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "FJ957875.1",
+   "isolate_group": "Lacrimispora saccharolytica|JPL_23",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4822e6b9131ded09a07524265d4b4772",
+   "strain_parsed": "JPL_23",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "FJ957873.1",
+   "isolate_group": "Lacrimispora saccharolytica|JPL_21",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "de16b128a5783d73eb832e78e95f5665",
+   "strain_parsed": "JPL_21",
+   "strand": "+",
+   "taxid": "84030"
+  },
+  {
+   "accession": "AY604565.1",
+   "isolate_group": "Lacrimispora saccharolytica|HAW-E3",
+   "label": "Lacrimispora saccharolytica",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "526d307612033ad4b01f7520df257100",
+   "strain_parsed": "HAW-E3",
+   "strand": "+",
+   "taxid": "84030"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_84030.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "84030",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

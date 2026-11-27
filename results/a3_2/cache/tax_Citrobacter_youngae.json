@@ -1,0 +1,104 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.10005
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Citrobacter youngae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "133448"
+   ],
+   "term": "Citrobacter youngae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Enterobacterales; Enterobacteriaceae; Citrobacter; Citrobacter freundii complex",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Gammaproteobacteria",
+    "rank": "class",
+    "taxid": "1236"
+   },
+   {
+    "name": "Enterobacterales",
+    "rank": "order",
+    "taxid": "91347"
+   },
+   {
+    "name": "Enterobacteriaceae",
+    "rank": "family",
+    "taxid": "543"
+   },
+   {
+    "name": "Citrobacter",
+    "rank": "genus",
+    "taxid": "544"
+   },
+   {
+    "name": "Citrobacter freundii complex",
+    "rank": "species group",
+    "taxid": "1344959"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Citrobacter youngae Brenner et al. 1993",
+    "ATCC 29935",
+    "ATCC:29935",
+    "CCUG 30791",
+    "CCUG:30791",
+    "CDC 460-61",
+    "CDC:460-61",
+    "CIP 105016",
+    "CIP:105016",
+    "DSM 17578",
+    "DSM:17578",
+    "GTC 1314",
+    "GTC:1314",
+    "NCTC 13709",
+    "NCTC:13709"
+   ],
+   "Synonym": [
+    "Citrobacter genomospecies 5"
+   ]
+  },
+  "parent_taxid": "1344959",
+  "rank": "species",
+  "scientific_name": "Citrobacter youngae",
+  "taxid": "133448"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "133448"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

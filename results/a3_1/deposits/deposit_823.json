@@ -1,0 +1,1877 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Parabacteroides distasonis",
+ "n_declared": 93,
+ "n_failed_batches": 0,
+ "n_fetched": 93,
+ "n_listed": 93,
+ "n_pdb_excluded": 0,
+ "n_seq": 93,
+ "n_seq_passing_6_4_evaluated_dimensions": 86,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 81,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 12,
+ "ncbi_name": "Parabacteroides distasonis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB034357.1",
+   "isolate_group": "Parabacteroides distasonis|DW1-RR30",
+   "label": "Parabacteroides distasonis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cd67656b49386612dba6349819149e5",
+   "strain_parsed": "DW1-RR30",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ566276.1",
+   "isolate_group": "Parabacteroides distasonis|32552",
+   "label": "Parabacteroides distasonis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c15df9c0e6393b5613f70bcdf439c8e5",
+   "strain_parsed": "32552",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ558196.1",
+   "isolate_group": "Parabacteroides distasonis|32533",
+   "label": "Parabacteroides distasonis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e66304fd24fa9e942ee07d3c3c6e329",
+   "strain_parsed": "32533",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ546486.1",
+   "isolate_group": "Parabacteroides distasonis|235",
+   "label": "Parabacteroides distasonis",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1226a22155f611797f56c097fc00c265",
+   "strain_parsed": "235",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ546460.1",
+   "isolate_group": "Parabacteroides distasonis|146",
+   "label": "Parabacteroides distasonis",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a68ec0e2c51a156679fb66ed966c3ae9",
+   "strain_parsed": "146",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ543237.1",
+   "isolate_group": "Parabacteroides distasonis|31269",
+   "label": "Parabacteroides distasonis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "917ddaeea7d262ac6b4e74af57faaa07",
+   "strain_parsed": "31269",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ543236.1",
+   "isolate_group": "Parabacteroides distasonis|31268",
+   "label": "Parabacteroides distasonis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "917ddaeea7d262ac6b4e74af57faaa07",
+   "strain_parsed": "31268",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ543233.1",
+   "isolate_group": "Parabacteroides distasonis|31265",
+   "label": "Parabacteroides distasonis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5282cd12f04fa12c7223a05ce2a9877e",
+   "strain_parsed": "31265",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PZ543232.1",
+   "isolate_group": "Parabacteroides distasonis|31264",
+   "label": "Parabacteroides distasonis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef62d46c4edb65b268f7cbf7f41749a6",
+   "strain_parsed": "31264",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV960223.1",
+   "isolate_group": "Parabacteroides distasonis|V7801",
+   "label": "Parabacteroides distasonis",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20a6b061e3e9367f41e6ae076921ada7",
+   "strain_parsed": "V7801",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV960216.1",
+   "isolate_group": "Parabacteroides distasonis|28568",
+   "label": "Parabacteroides distasonis",
+   "length": 1307,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1307,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5cfc6a043c5baef51a5fcdad62c5ebc",
+   "strain_parsed": "28568",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV960064.1",
+   "isolate_group": "Parabacteroides distasonis|27431",
+   "label": "Parabacteroides distasonis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87d58f401ed37dff82f79dec988fa9c6",
+   "strain_parsed": "27431",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV960063.1",
+   "isolate_group": "Parabacteroides distasonis|27430",
+   "label": "Parabacteroides distasonis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65de125062ccb9f3e1f71432a8f596fc",
+   "strain_parsed": "27430",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV960061.1",
+   "isolate_group": "Parabacteroides distasonis|27428",
+   "label": "Parabacteroides distasonis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "183d0e41f4720be1fa2b60f22f43e128",
+   "strain_parsed": "27428",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV960047.1",
+   "isolate_group": "Parabacteroides distasonis|27404",
+   "label": "Parabacteroides distasonis",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f3b3775ddc2820a39aa89cd404db5da",
+   "strain_parsed": "27404",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV960046.1",
+   "isolate_group": "Parabacteroides distasonis|27402",
+   "label": "Parabacteroides distasonis",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "040076bae39185d37ec79a46eb5e468f",
+   "strain_parsed": "27402",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954529.1",
+   "isolate_group": "Parabacteroides distasonis|27849",
+   "label": "Parabacteroides distasonis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6b98869840cbe6822c07655f61bed86",
+   "strain_parsed": "27849",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954528.1",
+   "isolate_group": "Parabacteroides distasonis|27847",
+   "label": "Parabacteroides distasonis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d391872d21eb9f54cf67d1437f0a152",
+   "strain_parsed": "27847",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954527.1",
+   "isolate_group": "Parabacteroides distasonis|27845",
+   "label": "Parabacteroides distasonis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7748a30da99b500c069d92244f3c70f8",
+   "strain_parsed": "27845",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954525.1",
+   "isolate_group": "Parabacteroides distasonis|27839",
+   "label": "Parabacteroides distasonis",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67e20e7ec754cfbf1912542dfce96ebc",
+   "strain_parsed": "27839",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954524.1",
+   "isolate_group": "Parabacteroides distasonis|27838",
+   "label": "Parabacteroides distasonis",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c3fab1b1564c902b2f4ca6af99429e9",
+   "strain_parsed": "27838",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954523.1",
+   "isolate_group": "Parabacteroides distasonis|27835",
+   "label": "Parabacteroides distasonis",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc71a08baafdbc299aafc3b253e9a293",
+   "strain_parsed": "27835",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954522.1",
+   "isolate_group": "Parabacteroides distasonis|27834",
+   "label": "Parabacteroides distasonis",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a5197749de57ecddf87e81ef7d0b8c9",
+   "strain_parsed": "27834",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954521.1",
+   "isolate_group": "Parabacteroides distasonis|27833",
+   "label": "Parabacteroides distasonis",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b98c3390966ae39b32d327e1755548fc",
+   "strain_parsed": "27833",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954468.1",
+   "isolate_group": "Parabacteroides distasonis|27746",
+   "label": "Parabacteroides distasonis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "efc23863725a7b7cd4bd93f06b977240",
+   "strain_parsed": "27746",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954451.1",
+   "isolate_group": "Parabacteroides distasonis|27709",
+   "label": "Parabacteroides distasonis",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8ab91f72e2ea3e10305dd29c64b686d",
+   "strain_parsed": "27709",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954198.1",
+   "isolate_group": "Parabacteroides distasonis|28162",
+   "label": "Parabacteroides distasonis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01935bf4e7b6a88b15ad4597638fd9af",
+   "strain_parsed": "28162",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954196.1",
+   "isolate_group": "Parabacteroides distasonis|28160",
+   "label": "Parabacteroides distasonis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c812477da4a5fe39744546ac27dbe101",
+   "strain_parsed": "28160",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954194.1",
+   "isolate_group": "Parabacteroides distasonis|28158",
+   "label": "Parabacteroides distasonis",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "095f2af8d29c0d72e2e2e63d30f2f319",
+   "strain_parsed": "28158",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954065.1",
+   "isolate_group": "Parabacteroides distasonis|27848",
+   "label": "Parabacteroides distasonis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb29faa9e4f066a3a8ad5b104ae3c0c8",
+   "strain_parsed": "27848",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954064.1",
+   "isolate_group": "Parabacteroides distasonis|27846",
+   "label": "Parabacteroides distasonis",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2333c7fe3b7e67c45188e0ce6a732451",
+   "strain_parsed": "27846",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV954041.1",
+   "isolate_group": "Parabacteroides distasonis|27710",
+   "label": "Parabacteroides distasonis",
+   "length": 1314,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1314,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "974cb4c708a6fea678a63a2e17bdaeb7",
+   "strain_parsed": "27710",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV953771.1",
+   "isolate_group": "Parabacteroides distasonis|27524",
+   "label": "Parabacteroides distasonis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc976cbe8faa96548ea25cd11017ba3d",
+   "strain_parsed": "27524",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV953681.1",
+   "isolate_group": "Parabacteroides distasonis|27400",
+   "label": "Parabacteroides distasonis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35bbfb46c065e0e2076e5dcbda0956f7",
+   "strain_parsed": "27400",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV953680.1",
+   "isolate_group": "Parabacteroides distasonis|27396",
+   "label": "Parabacteroides distasonis",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92728088dacf7a66bdc3d6a5992a9067",
+   "strain_parsed": "27396",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV276729.1",
+   "isolate_group": "Parabacteroides distasonis|27339",
+   "label": "Parabacteroides distasonis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39109a51cc34bbc986ea5ad0b74f85ec",
+   "strain_parsed": "27339",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PV274361.1",
+   "isolate_group": "Parabacteroides distasonis|26263",
+   "label": "Parabacteroides distasonis",
+   "length": 1270,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1270,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15e40d9ec965b6e21e52973b83c5b93e",
+   "strain_parsed": "26263",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PQ780058.1",
+   "isolate_group": "Parabacteroides distasonis|QZH 1201",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fafd5f98ddb9498b00cf3451f965405",
+   "strain_parsed": "QZH 1201",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PQ225904.1",
+   "isolate_group": "Parabacteroides distasonis|C3-N-0-1-76",
+   "label": "Parabacteroides distasonis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e730ad73047dcc9fa36a32b5d1d6df1",
+   "strain_parsed": "C3-N-0-1-76",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PQ223335.1",
+   "isolate_group": "Parabacteroides distasonis|D15-N-30-8",
+   "label": "Parabacteroides distasonis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8cbc4b3369ce6f60ee3ba44bef11e4d",
+   "strain_parsed": "D15-N-30-8",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PQ223329.1",
+   "isolate_group": "Parabacteroides distasonis|D15-N-30-6",
+   "label": "Parabacteroides distasonis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed74565e446d938a2263fbe7f94e5f96",
+   "strain_parsed": "D15-N-30-6",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PQ222780.1",
+   "isolate_group": "Parabacteroides distasonis|D17-N-12-20",
+   "label": "Parabacteroides distasonis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c95b3bd1331e32d7f7b01df7cd34ffd7",
+   "strain_parsed": "D17-N-12-20",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "PP512818.1",
+   "isolate_group": "Parabacteroides distasonis|5-272",
+   "label": "Parabacteroides distasonis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "beca42b389a7e60e60616ae166507ce2",
+   "strain_parsed": "5-272",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR945894.1",
+   "isolate_group": "Parabacteroides distasonis|V4824",
+   "label": "Parabacteroides distasonis",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90a33c5eb9bb2017004637aafbe5be81",
+   "strain_parsed": "V4824",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR945893.1",
+   "isolate_group": "Parabacteroides distasonis|V4823",
+   "label": "Parabacteroides distasonis",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57b521d53442131657cd24eea0e0f37f",
+   "strain_parsed": "V4823",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR945892.1",
+   "isolate_group": "Parabacteroides distasonis|V4822",
+   "label": "Parabacteroides distasonis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5fba639bb00344ee1826ff7846472d21",
+   "strain_parsed": "V4822",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR945890.1",
+   "isolate_group": "Parabacteroides distasonis|V4820",
+   "label": "Parabacteroides distasonis",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbec1c7e04f18c48945c184a5da2269a",
+   "strain_parsed": "V4820",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR945889.1",
+   "isolate_group": "Parabacteroides distasonis|V4819",
+   "label": "Parabacteroides distasonis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "babcc4d3133fdd71538dc85bf0614421",
+   "strain_parsed": "V4819",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR945888.1",
+   "isolate_group": "Parabacteroides distasonis|V4818",
+   "label": "Parabacteroides distasonis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8034ec45f83589cb51daf3b254039059",
+   "strain_parsed": "V4818",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR945887.1",
+   "isolate_group": "Parabacteroides distasonis|V4817",
+   "label": "Parabacteroides distasonis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ad9d723fa4c25137a1cccb38961414b",
+   "strain_parsed": "V4817",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OR554143.1",
+   "isolate_group": "Parabacteroides distasonis|NWAFU G11",
+   "label": "Parabacteroides distasonis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bfd790e1d2d683dfa3e1ae479998d53",
+   "strain_parsed": "NWAFU G11",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OP185272.1",
+   "isolate_group": "Parabacteroides distasonis|GB8-2",
+   "label": "Parabacteroides distasonis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "beca42b389a7e60e60616ae166507ce2",
+   "strain_parsed": "GB8-2",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "ON738591.1",
+   "isolate_group": "Parabacteroides distasonis|Granada",
+   "label": "Parabacteroides distasonis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15746ee9a08d85f27418b079cdd8f3f1",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "ON377313.1",
+   "isolate_group": "Parabacteroides distasonis|Granada",
+   "label": "Parabacteroides distasonis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "92fd7c4dbb2bbcb5e08322b74b454a50",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "ON377278.1",
+   "isolate_group": "Parabacteroides distasonis|Granada",
+   "label": "Parabacteroides distasonis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f31a4f88455f99b643117384fe8ae5b0",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "ON377265.1",
+   "isolate_group": "Parabacteroides distasonis|Granada",
+   "label": "Parabacteroides distasonis",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e34a423916570a624cf47de76a16ed1a",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OK510335.1",
+   "isolate_group": "Parabacteroides distasonis|CLA-AA-H234",
+   "label": "Parabacteroides distasonis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88b60288acc89bc3e5de2b2328133d99",
+   "strain_parsed": "CLA-AA-H234",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OM658613.1",
+   "isolate_group": "Parabacteroides distasonis|DSM 111137",
+   "label": "Parabacteroides distasonis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "220ce655265f8cb9734d39e77b07adc3",
+   "strain_parsed": "DSM 111137",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "OL677862.1",
+   "isolate_group": "Parabacteroides distasonis|MYS",
+   "label": "Parabacteroides distasonis",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ce8c89b818108b8e2d8f942f4eb311c",
+   "strain_parsed": "MYS",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MN567581.1",
+   "isolate_group": "Parabacteroides distasonis|7-6 (2)",
+   "label": "Parabacteroides distasonis",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57c496375f4b6b454d2776c8c93238e5",
+   "strain_parsed": "7-6 (2)",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MN567580.1",
+   "isolate_group": "Parabacteroides distasonis|7-4",
+   "label": "Parabacteroides distasonis",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b8bf26b3eca51fc5f9d2f1677e56bf4",
+   "strain_parsed": "7-4",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MN567578.1",
+   "isolate_group": "Parabacteroides distasonis|7-2",
+   "label": "Parabacteroides distasonis",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f74e36225f5d90a120936ce8363d3ad",
+   "strain_parsed": "7-2",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MT902991.1",
+   "isolate_group": "Parabacteroides distasonis|9-G-D8-11",
+   "label": "Parabacteroides distasonis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2aac08ca2d412fa371a069a7d56ebec",
+   "strain_parsed": "9-G-D8-11",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MT749286.1",
+   "isolate_group": "Parabacteroides distasonis|PB-SUZFK",
+   "label": "Parabacteroides distasonis",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "099f5917de3626b0742487187b6d081a",
+   "strain_parsed": "PB-SUZFK",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "LC515560.1",
+   "isolate_group": "Parabacteroides distasonis|LC515560.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "52ab21f5a83ffd252e278580dc6ac3a0",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "MN537523.1",
+   "isolate_group": "Parabacteroides distasonis|DSM 106899",
+   "label": "Parabacteroides distasonis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb2aef4f3dade7e6627bb882efc41773",
+   "strain_parsed": "DSM 106899",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MN081648.1",
+   "isolate_group": "Parabacteroides distasonis|WYJ14_D4",
+   "label": "Parabacteroides distasonis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ebeaa0c94f43aeed4ee58900e4d61e2",
+   "strain_parsed": "WYJ14_D4",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MN081647.1",
+   "isolate_group": "Parabacteroides distasonis|S2",
+   "label": "Parabacteroides distasonis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f41ca88516ca5df83037fda0503a4062",
+   "strain_parsed": "S2",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MK929063.1",
+   "isolate_group": "Parabacteroides distasonis|NM39_I3",
+   "label": "Parabacteroides distasonis",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48d0977d41624a0bb14112216a12fb4b",
+   "strain_parsed": "NM39_I3",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MK696408.1",
+   "isolate_group": "Parabacteroides distasonis|DM-PD18",
+   "label": "Parabacteroides distasonis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26d9ae09a4fb1f2d499aee457dfc9472",
+   "strain_parsed": "DM-PD18",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "NR_074376.1",
+   "isolate_group": "Parabacteroides distasonis|NR_074376.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7a6cdd112e30c56d73d4d9c22e7c27da",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "NR_041342.1",
+   "isolate_group": "Parabacteroides distasonis|JCM 5825",
+   "label": "Parabacteroides distasonis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb9bbb51d0595cfd9f76168e41ddb7f2",
+   "strain_parsed": "JCM 5825",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "MK287704.1",
+   "isolate_group": "Parabacteroides distasonis|WYJ8-P5",
+   "label": "Parabacteroides distasonis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8eb84163bafecd699bc62d9c8d4bf0fb",
+   "strain_parsed": "WYJ8-P5",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "KR364782.1",
+   "isolate_group": "Parabacteroides distasonis|SAB-131-CoC-3",
+   "label": "Parabacteroides distasonis",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b9508252ab95debdbd1e49a8e909f77",
+   "strain_parsed": "SAB-131-CoC-3",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "LC033797.1",
+   "isolate_group": "Parabacteroides distasonis|LC033797.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "03bed2354e0ae4a4d1e38fd84ce4c580",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "KP944197.1",
+   "isolate_group": "Parabacteroides distasonis|1307-16148",
+   "label": "Parabacteroides distasonis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a946225bb716304702c041b87b8afb41",
+   "strain_parsed": "1307-16148",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "AB640686.1",
+   "isolate_group": "Parabacteroides distasonis|AB640686.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f52bc1665cac82ddca41bcd84bf1c841",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "AB238927.1",
+   "isolate_group": "Parabacteroides distasonis|AB238927.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "41329f9a0790197f0ce0a063c724b635",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "AB238926.1",
+   "isolate_group": "Parabacteroides distasonis|AB238926.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "41329f9a0790197f0ce0a063c724b635",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "AB238925.1",
+   "isolate_group": "Parabacteroides distasonis|AB238925.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "03c999064dd3673942458ee50d9f16aa",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "AB238924.1",
+   "isolate_group": "Parabacteroides distasonis|AB238924.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "69908aa043cc6d767fb866118e024276",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "AB238923.1",
+   "isolate_group": "Parabacteroides distasonis|AB238923.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ffbcccae179048c7fcfc98d5be2c1281",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "AB238922.1",
+   "isolate_group": "Parabacteroides distasonis|AB238922.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bb9bbb51d0595cfd9f76168e41ddb7f2",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038567.1",
+   "isolate_group": "Parabacteroides distasonis|SaLBE-9",
+   "label": "Parabacteroides distasonis",
+   "length": 1312,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1312,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03a21712a266c05bbe248c28fcbd4c4a",
+   "strain_parsed": "SaLBE-9",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038566.1",
+   "isolate_group": "Parabacteroides distasonis|SaLBE-7",
+   "label": "Parabacteroides distasonis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ca55d311802cc7d6c948e8fdbad74e6",
+   "strain_parsed": "SaLBE-7",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038565.1",
+   "isolate_group": "Parabacteroides distasonis|SaLBE-6",
+   "label": "Parabacteroides distasonis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d99c052bcd08d5b62caf5e3c228ab4c",
+   "strain_parsed": "SaLBE-6",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038562.1",
+   "isolate_group": "Parabacteroides distasonis|SaLBHI-2",
+   "label": "Parabacteroides distasonis",
+   "length": 1241,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1241,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87ea1ab4a77cee9e409abce87a045d10",
+   "strain_parsed": "SaLBHI-2",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038561.1",
+   "isolate_group": "Parabacteroides distasonis|BLBE-12",
+   "label": "Parabacteroides distasonis",
+   "length": 1264,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1264,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de20749e4ca3fba05522944f0c9cdbbf",
+   "strain_parsed": "BLBE-12",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038556.1",
+   "isolate_group": "Parabacteroides distasonis|SLPYG-3",
+   "label": "Parabacteroides distasonis",
+   "length": 1225,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1225,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cebc809e4cc58e490e2cab2f9d3e1ee3",
+   "strain_parsed": "SLPYG-3",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038555.1",
+   "isolate_group": "Parabacteroides distasonis|SLPYG-2",
+   "label": "Parabacteroides distasonis",
+   "length": 1246,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1246,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e500fb3edac511e13e0548d18f2734a7",
+   "strain_parsed": "SLPYG-2",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "JN038554.1",
+   "isolate_group": "Parabacteroides distasonis|VLPYG-4",
+   "label": "Parabacteroides distasonis",
+   "length": 1211,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1211,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e84b6a632461e678785762eeb4724e58",
+   "strain_parsed": "VLPYG-4",
+   "strand": "+",
+   "taxid": "823"
+  },
+  {
+   "accession": "EU722736.1",
+   "isolate_group": "Parabacteroides distasonis|EU722736.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e3acb245afcaeb759b70a7d811299d9b",
+   "strain_parsed": null,
+   "taxid": "823"
+  },
+  {
+   "accession": "M86695.1",
+   "isolate_group": "Parabacteroides distasonis|M86695.1",
+   "label": "Parabacteroides distasonis",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "73d8a5da2155f399594503067618ece9",
+   "strain_parsed": null,
+   "taxid": "823"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_823.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "823",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

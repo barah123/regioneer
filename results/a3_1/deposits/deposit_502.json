@@ -1,0 +1,146 @@
+{
+ "habitats": "oral",
+ "label": "Kingella denitrificans",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Kingella denitrificans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ676177.1",
+   "isolate_group": "Kingella denitrificans|AL35",
+   "label": "Kingella denitrificans",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc3940ecb82ee6f887d3feaa3236273f",
+   "strain_parsed": "AL35",
+   "strand": "+",
+   "taxid": "502"
+  },
+  {
+   "accession": "MT276320.1",
+   "isolate_group": "Kingella denitrificans|KCOM 3072",
+   "label": "Kingella denitrificans",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1dcb2ab9bb70d7cbdc4ca54d4402bc50",
+   "strain_parsed": "KCOM 3072",
+   "strand": "+",
+   "taxid": "502"
+  },
+  {
+   "accession": "MT271973.1",
+   "isolate_group": "Kingella denitrificans|KCOM 3071 (JS189)",
+   "label": "Kingella denitrificans",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1dcb2ab9bb70d7cbdc4ca54d4402bc50",
+   "strain_parsed": "KCOM 3071 (JS189)",
+   "strand": "+",
+   "taxid": "502"
+  },
+  {
+   "accession": "NR_044658.2",
+   "isolate_group": "Kingella denitrificans|NR_044658.2",
+   "label": "Kingella denitrificans",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fd3d5c548a887f8408ce0c4698c876ad",
+   "strain_parsed": null,
+   "taxid": "502"
+  },
+  {
+   "accession": "M22516.1",
+   "isolate_group": "Kingella denitrificans|M22516.1",
+   "label": "Kingella denitrificans",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d1a1a854fce663d470979d38efb489e2",
+   "strain_parsed": null,
+   "taxid": "502"
+  },
+  {
+   "accession": "L06166.1",
+   "isolate_group": "Kingella denitrificans|L06166.1",
+   "label": "Kingella denitrificans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f0ecc8c2a2ec79960d982f11dc1ea9db",
+   "strain_parsed": null,
+   "taxid": "502"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_502.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "502",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,116 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "skin",
+   0.109127
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Kocuria indica",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Kocuria indica"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1049583"
+   ],
+   "reason": "",
+   "term": "Kocuria indica"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Micrococcales; Micrococcaceae; Kocuria; Kocuria marina",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Micrococcales",
+    "rank": "order",
+    "taxid": "85006"
+   },
+   {
+    "name": "Micrococcaceae",
+    "rank": "family",
+    "taxid": "1268"
+   },
+   {
+    "name": "Kocuria",
+    "rank": "genus",
+    "taxid": "57493"
+   },
+   {
+    "name": "Kocuria marina",
+    "rank": "species",
+    "taxid": "223184"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Kocuria sp. NIO-1021"
+   ],
+   "Name": [
+    "Kocuria marina subsp. indica (Dastager et al. 2014) Ghodhbane-Gtari et al. 2024",
+    "CCTCC AA 209050",
+    "CCTCC AB 2011129",
+    "CCTCC-AA 209050",
+    "CCTCC:AA 209050",
+    "CCTCC:AA 209050",
+    "CCTCC:AB 2011129",
+    "CCTCC:AB:2011129",
+    "CCTCCAA 209050",
+    "DSM 25126",
+    "DSM:25126",
+    "NCIM 5455",
+    "NCIM:5455",
+    "personal::NIO-1021",
+    "strain NIO-1021",
+    "Kocuria sp. NIO-201102"
+   ],
+   "Synonym": [
+    "Kocuria indica Dastager et al. 2014"
+   ]
+  },
+  "parent_taxid": "223184",
+  "rank": "subspecies",
+  "scientific_name": "Kocuria marina subsp. indica",
+  "taxid": "1049583"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1049583"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

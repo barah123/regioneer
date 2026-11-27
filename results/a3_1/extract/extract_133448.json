@@ -1,0 +1,88 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_900638065.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "55685_A01",
+   "biosample": "SAMEA103980411",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_024662035.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2466203v1",
+   "biosample": "SAMN30174882",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_010119415.2",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1011941v2",
+   "biosample": "SAMN13927060",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_050200805.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5020080v1",
+   "biosample": "SAMN42539887",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_060677305.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM6067730v1",
+   "biosample": "SAMN52032401",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988228365.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "AF117-118-WCA_contig_2_np1",
+   "biosample": "SAMEA123409278",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "infant_gut",
+ "label": "Citrobacter youngae",
+ "metadata_file": "meta_133448.json",
+ "n_16s": 48,
+ "n_16s_passing_6_4": 48,
+ "n_assemblies_declared": 6,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 6,
+ "n_assemblies_ok": 6,
+ "ncbi_name": "Citrobacter youngae",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_133448.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "133448",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

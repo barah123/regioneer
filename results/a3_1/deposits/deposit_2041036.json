@@ -1,0 +1,224 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium hadale",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Corynebacterium gottingense",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_179730.1",
+   "isolate_group": "Corynebacterium hadale|NBT06-6",
+   "label": "Corynebacterium hadale",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "01e2640bb43e4b383b325671c22c50c3",
+   "strain_parsed": "NBT06-6",
+   "strand": "+",
+   "taxid": "2041036"
+  },
+  {
+   "accession": "NR_159267.1",
+   "isolate_group": "Corynebacterium hadale|PRD07",
+   "label": "Corynebacterium hadale",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4217832721858ef882ed7e460add51c",
+   "strain_parsed": "PRD07",
+   "strand": "+",
+   "taxid": "2041036"
+  },
+  {
+   "accession": "NR_159075.1",
+   "isolate_group": "Corynebacterium hadale|99221/2016",
+   "label": "Corynebacterium hadale",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1019f813c6faa6f0d772cb486595d4dc",
+   "strain_parsed": "99221/2016",
+   "strand": "+",
+   "taxid": "2041036"
+  },
+  {
+   "accession": "KY670596.1",
+   "isolate_group": "Corynebacterium hadale|PRD07",
+   "label": "Corynebacterium hadale",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4217832721858ef882ed7e460add51c",
+   "strain_parsed": "PRD07",
+   "strand": "+",
+   "taxid": "2041036"
+  },
+  {
+   "accession": "KY593177.1",
+   "isolate_group": "Corynebacterium hadale|99221/2016",
+   "label": "Corynebacterium hadale",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1019f813c6faa6f0d772cb486595d4dc",
+   "strain_parsed": "99221/2016",
+   "strand": "+",
+   "taxid": "2041036"
+  },
+  {
+   "accession": "MF576260.1",
+   "isolate_group": "Corynebacterium hadale|MF576260.1",
+   "label": "Corynebacterium hadale",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "01e2640bb43e4b383b325671c22c50c3",
+   "strain_parsed": null,
+   "taxid": "2041036"
+  },
+  {
+   "accession": "GU304645.1",
+   "isolate_group": "Corynebacterium hadale|GU304645.1",
+   "label": "Corynebacterium hadale",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f9d3a1969be7a19b5fc26b27584593d3",
+   "strain_parsed": null,
+   "taxid": "2041036"
+  },
+  {
+   "accession": "GU304643.1",
+   "isolate_group": "Corynebacterium hadale|GU304643.1",
+   "label": "Corynebacterium hadale",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b32d09e4e80562266e7d4502997c4cc6",
+   "strain_parsed": null,
+   "taxid": "2041036"
+  },
+  {
+   "accession": "GU304641.1",
+   "isolate_group": "Corynebacterium hadale|GU304641.1",
+   "label": "Corynebacterium hadale",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "48504c19761c03ab9eb020fb1f02ee77",
+   "strain_parsed": null,
+   "taxid": "2041036"
+  },
+  {
+   "accession": "GU304633.1",
+   "isolate_group": "Corynebacterium hadale|GU304633.1",
+   "label": "Corynebacterium hadale",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "795bbda245bdc120ae514d326a3da7bc",
+   "strain_parsed": null,
+   "taxid": "2041036"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_2041036.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "2041036",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

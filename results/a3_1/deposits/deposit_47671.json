@@ -1,0 +1,109 @@
+{
+ "habitats": "oral;skin",
+ "label": "Lautropia mirabilis",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Lautropia mirabilis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ546054.1",
+   "isolate_group": "Lautropia mirabilis|KCOM 4537 (= N-C-CO-7-2)",
+   "label": "Lautropia mirabilis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac85e36a21b933eebb0c8198c9e3abfb",
+   "strain_parsed": "KCOM 4537 (= N-C-CO-7-2)",
+   "strand": "+",
+   "taxid": "47671"
+  },
+  {
+   "accession": "PQ892104.1",
+   "isolate_group": "Lautropia mirabilis|E3101",
+   "label": "Lautropia mirabilis",
+   "length": 1527,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1527,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e52319f4a43b73b6838538455b9c8e",
+   "strain_parsed": "E3101",
+   "strand": "+",
+   "taxid": "47671"
+  },
+  {
+   "accession": "MW440533.1",
+   "isolate_group": "Lautropia mirabilis|KCOM 3484 (=ChDC P017-SAa2)",
+   "label": "Lautropia mirabilis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f18f3ac04c8ffbe82dde67e4669692c2",
+   "strain_parsed": "KCOM 3484 (=ChDC P017-SAa2)",
+   "strand": "+",
+   "taxid": "47671"
+  },
+  {
+   "accession": "NR_104897.1",
+   "isolate_group": "Lautropia mirabilis|SSI AB 2188",
+   "label": "Lautropia mirabilis",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d215af614b924a3ac66549cf04b73843",
+   "strain_parsed": "SSI AB 2188",
+   "strand": "+",
+   "taxid": "47671"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_47671.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "47671",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

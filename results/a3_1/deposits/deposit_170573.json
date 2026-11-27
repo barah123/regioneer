@@ -1,0 +1,349 @@
+{
+ "habitats": "skin",
+ "label": "Staphylococcus pettenkoferi",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 16,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Staphylococcus pettenkoferi",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ444157.1",
+   "isolate_group": "Staphylococcus pettenkoferi|12AB8",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f9bef1e236fe31b36d6286eae26a15d",
+   "strain_parsed": "12AB8",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "MH127787.1",
+   "isolate_group": "Staphylococcus pettenkoferi|EB335",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f9efb084dd643b06f599214c462af47",
+   "strain_parsed": "EB335",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "MH127776.1",
+   "isolate_group": "Staphylococcus pettenkoferi|EB323",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8b45f03a6ea37b48f382d10b0f9f5b0",
+   "strain_parsed": "EB323",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "MF678954.1",
+   "isolate_group": "Staphylococcus pettenkoferi|DSM 19554",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4375375ea048978c9d98f7c9c1e5cdf2",
+   "strain_parsed": "DSM 19554",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "NR_114596.1",
+   "isolate_group": "Staphylococcus pettenkoferi|B3117",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1547,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1547,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63eb93baa1f99ef23d25a14069c82e6a",
+   "strain_parsed": "B3117",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "MK396450.1",
+   "isolate_group": "Staphylococcus pettenkoferi|FC1751",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42143a3991d16cdd302a46114173f392",
+   "strain_parsed": "FC1751",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "KY622824.1",
+   "isolate_group": "Staphylococcus pettenkoferi|OA202",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1203,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1203,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a47470a8d3f6148a030600e4928d95fd",
+   "strain_parsed": "OA202",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "KT720156.1",
+   "isolate_group": "Staphylococcus pettenkoferi|6F_1.2",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c19dff1a3b84b3eb612e255fa766fe08",
+   "strain_parsed": "6F_1.2",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "KT199298.1",
+   "isolate_group": "Staphylococcus pettenkoferi|s461",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60e68bdcca9a11e961d292b9bc8aee54",
+   "strain_parsed": "s461",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "AF322002.2",
+   "isolate_group": "Staphylococcus pettenkoferi|B3117",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1547,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1547,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63eb93baa1f99ef23d25a14069c82e6a",
+   "strain_parsed": "B3117",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "FJ222447.1",
+   "isolate_group": "Staphylococcus pettenkoferi|SNUBH406",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5b05063a8f6134798aaa6cb23830126",
+   "strain_parsed": "SNUBH406",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "EU373375.1",
+   "isolate_group": "Staphylococcus pettenkoferi|TPL06",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0cb3874363a35183e81337cdaf413dca",
+   "strain_parsed": "TPL06",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "DQ538520.1",
+   "isolate_group": "Staphylococcus pettenkoferi|A6664",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10c3279eeb0186a3ac8526ee5126fd01",
+   "strain_parsed": "A6664",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "DQ538518.1",
+   "isolate_group": "Staphylococcus pettenkoferi|230",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10c3279eeb0186a3ac8526ee5126fd01",
+   "strain_parsed": "230",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "DQ538517.1",
+   "isolate_group": "Staphylococcus pettenkoferi|229",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10c3279eeb0186a3ac8526ee5126fd01",
+   "strain_parsed": "229",
+   "strand": "+",
+   "taxid": "170573"
+  },
+  {
+   "accession": "DQ538519.1",
+   "isolate_group": "Staphylococcus pettenkoferi|231",
+   "label": "Staphylococcus pettenkoferi",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10c3279eeb0186a3ac8526ee5126fd01",
+   "strain_parsed": "231",
+   "strand": "+",
+   "taxid": "170573"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_170573.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "170573",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.140469
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Klebsiella michiganensis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1134687"
+   ],
+   "term": "Klebsiella michiganensis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Enterobacterales; Enterobacteriaceae; Klebsiella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Gammaproteobacteria",
+    "rank": "class",
+    "taxid": "1236"
+   },
+   {
+    "name": "Enterobacterales",
+    "rank": "order",
+    "taxid": "91347"
+   },
+   {
+    "name": "Enterobacteriaceae",
+    "rank": "family",
+    "taxid": "543"
+   },
+   {
+    "name": "Klebsiella",
+    "rank": "genus",
+    "taxid": "570"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Klebsiella sp. W14"
+   ],
+   "Name": [
+    "Klebsiella michiganensis Saha et al. 2013",
+    "ATCC BAA-2403",
+    "ATCC:BAA-2403",
+    "ATCC:BAA:2403",
+    "CCUG 66515",
+    "CCUG:66515",
+    "CIP 110787",
+    "CIP:110787",
+    "DSM 25444",
+    "DSM:25444",
+    "personal::W14",
+    "strain W14"
+   ]
+  },
+  "parent_taxid": "570",
+  "rank": "species",
+  "scientific_name": "Klebsiella michiganensis",
+  "taxid": "1134687"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1134687"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

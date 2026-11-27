@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_000225345.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM22534v1",
+   "biosample": "SAMN02604129",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_902387955.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "UHGG_MGYG-HGUT-02517",
+   "biosample": "SAMEA5852022",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_028743455.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2874345v1",
+   "biosample": "SAMN33244427",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut;infant_gut",
+ "label": "Roseburia hominis",
+ "metadata_file": "meta_301301.json",
+ "n_16s": 12,
+ "n_16s_passing_6_4": 12,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Roseburia hominis",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_301301.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "301301",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,263 @@
+{
+ "habitats": "oral",
+ "label": "Capnocytophaga sputigena",
+ "n_declared": 12,
+ "n_failed_batches": 0,
+ "n_fetched": 12,
+ "n_listed": 12,
+ "n_pdb_excluded": 0,
+ "n_seq": 12,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Capnocytophaga sputigena",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT505507.1",
+   "isolate_group": "Capnocytophaga sputigena|KCOM 3358 (=ChDC P009-2)",
+   "label": "Capnocytophaga sputigena",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65d034e0ab86204aa3e13b9c0ef41791",
+   "strain_parsed": "KCOM 3358 (=ChDC P009-2)",
+   "strand": "+",
+   "taxid": "1019"
+  },
+  {
+   "accession": "MT453988.1",
+   "isolate_group": "Capnocytophaga sputigena|KCOM 3226 (=JS333)",
+   "label": "Capnocytophaga sputigena",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdaa86a414feee15279f93d4fd91eafa",
+   "strain_parsed": "KCOM 3226 (=JS333)",
+   "strand": "+",
+   "taxid": "1019"
+  },
+  {
+   "accession": "MT275739.1",
+   "isolate_group": "Capnocytophaga sputigena|KCOM 3088 (=ChDC 61Pg3)",
+   "label": "Capnocytophaga sputigena",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46d273713d9b28c276c70f1aca73ae7f",
+   "strain_parsed": "KCOM 3088 (=ChDC 61Pg3)",
+   "strand": "+",
+   "taxid": "1019"
+  },
+  {
+   "accession": "MT242491.1",
+   "isolate_group": "Capnocytophaga sputigena|KCOM 2959",
+   "label": "Capnocytophaga sputigena",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c677bc9fc3715f6b0d613b615fe3e4eb",
+   "strain_parsed": "KCOM 2959",
+   "strand": "+",
+   "taxid": "1019"
+  },
+  {
+   "accession": "NR_113564.1",
+   "isolate_group": "Capnocytophaga sputigena|JCM 12967",
+   "label": "Capnocytophaga sputigena",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f0dc51d991bda30d81b3b97cca15844",
+   "strain_parsed": "JCM 12967",
+   "strand": "+",
+   "taxid": "1019"
+  },
+  {
+   "accession": "NR_026095.1",
+   "isolate_group": "Capnocytophaga sputigena|NR_026095.1",
+   "label": "Capnocytophaga sputigena",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "46e6b18e2e7d86f2b83f51af2999eabf",
+   "strain_parsed": null,
+   "taxid": "1019"
+  },
+  {
+   "accession": "AB671762.1",
+   "isolate_group": "Capnocytophaga sputigena|AB671762.1",
+   "label": "Capnocytophaga sputigena",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6f0dc51d991bda30d81b3b97cca15844",
+   "strain_parsed": null,
+   "taxid": "1019"
+  },
+  {
+   "accession": "AB634591.1",
+   "isolate_group": "Capnocytophaga sputigena|AB634591.1",
+   "label": "Capnocytophaga sputigena",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "28b41510e7d8aeef15353a1ddee2264c",
+   "strain_parsed": null,
+   "taxid": "1019"
+  },
+  {
+   "accession": "GU561337.1",
+   "isolate_group": "Capnocytophaga sputigena|GRTE4",
+   "label": "Capnocytophaga sputigena",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e09ab6c1b99f8c4f44cd3af89885960",
+   "strain_parsed": "GRTE4",
+   "strand": "+",
+   "taxid": "1019"
+  },
+  {
+   "accession": "AB508950.1",
+   "isolate_group": "Capnocytophaga sputigena|AB508950.1",
+   "label": "Capnocytophaga sputigena",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5199bfcecc46b1ac01da844a2c365671",
+   "strain_parsed": null,
+   "taxid": "1019"
+  },
+  {
+   "accession": "AF133536.1",
+   "isolate_group": "Capnocytophaga sputigena|AF133536.1",
+   "label": "Capnocytophaga sputigena",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f2819c3a643ece4c7a122c4f73b4d37f",
+   "strain_parsed": null,
+   "taxid": "1019"
+  },
+  {
+   "accession": "L14636.1",
+   "isolate_group": "Capnocytophaga sputigena|L14636.1",
+   "label": "Capnocytophaga sputigena",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9a3b543f75ec5db4cb749d6aa1c6b7f8",
+   "strain_parsed": null,
+   "taxid": "1019"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1019.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1019",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,69 @@
+{
+ "habitats": "adult_gut",
+ "label": "Coprococcus catus",
+ "n_declared": 2,
+ "n_failed_batches": 0,
+ "n_fetched": 2,
+ "n_listed": 2,
+ "n_pdb_excluded": 0,
+ "n_seq": 2,
+ "n_seq_passing_6_4_evaluated_dimensions": 0,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Pseudocoprococcus catus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_024750.1",
+   "isolate_group": "Coprococcus catus|VPI-C6-61",
+   "label": "Coprococcus catus",
+   "length": 1315,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1315,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6749e6b625df16a5d8df79cb569b63d",
+   "strain_parsed": "VPI-C6-61",
+   "strand": "+",
+   "taxid": "116085"
+  },
+  {
+   "accession": "EU266552.1",
+   "isolate_group": "Coprococcus catus|GD/7",
+   "label": "Coprococcus catus",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "MRSWY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb0e9731ce6584c33c8388fd63f4e7c0",
+   "strain_parsed": "GD/7",
+   "strand": "+",
+   "taxid": "116085"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_116085.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "116085",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

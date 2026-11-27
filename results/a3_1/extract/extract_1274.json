@@ -1,0 +1,66 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_037331475.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM3733147v1",
+   "biosample": "SAMN40422415",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_059774085.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5977408v1",
+   "biosample": "SAMN61732068",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_055693885.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5569388v1",
+   "biosample": "SAMN52399721",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_000725405.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM72540v1",
+   "biosample": "SAMN02902417",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "skin",
+ "label": "Dermacoccus nishinomiyaensis",
+ "metadata_file": "meta_1274.json",
+ "n_16s": 12,
+ "n_16s_passing_6_4": 12,
+ "n_assemblies_declared": 4,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 4,
+ "n_assemblies_ok": 4,
+ "ncbi_name": "Dermacoccus nishinomiyaensis",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_1274.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "1274",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

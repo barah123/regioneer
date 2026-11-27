@@ -1,0 +1,129 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Anaerobutyricum hallii",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Anaerobutyricum hallii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW398084.1",
+   "isolate_group": "Anaerobutyricum hallii|PC353",
+   "label": "Anaerobutyricum hallii",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49a93029ee06864e9272e486a826d2c0",
+   "strain_parsed": "PC353",
+   "strand": "+",
+   "taxid": "39488"
+  },
+  {
+   "accession": "OK510358.1",
+   "isolate_group": "Anaerobutyricum hallii|CLA-AA-H202",
+   "label": "Anaerobutyricum hallii",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18f235b126756d2115c6fdbdb600c849",
+   "strain_parsed": "CLA-AA-H202",
+   "strand": "+",
+   "taxid": "39488"
+  },
+  {
+   "accession": "NR_118673.1",
+   "isolate_group": "Anaerobutyricum hallii|ATCC 27751",
+   "label": "Anaerobutyricum hallii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "NRWY",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "affcb898bbacaef3b076024aecd91823",
+   "strain_parsed": "ATCC 27751",
+   "strand": "+",
+   "taxid": "39488"
+  },
+  {
+   "accession": "MT903117.1",
+   "isolate_group": "Anaerobutyricum hallii|2PAT-DE-D5-80",
+   "label": "Anaerobutyricum hallii",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ad6d7a216385292c21b2497a0161ec0",
+   "strain_parsed": "2PAT-DE-D5-80",
+   "strand": "+",
+   "taxid": "39488"
+  },
+  {
+   "accession": "L34621.2",
+   "isolate_group": "Anaerobutyricum hallii|ATCC 27751",
+   "label": "Anaerobutyricum hallii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "NRWY",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "affcb898bbacaef3b076024aecd91823",
+   "strain_parsed": "ATCC 27751",
+   "strand": "+",
+   "taxid": "39488"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_39488.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "39488",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

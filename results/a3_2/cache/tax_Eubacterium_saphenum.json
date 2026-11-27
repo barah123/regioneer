@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.268378
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Eubacterium] saphenum",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Eubacterium] saphenum"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "51123"
+   ],
+   "term": "Eubacterium saphenum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Anaerovoracaceae; unclassified Anaerovoracaceae Incertae Sedis",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Anaerovoracaceae",
+    "rank": "family",
+    "taxid": "543314"
+   },
+   {
+    "name": "unclassified Anaerovoracaceae Incertae Sedis",
+    "rank": "no rank",
+    "taxid": "3106714"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Eubacterium saphenum corrig. Uematsu et al. 1993",
+    "ATCC 49989",
+    "ATCC:49989",
+    "personal::U 164-47",
+    "strain U 164-47",
+    "Eubacterium saphenus"
+   ],
+   "Synonym": [
+    "Eubacterium saphenum"
+   ]
+  },
+  "parent_taxid": "3106714",
+  "rank": "species",
+  "scientific_name": "[Eubacterium] saphenum",
+  "taxid": "51123"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "51123"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

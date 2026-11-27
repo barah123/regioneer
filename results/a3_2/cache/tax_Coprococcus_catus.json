@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.705702
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Coprococcus catus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "116085"
+   ],
+   "term": "Coprococcus catus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Pseudocoprococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Pseudocoprococcus",
+    "rank": "genus",
+    "taxid": "3570277"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Coprococcus catus Holdeman and Moore 1974 (Approved Lists 1980)",
+    "Pseudocoprococcus catus (Holdeman and Moore 1974) Yamamoto et al. 2026",
+    "ATCC 27761",
+    "ATCC:27761",
+    "JCM 37941",
+    "JCM-37941",
+    "JCM37941",
+    "JCM:37941",
+    "JCM:37941",
+    "VPI C6-61"
+   ],
+   "Synonym": [
+    "Coprococcus catus"
+   ]
+  },
+  "parent_taxid": "3570277",
+  "rank": "species",
+  "scientific_name": "Pseudocoprococcus catus",
+  "taxid": "116085"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "116085"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

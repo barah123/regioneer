@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.786818
+  ],
+  [
+   "infant_gut",
+   0.131487
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Coprococcus comes",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "410072"
+   ],
+   "term": "Coprococcus comes"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Allocoprococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Allocoprococcus",
+    "rank": "genus",
+    "taxid": "3569723"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Allocoprococcus comes (Holdeman and Moore 1974) Yamamoto et al. 2026",
+    "Coprococcus comes Holdeman and Moore 1974 (Approved Lists 1980)",
+    "ATCC 27758",
+    "ATCC:27758",
+    "JCM 37939",
+    "JCM-37939",
+    "JCM37939",
+    "JCM:37939",
+    "JCM:37939",
+    "VPI C1-38"
+   ],
+   "Synonym": [
+    "Coprococcus comes"
+   ]
+  },
+  "parent_taxid": "3569723",
+  "rank": "species",
+  "scientific_name": "Allocoprococcus comes",
+  "taxid": "410072"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "410072"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

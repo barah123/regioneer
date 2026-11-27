@@ -1,0 +1,148 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella micans",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Prevotella micans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_041908.1",
+   "isolate_group": "Prevotella micans|E7.56",
+   "label": "Prevotella micans",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f39063b181e65171284dad35c8109bf1",
+   "strain_parsed": "E7.56",
+   "strand": "+",
+   "taxid": "189723"
+  },
+  {
+   "accession": "NR_113112.1",
+   "isolate_group": "Prevotella micans|JCM 16134",
+   "label": "Prevotella micans",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0575b63a987f49bb3f22b28ef5d526a",
+   "strain_parsed": "JCM 16134",
+   "strand": "+",
+   "taxid": "189723"
+  },
+  {
+   "accession": "AB547692.1",
+   "isolate_group": "Prevotella micans|AB547692.1",
+   "label": "Prevotella micans",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c0575b63a987f49bb3f22b28ef5d526a",
+   "strain_parsed": null,
+   "taxid": "189723"
+  },
+  {
+   "accession": "HM596284.1",
+   "isolate_group": "Prevotella micans|F0438",
+   "label": "Prevotella micans",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50e81bc272348bba171fa35461a347fd",
+   "strain_parsed": "F0438",
+   "strand": "+",
+   "taxid": "189723"
+  },
+  {
+   "accession": "AF481228.1",
+   "isolate_group": "Prevotella micans|E7.56",
+   "label": "Prevotella micans",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f39063b181e65171284dad35c8109bf1",
+   "strain_parsed": "E7.56",
+   "strand": "+",
+   "taxid": "189723"
+  },
+  {
+   "accession": "EU562293.1",
+   "isolate_group": "Prevotella micans|4D22",
+   "label": "Prevotella micans",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b708d8689dab35b8d30601bbe0f6504",
+   "strain_parsed": "4D22",
+   "strand": "+",
+   "taxid": "189723"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_189723.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "189723",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

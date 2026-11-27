@@ -1,0 +1,565 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bacteroides stercoris",
+ "n_declared": 27,
+ "n_failed_batches": 0,
+ "n_fetched": 27,
+ "n_listed": 27,
+ "n_pdb_excluded": 0,
+ "n_seq": 27,
+ "n_seq_passing_6_4_evaluated_dimensions": 26,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 23,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Bacteroides stercoris",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ566117.1",
+   "isolate_group": "Bacteroides stercoris|31946",
+   "label": "Bacteroides stercoris",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d1e378901a41893099f3c282381e863",
+   "strain_parsed": "31946",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ558291.1",
+   "isolate_group": "Bacteroides stercoris|32673",
+   "label": "Bacteroides stercoris",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35c85ca0427b236fec6609f41a0f0133",
+   "strain_parsed": "32673",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ558290.1",
+   "isolate_group": "Bacteroides stercoris|32672",
+   "label": "Bacteroides stercoris",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72b2ca2559f4f164114406fb931e3777",
+   "strain_parsed": "32672",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ558289.1",
+   "isolate_group": "Bacteroides stercoris|32671",
+   "label": "Bacteroides stercoris",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c12b711678b72c9798f6c47b491d165c",
+   "strain_parsed": "32671",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ558166.1",
+   "isolate_group": "Bacteroides stercoris|32493",
+   "label": "Bacteroides stercoris",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92ce7ed99ad3084178577ae0f48cbe44",
+   "strain_parsed": "32493",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ558165.1",
+   "isolate_group": "Bacteroides stercoris|32492",
+   "label": "Bacteroides stercoris",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92ce7ed99ad3084178577ae0f48cbe44",
+   "strain_parsed": "32492",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ558161.1",
+   "isolate_group": "Bacteroides stercoris|32488",
+   "label": "Bacteroides stercoris",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8baba0d1995f74892db254239326a48",
+   "strain_parsed": "32488",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ558159.1",
+   "isolate_group": "Bacteroides stercoris|32485",
+   "label": "Bacteroides stercoris",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95e5cbc032cd0bffb8a2d3119b822b88",
+   "strain_parsed": "32485",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PZ546533.1",
+   "isolate_group": "Bacteroides stercoris|23387",
+   "label": "Bacteroides stercoris",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc92cd7e8cc58c1479682f84962d242d",
+   "strain_parsed": "23387",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PV954199.1",
+   "isolate_group": "Bacteroides stercoris|28163",
+   "label": "Bacteroides stercoris",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "769bbe6c3186cfe4d127d3957809a7e2",
+   "strain_parsed": "28163",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PV954197.1",
+   "isolate_group": "Bacteroides stercoris|28161",
+   "label": "Bacteroides stercoris",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf95bd0725de736f2de6e856b97435a3",
+   "strain_parsed": "28161",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PV954195.1",
+   "isolate_group": "Bacteroides stercoris|28159",
+   "label": "Bacteroides stercoris",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf038dabf3718ccd8ef83ac9ddb0ff28",
+   "strain_parsed": "28159",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PV954193.1",
+   "isolate_group": "Bacteroides stercoris|28157",
+   "label": "Bacteroides stercoris",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32282d42ed9d9e97c217fa8ffed6003e",
+   "strain_parsed": "28157",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PV954192.1",
+   "isolate_group": "Bacteroides stercoris|28156",
+   "label": "Bacteroides stercoris",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8723e10a39f52e7d7c1b02349b5930e5",
+   "strain_parsed": "28156",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PV269965.1",
+   "isolate_group": "Bacteroides stercoris|V9523",
+   "label": "Bacteroides stercoris",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8450318e49d5e993b47d6cb779f61ff6",
+   "strain_parsed": "V9523",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PV269964.1",
+   "isolate_group": "Bacteroides stercoris|V9522",
+   "label": "Bacteroides stercoris",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4a1b02caf345eca688dd8af3020896a",
+   "strain_parsed": "V9522",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PQ225818.1",
+   "isolate_group": "Bacteroides stercoris|C2-N-0-1-73",
+   "label": "Bacteroides stercoris",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a2b625d98cbcef937739840b0393af3",
+   "strain_parsed": "C2-N-0-1-73",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PQ225780.1",
+   "isolate_group": "Bacteroides stercoris|C1-BN-9-269",
+   "label": "Bacteroides stercoris",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70dffd985365bc1fb466eb325c98317e",
+   "strain_parsed": "C1-BN-9-269",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "PQ225774.1",
+   "isolate_group": "Bacteroides stercoris|C1-BN-9-111",
+   "label": "Bacteroides stercoris",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee63c912ac27dceadc5885eb2206981e",
+   "strain_parsed": "C1-BN-9-111",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "OR554138.1",
+   "isolate_group": "Bacteroides stercoris|NWAFU G9",
+   "label": "Bacteroides stercoris",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b91635dc467669249acb0229827ff95e",
+   "strain_parsed": "NWAFU G9",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "MT902977.1",
+   "isolate_group": "Bacteroides stercoris|BAN1_D8_70",
+   "label": "Bacteroides stercoris",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f15e7b79f109b0c3f3a0d46325b07c75",
+   "strain_parsed": "BAN1_D8_70",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "LC515634.1",
+   "isolate_group": "Bacteroides stercoris|LC515634.1",
+   "label": "Bacteroides stercoris",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "72f990c9827a9be8a46c1eff74b079c5",
+   "strain_parsed": null,
+   "taxid": "46506"
+  },
+  {
+   "accession": "LC515591.1",
+   "isolate_group": "Bacteroides stercoris|LC515591.1",
+   "label": "Bacteroides stercoris",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3931514f080cdd37bd19e792ddb6adc5",
+   "strain_parsed": null,
+   "taxid": "46506"
+  },
+  {
+   "accession": "MK743935.1",
+   "isolate_group": "Bacteroides stercoris|DM-BS25",
+   "label": "Bacteroides stercoris",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad6b41c2b25585a9a757f2aa51b563a7",
+   "strain_parsed": "DM-BS25",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "NR_112943.1",
+   "isolate_group": "Bacteroides stercoris|JCM 9496",
+   "label": "Bacteroides stercoris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66f6fa68f8fefcb0bbda9bb0c0055f52",
+   "strain_parsed": "JCM 9496",
+   "strand": "+",
+   "taxid": "46506"
+  },
+  {
+   "accession": "NR_027196.1",
+   "isolate_group": "Bacteroides stercoris|NR_027196.1",
+   "label": "Bacteroides stercoris",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "abefd3ab201b3a5d22c3523a0580cdf3",
+   "strain_parsed": null,
+   "taxid": "46506"
+  },
+  {
+   "accession": "AB510708.1",
+   "isolate_group": "Bacteroides stercoris|AB510708.1",
+   "label": "Bacteroides stercoris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "66f6fa68f8fefcb0bbda9bb0c0055f52",
+   "strain_parsed": null,
+   "taxid": "46506"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_46506.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "46506",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

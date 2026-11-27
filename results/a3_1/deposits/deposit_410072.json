@@ -1,0 +1,208 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Coprococcus comes",
+ "n_declared": 9,
+ "n_failed_batches": 0,
+ "n_fetched": 9,
+ "n_listed": 9,
+ "n_pdb_excluded": 0,
+ "n_seq": 9,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Allocoprococcus comes",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ236892.1",
+   "isolate_group": "Coprococcus comes|C6-N-4s-21",
+   "label": "Coprococcus comes",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68229e9ae3d613821e146848d83bd00a",
+   "strain_parsed": "C6-N-4s-21",
+   "strand": "+",
+   "taxid": "410072"
+  },
+  {
+   "accession": "PQ236680.1",
+   "isolate_group": "Coprococcus comes|C4-N-0s-32",
+   "label": "Coprococcus comes",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17441e87b6e1e07591bd2f56ddbb442d",
+   "strain_parsed": "C4-N-0s-32",
+   "strand": "+",
+   "taxid": "410072"
+  },
+  {
+   "accession": "PQ222547.1",
+   "isolate_group": "Coprococcus comes|D14-N-0-56",
+   "label": "Coprococcus comes",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "340caadd4ec38a5424ed7bf8bceae180",
+   "strain_parsed": "D14-N-0-56",
+   "strand": "+",
+   "taxid": "410072"
+  },
+  {
+   "accession": "PQ222539.1",
+   "isolate_group": "Coprococcus comes|D14-N-0-31",
+   "label": "Coprococcus comes",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3b8d5df99e2a417d296c2fb93bdc1ff",
+   "strain_parsed": "D14-N-0-31",
+   "strand": "+",
+   "taxid": "410072"
+  },
+  {
+   "accession": "MZ310678.1",
+   "isolate_group": "Coprococcus comes|N92",
+   "label": "Coprococcus comes",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a3f988271d91ef87c914db8a333c6b5",
+   "strain_parsed": "N92",
+   "strand": "+",
+   "taxid": "410072"
+  },
+  {
+   "accession": "MT903129.1",
+   "isolate_group": "Coprococcus comes|35-RX-D5-13",
+   "label": "Coprococcus comes",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1add650170eee1572df9990a73c310ad",
+   "strain_parsed": "35-RX-D5-13",
+   "strand": "+",
+   "taxid": "410072"
+  },
+  {
+   "accession": "MT279655.1",
+   "isolate_group": "Coprococcus comes|RSAA25",
+   "label": "Coprococcus comes",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc866f944ad393c7dd627433e326ad9a",
+   "strain_parsed": "RSAA25",
+   "strand": "+",
+   "taxid": "410072"
+  },
+  {
+   "accession": "NR_044048.1",
+   "isolate_group": "Coprococcus comes|NR_044048.1",
+   "label": "Coprococcus comes",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "543493ada939b0751815183f3fde6538",
+   "strain_parsed": null,
+   "taxid": "410072"
+  },
+  {
+   "accession": "EF031542.1",
+   "isolate_group": "Coprococcus comes|ATCC 27758",
+   "label": "Coprococcus comes",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "543493ada939b0751815183f3fde6538",
+   "strain_parsed": "ATCC 27758",
+   "strand": "+",
+   "taxid": "410072"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_410072.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "410072",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

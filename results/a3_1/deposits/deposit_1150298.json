@@ -1,0 +1,382 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Fusicatenibacter saccharivorans",
+ "n_declared": 18,
+ "n_failed_batches": 0,
+ "n_fetched": 18,
+ "n_listed": 18,
+ "n_pdb_excluded": 0,
+ "n_seq": 18,
+ "n_seq_passing_6_4_evaluated_dimensions": 12,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Fusicatenibacter saccharivorans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978063.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|CLA-JM-H62",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1210,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1210,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c8cb8dac86fb2625554b4cfc7960b63",
+   "strain_parsed": "CLA-JM-H62",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "PP977945.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|CLA-AA-H313",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4948791fe1dfd198fe4df723c647820",
+   "strain_parsed": "CLA-AA-H313",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "OK510317.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|CLA-AA-H252",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1304,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1304,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1151a74863ef92154530a08bdba1593e",
+   "strain_parsed": "CLA-AA-H252",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "MT269542.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|JA74",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61535537e20aad23d3d7ca59ed489142",
+   "strain_parsed": "JA74",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "MT269540.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|JA46",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a39b6c088aab33fa87b685509b9dfea",
+   "strain_parsed": "JA46",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "MT267338.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|JA73",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b351754449e5d0912bf5f0b03ee388a",
+   "strain_parsed": "JA73",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "MT267335.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|JA70",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df996ebc2b6b9e54db1cf2ab41909ac4",
+   "strain_parsed": "JA70",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "MT267296.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|JA65",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbe7415be3531784e83f2c30d117c4a4",
+   "strain_parsed": "JA65",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "MT267295.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|JA46B",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93f64242a917daf5c7f24cbff5c96bb6",
+   "strain_parsed": "JA46B",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "MT266983.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|JA37",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78f4a0231c93f22620576f247088270b",
+   "strain_parsed": "JA37",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "LC515614.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|LC515614.1",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c2844ca934d2b589222576042ec58b8b",
+   "strain_parsed": null,
+   "taxid": "1150298"
+  },
+  {
+   "accession": "NR_114326.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|HT03-11",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5df7570cbacccf9c17ee98837b7cc9e8",
+   "strain_parsed": "HT03-11",
+   "strand": "+",
+   "taxid": "1150298"
+  },
+  {
+   "accession": "AB698915.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|AB698915.1",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "13cab06f50edf63fa1078f60b7a33178",
+   "strain_parsed": null,
+   "taxid": "1150298"
+  },
+  {
+   "accession": "AB698914.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|AB698914.1",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2e31f8c91c49ecd45d6d73420877d27a",
+   "strain_parsed": null,
+   "taxid": "1150298"
+  },
+  {
+   "accession": "AB698913.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|AB698913.1",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6a8560c937f2756e0b5ea471ceae0eb5",
+   "strain_parsed": null,
+   "taxid": "1150298"
+  },
+  {
+   "accession": "AB698912.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|AB698912.1",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f6e10f075ddea19312118eab9f3c0cfa",
+   "strain_parsed": null,
+   "taxid": "1150298"
+  },
+  {
+   "accession": "AB698911.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|AB698911.1",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "16f0f3ae0468f6905b443f5611460783",
+   "strain_parsed": null,
+   "taxid": "1150298"
+  },
+  {
+   "accession": "AB698910.1",
+   "isolate_group": "Fusicatenibacter saccharivorans|AB698910.1",
+   "label": "Fusicatenibacter saccharivorans",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5df7570cbacccf9c17ee98837b7cc9e8",
+   "strain_parsed": null,
+   "taxid": "1150298"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1150298.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1150298",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

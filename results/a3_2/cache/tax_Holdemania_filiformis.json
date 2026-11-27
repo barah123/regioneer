@@ -1,0 +1,91 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.36542
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Holdemania filiformis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "61171"
+   ],
+   "term": "Holdemania filiformis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; Holdemania",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Erysipelotrichaceae",
+    "rank": "family",
+    "taxid": "128827"
+   },
+   {
+    "name": "Holdemania",
+    "rank": "genus",
+    "taxid": "61170"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Holdemania filiformis Willems et al. 1997",
+    "ATCC 51649",
+    "ATCC:51649",
+    "DSM 12042",
+    "DSM:12042",
+    "personal::J1-31B-1",
+    "strain J1-31B-1"
+   ],
+   "Synonym": [
+    "Eubacterium-like group S14"
+   ]
+  },
+  "parent_taxid": "61170",
+  "rank": "species",
+  "scientific_name": "Holdemania filiformis",
+  "taxid": "61171"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "61171"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

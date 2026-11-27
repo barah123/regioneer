@@ -1,0 +1,99 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.466891
+  ],
+  [
+   "infant_gut",
+   0.263473
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Intestinibacter bartlettii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "261299"
+   ],
+   "term": "Intestinibacter bartlettii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Peptostreptococcaceae; Intestinibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Peptostreptococcaceae",
+    "rank": "family",
+    "taxid": "186804"
+   },
+   {
+    "name": "Intestinibacter",
+    "rank": "genus",
+    "taxid": "1505657"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium bartlettii Song et al. 2004",
+    "Intestinibacter bartlettii (Song et al. 2004) Gerritsen et al. 2014",
+    "ATCC BAA-827",
+    "ATCC:BAA-827",
+    "ATCC:BAA:827",
+    "CCUG 48940",
+    "CCUG:48940",
+    "DSM 16795",
+    "DSM:16795",
+    "WAL 16138",
+    "WAL:16138"
+   ],
+   "Synonym": [
+    "Clostridium bartlettii"
+   ]
+  },
+  "parent_taxid": "1505657",
+  "rank": "species",
+  "scientific_name": "Intestinibacter bartlettii",
+  "taxid": "261299"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "261299"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

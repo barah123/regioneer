@@ -1,0 +1,118 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "skin",
+   0.109127
+  ],
+  [
+   "vaginal_PROVISIONAL",
+   0.15625
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella timonensis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Prevotella timonensis"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "386414"
+   ],
+   "reason": "",
+   "term": "Prevotella timonensis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Hoylesella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Hoylesella",
+    "rank": "genus",
+    "taxid": "2974257"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Hoylesella timonensis\" (Glazunova et al. 2007) Hitch et al.",
+    "Hoylesella timonensis (Glazunova et al. 2007) Hitch et al. 2023",
+    "CCUG 50105",
+    "CCUG:50105",
+    "CIP 108522",
+    "CIP:108522",
+    "DSM 22865",
+    "DSM:22865",
+    "JCM 15640",
+    "JCM:15640",
+    "personal::4401737",
+    "strain 4401737"
+   ],
+   "Synonym": [
+    "Prevotella timonensis Glazunova et al. 2007"
+   ]
+  },
+  "parent_taxid": "2974257",
+  "rank": "species",
+  "scientific_name": "Hoylesella timonensis",
+  "taxid": "386414"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "386414"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

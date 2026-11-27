@@ -1,0 +1,187 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Alistipes putredinis",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Alistipes putredinis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978021.1",
+   "isolate_group": "Alistipes putredinis|CLA-JM-H21B",
+   "label": "Alistipes putredinis",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6af3370bfc577079a80dc608ddd883e",
+   "strain_parsed": "CLA-JM-H21B",
+   "strand": "+",
+   "taxid": "28117"
+  },
+  {
+   "accession": "PP978019.1",
+   "isolate_group": "Alistipes putredinis|CLA-JM-H21",
+   "label": "Alistipes putredinis",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6af3370bfc577079a80dc608ddd883e",
+   "strain_parsed": "CLA-JM-H21",
+   "strand": "+",
+   "taxid": "28117"
+  },
+  {
+   "accession": "OK626603.1",
+   "isolate_group": "Alistipes putredinis|JCM 16720",
+   "label": "Alistipes putredinis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0eab6c8b39260bc8a0e8514cba7a121",
+   "strain_parsed": "JCM 16720",
+   "strand": "+",
+   "taxid": "28117"
+  },
+  {
+   "accession": "MT903001.1",
+   "isolate_group": "Alistipes putredinis|CP_SP_D16_80",
+   "label": "Alistipes putredinis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fab09b0bc9c0aef01747192dfd9caee",
+   "strain_parsed": "CP_SP_D16_80",
+   "strand": "+",
+   "taxid": "28117"
+  },
+  {
+   "accession": "NR_113152.1",
+   "isolate_group": "Alistipes putredinis|JCM 16772",
+   "label": "Alistipes putredinis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "44518d9ae31f0c974550846a5841e577",
+   "strain_parsed": "JCM 16772",
+   "strand": "+",
+   "taxid": "28117"
+  },
+  {
+   "accession": "NR_025909.1",
+   "isolate_group": "Alistipes putredinis|ATCC 29800",
+   "label": "Alistipes putredinis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e140b6aaceb2a959099d0091fd56ed83",
+   "strain_parsed": "ATCC 29800",
+   "strand": "+",
+   "taxid": "28117"
+  },
+  {
+   "accession": "AB554232.1",
+   "isolate_group": "Alistipes putredinis|AB554232.1",
+   "label": "Alistipes putredinis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "44518d9ae31f0c974550846a5841e577",
+   "strain_parsed": null,
+   "taxid": "28117"
+  },
+  {
+   "accession": "L16497.1",
+   "isolate_group": "Alistipes putredinis|L16497.1",
+   "label": "Alistipes putredinis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e140b6aaceb2a959099d0091fd56ed83",
+   "strain_parsed": null,
+   "taxid": "28117"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28117.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28117",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

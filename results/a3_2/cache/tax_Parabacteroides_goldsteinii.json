@@ -1,0 +1,109 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.199939
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Parabacteroides goldsteinii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "328812"
+   ],
+   "term": "Parabacteroides goldsteinii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Tannerellaceae; Parabacteroides",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Tannerellaceae",
+    "rank": "family",
+    "taxid": "2005525"
+   },
+   {
+    "name": "Parabacteroides",
+    "rank": "genus",
+    "taxid": "375288"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Bacteroides sp. WAL 12034"
+   ],
+   "Name": [
+    "Parabacteroides goldsteinii (Song et al. 2006) Sakamoto and Benno 2006",
+    "ATCC BAA-1180",
+    "ATCC:BAA-1180",
+    "ATCC:BAA:1180",
+    "CCUG 48944",
+    "CCUG:48944",
+    "DSM 19448",
+    "DSM:19448",
+    "JCM 13446",
+    "JCM:13446",
+    "WAL 12034",
+    "WAL:12034"
+   ],
+   "Synonym": [
+    "Bacteroides goldsteinii Song et al. 2006"
+   ]
+  },
+  "parent_taxid": "375288",
+  "rank": "species",
+  "scientific_name": "Parabacteroides goldsteinii",
+  "taxid": "328812"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "328812"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

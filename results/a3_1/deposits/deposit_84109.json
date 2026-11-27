@@ -1,0 +1,406 @@
+{
+ "habitats": "oral",
+ "label": "Slackia exigua",
+ "n_declared": 19,
+ "n_failed_batches": 0,
+ "n_fetched": 19,
+ "n_listed": 19,
+ "n_pdb_excluded": 0,
+ "n_seq": 19,
+ "n_seq_passing_6_4_evaluated_dimensions": 19,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 16,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Slackia exigua",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW541886.1",
+   "isolate_group": "Slackia exigua|KCOM 3583 (=JS489)",
+   "label": "Slackia exigua",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38ae74d7cd49a3c694f1c9fd6fd068ec",
+   "strain_parsed": "KCOM 3583 (=JS489)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MW541829.1",
+   "isolate_group": "Slackia exigua|KCOM 3570 (=JS476)",
+   "label": "Slackia exigua",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba83f61e16f36a074852c5dd84f993fa",
+   "strain_parsed": "KCOM 3570 (=JS476)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT757906.1",
+   "isolate_group": "Slackia exigua|KCOM 3453 (=JS421)",
+   "label": "Slackia exigua",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5759ab72cabfc5968c2e855b3bb69583",
+   "strain_parsed": "KCOM 3453 (=JS421)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT534038.1",
+   "isolate_group": "Slackia exigua|KCOM 3433 (=JS401)",
+   "label": "Slackia exigua",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1edb6e4ec927c4939987513792a8c62",
+   "strain_parsed": "KCOM 3433 (=JS401)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT505540.1",
+   "isolate_group": "Slackia exigua|KCOM 3368 (=ChDC P010-Tf1)",
+   "label": "Slackia exigua",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48812ea8ebcbf65f0ec384fa2f9bc082",
+   "strain_parsed": "KCOM 3368 (=ChDC P010-Tf1)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT463714.1",
+   "isolate_group": "Slackia exigua|KCOM 3278 (=ChDC P001-Tf3)",
+   "label": "Slackia exigua",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "686b67e582ec2420a091317a7631f95c",
+   "strain_parsed": "KCOM 3278 (=ChDC P001-Tf3)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT463713.1",
+   "isolate_group": "Slackia exigua|KCOM 3276 (=ChDC P001-Tf1)",
+   "label": "Slackia exigua",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14d4ef058caf843997244a6f44948cc8",
+   "strain_parsed": "KCOM 3276 (=ChDC P001-Tf1)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT318592.1",
+   "isolate_group": "Slackia exigua|KCOM 1931 (= ChDC B9)",
+   "label": "Slackia exigua",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "203ace6244604ceeff4b7994d2717986",
+   "strain_parsed": "KCOM 1931 (= ChDC B9)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT318571.1",
+   "isolate_group": "Slackia exigua|KCOM 1901 (= ChDC B617)",
+   "label": "Slackia exigua",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f932b4bf18afd538bdfdf1eaaf502076",
+   "strain_parsed": "KCOM 1901 (= ChDC B617)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT299681.1",
+   "isolate_group": "Slackia exigua|KCOM 1782 (= ChDC B463)",
+   "label": "Slackia exigua",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75dac44fc6c4e1d2ca833b4515889835",
+   "strain_parsed": "KCOM 1782 (= ChDC B463)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT256285.1",
+   "isolate_group": "Slackia exigua|KCOM 2998 (=ChDC B154-II)",
+   "label": "Slackia exigua",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec40c0f6a7e3b20311f539077fbb5468",
+   "strain_parsed": "KCOM 2998 (=ChDC B154-II)",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "MT239498.1",
+   "isolate_group": "Slackia exigua|KCOM 2945",
+   "label": "Slackia exigua",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4880939d428356013ddabbeeb28dfcee",
+   "strain_parsed": "KCOM 2945",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "NR_024952.1",
+   "isolate_group": "Slackia exigua|NR_024952.1",
+   "label": "Slackia exigua",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "af66d89604eaf49ba11bf704d01db20d",
+   "strain_parsed": null,
+   "taxid": "84109"
+  },
+  {
+   "accession": "KU550134.1",
+   "isolate_group": "Slackia exigua|BPG3",
+   "label": "Slackia exigua",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8eb28861ca3f4d2fb9dc40fc847f279b",
+   "strain_parsed": "BPG3",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "KT989507.1",
+   "isolate_group": "Slackia exigua|IR-TUMS",
+   "label": "Slackia exigua",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8eb28861ca3f4d2fb9dc40fc847f279b",
+   "strain_parsed": "IR-TUMS",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "LC007113.1",
+   "isolate_group": "Slackia exigua|LC007113.1",
+   "label": "Slackia exigua",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8eb28861ca3f4d2fb9dc40fc847f279b",
+   "strain_parsed": null,
+   "taxid": "84109"
+  },
+  {
+   "accession": "GU395300.1",
+   "isolate_group": "Slackia exigua|07-1951",
+   "label": "Slackia exigua",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0b3f11c961006515608604eeb073eb1",
+   "strain_parsed": "07-1951",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "GU395299.1",
+   "isolate_group": "Slackia exigua|07-2037",
+   "label": "Slackia exigua",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5a3098d5667424f06a656f39086a0c9",
+   "strain_parsed": "07-2037",
+   "strand": "+",
+   "taxid": "84109"
+  },
+  {
+   "accession": "AF101240.1",
+   "isolate_group": "Slackia exigua|AF101240.1",
+   "label": "Slackia exigua",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "af66d89604eaf49ba11bf704d01db20d",
+   "strain_parsed": null,
+   "taxid": "84109"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_84109.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "84109",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

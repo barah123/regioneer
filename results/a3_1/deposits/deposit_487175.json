@@ -1,0 +1,248 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Parasutterella excrementihominis",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Parasutterella excrementihominis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ236798.1",
+   "isolate_group": "Parasutterella excrementihominis|C5-N-0-1-12",
+   "label": "Parasutterella excrementihominis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c1cdfae31b47cf1343ab496bbaa2ccd",
+   "strain_parsed": "C5-N-0-1-12",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "PQ236560.1",
+   "isolate_group": "Parasutterella excrementihominis|C4-N-0-4-40",
+   "label": "Parasutterella excrementihominis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "72e761ee254fcfd6acfd7095b27b4eb9",
+   "strain_parsed": "C4-N-0-4-40",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "PQ222793.1",
+   "isolate_group": "Parasutterella excrementihominis|D17-N-17-36",
+   "label": "Parasutterella excrementihominis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db0e6530036261f9ebcc7cedd980a6e0",
+   "strain_parsed": "D17-N-17-36",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "PQ222789.1",
+   "isolate_group": "Parasutterella excrementihominis|D17-N-0-50",
+   "label": "Parasutterella excrementihominis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fc117d4e5f288277d59c007519831a6",
+   "strain_parsed": "D17-N-0-50",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "PQ222778.1",
+   "isolate_group": "Parasutterella excrementihominis|D17-N-0-29",
+   "label": "Parasutterella excrementihominis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fc117d4e5f288277d59c007519831a6",
+   "strain_parsed": "D17-N-0-29",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "PQ222472.1",
+   "isolate_group": "Parasutterella excrementihominis|D6-N-0-92",
+   "label": "Parasutterella excrementihominis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9bbe1439aedfacebd7e59045606db2d",
+   "strain_parsed": "D6-N-0-92",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "PP512874.1",
+   "isolate_group": "Parasutterella excrementihominis|32-32",
+   "label": "Parasutterella excrementihominis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2fdd532575b6a630c44368e4d4cb4e1",
+   "strain_parsed": "32-32",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "PP512866.1",
+   "isolate_group": "Parasutterella excrementihominis|28-76",
+   "label": "Parasutterella excrementihominis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c21f8f64c929d8a67a2af1f348ea4ce0",
+   "strain_parsed": "28-76",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "MT903196.1",
+   "isolate_group": "Parasutterella excrementihominis|6GAMF-DE-D20-16",
+   "label": "Parasutterella excrementihominis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe42cbd17a3071c63248831dd400a3bb",
+   "strain_parsed": "6GAMF-DE-D20-16",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "NR_041667.1",
+   "isolate_group": "Parasutterella excrementihominis|YIT 11859",
+   "label": "Parasutterella excrementihominis",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffa702e378bf04f6cd94387d1d0a374c",
+   "strain_parsed": "YIT 11859",
+   "strand": "+",
+   "taxid": "487175"
+  },
+  {
+   "accession": "AB370250.1",
+   "isolate_group": "Parasutterella excrementihominis|AB370250.1",
+   "label": "Parasutterella excrementihominis",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ffa702e378bf04f6cd94387d1d0a374c",
+   "strain_parsed": null,
+   "taxid": "487175"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_487175.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "487175",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

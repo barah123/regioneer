@@ -1,0 +1,828 @@
+{
+ "habitats": "oral",
+ "label": "Granulicatella adiacens",
+ "n_declared": 40,
+ "n_failed_batches": 0,
+ "n_fetched": 40,
+ "n_listed": 40,
+ "n_pdb_excluded": 0,
+ "n_seq": 40,
+ "n_seq_passing_6_4_evaluated_dimensions": 33,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 39,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Granulicatella adiacens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP952375.1",
+   "isolate_group": "Granulicatella adiacens|LBVP 094/21",
+   "label": "Granulicatella adiacens",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "NRSWY",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2425518b8ede401bca6abdaa0002952c",
+   "strain_parsed": "LBVP 094/21",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "PX419579.1",
+   "isolate_group": "Granulicatella adiacens|29975",
+   "label": "Granulicatella adiacens",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cff0991ba56bd7531500516f465a1b75",
+   "strain_parsed": "29975",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "PV575346.1",
+   "isolate_group": "Granulicatella adiacens|Y2",
+   "label": "Granulicatella adiacens",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dc1bafad3d0aa1e634a2b090ee37565",
+   "strain_parsed": "Y2",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "PV270541.1",
+   "isolate_group": "Granulicatella adiacens|26200",
+   "label": "Granulicatella adiacens",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b9e31e5b119093609a00736ed20633f",
+   "strain_parsed": "26200",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "ON055691.1",
+   "isolate_group": "Granulicatella adiacens|RMB096",
+   "label": "Granulicatella adiacens",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e1cdc0f1efb332718cb4d36c60a07a9",
+   "strain_parsed": "RMB096",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MW730612.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 4019 (=ChDC P050-Tf5)",
+   "label": "Granulicatella adiacens",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "753e117f2321551f2adcd1319a6f84c0",
+   "strain_parsed": "KCOM 4019 (=ChDC P050-Tf5)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MW680854.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 3854 (=ChDC P036-Tf2-1)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "364396be12f3110c0b27df0601b426ec",
+   "strain_parsed": "KCOM 3854 (=ChDC P036-Tf2-1)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MW680853.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 3853 (=ChDC P036-Tf2)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1ae5855b7bd683de950edd257245701",
+   "strain_parsed": "KCOM 3853 (=ChDC P036-Tf2)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MW555232.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 2925 (= JS102)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8fb1f857c8cf2f389db3a6b996418b1d",
+   "strain_parsed": "KCOM 2925 (= JS102)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MW412570.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 2866 (= JS47)",
+   "label": "Granulicatella adiacens",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91f96ded1202abef6d46145e66c7a57d",
+   "strain_parsed": "KCOM 2866 (= JS47)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT535880.1",
+   "isolate_group": "Granulicatella adiacens|PL434",
+   "label": "Granulicatella adiacens",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b7b5859258e9cbdeb9989bc0598d9b6",
+   "strain_parsed": "PL434",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT807810.1",
+   "isolate_group": "Granulicatella adiacens|106.3T",
+   "label": "Granulicatella adiacens",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3fd5759f366820af4d26b63d58787a1",
+   "strain_parsed": "106.3T",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT807638.1",
+   "isolate_group": "Granulicatella adiacens|28.3T",
+   "label": "Granulicatella adiacens",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3763035c04e980bd3e5ac3c8b5bb72c8",
+   "strain_parsed": "28.3T",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT807463.1",
+   "isolate_group": "Granulicatella adiacens|444.4",
+   "label": "Granulicatella adiacens",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed7381a24848725ba4aac39b7055747f",
+   "strain_parsed": "444.4",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT807389.1",
+   "isolate_group": "Granulicatella adiacens|393.1",
+   "label": "Granulicatella adiacens",
+   "length": 1317,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1317,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb477cc62bedd8bacdfa69249eed872c",
+   "strain_parsed": "393.1",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT807388.1",
+   "isolate_group": "Granulicatella adiacens|391.4",
+   "label": "Granulicatella adiacens",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a00b84442b078ab2179d852044322e5e",
+   "strain_parsed": "391.4",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MK330514.1",
+   "isolate_group": "Granulicatella adiacens|DSM 9848",
+   "label": "Granulicatella adiacens",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3bd039c53d3a07ce1e0dd6f44a8aa7e",
+   "strain_parsed": "DSM 9848",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT459366.1",
+   "isolate_group": "Granulicatella adiacens|4999",
+   "label": "Granulicatella adiacens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a58ab0b34652352c88fe73639b57808",
+   "strain_parsed": "4999",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT459226.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 2119 (= ChDC B770)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "558bcedcd2c7e6b49cb802df8dc76ecb",
+   "strain_parsed": "KCOM 2119 (= ChDC B770)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT445015.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 2023 (= ChDC B107)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "102fdcb44e90c144d5924fbbbef99769",
+   "strain_parsed": "KCOM 2023 (= ChDC B107)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT318518.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1840 (= ChDC B549)",
+   "label": "Granulicatella adiacens",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9172c18b618676441f87ef74da7dbb5c",
+   "strain_parsed": "KCOM 1840 (= ChDC B549)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT275665.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1705 (= ChDC B418)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e36f1e025c8579a2eae0813b6744453",
+   "strain_parsed": "KCOM 1705 (= ChDC B418)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT269320.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1539 (= ChDC B712)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0d5ffae57dbe54d8aae5ef84fd2d76d",
+   "strain_parsed": "KCOM 1539 (= ChDC B712)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT269319.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1538 (= ChDC B711)",
+   "label": "Granulicatella adiacens",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3ec82cd70534c2ba7885cdd3dd8a51c",
+   "strain_parsed": "KCOM 1538 (= ChDC B711)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT261848.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1519 (= ChDC B692)",
+   "label": "Granulicatella adiacens",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56b518bda91393570bb35d175a182bb4",
+   "strain_parsed": "KCOM 1519 (= ChDC B692)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT256281.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1435 (= ChDC B332)",
+   "label": "Granulicatella adiacens",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfaef168d8352f24bd1b397b13f54b6b",
+   "strain_parsed": "KCOM 1435 (= ChDC B332)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT256204.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1376 (= ChDC B228)",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4bce0e854e1ca3a7af586f8a4046e9b",
+   "strain_parsed": "KCOM 1376 (= ChDC B228)",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT239534.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 1211",
+   "label": "Granulicatella adiacens",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c31b71d22e64d124dbc41c749e2379e3",
+   "strain_parsed": "KCOM 1211",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT233329.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 2936",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "962bd234cbc375b331cb493fde7c8bea",
+   "strain_parsed": "KCOM 2936",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MT233319.1",
+   "isolate_group": "Granulicatella adiacens|KCOM 2933",
+   "label": "Granulicatella adiacens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9d2c1092abca62ac204164574ec8446",
+   "strain_parsed": "KCOM 2933",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "NR_025862.1",
+   "isolate_group": "Granulicatella adiacens|GIFU 12706",
+   "label": "Granulicatella adiacens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4ea5700fe797ed57dca02fd671a6c3b",
+   "strain_parsed": "GIFU 12706",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MH930448.1",
+   "isolate_group": "Granulicatella adiacens|LPB0228",
+   "label": "Granulicatella adiacens",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0501a5c92aacd1e1067f173964a0719",
+   "strain_parsed": "LPB0228",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "MH424528.1",
+   "isolate_group": "Granulicatella adiacens|MS8B",
+   "label": "Granulicatella adiacens",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "17b6900faec8053573a89c0af6b7ccf3",
+   "strain_parsed": "MS8B",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "LC125191.1",
+   "isolate_group": "Granulicatella adiacens|LC125191.1",
+   "label": "Granulicatella adiacens",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dad5b8a73106f5150e92e3bb7f6b8268",
+   "strain_parsed": null,
+   "taxid": "46124"
+  },
+  {
+   "accession": "AY879305.1",
+   "isolate_group": "Granulicatella adiacens|04424062",
+   "label": "Granulicatella adiacens",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "166faf0fd1cd681a4f380c40b6f6de78",
+   "strain_parsed": "04424062",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "AY879304.1",
+   "isolate_group": "Granulicatella adiacens|04356101",
+   "label": "Granulicatella adiacens",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af57a0faee2e49c8a0659ad0d863cbae",
+   "strain_parsed": "04356101",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "AY879303.1",
+   "isolate_group": "Granulicatella adiacens|04305056",
+   "label": "Granulicatella adiacens",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0113c4df8d0a01e2ecc98ea695189a2f",
+   "strain_parsed": "04305056",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "AY879302.1",
+   "isolate_group": "Granulicatella adiacens|02357001",
+   "label": "Granulicatella adiacens",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ae795bc829badc3bca7a9a7ba91a3bb",
+   "strain_parsed": "02357001",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "AY879300.1",
+   "isolate_group": "Granulicatella adiacens|03385274",
+   "label": "Granulicatella adiacens",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86966d25dba3f0c04ed3db8468245198",
+   "strain_parsed": "03385274",
+   "strand": "+",
+   "taxid": "46124"
+  },
+  {
+   "accession": "AY879299.1",
+   "isolate_group": "Granulicatella adiacens|03252090",
+   "label": "Granulicatella adiacens",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfed524cd1f0130b4de855b745a6896a",
+   "strain_parsed": "03252090",
+   "strand": "+",
+   "taxid": "46124"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_46124.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "46124",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

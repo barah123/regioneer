@@ -1,0 +1,116 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.115328
+  ],
+  [
+   "infant_gut",
+   0.11976
+  ],
+  [
+   "oral",
+   0.787631
+  ],
+  [
+   "skin",
+   0.261905
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus infantis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "68892"
+   ],
+   "term": "Streptococcus infantis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus infantis Kawamura et al. 1998",
+    "ATCC 700779",
+    "ATCC:700779",
+    "BCCM/LMG:18720",
+    "CCUG 39817",
+    "CCUG:39817",
+    "CIP 105949",
+    "CIP:105949",
+    "DSM 12492",
+    "DSM:12492",
+    "GTC 849",
+    "GTC:849",
+    "JCM 10157",
+    "JCM:10157",
+    "LMG 18720",
+    "LMG:18720",
+    "NCTC 13771",
+    "NCTC-13771",
+    "NCTC13771",
+    "NCTC:13771",
+    "NCTC:13771",
+    "personal::O-122",
+    "strain O-122"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus infantis",
+  "taxid": "68892"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "68892"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,801 @@
+{
+ "habitats": "oral",
+ "label": "Campylobacter gracilis",
+ "n_declared": 39,
+ "n_failed_batches": 0,
+ "n_fetched": 39,
+ "n_listed": 39,
+ "n_pdb_excluded": 0,
+ "n_seq": 39,
+ "n_seq_passing_6_4_evaluated_dimensions": 37,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 31,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 8,
+ "ncbi_name": "Campylobacter gracilis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW730628.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 4023 (=ChDC P051Pg2)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21fb889610505831152ac33df30461cd",
+   "strain_parsed": "KCOM 4023 (=ChDC P051Pg2)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW725159.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3956 (=ChDC P041-Tf9)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a970d2b90eceb0ea30d999319fb24ed",
+   "strain_parsed": "KCOM 3956 (=ChDC P041-Tf9)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW717452.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3944",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7668ed8fd4337c8c0643ed174d283ca3",
+   "strain_parsed": "KCOM 3944",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW663933.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3842 (=ChDC P035-Tf2)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93e899f722f8538c90b51ae47fa3e794",
+   "strain_parsed": "KCOM 3842 (=ChDC P035-Tf2)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW652649.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3782 (= JS638)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "012e4e13430bbbd7417f9ab56867c883",
+   "strain_parsed": "KCOM 3782 (= JS638)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW652560.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3772 (= JS628)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ae4de9da9f3b2b956a9e5df71187367",
+   "strain_parsed": "KCOM 3772 (= JS628)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW599805.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3826 (=ChDC P033-Tf5)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aeee93ee7fa19f3b69a2f95b448d8135",
+   "strain_parsed": "KCOM 3826 (=ChDC P033-Tf5)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW570868.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3689 (= JS553)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dd91cfef25f28ed3c71f3164d7f29a6",
+   "strain_parsed": "KCOM 3689 (= JS553)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW570827.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3681 (= JS545)",
+   "label": "Campylobacter gracilis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d2042044793aea7c6722e68f5c5cbe4",
+   "strain_parsed": "KCOM 3681 (= JS545)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW563759.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3652 (=JS530)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9af2671307698ec2cb8d8e35a7e1887a",
+   "strain_parsed": "KCOM 3652 (=JS530)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW555277.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3623 (=ChDC P022-Td2)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85a88353a51b206d52b7cb8ade5ce028",
+   "strain_parsed": "KCOM 3623 (=ChDC P022-Td2)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW534687.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3555 (=JS461)",
+   "label": "Campylobacter gracilis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f99661dcd5437b21d90dab45762da86",
+   "strain_parsed": "KCOM 3555 (=JS461)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW474858.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3507 (=ChDC P020-Td2)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7668ed8fd4337c8c0643ed174d283ca3",
+   "strain_parsed": "KCOM 3507 (=ChDC P020-Td2)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW449610.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 2894 (= JS75)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba496c6f0bdeef3e8d62eef1b21e2e34",
+   "strain_parsed": "KCOM 2894 (= JS75)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MW440521.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3474 (=ChDC P016-Td2)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87620128a90c3e18c45ca1f150dc800b",
+   "strain_parsed": "KCOM 3474 (=ChDC P016-Td2)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT525220.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3409 (=ChDC P014-Td6)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3f83b7d29e8731a41976b3e5cda806c",
+   "strain_parsed": "KCOM 3409 (=ChDC P014-Td6)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT509818.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3389 (=ChDC P012-1)",
+   "label": "Campylobacter gracilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41b19c0b31950d29e0ce646134d1a6f9",
+   "strain_parsed": "KCOM 3389 (=ChDC P012-1)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT505506.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3355 (=ChDC P007-Td3)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edd9a9e15aff139b20c5899d3bb366cc",
+   "strain_parsed": "KCOM 3355 (=ChDC P007-Td3)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT505496.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3349 (=ChDC P008-Td1)",
+   "label": "Campylobacter gracilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0ccab681dd08e7cff2d8a019ca9cd66",
+   "strain_parsed": "KCOM 3349 (=ChDC P008-Td1)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT471995.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3294 (=ChDC P002-Td2)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5cf7a33d9cbb1094133daaa123da208",
+   "strain_parsed": "KCOM 3294 (=ChDC P002-Td2)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT464458.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 3292 (=ChDC P001-Td2)",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "030e9e1328973d3140965ce849f0000a",
+   "strain_parsed": "KCOM 3292 (=ChDC P001-Td2)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT453893.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 2089 (= ChDC B541)",
+   "label": "Campylobacter gracilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b06028d33846974a82bf23a0a97c9749",
+   "strain_parsed": "KCOM 2089 (= ChDC B541)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT256192.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 2989 (=JS166)",
+   "label": "Campylobacter gracilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "298a7b0a03e17b29efb61d9c7688d926",
+   "strain_parsed": "KCOM 2989 (=JS166)",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "MT242534.1",
+   "isolate_group": "Campylobacter gracilis|KCOM 2985",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a19caa22335e5c4fb0162a70f968707",
+   "strain_parsed": "KCOM 2985",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "NR_118516.1",
+   "isolate_group": "Campylobacter gracilis|ATCC 33236",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c0b1dc6bd1c69d4927426b02014845e",
+   "strain_parsed": "ATCC 33236",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "NR_043605.1",
+   "isolate_group": "Campylobacter gracilis|ATCC 33236",
+   "label": "Campylobacter gracilis",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "145cf0ad5643302c33abc982d64d5219",
+   "strain_parsed": "ATCC 33236",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "LC383816.1",
+   "isolate_group": "Campylobacter gracilis|LC383816.1",
+   "label": "Campylobacter gracilis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "37c552c673ccd95719bf4add00a4f6a8",
+   "strain_parsed": null,
+   "taxid": "824"
+  },
+  {
+   "accession": "LC383815.1",
+   "isolate_group": "Campylobacter gracilis|LC383815.1",
+   "label": "Campylobacter gracilis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4c4bf5b02b7af2f2466cdc93725d24dd",
+   "strain_parsed": null,
+   "taxid": "824"
+  },
+  {
+   "accession": "KX096283.1",
+   "isolate_group": "Campylobacter gracilis|KX096283.1",
+   "label": "Campylobacter gracilis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "873de062063d9cb9a661e89545795801",
+   "strain_parsed": null,
+   "taxid": "824"
+  },
+  {
+   "accession": "KX096273.1",
+   "isolate_group": "Campylobacter gracilis|KX096273.1",
+   "label": "Campylobacter gracilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "072c92cdaad4127c4ccf2129976f7af3",
+   "strain_parsed": null,
+   "taxid": "824"
+  },
+  {
+   "accession": "JX912515.1",
+   "isolate_group": "Campylobacter gracilis|ATCC 33236",
+   "label": "Campylobacter gracilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c0b1dc6bd1c69d4927426b02014845e",
+   "strain_parsed": "ATCC 33236",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "AB971815.1",
+   "isolate_group": "Campylobacter gracilis|AB971815.1",
+   "label": "Campylobacter gracilis",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "19d93bf944354a22d2f0025877c0d27a",
+   "strain_parsed": null,
+   "taxid": "824"
+  },
+  {
+   "accession": "DQ174168.1",
+   "isolate_group": "Campylobacter gracilis|ATCC 33236",
+   "label": "Campylobacter gracilis",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "145cf0ad5643302c33abc982d64d5219",
+   "strain_parsed": "ATCC 33236",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "AF550658.1",
+   "isolate_group": "Campylobacter gracilis|CCUG 27721",
+   "label": "Campylobacter gracilis",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff8fdd17a0e57978527748c2fbd662db",
+   "strain_parsed": "CCUG 27721",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "AF550657.1",
+   "isolate_group": "Campylobacter gracilis|CCUG 13143",
+   "label": "Campylobacter gracilis",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a2af8e6fbd5ff0762e9a20b3017dfa4",
+   "strain_parsed": "CCUG 13143",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "AF550656.1",
+   "isolate_group": "Campylobacter gracilis|LMG 7616",
+   "label": "Campylobacter gracilis",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43e370742eaa3556bc157cb7dbb59e9d",
+   "strain_parsed": "LMG 7616",
+   "strand": "+",
+   "taxid": "824"
+  },
+  {
+   "accession": "AB663242.1",
+   "isolate_group": "Campylobacter gracilis|AB663242.1",
+   "label": "Campylobacter gracilis",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "41b97b2fcf103f264a4ce117fcb62196",
+   "strain_parsed": null,
+   "taxid": "824"
+  },
+  {
+   "accession": "L37787.1",
+   "isolate_group": "Campylobacter gracilis|L37787.1",
+   "label": "Campylobacter gracilis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dfb7b0e860fcd4565ee0997244c9176d",
+   "strain_parsed": null,
+   "taxid": "824"
+  },
+  {
+   "accession": "L04320.1",
+   "isolate_group": "Campylobacter gracilis|L04320.1",
+   "label": "Campylobacter gracilis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8bc4e52c92c4eb4e4227727c6ed7ab56",
+   "strain_parsed": null,
+   "taxid": "824"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_824.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "824",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

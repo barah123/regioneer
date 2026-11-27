@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.834519
+  ],
+  [
+   "infant_gut",
+   0.236028
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Roseburia inulinivorans",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "360807"
+   ],
+   "term": "Roseburia inulinivorans"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Roseburia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Roseburia",
+    "rank": "genus",
+    "taxid": "841"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "butyrate-producing bacterium A2-194",
+    "butyrate-producing bacterium L1-83"
+   ],
+   "Name": [
+    "Roseburia inulinivorans Duncan et al. 2006",
+    "DSM 16841",
+    "DSM:16841",
+    "NCIMB 14030",
+    "NCIMB:14030",
+    "personal::A2-194",
+    "strain A2-194"
+   ]
+  },
+  "parent_taxid": "841",
+  "rank": "species",
+  "scientific_name": "Roseburia inulinivorans",
+  "taxid": "360807"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "360807"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

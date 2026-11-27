@@ -1,0 +1,3656 @@
+{
+ "habitats": "oral",
+ "label": "Fusobacterium nucleatum",
+ "n_declared": 183,
+ "n_failed_batches": 0,
+ "n_fetched": 183,
+ "n_listed": 183,
+ "n_pdb_excluded": 0,
+ "n_seq": 183,
+ "n_seq_passing_6_4_evaluated_dimensions": 157,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 150,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 33,
+ "ncbi_name": "Fusobacterium nucleatum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "AB971819.1",
+   "isolate_group": "Fusobacterium nucleatum|AB971819.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "09912826af06870ed52653b7b7f55c06",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "AB540989.1",
+   "isolate_group": "Fusobacterium nucleatum|AB540989.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "933660f4220f345a1de1575076c96011",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "PZ730504.1",
+   "isolate_group": "Fusobacterium nucleatum|27302",
+   "label": "Fusobacterium nucleatum",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8e6e970c03a4c732006852ef5004656",
+   "strain_parsed": "27302",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "PZ117465.1",
+   "isolate_group": "Fusobacterium nucleatum|TS5",
+   "label": "Fusobacterium nucleatum",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15a3790c89f8b1f2d4d1af693ba84b0e",
+   "strain_parsed": "TS5",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "PQ764153.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F311",
+   "label": "Fusobacterium nucleatum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9b95383d42f333d674e85ade224dcfd",
+   "strain_parsed": "ChDC F311",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OR398761.1",
+   "isolate_group": "Fusobacterium nucleatum|F51",
+   "label": "Fusobacterium nucleatum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa8ee9119bf4844d42039a0abd38ab04",
+   "strain_parsed": "F51",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP107897.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn6",
+   "label": "Fusobacterium nucleatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c78bf061c16beae9be309dffa0e465cb",
+   "strain_parsed": "JD-Fn6",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP107896.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn3",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f79469db485aa4f5e599574100e6289",
+   "strain_parsed": "JD-Fn3",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP051099.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn8",
+   "label": "Fusobacterium nucleatum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "105a7cdd5ad76a22cc43e49bf1477afa",
+   "strain_parsed": "JD-Fn8",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP051098.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn7",
+   "label": "Fusobacterium nucleatum",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a505ccab98c7ab51a78c186eeee3389e",
+   "strain_parsed": "JD-Fn7",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP051097.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn5",
+   "label": "Fusobacterium nucleatum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b187b583f8f641c31d5bb167e2d9172",
+   "strain_parsed": "JD-Fn5",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP051096.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn4",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e84eb6edd7f004ee8c1d158863a8523f",
+   "strain_parsed": "JD-Fn4",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP051095.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn2",
+   "label": "Fusobacterium nucleatum",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4c76ef2bfc5b7369039d7720c409480",
+   "strain_parsed": "JD-Fn2",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OP051094.1",
+   "isolate_group": "Fusobacterium nucleatum|JD-Fn1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc37a2e8991a8ca72305024b695099bb",
+   "strain_parsed": "JD-Fn1",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "ON864055.1",
+   "isolate_group": "Fusobacterium nucleatum|SSFN3",
+   "label": "Fusobacterium nucleatum",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a762e5f7d370de3442f6320dabfd3b59",
+   "strain_parsed": "SSFN3",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "ON864054.1",
+   "isolate_group": "Fusobacterium nucleatum|SSFN2",
+   "label": "Fusobacterium nucleatum",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "31ef564abb68743c462360caffc7c48f",
+   "strain_parsed": "SSFN2",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "ON864053.1",
+   "isolate_group": "Fusobacterium nucleatum|SSFN1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "503ffe1543bc9a50435248583aac00f5",
+   "strain_parsed": "SSFN1",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_117841.1",
+   "isolate_group": "Fusobacterium nucleatum|NR_117841.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5548d16d3256efc12045d5e3584b337b",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_117290.1",
+   "isolate_group": "Fusobacterium nucleatum|NR_117290.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "890a64f85e4c1723cd4bd57cc970ab61",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_115068.1",
+   "isolate_group": "Fusobacterium nucleatum|DSM 19508",
+   "label": "Fusobacterium nucleatum",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b1d0a74f0a855ac9224a73e6016277f",
+   "strain_parsed": "DSM 19508",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "OL477529.1",
+   "isolate_group": "Fusobacterium nucleatum|OL477529.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "15142b36c1504ac2a0d7168c57cdd3e1",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "MW729390.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3973 (=ChDC P045-Pg3)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "488ef805e72742cb923cd4a62d8453aa",
+   "strain_parsed": "KCOM 3973 (=ChDC P045-Pg3)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW687116.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3933 (=ChDC P038-Pg4)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bddc9e508726ba95279bc15ad28f85e8",
+   "strain_parsed": "KCOM 3933 (=ChDC P038-Pg4)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW659081.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3838 (=ChDC P035-Pg2)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "035f7969eb82e6c7cac050137efe35c8",
+   "strain_parsed": "KCOM 3838 (=ChDC P035-Pg2)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW652663.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3788 (= JS644)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdeecdc3abe611395f9cc49aad9745c5",
+   "strain_parsed": "KCOM 3788 (= JS644)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW647711.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3756 (= JS612)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29b4bd076e9df5827f1e7ce5a4919f03",
+   "strain_parsed": "KCOM 3756 (= JS612)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW567136.1",
+   "isolate_group": "Fusobacterium nucleatum|c15Ua_6_AN",
+   "label": "Fusobacterium nucleatum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "610d29a14a7551d5ac894c0d9b2ad91a",
+   "strain_parsed": "c15Ua_6_AN",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW599795.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3820 (=ChDC P033-Pg3)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f3a23970887c36aa36e6042ec75ce39",
+   "strain_parsed": "KCOM 3820 (=ChDC P033-Pg3)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW581930.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3799 (=ChDC P031-Pg3)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98cf6c1066b3526c522e55c990c9582a",
+   "strain_parsed": "KCOM 3799 (=ChDC P031-Pg3)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW581911.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3739 (= JS603)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07b4921a727570c811778b45c6a662ec",
+   "strain_parsed": "KCOM 3739 (= JS603)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW578846.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3713 (= JS577)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1af94d2cf98a6ba9f0d0312bac74002d",
+   "strain_parsed": "KCOM 3713 (= JS577)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW563936.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2909 (= JS90)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52c450b63d4cb6058218b51467d129a5",
+   "strain_parsed": "KCOM 2909 (= JS90)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW563935.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2902 (= JS83)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fc2a568e8ad3bcf502702b55313ab79",
+   "strain_parsed": "KCOM 2902 (= JS83)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW563866.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2855 (= JS36)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bef780b1173f7ed2a2deacb2936f97a",
+   "strain_parsed": "KCOM 2855 (= JS36)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW563865.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2853 (= JS34)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3f703697db5722ade18a0081989a182",
+   "strain_parsed": "KCOM 2853 (= JS34)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW559228.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2312 (= ChDC PV-F7)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60afe054ed3d9980087899528ee10b47",
+   "strain_parsed": "KCOM 2312 (= ChDC PV-F7)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW559225.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2250 (= ChDC F8)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "717dac5bf42194ca06ea4dc6f6da1386",
+   "strain_parsed": "KCOM 2250 (= ChDC F8)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW444860.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3486 (=ChDC P017-Td2)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5888dfc2f74e644a9b1aae7e942d2545",
+   "strain_parsed": "KCOM 3486 (=ChDC P017-Td2)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW418075.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2885 (= JS66)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7909fa71081dd8e35b373c5732239344",
+   "strain_parsed": "KCOM 2885 (= JS66)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW418072.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2883 (= JS64)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03717b19b1a8774eb511d48e4b0f13e6",
+   "strain_parsed": "KCOM 2883 (= JS64)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MW418031.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2880 (= JS61)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed24bf133fccfe66d88c45240b5faed9",
+   "strain_parsed": "KCOM 2880 (= JS61)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MK838562.1",
+   "isolate_group": "Fusobacterium nucleatum|UC01",
+   "label": "Fusobacterium nucleatum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c1304e91eb9636a6206af2a8df0b406",
+   "strain_parsed": "UC01",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT505561.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3370 (=ChDC P010-Tf4)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8426a623b14dd2076fcae637d388dc4",
+   "strain_parsed": "KCOM 3370 (=ChDC P010-Tf4)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT498456.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3340 (=ChDC P007-Td1)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8295879d34da4736c54dead0144f2f7",
+   "strain_parsed": "KCOM 3340 (=ChDC P007-Td1)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT482608.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3321 (=ChDC P005-Td4)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30efe4ce05de68205976e4761981e3af",
+   "strain_parsed": "KCOM 3321 (=ChDC P005-Td4)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT459287.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 3240 (=JS347)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2563163c2a0704fec1e2362baca90b6",
+   "strain_parsed": "KCOM 3240 (=JS347)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT433821.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 1993 (= ChDC B77)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5301b5fed750205286cb0388a284fbd3",
+   "strain_parsed": "KCOM 1993 (= ChDC B77)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT328714.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 1986 (= ChDC B70)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d439cd8b8a699aef77b5e1a1f389711e",
+   "strain_parsed": "KCOM 1986 (= ChDC B70)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT318431.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 1801 (= ChDC B478)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fcf817d9ac2bc53407c65779862a5a2",
+   "strain_parsed": "KCOM 1801 (= ChDC B478)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT256203.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2995 (=JS172)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f870372756f2988b075febf75eed86bf",
+   "strain_parsed": "KCOM 2995 (=JS172)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT256191.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2988 (=JS165)",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1c7d91413737b3c2fe5115e236373f3",
+   "strain_parsed": "KCOM 2988 (=JS165)",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT239496.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2944",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "378e3c1f1e185b39d16f9cc85477d386",
+   "strain_parsed": "KCOM 2944",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT239492.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2943",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3dc3f8d019d2347cec4c46e32862c5a",
+   "strain_parsed": "KCOM 2943",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT233341.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2939",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10584680cd9b66eadaec586914ceb7fb",
+   "strain_parsed": "KCOM 2939",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MT233310.1",
+   "isolate_group": "Fusobacterium nucleatum|KCOM 2931",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2696083293b12b601f69b649160ee35d",
+   "strain_parsed": "KCOM 2931",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "MN988852.1",
+   "isolate_group": "Fusobacterium nucleatum|GS17A",
+   "label": "Fusobacterium nucleatum",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b70290df1deb281ad661d733e8206efb",
+   "strain_parsed": "GS17A",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_117840.1",
+   "isolate_group": "Fusobacterium nucleatum|ATCC 49256",
+   "label": "Fusobacterium nucleatum",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6766bfc6028d982626f50780fd26ad6b",
+   "strain_parsed": "ATCC 49256",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_117289.1",
+   "isolate_group": "Fusobacterium nucleatum|ATCC 49256",
+   "label": "Fusobacterium nucleatum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6450b046ccf241cb4877223b8a8b2131",
+   "strain_parsed": "ATCC 49256",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_117287.1",
+   "isolate_group": "Fusobacterium nucleatum|NR_117287.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "40014fe380d60d7208747ceec04c21aa",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_115069.1",
+   "isolate_group": "Fusobacterium nucleatum|DSM 19507",
+   "label": "Fusobacterium nucleatum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f496293c91de0f96ced5fde8711d43df",
+   "strain_parsed": "DSM 19507",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_114702.1",
+   "isolate_group": "Fusobacterium nucleatum|NR_114702.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "959b4ef6515129b065bb6a93b3a28150",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_113198.1",
+   "isolate_group": "Fusobacterium nucleatum|JCM 8532",
+   "label": "Fusobacterium nucleatum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e531368b3429223106fa1d8b1ce3b5b",
+   "strain_parsed": "JCM 8532",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_113040.1",
+   "isolate_group": "Fusobacterium nucleatum|JCM 11024",
+   "label": "Fusobacterium nucleatum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "933660f4220f345a1de1575076c96011",
+   "strain_parsed": "JCM 11024",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_074412.1",
+   "isolate_group": "Fusobacterium nucleatum|NR_074412.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c6692b9c2801832079fcfa1d2204910b",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_025290.1",
+   "isolate_group": "Fusobacterium nucleatum|NR_025290.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b61eeb1b4ab2d6320bce05e5c0840e7a",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "NR_026083.1",
+   "isolate_group": "Fusobacterium nucleatum|SOR",
+   "label": "Fusobacterium nucleatum",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b80761fa22daec6664a8e54378259f93",
+   "strain_parsed": "SOR",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096299.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096299.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4b031ee0bfaf2ebdf7b6c5df9a1be587",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096298.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096298.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3d09f5ff409ac31bd26318007d9a4509",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096297.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096297.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7d4271bd064e31dd10029b7053290701",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096295.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096295.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7d4271bd064e31dd10029b7053290701",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096294.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096294.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "38dc8e59baacdcf2869e23838e478885",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096285.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096285.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "df45314d5427f8322d1d5aec4af7eba0",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096279.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096279.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "32505427b09705e5c455d77423626a85",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096276.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096276.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c4ca35b415896bd3af0137c7d2f52c23",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX096275.1",
+   "isolate_group": "Fusobacterium nucleatum|KX096275.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "27cf94d20dcf9ec5239deca1a10c0af1",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KX692281.1",
+   "isolate_group": "Fusobacterium nucleatum|RCC01",
+   "label": "Fusobacterium nucleatum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eaa281e6110cb3068fc2fb1a447702c9",
+   "strain_parsed": "RCC01",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KU321259.1",
+   "isolate_group": "Fusobacterium nucleatum|RHI 4184",
+   "label": "Fusobacterium nucleatum",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b8b9fe95c88ad450979108ed2cef030",
+   "strain_parsed": "RHI 4184",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KM023647.1",
+   "isolate_group": "Fusobacterium nucleatum|FDC 364",
+   "label": "Fusobacterium nucleatum",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d17ded9f45a18907971857b809f17e1",
+   "strain_parsed": "FDC 364",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KC999390.1",
+   "isolate_group": "Fusobacterium nucleatum|KC999390.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5e482d296386dad5ba493ec2bec2fa96",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "JQ724668.1",
+   "isolate_group": "Fusobacterium nucleatum|JQ724668.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1200,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1200,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "263cbfc082e070c56d335c08c79b32b4",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444254.2",
+   "isolate_group": "Fusobacterium nucleatum|YWH7388",
+   "label": "Fusobacterium nucleatum",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7bd9a1989bfbe091765b71a3cbf53cf",
+   "strain_parsed": "YWH7388",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444248.2",
+   "isolate_group": "Fusobacterium nucleatum|YWH7361",
+   "label": "Fusobacterium nucleatum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0cc48031ca6656c45f501046959dbd6a",
+   "strain_parsed": "YWH7361",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444266.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7415",
+   "label": "Fusobacterium nucleatum",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8392fde345ffc880cf50f21644a01cdc",
+   "strain_parsed": "YWH7415",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444265.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7414",
+   "label": "Fusobacterium nucleatum",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5e8618a7ec44632525146a747439b26",
+   "strain_parsed": "YWH7414",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444264.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7413",
+   "label": "Fusobacterium nucleatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9af017cbf4cd37cfdcee780816f530ec",
+   "strain_parsed": "YWH7413",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444263.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7407",
+   "label": "Fusobacterium nucleatum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3889ee650156ada217d898ebdc306e48",
+   "strain_parsed": "YWH7407",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444262.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7402",
+   "label": "Fusobacterium nucleatum",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "141cb673f2cd93e9f5914d08771e083b",
+   "strain_parsed": "YWH7402",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444261.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7401",
+   "label": "Fusobacterium nucleatum",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bca12bea814b3cff26cf0b32252f52ae",
+   "strain_parsed": "YWH7401",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444260.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7397",
+   "label": "Fusobacterium nucleatum",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0127ab2f7e1072df54dc836c4a332bb",
+   "strain_parsed": "YWH7397",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444259.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7396",
+   "label": "Fusobacterium nucleatum",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7034ab3fc4c437208a1a1d39c1ed4c7e",
+   "strain_parsed": "YWH7396",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444258.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7395",
+   "label": "Fusobacterium nucleatum",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "256453237d5d6caa4148805cc2e217e3",
+   "strain_parsed": "YWH7395",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444257.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7392",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2264451c9a105ede8b7ab06090b26fec",
+   "strain_parsed": "YWH7392",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444256.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7390",
+   "label": "Fusobacterium nucleatum",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d397271316c1ddd35b3953cb51a4afbc",
+   "strain_parsed": "YWH7390",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444255.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7389",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c0d1ce952981b2059f66c6911ba3355",
+   "strain_parsed": "YWH7389",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444253.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7387",
+   "label": "Fusobacterium nucleatum",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "713d8357609a100b9c3443a28f2f6fe8",
+   "strain_parsed": "YWH7387",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444252.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7376",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a85c9a3995a3812422ce17afd0e3678b",
+   "strain_parsed": "YWH7376",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444251.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7372",
+   "label": "Fusobacterium nucleatum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "516afcf3eb3fbb0e7b274e92d8f9fa7c",
+   "strain_parsed": "YWH7372",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444250.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7371",
+   "label": "Fusobacterium nucleatum",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d3a75a35e8f0116a09184a1a2651301",
+   "strain_parsed": "YWH7371",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444249.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7370",
+   "label": "Fusobacterium nucleatum",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1c73c17d058d41a1ee43d7cda295b8f",
+   "strain_parsed": "YWH7370",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444247.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7360",
+   "label": "Fusobacterium nucleatum",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28c5eddc983995d2a6bdda339ad73b05",
+   "strain_parsed": "YWH7360",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444246.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7351",
+   "label": "Fusobacterium nucleatum",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2997370cb40c7e3fd13569f72e43eaf",
+   "strain_parsed": "YWH7351",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444245.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7349",
+   "label": "Fusobacterium nucleatum",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d0acb1e7345e9438c5f10adadae6032",
+   "strain_parsed": "YWH7349",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444244.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7338",
+   "label": "Fusobacterium nucleatum",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1c73c17d058d41a1ee43d7cda295b8f",
+   "strain_parsed": "YWH7338",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444243.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7199",
+   "label": "Fusobacterium nucleatum",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0201e9256caa426417c3d7d507a01e75",
+   "strain_parsed": "YWH7199",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444242.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7091",
+   "label": "Fusobacterium nucleatum",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4e55a15d8ee97092d40ab7af75a40fb",
+   "strain_parsed": "YWH7091",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444241.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7079",
+   "label": "Fusobacterium nucleatum",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29cdb7820dbb2e59f6a2a2ef34abe30d",
+   "strain_parsed": "YWH7079",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444240.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7074",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71b360c95ee75fb0de8cc88bcade4995",
+   "strain_parsed": "YWH7074",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444239.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7073",
+   "label": "Fusobacterium nucleatum",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1ffc636b1fa82dba8effd93c64191f6",
+   "strain_parsed": "YWH7073",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444238.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7071",
+   "label": "Fusobacterium nucleatum",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d531bed79a9432e7863ee8d3c7e8bfdb",
+   "strain_parsed": "YWH7071",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444237.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7070",
+   "label": "Fusobacterium nucleatum",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8bf7ce756a201def03741da8cd3fbcc",
+   "strain_parsed": "YWH7070",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444236.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7069",
+   "label": "Fusobacterium nucleatum",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "952123671380eafdf077191762df3826",
+   "strain_parsed": "YWH7069",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444235.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7056",
+   "label": "Fusobacterium nucleatum",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37efa879e4ab58ce2be9cf329b1df8ba",
+   "strain_parsed": "YWH7056",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444234.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7055",
+   "label": "Fusobacterium nucleatum",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d74a6c29a470ad9ffde9ae4267b9fc5a",
+   "strain_parsed": "YWH7055",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444233.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7054",
+   "label": "Fusobacterium nucleatum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f880c54f6aa158d9c6d931abcf759913",
+   "strain_parsed": "YWH7054",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444232.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7053",
+   "label": "Fusobacterium nucleatum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "caefe27121ee0e3d9aa1e965f90cde46",
+   "strain_parsed": "YWH7053",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444231.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7051",
+   "label": "Fusobacterium nucleatum",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0140fe049896f16e54269f2ebd83ca7",
+   "strain_parsed": "YWH7051",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444230.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7049",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bbd487fdfacb1d5b8577a8beecb71d0",
+   "strain_parsed": "YWH7049",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444229.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7048",
+   "label": "Fusobacterium nucleatum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1183b1623c64377d93270615bb31352",
+   "strain_parsed": "YWH7048",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444228.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7046",
+   "label": "Fusobacterium nucleatum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb2084a55ffd63da16b39389ffd235a1",
+   "strain_parsed": "YWH7046",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444227.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7045",
+   "label": "Fusobacterium nucleatum",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7a56c66472c0583896099c7d04afa72",
+   "strain_parsed": "YWH7045",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444226.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7013",
+   "label": "Fusobacterium nucleatum",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd9a260350cc992bb220a6dc959e9a7a",
+   "strain_parsed": "YWH7013",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "KF444225.1",
+   "isolate_group": "Fusobacterium nucleatum|YWH7010",
+   "label": "Fusobacterium nucleatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edf380a2efedb9d9a7ba29f11120049c",
+   "strain_parsed": "YWH7010",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "AB588016.1",
+   "isolate_group": "Fusobacterium nucleatum|AB588016.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "14706798bf424414f7e3ed0028322471",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "AB573068.1",
+   "isolate_group": "Fusobacterium nucleatum|AB573068.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9e531368b3429223106fa1d8b1ce3b5b",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347082.1",
+   "isolate_group": "Fusobacterium nucleatum|WAL 9085",
+   "label": "Fusobacterium nucleatum",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "973e2e927746e238d8fc1f576f331b09",
+   "strain_parsed": "WAL 9085",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347081.1",
+   "isolate_group": "Fusobacterium nucleatum|Ac630",
+   "label": "Fusobacterium nucleatum",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f7b1be503d0dee6bc7af8dde945f9bd",
+   "strain_parsed": "Ac630",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347079.1",
+   "isolate_group": "Fusobacterium nucleatum|WAL 10126",
+   "label": "Fusobacterium nucleatum",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8327e51a451d787f2a794996befcd8dd",
+   "strain_parsed": "WAL 10126",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347077.1",
+   "isolate_group": "Fusobacterium nucleatum|RMA 8759",
+   "label": "Fusobacterium nucleatum",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4542b3cf0e358b2014b01849600d7fad",
+   "strain_parsed": "RMA 8759",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347073.1",
+   "isolate_group": "Fusobacterium nucleatum|ATCC 51190",
+   "label": "Fusobacterium nucleatum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5548d16d3256efc12045d5e3584b337b",
+   "strain_parsed": "ATCC 51190",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347072.1",
+   "isolate_group": "Fusobacterium nucleatum|HM347072.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6766bfc6028d982626f50780fd26ad6b",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347070.1",
+   "isolate_group": "Fusobacterium nucleatum|HM347070.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f5b01d716c2ca2fa732568ed748d2930",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347069.1",
+   "isolate_group": "Fusobacterium nucleatum|RMA 8756",
+   "label": "Fusobacterium nucleatum",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c228326c39accce8559e21c7cc082f18",
+   "strain_parsed": "RMA 8756",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347068.1",
+   "isolate_group": "Fusobacterium nucleatum|RMA 8746",
+   "label": "Fusobacterium nucleatum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0aed720bcd5bd1f170cf61520ecbaa6",
+   "strain_parsed": "RMA 8746",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347067.1",
+   "isolate_group": "Fusobacterium nucleatum|RMA 7176",
+   "label": "Fusobacterium nucleatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff27184b77ee49c03eff755c0af3fcf9",
+   "strain_parsed": "RMA 7176",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347066.1",
+   "isolate_group": "Fusobacterium nucleatum|RMA 7161",
+   "label": "Fusobacterium nucleatum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "61ca339524795d8e884f6ffb77775deb",
+   "strain_parsed": "RMA 7161",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347064.1",
+   "isolate_group": "Fusobacterium nucleatum|RMA 4919",
+   "label": "Fusobacterium nucleatum",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48cfca5089acd9ee4a07b9a758496730",
+   "strain_parsed": "RMA 4919",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347063.1",
+   "isolate_group": "Fusobacterium nucleatum|RMA 4914",
+   "label": "Fusobacterium nucleatum",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31e16b50ec922945ba8946780550db00",
+   "strain_parsed": "RMA 4914",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "HM347057.1",
+   "isolate_group": "Fusobacterium nucleatum|WAL 9696",
+   "label": "Fusobacterium nucleatum",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6345d1b44e5ab430c8cf911d8704893b",
+   "strain_parsed": "WAL 9696",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "GQ301041.1",
+   "isolate_group": "Fusobacterium nucleatum|ATCC 51190",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "890a64f85e4c1723cd4bd57cc970ab61",
+   "strain_parsed": "ATCC 51190",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "GQ301040.1",
+   "isolate_group": "Fusobacterium nucleatum|ATCC 49256",
+   "label": "Fusobacterium nucleatum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6450b046ccf241cb4877223b8a8b2131",
+   "strain_parsed": "ATCC 49256",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "GQ301038.1",
+   "isolate_group": "Fusobacterium nucleatum|ATCC 25586",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "40014fe380d60d7208747ceec04c21aa",
+   "strain_parsed": "ATCC 25586",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "GU561358.1",
+   "isolate_group": "Fusobacterium nucleatum|TTO6",
+   "label": "Fusobacterium nucleatum",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20b05d80d69e3760d1f55b76aa4d7729",
+   "strain_parsed": "TTO6",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "GU561357.1",
+   "isolate_group": "Fusobacterium nucleatum|GEJ10",
+   "label": "Fusobacterium nucleatum",
+   "length": 1271,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1271,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "762b7ff88f745dee2ce50bad999f3073",
+   "strain_parsed": "GEJ10",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "GU561356.1",
+   "isolate_group": "Fusobacterium nucleatum|SG9",
+   "label": "Fusobacterium nucleatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34621fd6515860aaed81a68133a8b6ac",
+   "strain_parsed": "SG9",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "GU561355.1",
+   "isolate_group": "Fusobacterium nucleatum|AGU7",
+   "label": "Fusobacterium nucleatum",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db2ccaac53501f5d7ac5fc478d432c3e",
+   "strain_parsed": "AGU7",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "AF543300.1",
+   "isolate_group": "Fusobacterium nucleatum|AF543300.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d32523eb1b9ad7c775321916850db32",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "GU412303.1",
+   "isolate_group": "Fusobacterium nucleatum|GU412303.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e0c4f08186b6c982b51cfa0d322f39e4",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "GU412302.1",
+   "isolate_group": "Fusobacterium nucleatum|GU412302.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "63193a4ee6779cff7f9caa1e8568996b",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "GU407926.1",
+   "isolate_group": "Fusobacterium nucleatum|GU407926.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a541d4aa2d137db4ad94b682e8ed8608",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "GU407925.1",
+   "isolate_group": "Fusobacterium nucleatum|GU407925.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5ff908c564145e8655711bc02dfb86c0",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "GU407924.1",
+   "isolate_group": "Fusobacterium nucleatum|GU407924.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5a2ce53eff2daad749a0e3d62bf7ccc7",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471660.2",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F318",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27b5a3693a7ccb2f88c063770a7312d7",
+   "strain_parsed": "ChDC F318",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471648.2",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F218",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "502f8423c81a9f45a66efc503c28203d",
+   "strain_parsed": "ChDC F218",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471645.2",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F175",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "decc112cf4e148a02d867898977ba621",
+   "strain_parsed": "ChDC F175",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471639.2",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F113",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2412fb5f41c66aded2416d797e77a0c1",
+   "strain_parsed": "ChDC F113",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471638.2",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F37",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2aac294be6aa8912da26e77764d1f4dc",
+   "strain_parsed": "ChDC F37",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471664.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F332",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f85fdfd9f33359c82efeb5d9ebdf4d9b",
+   "strain_parsed": "ChDC F332",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471663.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F330",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e11fe92bd3e7ab2071f4ca024ba90d3b",
+   "strain_parsed": "ChDC F330",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471662.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F324",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5496d7bef48a1bfea934311e8e21a2d1",
+   "strain_parsed": "ChDC F324",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471661.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F319",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51a93696945ee7fe78690d328d3ec5cb",
+   "strain_parsed": "ChDC F319",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471659.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F317",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ddb42b6af585efbac45355a9f3378c26",
+   "strain_parsed": "ChDC F317",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471658.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F316",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f19605b0e27df54876100867c45588d0",
+   "strain_parsed": "ChDC F316",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471657.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F315",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30bfeeb3368ee1a35286943c6dc9917a",
+   "strain_parsed": "ChDC F315",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471656.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F313",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d4271bd064e31dd10029b7053290701",
+   "strain_parsed": "ChDC F313",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471655.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F311",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3897ebf7ec24b18cc828f05f1ba52e13",
+   "strain_parsed": "ChDC F311",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471654.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F310",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7465c0956a41a778f2270c8aab7938bf",
+   "strain_parsed": "ChDC F310",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471653.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F309",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7804bb83b9f4e4372443857fea0d29fa",
+   "strain_parsed": "ChDC F309",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471652.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F306",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f14c48a49d45aaa019f89064e4d90190",
+   "strain_parsed": "ChDC F306",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471651.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F305",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d4271bd064e31dd10029b7053290701",
+   "strain_parsed": "ChDC F305",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471649.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F290",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf49de23a6b4c60f861f089569f50d3c",
+   "strain_parsed": "ChDC F290",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471646.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F186",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ed3dceb26f174008de7a54465778119",
+   "strain_parsed": "ChDC F186",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471642.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F130",
+   "label": "Fusobacterium nucleatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38a6c427180f50e0d74d95e59db55920",
+   "strain_parsed": "ChDC F130",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471640.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F119",
+   "label": "Fusobacterium nucleatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d89a46daaf32b394f33e71c63716622",
+   "strain_parsed": "ChDC F119",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "FJ471637.1",
+   "isolate_group": "Fusobacterium nucleatum|ChDC F8",
+   "label": "Fusobacterium nucleatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ffa9459e8a334bfb61abc2afcccf252",
+   "strain_parsed": "ChDC F8",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "DQ440565.1",
+   "isolate_group": "Fusobacterium nucleatum|Ulm C",
+   "label": "Fusobacterium nucleatum",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a508d9e49b02c19739ceae195ad970ec",
+   "strain_parsed": "Ulm C",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "DQ440564.1",
+   "isolate_group": "Fusobacterium nucleatum|Ulm B",
+   "label": "Fusobacterium nucleatum",
+   "length": 1301,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1301,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bde46f18cc302c205cef13d13c7b37f",
+   "strain_parsed": "Ulm B",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "DQ440563.1",
+   "isolate_group": "Fusobacterium nucleatum|Ulm A",
+   "label": "Fusobacterium nucleatum",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c78ad40582a8512b0c2bc63f5770f86",
+   "strain_parsed": "Ulm A",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "DQ440557.1",
+   "isolate_group": "Fusobacterium nucleatum|Ulm 8",
+   "label": "Fusobacterium nucleatum",
+   "length": 1308,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1308,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b571f990cc3bab6e2228bae0001b4910",
+   "strain_parsed": "Ulm 8",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "AF481217.1",
+   "isolate_group": "Fusobacterium nucleatum|AF481217.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ef652fc8f5d1a3cf47ae754f20f3916a",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "AJ006964.1",
+   "isolate_group": "Fusobacterium nucleatum|AJ006964.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b61eeb1b4ab2d6320bce05e5c0840e7a",
+   "strain_parsed": null,
+   "taxid": "851"
+  },
+  {
+   "accession": "EF153314.1",
+   "isolate_group": "Fusobacterium nucleatum|Ulm 18",
+   "label": "Fusobacterium nucleatum",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "21cd4cfca0983c67a015e5b8b608f22e",
+   "strain_parsed": "Ulm 18",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "EF089177.1",
+   "isolate_group": "Fusobacterium nucleatum|Ulm 14",
+   "label": "Fusobacterium nucleatum",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a65feb94958ff58c97b1b6a593fe66ae",
+   "strain_parsed": "Ulm 14",
+   "strand": "+",
+   "taxid": "851"
+  },
+  {
+   "accession": "AJ133496.1",
+   "isolate_group": "Fusobacterium nucleatum|AJ133496.1",
+   "label": "Fusobacterium nucleatum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "959b4ef6515129b065bb6a93b3a28150",
+   "strain_parsed": null,
+   "taxid": "851"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_851.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "851",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

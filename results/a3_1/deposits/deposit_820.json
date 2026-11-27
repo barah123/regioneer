@@ -1,0 +1,1703 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bacteroides uniformis",
+ "n_declared": 84,
+ "n_failed_batches": 0,
+ "n_fetched": 84,
+ "n_listed": 84,
+ "n_pdb_excluded": 0,
+ "n_seq": 84,
+ "n_seq_passing_6_4_evaluated_dimensions": 80,
+ "n_strand_flipped": 1,
+ "n_strand_plus": 77,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Bacteroides uniformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ558050.1",
+   "isolate_group": "Bacteroides uniformis|32149",
+   "label": "Bacteroides uniformis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6820efabf40b508cb9c7fce09e65e792",
+   "strain_parsed": "32149",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PZ543231.1",
+   "isolate_group": "Bacteroides uniformis|31263",
+   "label": "Bacteroides uniformis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e933d2ce5441d38edaaa58992cfd6e63",
+   "strain_parsed": "31263",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PZ543229.1",
+   "isolate_group": "Bacteroides uniformis|31261",
+   "label": "Bacteroides uniformis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e196df421de79651c03223d511bf949",
+   "strain_parsed": "31261",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PZ326290.1",
+   "isolate_group": "Bacteroides uniformis|Bu3",
+   "label": "Bacteroides uniformis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a77a76627bb8e7d2fa831ce31fe60fa8",
+   "strain_parsed": "Bu3",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PZ007866.1",
+   "isolate_group": "Bacteroides uniformis|CY005",
+   "label": "Bacteroides uniformis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15fde4ed6875522cd6913df8fc393b29",
+   "strain_parsed": "CY005",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PZ007865.1",
+   "isolate_group": "Bacteroides uniformis|CY004",
+   "label": "Bacteroides uniformis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3249da0fad94149127aeddffe4804e24",
+   "strain_parsed": "CY004",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PZ007864.1",
+   "isolate_group": "Bacteroides uniformis|CY002",
+   "label": "Bacteroides uniformis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c7b1efc2210e1e7fb683386e6c2d30d",
+   "strain_parsed": "CY002",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PZ007863.1",
+   "isolate_group": "Bacteroides uniformis|CY001",
+   "label": "Bacteroides uniformis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e6acd3675509fdd94aa185a7472484d",
+   "strain_parsed": "CY001",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OP179849.1",
+   "isolate_group": "Bacteroides uniformis|RACS_DI51",
+   "label": "Bacteroides uniformis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c37867f4627f10bd43bd9f6c5994bc8b",
+   "strain_parsed": "RACS_DI51",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OP179830.1",
+   "isolate_group": "Bacteroides uniformis|RACS_DI32",
+   "label": "Bacteroides uniformis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76fd124874eed23ab52a91de30a244de",
+   "strain_parsed": "RACS_DI32",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OP179811.1",
+   "isolate_group": "Bacteroides uniformis|RACS_DI13",
+   "label": "Bacteroides uniformis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38467db4abc7abea0fcffce21564c1be",
+   "strain_parsed": "RACS_DI13",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV960396.1",
+   "isolate_group": "Bacteroides uniformis|28281",
+   "label": "Bacteroides uniformis",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "251b6e9ceeb2308fdb9b751b2ef2b024",
+   "strain_parsed": "28281",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV960218.1",
+   "isolate_group": "Bacteroides uniformis|28570",
+   "label": "Bacteroides uniformis",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d92f252748a2b229003240298263c6a0",
+   "strain_parsed": "28570",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV960026.1",
+   "isolate_group": "Bacteroides uniformis|27380",
+   "label": "Bacteroides uniformis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1fa755cb8e432bf75274297d72f8344",
+   "strain_parsed": "27380",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV960022.1",
+   "isolate_group": "Bacteroides uniformis|27376",
+   "label": "Bacteroides uniformis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ca3f047eccf4d3d81c26f495af4777",
+   "strain_parsed": "27376",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954469.1",
+   "isolate_group": "Bacteroides uniformis|27747",
+   "label": "Bacteroides uniformis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe54934d1dff36975b97706171105f13",
+   "strain_parsed": "27747",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954465.1",
+   "isolate_group": "Bacteroides uniformis|27739",
+   "label": "Bacteroides uniformis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c964db2ed271eac65ce00a1f78196b9a",
+   "strain_parsed": "27739",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954463.1",
+   "isolate_group": "Bacteroides uniformis|27731",
+   "label": "Bacteroides uniformis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "329fa9e3bd220a756ca780606388c1d5",
+   "strain_parsed": "27731",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954462.1",
+   "isolate_group": "Bacteroides uniformis|27729",
+   "label": "Bacteroides uniformis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80733d925c6939c2752e8d2470136218",
+   "strain_parsed": "27729",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954191.1",
+   "isolate_group": "Bacteroides uniformis|28155",
+   "label": "Bacteroides uniformis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e3e0dfae1dd3be23860bdece0f5b2e6",
+   "strain_parsed": "28155",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954143.1",
+   "isolate_group": "Bacteroides uniformis|28103",
+   "label": "Bacteroides uniformis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81ee7ded802ae1f7c338e41d7e9a5814",
+   "strain_parsed": "28103",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954130.1",
+   "isolate_group": "Bacteroides uniformis|28089",
+   "label": "Bacteroides uniformis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2be06b8d038537156085445968efa1a",
+   "strain_parsed": "28089",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954112.1",
+   "isolate_group": "Bacteroides uniformis|28016",
+   "label": "Bacteroides uniformis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f173a8883c7ed58a86d74f0569002fa9",
+   "strain_parsed": "28016",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954103.1",
+   "isolate_group": "Bacteroides uniformis|27999",
+   "label": "Bacteroides uniformis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64fcd15b88166b1d34bc95c2ba9e7964",
+   "strain_parsed": "27999",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV954100.1",
+   "isolate_group": "Bacteroides uniformis|27995",
+   "label": "Bacteroides uniformis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81caa2caf47e1aed083b68b850d162d5",
+   "strain_parsed": "27995",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV276739.1",
+   "isolate_group": "Bacteroides uniformis|27349",
+   "label": "Bacteroides uniformis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d46fa5af332a7b3c33913113bda34e08",
+   "strain_parsed": "27349",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV276725.1",
+   "isolate_group": "Bacteroides uniformis|27335",
+   "label": "Bacteroides uniformis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4444f71d16401b812d457ac2c3fe7797",
+   "strain_parsed": "27335",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PV276411.1",
+   "isolate_group": "Bacteroides uniformis|27251",
+   "label": "Bacteroides uniformis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfe5f848d136b968230966d893dd4fa1",
+   "strain_parsed": "27251",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PP978027.1",
+   "isolate_group": "Bacteroides uniformis|CLA-JM-H26B",
+   "label": "Bacteroides uniformis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ac549295113450a2cc44053cdace110",
+   "strain_parsed": "CLA-JM-H26B",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PP977872.1",
+   "isolate_group": "Bacteroides uniformis|CLA-AA-H218",
+   "label": "Bacteroides uniformis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dd82797fb5efb1e802f0eb6f619c577",
+   "strain_parsed": "CLA-AA-H218",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PQ236829.1",
+   "isolate_group": "Bacteroides uniformis|C5-N-0s-48",
+   "label": "Bacteroides uniformis",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5936dbc19c0ed1e232952202ae943014",
+   "strain_parsed": "C5-N-0s-48",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PQ236682.1",
+   "isolate_group": "Bacteroides uniformis|C4-N-5s-10",
+   "label": "Bacteroides uniformis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9a2289a52e23692aa7890fe0044ee72",
+   "strain_parsed": "C4-N-5s-10",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PQ236559.1",
+   "isolate_group": "Bacteroides uniformis|C4-N-0-4-39",
+   "label": "Bacteroides uniformis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8a6c25e8103d048d4677eba849529d1",
+   "strain_parsed": "C4-N-0-4-39",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PQ225810.1",
+   "isolate_group": "Bacteroides uniformis|C1-N-6-84",
+   "label": "Bacteroides uniformis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54ff4814d32b30d18041b4ea67499d58",
+   "strain_parsed": "C1-N-6-84",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PQ225806.1",
+   "isolate_group": "Bacteroides uniformis|C1-N-1-88",
+   "label": "Bacteroides uniformis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "22bffe93786939c43453cfaf4d6cb0ad",
+   "strain_parsed": "C1-N-1-88",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PQ225805.1",
+   "isolate_group": "Bacteroides uniformis|C1-N-1-79",
+   "label": "Bacteroides uniformis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6765c9c01c273ed86e70a18ccdd5b8e",
+   "strain_parsed": "C1-N-1-79",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PP512827.1",
+   "isolate_group": "Bacteroides uniformis|6-352",
+   "label": "Bacteroides uniformis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7089de45157f73fd998df8a51a151cfc",
+   "strain_parsed": "6-352",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "PP257208.1",
+   "isolate_group": "Bacteroides uniformis|V5694",
+   "label": "Bacteroides uniformis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2b4b475f2e19663091375c757587c33",
+   "strain_parsed": "V5694",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR946131.1",
+   "isolate_group": "Bacteroides uniformis|V4875",
+   "label": "Bacteroides uniformis",
+   "length": 1285,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1285,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9125492cec40f4897b29cf61039643e2",
+   "strain_parsed": "V4875",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR946130.1",
+   "isolate_group": "Bacteroides uniformis|V4871",
+   "label": "Bacteroides uniformis",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e213d441cc4be5782e2eb32875cc2c1",
+   "strain_parsed": "V4871",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR946129.1",
+   "isolate_group": "Bacteroides uniformis|V4870",
+   "label": "Bacteroides uniformis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd9f73a18a22b6fac3ec3fad0c25c723",
+   "strain_parsed": "V4870",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR946080.1",
+   "isolate_group": "Bacteroides uniformis|V4874",
+   "label": "Bacteroides uniformis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7504f4166ce3bfdfed62bf59ff1ea186",
+   "strain_parsed": "V4874",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945929.1",
+   "isolate_group": "Bacteroides uniformis|V4847",
+   "label": "Bacteroides uniformis",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e10e4f11737f5a5cd829f9924824819a",
+   "strain_parsed": "V4847",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945928.1",
+   "isolate_group": "Bacteroides uniformis|V4846",
+   "label": "Bacteroides uniformis",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92fd8e86377a9ee612565a3a2f6d9117",
+   "strain_parsed": "V4846",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945927.1",
+   "isolate_group": "Bacteroides uniformis|V4845",
+   "label": "Bacteroides uniformis",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84d2024493b417bd2e5eb4e28ea43b55",
+   "strain_parsed": "V4845",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945911.1",
+   "isolate_group": "Bacteroides uniformis|V4797",
+   "label": "Bacteroides uniformis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f0626c651ac190645c960e1c256c73d",
+   "strain_parsed": "V4797",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945910.1",
+   "isolate_group": "Bacteroides uniformis|V4795",
+   "label": "Bacteroides uniformis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6f9187605151e4557b64156737ea070",
+   "strain_parsed": "V4795",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945909.1",
+   "isolate_group": "Bacteroides uniformis|V4794",
+   "label": "Bacteroides uniformis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "272857a047f2faf55029f556aab3a272",
+   "strain_parsed": "V4794",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945908.1",
+   "isolate_group": "Bacteroides uniformis|V4793",
+   "label": "Bacteroides uniformis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c5ef234a75f632bf443a172e6eb6235",
+   "strain_parsed": "V4793",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945907.1",
+   "isolate_group": "Bacteroides uniformis|V4791",
+   "label": "Bacteroides uniformis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "177fad2f563e4bd886991ad61b8c226a",
+   "strain_parsed": "V4791",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945906.1",
+   "isolate_group": "Bacteroides uniformis|V4790",
+   "label": "Bacteroides uniformis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9036e5377060ce8674779f69aec062f2",
+   "strain_parsed": "V4790",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945876.1",
+   "isolate_group": "Bacteroides uniformis|V4772",
+   "label": "Bacteroides uniformis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "933fe3caa0007317abec859957d07f82",
+   "strain_parsed": "V4772",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945873.1",
+   "isolate_group": "Bacteroides uniformis|V4769",
+   "label": "Bacteroides uniformis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9392c9a8d58fc98927b6c67bd6a5db16",
+   "strain_parsed": "V4769",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945872.1",
+   "isolate_group": "Bacteroides uniformis|V4768",
+   "label": "Bacteroides uniformis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5bb67164419bf2e086891234cbf5c29",
+   "strain_parsed": "V4768",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OR945868.1",
+   "isolate_group": "Bacteroides uniformis|V4759",
+   "label": "Bacteroides uniformis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "533092de538fc8de4d26d9d41000fc32",
+   "strain_parsed": "V4759",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OP690584.1",
+   "isolate_group": "Bacteroides uniformis|UO.H1043",
+   "label": "Bacteroides uniformis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d721a87a0445b517d7cf780df67adc7",
+   "strain_parsed": "UO.H1043",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OP514970.1",
+   "isolate_group": "Bacteroides uniformis|CLD22005",
+   "label": "Bacteroides uniformis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24ff944b71d504639a49ee53010adc31",
+   "strain_parsed": "CLD22005",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OK510344.1",
+   "isolate_group": "Bacteroides uniformis|CLA-AA-H218",
+   "label": "Bacteroides uniformis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27046f25ac46dc6a06367fa0492949fb",
+   "strain_parsed": "CLA-AA-H218",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OM658556.1",
+   "isolate_group": "Bacteroides uniformis|DSM 110080",
+   "label": "Bacteroides uniformis",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb013ce540d6b1a2b9ccc926521eb579",
+   "strain_parsed": "DSM 110080",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "OK326478.1",
+   "isolate_group": "Bacteroides uniformis|TG-Q-101",
+   "label": "Bacteroides uniformis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "49dcec603ee74a22feae9cb5a47787f4",
+   "strain_parsed": "TG-Q-101",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MT902979.1",
+   "isolate_group": "Bacteroides uniformis|3_YM_SP_D4_39.mj",
+   "label": "Bacteroides uniformis",
+   "length": 1305,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1305,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8017e7b08587176caa370a41a45b5ce5",
+   "strain_parsed": "3_YM_SP_D4_39.mj",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MT749284.1",
+   "isolate_group": "Bacteroides uniformis|PB-SMSXL",
+   "label": "Bacteroides uniformis",
+   "length": 1218,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1218,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e4572eb523d270d27aa44301547fc2f",
+   "strain_parsed": "PB-SMSXL",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MT749281.1",
+   "isolate_group": "Bacteroides uniformis|PB-SWTWH",
+   "label": "Bacteroides uniformis",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f805922baa88a02d62396e7e1293a074",
+   "strain_parsed": "PB-SWTWH",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MT749280.1",
+   "isolate_group": "Bacteroides uniformis|PB-SARUR",
+   "label": "Bacteroides uniformis",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f805922baa88a02d62396e7e1293a074",
+   "strain_parsed": "PB-SARUR",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MT268988.1",
+   "isolate_group": "Bacteroides uniformis|ADE9",
+   "label": "Bacteroides uniformis",
+   "length": 1254,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1254,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69601493de6722ce5f2599529fd34cc0",
+   "strain_parsed": "ADE9",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "LC515590.1",
+   "isolate_group": "Bacteroides uniformis|LC515590.1",
+   "label": "Bacteroides uniformis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9464887e1f2d41bdeaeba9c2fd813574",
+   "strain_parsed": null,
+   "taxid": "820"
+  },
+  {
+   "accession": "MN055954.1",
+   "isolate_group": "Bacteroides uniformis|ClaCZ126",
+   "label": "Bacteroides uniformis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c6530cc6715f8ffb35b047e225ec357",
+   "strain_parsed": "ClaCZ126",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MN326689.1",
+   "isolate_group": "Bacteroides uniformis|CECT 7771",
+   "label": "Bacteroides uniformis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f43f8e8e933f9f6768ec84e1e1f3081",
+   "strain_parsed": "CECT 7771",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MK696409.1",
+   "isolate_group": "Bacteroides uniformis|DM-BU6",
+   "label": "Bacteroides uniformis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "332b3d29e4707ef28d76cc49a22fb696",
+   "strain_parsed": "DM-BU6",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "NR_112945.1",
+   "isolate_group": "Bacteroides uniformis|JCM 5828",
+   "label": "Bacteroides uniformis",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e32913b222ca93842be16f726325bd1",
+   "strain_parsed": "JCM 5828",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "NR_040866.1",
+   "isolate_group": "Bacteroides uniformis|JCM 5828",
+   "label": "Bacteroides uniformis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8774b9a77e9ad9498d37e4223288eefa",
+   "strain_parsed": "JCM 5828",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "MK287770.1",
+   "isolate_group": "Bacteroides uniformis|D2-69",
+   "label": "Bacteroides uniformis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8b45ab0982b201915f2229b48d80e20",
+   "strain_parsed": "D2-69",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "KT006902.1",
+   "isolate_group": "Bacteroides uniformis|NAU-149",
+   "label": "Bacteroides uniformis",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06aecc2ccf3263571b98b6d5ca4db99e",
+   "strain_parsed": "NAU-149",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "LC033796.1",
+   "isolate_group": "Bacteroides uniformis|LC033796.1",
+   "label": "Bacteroides uniformis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d2af0f96e99e20c79212dcf60d008ab3",
+   "strain_parsed": null,
+   "taxid": "820"
+  },
+  {
+   "accession": "KP944146.1",
+   "isolate_group": "Bacteroides uniformis|19006C",
+   "label": "Bacteroides uniformis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4135681904b74c1b33d3b05e89322ff3",
+   "strain_parsed": "19006C",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "KP944145.1",
+   "isolate_group": "Bacteroides uniformis|W19003B",
+   "label": "Bacteroides uniformis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33b3a236b7a7e40e211da43c3867b8be",
+   "strain_parsed": "W19003B",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "KP944144.1",
+   "isolate_group": "Bacteroides uniformis|W190032C",
+   "label": "Bacteroides uniformis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0bb943d21d4b0a5ea8cac2ae232fd2d",
+   "strain_parsed": "W190032C",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "AB908393.1",
+   "isolate_group": "Bacteroides uniformis|AB908393.1",
+   "label": "Bacteroides uniformis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "330112872f1d06c25d10541c4e4c20fd",
+   "strain_parsed": null,
+   "taxid": "820"
+  },
+  {
+   "accession": "KF830695.1",
+   "isolate_group": "Bacteroides uniformis|L8",
+   "label": "Bacteroides uniformis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97e058867202bc8d41635d8a2940707c",
+   "strain_parsed": "L8",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "JN873344.1",
+   "isolate_group": "Bacteroides uniformis|ZL1",
+   "label": "Bacteroides uniformis",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a0323900f2c1771be8b9e212dca09eb",
+   "strain_parsed": "ZL1",
+   "strand": "+",
+   "taxid": "820"
+  },
+  {
+   "accession": "AB510711.1",
+   "isolate_group": "Bacteroides uniformis|AB510711.1",
+   "label": "Bacteroides uniformis",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9e32913b222ca93842be16f726325bd1",
+   "strain_parsed": null,
+   "taxid": "820"
+  },
+  {
+   "accession": "EU722741.1",
+   "isolate_group": "Bacteroides uniformis|EU722741.1",
+   "label": "Bacteroides uniformis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "39c2530182fc13df547452695a60ac16",
+   "strain_parsed": null,
+   "taxid": "820"
+  },
+  {
+   "accession": "AY349154.1",
+   "isolate_group": "Bacteroides uniformis|WH207",
+   "label": "Bacteroides uniformis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e750b79fae2b80a3eef7252c3a4301e",
+   "strain_parsed": "WH207",
+   "strand": "-",
+   "taxid": "820"
+  },
+  {
+   "accession": "L16486.1",
+   "isolate_group": "Bacteroides uniformis|L16486.1",
+   "label": "Bacteroides uniformis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b85f82dc568b3f6a78641624eb1ca74c",
+   "strain_parsed": null,
+   "taxid": "820"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_820.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "820",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

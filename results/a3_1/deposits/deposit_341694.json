@@ -1,0 +1,348 @@
+{
+ "habitats": "oral",
+ "label": "Peptostreptococcus stomatis",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 13,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 15,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Peptostreptococcus stomatis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR398767.1",
+   "isolate_group": "Peptostreptococcus stomatis|F44B",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b452a92875e2830464b8d8dbd48ce20a",
+   "strain_parsed": "F44B",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MW663934.1",
+   "isolate_group": "Peptostreptococcus stomatis|KCOM 3843 (=ChDC P035-Tf3)",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdb3ea94412354c152c8dcb179a163fc",
+   "strain_parsed": "KCOM 3843 (=ChDC P035-Tf3)",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MW663486.1",
+   "isolate_group": "Peptostreptococcus stomatis|KCOM 3840 (=ChDC P035-Pg4)",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef9ee3625baf5cbd8ded1836cd029dfa",
+   "strain_parsed": "KCOM 3840 (=ChDC P035-Pg4)",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MW548696.1",
+   "isolate_group": "Peptostreptococcus stomatis|KCOM 3607 (=JS503)",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8643796787d47ceeef388d640e58fab0",
+   "strain_parsed": "KCOM 3607 (=JS503)",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MT903156.1",
+   "isolate_group": "Peptostreptococcus stomatis|4_ZN_GAM_D10_20",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3a04da5ac0a7bebaf82e80aa523d16e",
+   "strain_parsed": "4_ZN_GAM_D10_20",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MT807800.1",
+   "isolate_group": "Peptostreptococcus stomatis|102.2T",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ca5fea61ef23b9518c79ac130074164",
+   "strain_parsed": "102.2T",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MT328661.1",
+   "isolate_group": "Peptostreptococcus stomatis|KCOM 1965 (= ChDC B49)",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5ad0c753f71cc4fededf283fdf6ca14",
+   "strain_parsed": "KCOM 1965 (= ChDC B49)",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MT261821.1",
+   "isolate_group": "Peptostreptococcus stomatis|KCOM 3027 (=ChDC PVNT-B26)",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1db4605c66a1d8c4b677aba12e2fa3a1",
+   "strain_parsed": "KCOM 3027 (=ChDC PVNT-B26)",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MT261814.1",
+   "isolate_group": "Peptostreptococcus stomatis|KCOM 3025 (=ChDC PVNT-B24)",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9432c9b28b34e7ab54dfcad68c8c09d",
+   "strain_parsed": "KCOM 3025 (=ChDC PVNT-B24)",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "MT261782.1",
+   "isolate_group": "Peptostreptococcus stomatis|KCOM 3003 (=ChDC PVNT-B2)",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cae394c7bcdc8113417b6f0afea4db7",
+   "strain_parsed": "KCOM 3003 (=ChDC PVNT-B2)",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "NR_043589.1",
+   "isolate_group": "Peptostreptococcus stomatis|W2278",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd5189c2cce9bbfe2a6f66b2086994f5",
+   "strain_parsed": "W2278",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "KF933775.1",
+   "isolate_group": "Peptostreptococcus stomatis|ChDC B275",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "364ca168e300d2be3d39185dc8f7425f",
+   "strain_parsed": "ChDC B275",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "KF933764.1",
+   "isolate_group": "Peptostreptococcus stomatis|ChDC B27",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d2158fbdd4df3b3fd8e1a6491d82f99",
+   "strain_parsed": "ChDC B27",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "GU401283.1",
+   "isolate_group": "Peptostreptococcus stomatis|GU401283.1",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "431d333d48955923f7d22613741f57aa",
+   "strain_parsed": null,
+   "taxid": "341694"
+  },
+  {
+   "accession": "GQ422715.1",
+   "isolate_group": "Peptostreptococcus stomatis|A21H2",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c04a19622dfdb11d3f48484fefb3f65",
+   "strain_parsed": "A21H2",
+   "strand": "+",
+   "taxid": "341694"
+  },
+  {
+   "accession": "DQ160208.1",
+   "isolate_group": "Peptostreptococcus stomatis|W2278",
+   "label": "Peptostreptococcus stomatis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd5189c2cce9bbfe2a6f66b2086994f5",
+   "strain_parsed": "W2278",
+   "strand": "+",
+   "taxid": "341694"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_341694.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "341694",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

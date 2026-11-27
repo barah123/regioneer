@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.204292
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Roseburia sp. CAG:309",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Roseburia sp. CAG:309"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262945"
+   ],
+   "reason": "",
+   "term": "Roseburia sp. CAG:309"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Roseburia; unclassified Roseburia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Roseburia",
+    "rank": "genus",
+    "taxid": "841"
+   },
+   {
+    "name": "unclassified Roseburia",
+    "rank": "no rank",
+    "taxid": "2637578"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Roseburia sp. MGS:309"
+   ]
+  },
+  "parent_taxid": "2637578",
+  "rank": "species",
+  "scientific_name": "Roseburia sp. CAG:309",
+  "taxid": "1262945"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262945"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

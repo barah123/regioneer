@@ -1,0 +1,249 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Ruminococcus bromii",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Ruminococcus bromii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ746708.1",
+   "isolate_group": "Ruminococcus bromii|RC7",
+   "label": "Ruminococcus bromii",
+   "length": 1210,
+   "qc": {
+    "ambiguous_bases": "KMNR",
+    "chimera_evaluated": false,
+    "length": 1210,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6d18cf300277d57bac9d0083127b78d",
+   "strain_parsed": "RC7",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "PQ236826.1",
+   "isolate_group": "Ruminococcus bromii|C5-N-0s-16",
+   "label": "Ruminococcus bromii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb606f49daa7d5a385cc8c7f95941971",
+   "strain_parsed": "C5-N-0s-16",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "PQ236815.1",
+   "isolate_group": "Ruminococcus bromii|C5-N-0s-27",
+   "label": "Ruminococcus bromii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0f6cc3fa746e9808eca637d0ad03aea",
+   "strain_parsed": "C5-N-0s-27",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "OQ096624.1",
+   "isolate_group": "Ruminococcus bromii|BBH 015",
+   "label": "Ruminococcus bromii",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08ad16a470b9712b716f2819344b5ddf",
+   "strain_parsed": "BBH 015",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "OK510346.1",
+   "isolate_group": "Ruminococcus bromii|CLA-AA-H216",
+   "label": "Ruminococcus bromii",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21ddb39055ab6f2e53a488052cdbce18",
+   "strain_parsed": "CLA-AA-H216",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "MZ375444.1",
+   "isolate_group": "Ruminococcus bromii|IL7",
+   "label": "Ruminococcus bromii",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dadf88c423c9a3a3eede7cb98486be07",
+   "strain_parsed": "IL7",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "MT903150.1",
+   "isolate_group": "Ruminococcus bromii|1AT-D15-64",
+   "label": "Ruminococcus bromii",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "694ad0f33cebc49427f1ce21821ea0c1",
+   "strain_parsed": "1AT-D15-64",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "MT152639.1",
+   "isolate_group": "Ruminococcus bromii|R",
+   "label": "Ruminococcus bromii",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "KMNR",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "35f5f3302d7430adadb6fda1a4ac6ca8",
+   "strain_parsed": "R",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "MT152631.1",
+   "isolate_group": "Ruminococcus bromii|Rb",
+   "label": "Ruminococcus bromii",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be60ca5059e82e7dd5be6402f17f5911",
+   "strain_parsed": "Rb",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "NR_025930.1",
+   "isolate_group": "Ruminococcus bromii|ATCC 27255",
+   "label": "Ruminococcus bromii",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "KMNR",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d10cf9d10d195aa6647d664814e0237",
+   "strain_parsed": "ATCC 27255",
+   "strand": "+",
+   "taxid": "40518"
+  },
+  {
+   "accession": "EU266549.1",
+   "isolate_group": "Ruminococcus bromii|L2-63",
+   "label": "Ruminococcus bromii",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a02a43b7c7cbe8fb4941943c61bd650",
+   "strain_parsed": "L2-63",
+   "strand": "+",
+   "taxid": "40518"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_40518.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "40518",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

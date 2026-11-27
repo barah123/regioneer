@@ -1,0 +1,92 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.31729
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Turicimonas muris",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1796652"
+   ],
+   "term": "Turicimonas muris"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Burkholderiales; Sutterellaceae; Turicimonas",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Burkholderiales",
+    "rank": "order",
+    "taxid": "80840"
+   },
+   {
+    "name": "Sutterellaceae",
+    "rank": "family",
+    "taxid": "995019"
+   },
+   {
+    "name": "Turicimonas",
+    "rank": "genus",
+    "taxid": "1918598"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Sutterellaceae bacterium YL45"
+   ],
+   "Name": [
+    "\"Turicimonas muris\" Lagkouvardos et al. 2016",
+    "Turicimonas muris Lagkouvardos et al. 2017",
+    "DSM 26109",
+    "DSM:26109",
+    "KCTC 15542",
+    "KCTC:15542",
+    "personal::YL45",
+    "strain YL45"
+   ]
+  },
+  "parent_taxid": "1918598",
+  "rank": "species",
+  "scientific_name": "Turicimonas muris",
+  "taxid": "1796652"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1796652"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

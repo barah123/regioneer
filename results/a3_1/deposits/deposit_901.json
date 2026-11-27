@@ -1,0 +1,288 @@
+{
+ "habitats": "adult_gut",
+ "label": "Desulfovibrio piger",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 13,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 12,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Desulfovibrio piger",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OQ154961.1",
+   "isolate_group": "Desulfovibrio piger|JN-12",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61f5cf4779942e36a1d6eb6237c769e4",
+   "strain_parsed": "JN-12",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "OQ154955.1",
+   "isolate_group": "Desulfovibrio piger|JN-18",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61f5cf4779942e36a1d6eb6237c769e4",
+   "strain_parsed": "JN-18",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "OQ154952.1",
+   "isolate_group": "Desulfovibrio piger|JN-20",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81ddb8770d3b5ebfa0acee5e79d396d0",
+   "strain_parsed": "JN-20",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "OQ154951.1",
+   "isolate_group": "Desulfovibrio piger|JN-21",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81ddb8770d3b5ebfa0acee5e79d396d0",
+   "strain_parsed": "JN-21",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "OQ154926.1",
+   "isolate_group": "Desulfovibrio piger|JN-44",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81ddb8770d3b5ebfa0acee5e79d396d0",
+   "strain_parsed": "JN-44",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "ON183263.1",
+   "isolate_group": "Desulfovibrio piger|29098",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2dd579828dac53d58773d5df20b0d475",
+   "strain_parsed": "29098",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "OK510359.1",
+   "isolate_group": "Desulfovibrio piger|CLA-AA-H201",
+   "label": "Desulfovibrio piger",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f9a1d18167e0e699fa306e9cc79d6c9",
+   "strain_parsed": "CLA-AA-H201",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "MN537505.1",
+   "isolate_group": "Desulfovibrio piger|DSM 106036",
+   "label": "Desulfovibrio piger",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37630caf4988c23d9880aa563e81293b",
+   "strain_parsed": "DSM 106036",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "NR_041778.1",
+   "isolate_group": "Desulfovibrio piger|ATCC 29098",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61f5cf4779942e36a1d6eb6237c769e4",
+   "strain_parsed": "ATCC 29098",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "KT881309.1",
+   "isolate_group": "Desulfovibrio piger|Vib-7",
+   "label": "Desulfovibrio piger",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f44c16910b8f0803446ffbe5af3d3077",
+   "strain_parsed": "Vib-7",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "KJ151768.1",
+   "isolate_group": "Desulfovibrio piger|HAQ-6",
+   "label": "Desulfovibrio piger",
+   "length": 1208,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1208,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c1fedcfa41c91feecdddeceb50e29a6",
+   "strain_parsed": "HAQ-6",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "KF536745.1",
+   "isolate_group": "Desulfovibrio piger|HAQ-6",
+   "label": "Desulfovibrio piger",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e383d60f295457057ff8c8fc844add8",
+   "strain_parsed": "HAQ-6",
+   "strand": "+",
+   "taxid": "901"
+  },
+  {
+   "accession": "AF192152.1",
+   "isolate_group": "Desulfovibrio piger|AF192152.1",
+   "label": "Desulfovibrio piger",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "61f5cf4779942e36a1d6eb6237c769e4",
+   "strain_parsed": null,
+   "taxid": "901"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_901.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "901",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

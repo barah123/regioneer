@@ -1,0 +1,129 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Agathobaculum butyriciproducens",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Agathobaculum butyriciproducens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR879973.1",
+   "isolate_group": "Agathobaculum butyriciproducens|BBH 028",
+   "label": "Agathobaculum butyriciproducens",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e168bb437365ca490d99eea87521c590",
+   "strain_parsed": "BBH 028",
+   "strand": "+",
+   "taxid": "1628085"
+  },
+  {
+   "accession": "OK510303.1",
+   "isolate_group": "Agathobaculum butyriciproducens|CLA-AA-H270",
+   "label": "Agathobaculum butyriciproducens",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "149b30de63bf960841221072e0da1c71",
+   "strain_parsed": "CLA-AA-H270",
+   "strand": "+",
+   "taxid": "1628085"
+  },
+  {
+   "accession": "MT903143.1",
+   "isolate_group": "Agathobaculum butyriciproducens|ban1-XN-KB3-D5-83",
+   "label": "Agathobaculum butyriciproducens",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2567edc6611cd388024ee1a0cc0c052e",
+   "strain_parsed": "ban1-XN-KB3-D5-83",
+   "strand": "+",
+   "taxid": "1628085"
+  },
+  {
+   "accession": "NR_151982.1",
+   "isolate_group": "Agathobaculum butyriciproducens|SR79",
+   "label": "Agathobaculum butyriciproducens",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe9b268d8a781510a8fd6fbb661d889d",
+   "strain_parsed": "SR79",
+   "strand": "+",
+   "taxid": "1628085"
+  },
+  {
+   "accession": "KP889099.2",
+   "isolate_group": "Agathobaculum butyriciproducens|SR79",
+   "label": "Agathobaculum butyriciproducens",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe9b268d8a781510a8fd6fbb661d889d",
+   "strain_parsed": "SR79",
+   "strand": "+",
+   "taxid": "1628085"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1628085.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1628085",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

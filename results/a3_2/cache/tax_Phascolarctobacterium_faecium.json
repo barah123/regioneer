@@ -1,0 +1,86 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.36217
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Phascolarctobacterium faecium",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "33025"
+   ],
+   "term": "Phascolarctobacterium faecium"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Acidaminococcales; Acidaminococcaceae; Phascolarctobacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Acidaminococcales",
+    "rank": "order",
+    "taxid": "1843488"
+   },
+   {
+    "name": "Acidaminococcaceae",
+    "rank": "family",
+    "taxid": "909930"
+   },
+   {
+    "name": "Phascolarctobacterium",
+    "rank": "genus",
+    "taxid": "33024"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Phascolarctobacterium faecium Del Dot et al. 1994",
+    "ACM 3679",
+    "ACM:3679",
+    "DSM 14760",
+    "DSM:14760"
+   ]
+  },
+  "parent_taxid": "33024",
+  "rank": "species",
+  "scientific_name": "Phascolarctobacterium faecium",
+  "taxid": "33025"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "33025"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

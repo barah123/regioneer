@@ -1,0 +1,148 @@
+{
+ "habitats": "oral",
+ "label": "Fusobacterium hwasookii",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Fusobacterium hwasookii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_178362.1",
+   "isolate_group": "Fusobacterium hwasookii|NR_178362.1",
+   "label": "Fusobacterium hwasookii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "753c2d3295fa96168df49a719a851a2e",
+   "strain_parsed": null,
+   "taxid": "1583098"
+  },
+  {
+   "accession": "FJ471650.1",
+   "isolate_group": "Fusobacterium hwasookii|ChDC F300",
+   "label": "Fusobacterium hwasookii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ae61141260e6b4bdf8000b4937fbe64",
+   "strain_parsed": "ChDC F300",
+   "strand": "+",
+   "taxid": "1583098"
+  },
+  {
+   "accession": "FJ471647.1",
+   "isolate_group": "Fusobacterium hwasookii|ChDC F206",
+   "label": "Fusobacterium hwasookii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ae61141260e6b4bdf8000b4937fbe64",
+   "strain_parsed": "ChDC F206",
+   "strand": "+",
+   "taxid": "1583098"
+  },
+  {
+   "accession": "FJ471644.1",
+   "isolate_group": "Fusobacterium hwasookii|ChDC F174",
+   "label": "Fusobacterium hwasookii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e44357f6efbed11c67390466c2db199",
+   "strain_parsed": "ChDC F174",
+   "strand": "+",
+   "taxid": "1583098"
+  },
+  {
+   "accession": "FJ471643.1",
+   "isolate_group": "Fusobacterium hwasookii|ChDC F145",
+   "label": "Fusobacterium hwasookii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ada8be2a51951ea04efe1d98ebeb499",
+   "strain_parsed": "ChDC F145",
+   "strand": "+",
+   "taxid": "1583098"
+  },
+  {
+   "accession": "FJ471641.1",
+   "isolate_group": "Fusobacterium hwasookii|ChDC F128",
+   "label": "Fusobacterium hwasookii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "753c2d3295fa96168df49a719a851a2e",
+   "strain_parsed": "ChDC F128",
+   "strand": "+",
+   "taxid": "1583098"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1583098.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1583098",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

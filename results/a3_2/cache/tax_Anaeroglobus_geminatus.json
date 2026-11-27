@@ -1,0 +1,93 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.148191
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Anaeroglobus geminatus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "156456"
+   ],
+   "term": "Anaeroglobus geminatus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Veillonellales; Veillonellaceae; Megasphaera",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Veillonellales",
+    "rank": "order",
+    "taxid": "1843489"
+   },
+   {
+    "name": "Veillonellaceae",
+    "rank": "family",
+    "taxid": "31977"
+   },
+   {
+    "name": "Megasphaera",
+    "rank": "genus",
+    "taxid": "906"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Anaeroglobus geminatus Carlier et al. 2002",
+    "Megasphaera geminata (Carlier et al. 2002) Heng et al. 2025",
+    "CCUG 44773",
+    "CCUG:44773",
+    "CIP 106856",
+    "CIP:106856",
+    "personal::AIP 313.00",
+    "strain AIP 313.00",
+    "Anaerococcus geminatus"
+   ],
+   "Synonym": [
+    "Anaeroglobus geminatus"
+   ]
+  },
+  "parent_taxid": "906",
+  "rank": "species",
+  "scientific_name": "Megasphaera geminata",
+  "taxid": "156456"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "156456"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

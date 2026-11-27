@@ -1,0 +1,168 @@
+{
+ "habitats": "oral",
+ "label": "Pseudoleptotrichia goodfellowii",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Pseudoleptotrichia goodfellowii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_113160.1",
+   "isolate_group": "Pseudoleptotrichia goodfellowii|JCM 16774",
+   "label": "Pseudoleptotrichia goodfellowii",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20692f80c0946b96ee6818cae6052586",
+   "strain_parsed": "JCM 16774",
+   "strand": "+",
+   "taxid": "157692"
+  },
+  {
+   "accession": "NR_025649.1",
+   "isolate_group": "Pseudoleptotrichia goodfellowii|LB57",
+   "label": "Pseudoleptotrichia goodfellowii",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7f9e2379dc22de4071cd2b35d9104f6",
+   "strain_parsed": "LB57",
+   "strand": "+",
+   "taxid": "157692"
+  },
+  {
+   "accession": "MT242540.1",
+   "isolate_group": "Pseudoleptotrichia goodfellowii|KCOM 1324",
+   "label": "Pseudoleptotrichia goodfellowii",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2800f499239dc3810f697289961fe49",
+   "strain_parsed": "KCOM 1324",
+   "strand": "+",
+   "taxid": "157692"
+  },
+  {
+   "accession": "AB558169.1",
+   "isolate_group": "Pseudoleptotrichia goodfellowii|AB558169.1",
+   "label": "Pseudoleptotrichia goodfellowii",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "20692f80c0946b96ee6818cae6052586",
+   "strain_parsed": null,
+   "taxid": "157692"
+  },
+  {
+   "accession": "AY029807.1",
+   "isolate_group": "Pseudoleptotrichia goodfellowii|LB57",
+   "label": "Pseudoleptotrichia goodfellowii",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7f9e2379dc22de4071cd2b35d9104f6",
+   "strain_parsed": "LB57",
+   "strand": "+",
+   "taxid": "157692"
+  },
+  {
+   "accession": "GU561367.1",
+   "isolate_group": "Pseudoleptotrichia goodfellowii|MG7",
+   "label": "Pseudoleptotrichia goodfellowii",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4c75929614ce4a43b6c89b7a3d7f74a",
+   "strain_parsed": "MG7",
+   "strand": "+",
+   "taxid": "157692"
+  },
+  {
+   "accession": "FJ577259.2",
+   "isolate_group": "Pseudoleptotrichia goodfellowii|F0264",
+   "label": "Pseudoleptotrichia goodfellowii",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d76db04e40a8c79a38932eeab7161f2",
+   "strain_parsed": "F0264",
+   "strand": "+",
+   "taxid": "157692"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_157692.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "157692",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

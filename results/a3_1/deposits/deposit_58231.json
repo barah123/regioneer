@@ -1,0 +1,764 @@
+{
+ "habitats": "oral",
+ "label": "Treponema medium",
+ "n_declared": 37,
+ "n_failed_batches": 0,
+ "n_fetched": 37,
+ "n_listed": 37,
+ "n_pdb_excluded": 0,
+ "n_seq": 37,
+ "n_seq_passing_6_4_evaluated_dimensions": 37,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 32,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Treponema medium",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_037137.1",
+   "isolate_group": "Treponema medium|G7201",
+   "label": "Treponema medium",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb7a27b325216bc8460e13da201f3eb9",
+   "strain_parsed": "G7201",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KT192148.1",
+   "isolate_group": "Treponema medium|OMZ 805",
+   "label": "Treponema medium",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f3e832b63ac36765aaf60d39902616f",
+   "strain_parsed": "OMZ 805",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025853.1",
+   "isolate_group": "Treponema medium|MED1985",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "MED1985",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025825.1",
+   "isolate_group": "Treponema medium|ST27 (2)",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "ST27 (2)",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025819.1",
+   "isolate_group": "Treponema medium|T3202F",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T3202F",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025818.1",
+   "isolate_group": "Treponema medium|T3551",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T3551",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025817.1",
+   "isolate_group": "Treponema medium|T380",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T380",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025816.1",
+   "isolate_group": "Treponema medium|T296",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T296",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025815.1",
+   "isolate_group": "Treponema medium|DD3F_(1)",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "DD3F_(1)",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025814.1",
+   "isolate_group": "Treponema medium|T200BA1",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T200BA1",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025813.1",
+   "isolate_group": "Treponema medium|OV11F",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "OV11F",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025812.1",
+   "isolate_group": "Treponema medium|7.45g",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "7.45g",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025811.1",
+   "isolate_group": "Treponema medium|T200BA2",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T200BA2",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025810.1",
+   "isolate_group": "Treponema medium|ST12",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "ST12",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR025809.1",
+   "isolate_group": "Treponema medium|T35B1",
+   "label": "Treponema medium",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f4dd4dff0cd2f8bd903444a2d7ce8fd",
+   "strain_parsed": "T35B1",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP859546.1",
+   "isolate_group": "Treponema medium|2c",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "2c",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP859545.1",
+   "isolate_group": "Treponema medium|3E",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "3E",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP859544.1",
+   "isolate_group": "Treponema medium|2D",
+   "label": "Treponema medium",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78969e1972b9463a93be3a1c5e7d21f3",
+   "strain_parsed": "2D",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP750180.1",
+   "isolate_group": "Treponema medium|3C14",
+   "label": "Treponema medium",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b051fec2d77cf043f4d039b3dd85d660",
+   "strain_parsed": "3C14",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP750179.1",
+   "isolate_group": "Treponema medium|2L7",
+   "label": "Treponema medium",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03e9b788cbdb01960d23a719c209015b",
+   "strain_parsed": "2L7",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KR347483.1",
+   "isolate_group": "Treponema medium|Hocklesion4",
+   "label": "Treponema medium",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67bd333c5a6a29d181cc63ea1fb3a2f6",
+   "strain_parsed": "Hocklesion4",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP063173.1",
+   "isolate_group": "Treponema medium|g13F3",
+   "label": "Treponema medium",
+   "length": 1244,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1244,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b1b851b8234e083c3c4b0de4b252240",
+   "strain_parsed": "g13F3",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP063172.1",
+   "isolate_group": "Treponema medium|g12F2",
+   "label": "Treponema medium",
+   "length": 1226,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1226,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d5f6175fc676bc84169f0f39d95ffbe",
+   "strain_parsed": "g12F2",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP063154.1",
+   "isolate_group": "Treponema medium|g1OV11",
+   "label": "Treponema medium",
+   "length": 1298,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1298,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be7daacb01af05cd470411615f5b8e81",
+   "strain_parsed": "g1OV11",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP063153.1",
+   "isolate_group": "Treponema medium|g1F9c27",
+   "label": "Treponema medium",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a73881ad490cfe5ecdbc165dedf56119",
+   "strain_parsed": "g1F9c27",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "KP063152.1",
+   "isolate_group": "Treponema medium|g1F7c5",
+   "label": "Treponema medium",
+   "length": 1304,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1304,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17261d274882ac2f2cfac45e98c5f820",
+   "strain_parsed": "g1F7c5",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "JN713397.1",
+   "isolate_group": "Treponema medium|JN713397.1",
+   "label": "Treponema medium",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3bb116612ad322590c2473b1c94dff8a",
+   "strain_parsed": null,
+   "taxid": "58231"
+  },
+  {
+   "accession": "GU420881.1",
+   "isolate_group": "Treponema medium|GU420881.1",
+   "label": "Treponema medium",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "29d28c5ac8609aa875743ccffa96d0c4",
+   "strain_parsed": null,
+   "taxid": "58231"
+  },
+  {
+   "accession": "GU420877.1",
+   "isolate_group": "Treponema medium|GU420877.1",
+   "label": "Treponema medium",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "24c6c5bd7901c678029f3a4c341df270",
+   "strain_parsed": null,
+   "taxid": "58231"
+  },
+  {
+   "accession": "GU420876.1",
+   "isolate_group": "Treponema medium|GU420876.1",
+   "label": "Treponema medium",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "634ac5fe88bf712a5d4812ef528ad37c",
+   "strain_parsed": null,
+   "taxid": "58231"
+  },
+  {
+   "accession": "FJ204242.1",
+   "isolate_group": "Treponema medium|T136E",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T136E",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "FJ204241.1",
+   "isolate_group": "Treponema medium|T52B",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T52B",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "EF061252.1",
+   "isolate_group": "Treponema medium|T18A",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T18A",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "EF061251.1",
+   "isolate_group": "Treponema medium|T56",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T56",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "EF061250.1",
+   "isolate_group": "Treponema medium|T54",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T54",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "EF061249.1",
+   "isolate_group": "Treponema medium|T19",
+   "label": "Treponema medium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f217b7aec808bffe95f9e023493eded1",
+   "strain_parsed": "T19",
+   "strand": "+",
+   "taxid": "58231"
+  },
+  {
+   "accession": "D85437.1",
+   "isolate_group": "Treponema medium|D85437.1",
+   "label": "Treponema medium",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cb7a27b325216bc8460e13da201f3eb9",
+   "strain_parsed": null,
+   "taxid": "58231"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_58231.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "58231",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

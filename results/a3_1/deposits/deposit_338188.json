@@ -1,0 +1,307 @@
+{
+ "habitats": "adult_gut",
+ "label": "Bacteroides finegoldii",
+ "n_declared": 14,
+ "n_failed_batches": 0,
+ "n_fetched": 14,
+ "n_listed": 14,
+ "n_pdb_excluded": 0,
+ "n_seq": 14,
+ "n_seq_passing_6_4_evaluated_dimensions": 14,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 12,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Bacteroides finegoldii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ566144.1",
+   "isolate_group": "Bacteroides finegoldii|31984",
+   "label": "Bacteroides finegoldii",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b140c197e0720799c5c26e518ac6f1a2",
+   "strain_parsed": "31984",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "PZ566137.1",
+   "isolate_group": "Bacteroides finegoldii|31972",
+   "label": "Bacteroides finegoldii",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1c4f5c40e65f70159073a1cd85f3879",
+   "strain_parsed": "31972",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "PZ566131.1",
+   "isolate_group": "Bacteroides finegoldii|31966",
+   "label": "Bacteroides finegoldii",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d4dadbac4c664a87c05995c81b0d45f",
+   "strain_parsed": "31966",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "PZ566130.1",
+   "isolate_group": "Bacteroides finegoldii|31965",
+   "label": "Bacteroides finegoldii",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c0e19bda3a1390b9953ac2fbb645b17",
+   "strain_parsed": "31965",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "PZ565960.1",
+   "isolate_group": "Bacteroides finegoldii|554",
+   "label": "Bacteroides finegoldii",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a00262918dfd744ab77c6fda0e6caf3",
+   "strain_parsed": "554",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "PZ558277.1",
+   "isolate_group": "Bacteroides finegoldii|32656",
+   "label": "Bacteroides finegoldii",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60bf54f6c03201efe198710e79bb97dc",
+   "strain_parsed": "32656",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "PZ558195.1",
+   "isolate_group": "Bacteroides finegoldii|32531",
+   "label": "Bacteroides finegoldii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87adabe41eb3adcb3bcd8bcfe617e3d7",
+   "strain_parsed": "32531",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "PP978011.1",
+   "isolate_group": "Bacteroides finegoldii|CLA-JM-H15",
+   "label": "Bacteroides finegoldii",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "482017c39853ab35bab4115a140d4509",
+   "strain_parsed": "CLA-JM-H15",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "OR554136.1",
+   "isolate_group": "Bacteroides finegoldii|NWAFU G2",
+   "label": "Bacteroides finegoldii",
+   "length": 1300,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1300,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af0238dcf22a47eb201db5dec47365e0",
+   "strain_parsed": "NWAFU G2",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "MT902968.1",
+   "isolate_group": "Bacteroides finegoldii|YF_D7_43",
+   "label": "Bacteroides finegoldii",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "504068e45dc712bfb78f0d5895d3d887",
+   "strain_parsed": "YF_D7_43",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "LC515626.1",
+   "isolate_group": "Bacteroides finegoldii|LC515626.1",
+   "label": "Bacteroides finegoldii",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "653a5f27751c1a5c170a3c30e4de0e9a",
+   "strain_parsed": null,
+   "taxid": "338188"
+  },
+  {
+   "accession": "MK743931.1",
+   "isolate_group": "Bacteroides finegoldii|DM-BF4",
+   "label": "Bacteroides finegoldii",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03d50f1ff6e62122b45ecfe8edcf0839",
+   "strain_parsed": "DM-BF4",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "NR_041313.1",
+   "isolate_group": "Bacteroides finegoldii|199",
+   "label": "Bacteroides finegoldii",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8288b8260957df209ce66282f06a331a",
+   "strain_parsed": "199",
+   "strand": "+",
+   "taxid": "338188"
+  },
+  {
+   "accession": "EU722740.1",
+   "isolate_group": "Bacteroides finegoldii|EU722740.1",
+   "label": "Bacteroides finegoldii",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "159fad375f645b8c2f1e26eee15a68c9",
+   "strain_parsed": null,
+   "taxid": "338188"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_338188.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "338188",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

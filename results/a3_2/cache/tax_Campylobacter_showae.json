@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.672112
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Campylobacter showae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "204"
+   ],
+   "term": "Campylobacter showae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria; Campylobacterales; Campylobacteraceae; Campylobacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Campylobacterota",
+    "rank": "phylum",
+    "taxid": "29547"
+   },
+   {
+    "name": "Epsilonproteobacteria",
+    "rank": "class",
+    "taxid": "3031852"
+   },
+   {
+    "name": "Campylobacterales",
+    "rank": "order",
+    "taxid": "213849"
+   },
+   {
+    "name": "Campylobacteraceae",
+    "rank": "family",
+    "taxid": "72294"
+   },
+   {
+    "name": "Campylobacter",
+    "rank": "genus",
+    "taxid": "194"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Campylobacter showae Etoh et al. 1993",
+    "ATCC 51146",
+    "ATCC:51146",
+    "BCCM/LMG:12635",
+    "CCUG 30254",
+    "CCUG:30254",
+    "CIP 103970",
+    "CIP:103970",
+    "JCM 12989",
+    "JCM:12989",
+    "LMG 12635",
+    "LMG:12635",
+    "NCTC 12843",
+    "NCTC:12843",
+    "personal::SU A4",
+    "strain SU A4"
+   ]
+  },
+  "parent_taxid": "194",
+  "rank": "species",
+  "scientific_name": "Campylobacter showae",
+  "taxid": "204"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "204"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

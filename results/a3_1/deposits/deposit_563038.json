@@ -1,0 +1,47 @@
+{
+ "habitats": "oral",
+ "label": "Streptococcus sp. M334",
+ "n_declared": 1,
+ "n_failed_batches": 0,
+ "n_fetched": 1,
+ "n_listed": 1,
+ "n_pdb_excluded": 0,
+ "n_seq": 1,
+ "n_seq_passing_6_4_evaluated_dimensions": 1,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 0,
+ "n_strand_unresolved": 0,
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Streptococcus sp. M334",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "KC817269.1",
+   "isolate_group": "Streptococcus sp. M334|KC817269.1",
+   "label": "Streptococcus sp. M334",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e1cf823524a22b271e37da06b31068d6",
+   "strain_parsed": null,
+   "taxid": "563038"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_563038.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "563038",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

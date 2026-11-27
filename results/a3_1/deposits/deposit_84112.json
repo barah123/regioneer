@@ -1,0 +1,3578 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Eggerthella lenta",
+ "n_declared": 178,
+ "n_failed_batches": 0,
+ "n_fetched": 178,
+ "n_listed": 178,
+ "n_pdb_excluded": 0,
+ "n_seq": 178,
+ "n_seq_passing_6_4_evaluated_dimensions": 96,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 167,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 11,
+ "ncbi_name": "Eggerthella lenta",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ675871.1",
+   "isolate_group": "Eggerthella lenta|BLY253786",
+   "label": "Eggerthella lenta",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af0596d1ad1d8603960a33a14f35eb3a",
+   "strain_parsed": "BLY253786",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PP978102.1",
+   "isolate_group": "Eggerthella lenta|CLA-SR-H008",
+   "label": "Eggerthella lenta",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abb63ed9bd88d6e8b7a5ee4e37d2803a",
+   "strain_parsed": "CLA-SR-H008",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PP977949.1",
+   "isolate_group": "Eggerthella lenta|CLA-AA-H32",
+   "label": "Eggerthella lenta",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "667005fe6953bec0213afb8d4cb2f094",
+   "strain_parsed": "CLA-AA-H32",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ865215.1",
+   "isolate_group": "Eggerthella lenta|ELE_0829",
+   "label": "Eggerthella lenta",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "259eeeb4aa89b3bb0ea7aabc67823322",
+   "strain_parsed": "ELE_0829",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ236820.1",
+   "isolate_group": "Eggerthella lenta|C5-N-0s-28",
+   "label": "Eggerthella lenta",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56691c8289364b346a268e70db391e09",
+   "strain_parsed": "C5-N-0s-28",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ236818.1",
+   "isolate_group": "Eggerthella lenta|C5-N-0s-4",
+   "label": "Eggerthella lenta",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9e290789c17f72a48ef22ed81630598",
+   "strain_parsed": "C5-N-0s-4",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ225892.1",
+   "isolate_group": "Eggerthella lenta|C3-N-0-1-46",
+   "label": "Eggerthella lenta",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "beb4a2008bef3754536d813b51aaf60e",
+   "strain_parsed": "C3-N-0-1-46",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ225856.1",
+   "isolate_group": "Eggerthella lenta|C2-GN-15-45",
+   "label": "Eggerthella lenta",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "adc6628c556025ffeda8fdc88d551586",
+   "strain_parsed": "C2-GN-15-45",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ225781.1",
+   "isolate_group": "Eggerthella lenta|C1-BN-9-271",
+   "label": "Eggerthella lenta",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55c023432c9bbde60f0fd411ee32b5fb",
+   "strain_parsed": "C1-BN-9-271",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ225779.1",
+   "isolate_group": "Eggerthella lenta|C1-BN-9-265",
+   "label": "Eggerthella lenta",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5835766010aff645b69164dabd4ab44f",
+   "strain_parsed": "C1-BN-9-265",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ225777.1",
+   "isolate_group": "Eggerthella lenta|C1-BN-9-203",
+   "label": "Eggerthella lenta",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2bc59c734909ee2d29dca1f2af5211e",
+   "strain_parsed": "C1-BN-9-203",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222950.1",
+   "isolate_group": "Eggerthella lenta|D2-N-15-85",
+   "label": "Eggerthella lenta",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e37e4bfb5775f85ac8ab70aaa50155cc",
+   "strain_parsed": "D2-N-15-85",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222947.1",
+   "isolate_group": "Eggerthella lenta|D2-GN-25-49",
+   "label": "Eggerthella lenta",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "KRS",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "481fdff3b878bc12b14578beed1ef2a2",
+   "strain_parsed": "D2-GN-25-49",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222946.1",
+   "isolate_group": "Eggerthella lenta|D2-N-10-28",
+   "label": "Eggerthella lenta",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cb4cb116e0eb52d65914f2d378bf84c",
+   "strain_parsed": "D2-N-10-28",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222945.1",
+   "isolate_group": "Eggerthella lenta|D2-GN-25-26",
+   "label": "Eggerthella lenta",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "KRS",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fc8f8cf52f70b9a32581c07ef54bed8",
+   "strain_parsed": "D2-GN-25-26",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222939.1",
+   "isolate_group": "Eggerthella lenta|D2-N-15-45",
+   "label": "Eggerthella lenta",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "KRS",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8053be5b46c91de404889ca4bc3067de",
+   "strain_parsed": "D2-N-15-45",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222884.1",
+   "isolate_group": "Eggerthella lenta|D20-N-0-72",
+   "label": "Eggerthella lenta",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "af2804c0737f049fdfb7728d61d0b7a6",
+   "strain_parsed": "D20-N-0-72",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222544.1",
+   "isolate_group": "Eggerthella lenta|D14-N-15-58",
+   "label": "Eggerthella lenta",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8dbc9a154060696991dbb8e9ed231db",
+   "strain_parsed": "D14-N-15-58",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PQ222437.1",
+   "isolate_group": "Eggerthella lenta|D1-BN-25-37",
+   "label": "Eggerthella lenta",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8ea7470168d14c49b6fe3833f547c46",
+   "strain_parsed": "D1-BN-25-37",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "PP105867.1",
+   "isolate_group": "Eggerthella lenta|A2",
+   "label": "Eggerthella lenta",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a9c9c92ca48e31726cad95c1036c46f",
+   "strain_parsed": "A2",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "OP604263.1",
+   "isolate_group": "Eggerthella lenta|X0311",
+   "label": "Eggerthella lenta",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ca2bec2b98f36fcf6fea22e1f79aa9d",
+   "strain_parsed": "X0311",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "OK272276.1",
+   "isolate_group": "Eggerthella lenta|Y1-H-104",
+   "label": "Eggerthella lenta",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b88f5372fb8f0bd9c89c786156486b52",
+   "strain_parsed": "Y1-H-104",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MZ310632.1",
+   "isolate_group": "Eggerthella lenta|N60",
+   "label": "Eggerthella lenta",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b315d6b366243ee5e5e434b31abf917",
+   "strain_parsed": "N60",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MT902955.1",
+   "isolate_group": "Eggerthella lenta|CG-D3-36",
+   "label": "Eggerthella lenta",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ece86adfdfbf23fd916d7c32c95d0f31",
+   "strain_parsed": "CG-D3-36",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC515635.1",
+   "isolate_group": "Eggerthella lenta|LC515635.1",
+   "label": "Eggerthella lenta",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "83724c248e52844f836ff17ff9fdd119",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC515553.1",
+   "isolate_group": "Eggerthella lenta|LC515553.1",
+   "label": "Eggerthella lenta",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "66e940bfb2952cdbacbaa171ad9b2f62",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "MH553320.1",
+   "isolate_group": "Eggerthella lenta|ResAG-145",
+   "label": "Eggerthella lenta",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c361588b73168657ce8c95cb25931ac0",
+   "strain_parsed": "ResAG-145",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MH553319.1",
+   "isolate_group": "Eggerthella lenta|ResAG-88",
+   "label": "Eggerthella lenta",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f581a360090afd72896d1c834d599983",
+   "strain_parsed": "ResAG-88",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MN326810.1",
+   "isolate_group": "Eggerthella lenta|DSM 11863",
+   "label": "Eggerthella lenta",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd4dd672884398edcf8d3247c93f26c4",
+   "strain_parsed": "DSM 11863",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MN326809.1",
+   "isolate_group": "Eggerthella lenta|DSM 11767",
+   "label": "Eggerthella lenta",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15258be9cf5f64333c22194bc0d543fe",
+   "strain_parsed": "DSM 11767",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MN326808.1",
+   "isolate_group": "Eggerthella lenta|ResAG-121",
+   "label": "Eggerthella lenta",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31fd576783c1c6aac9ac9e8675611824",
+   "strain_parsed": "ResAG-121",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MN326807.1",
+   "isolate_group": "Eggerthella lenta|ResAG-49",
+   "label": "Eggerthella lenta",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c52d14ef19e2334bb6a97c2904b93d20",
+   "strain_parsed": "ResAG-49",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "NR_113158.1",
+   "isolate_group": "Eggerthella lenta|JCM 9979",
+   "label": "Eggerthella lenta",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d636eae187a6e957d2a7babc95c512c1",
+   "strain_parsed": "JCM 9979",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "NR_112038.1",
+   "isolate_group": "Eggerthella lenta|JCM 9979",
+   "label": "Eggerthella lenta",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e94772484e6138cde44c561401bb15e",
+   "strain_parsed": "JCM 9979",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "NR_074377.1",
+   "isolate_group": "Eggerthella lenta|DSM 2243",
+   "label": "Eggerthella lenta",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "385b18695cef4ce6d03f058de50bbfd2",
+   "strain_parsed": "DSM 2243",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "NR_037089.1",
+   "isolate_group": "Eggerthella lenta|1899B",
+   "label": "Eggerthella lenta",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee98d461af5dc593494e67e3e7884fcd",
+   "strain_parsed": "1899B",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MH741252.1",
+   "isolate_group": "Eggerthella lenta|MRI-F 40",
+   "label": "Eggerthella lenta",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "befcd5479f8d55b361ebd3b38928838d",
+   "strain_parsed": "MRI-F 40",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MH741251.1",
+   "isolate_group": "Eggerthella lenta|MRI-F 37",
+   "label": "Eggerthella lenta",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa21f341d722f256673be24c3069e0a0",
+   "strain_parsed": "MRI-F 37",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MH741250.1",
+   "isolate_group": "Eggerthella lenta|MRI-F 36",
+   "label": "Eggerthella lenta",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7f069e5b66bf406e08a77bc8667366f",
+   "strain_parsed": "MRI-F 36",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "MH740921.1",
+   "isolate_group": "Eggerthella lenta|DSM 15644",
+   "label": "Eggerthella lenta",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d7448ef3c9e8aa4e2cbca8dc98b7735",
+   "strain_parsed": "DSM 15644",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683994.1",
+   "isolate_group": "Eggerthella lenta|R-32261",
+   "label": "Eggerthella lenta",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b46f391e050f3fc8f54ac65b57bcc2de",
+   "strain_parsed": "R-32261",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683993.1",
+   "isolate_group": "Eggerthella lenta|R-32258",
+   "label": "Eggerthella lenta",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aea65e7d049974c6d001931a4a61f622",
+   "strain_parsed": "R-32258",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683992.1",
+   "isolate_group": "Eggerthella lenta|R-32255",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfdcd0835d9226e1ad107915a1221e12",
+   "strain_parsed": "R-32255",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683991.1",
+   "isolate_group": "Eggerthella lenta|R-32215",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "070720bb8adb168a847c625d414928f8",
+   "strain_parsed": "R-32215",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683990.1",
+   "isolate_group": "Eggerthella lenta|R-32167",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0b46b2c8bd5d1ad4c99e362c7ce8d0c",
+   "strain_parsed": "R-32167",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683989.1",
+   "isolate_group": "Eggerthella lenta|R-32158",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf0a0d17fb8f05f32b0c9641cf55adc9",
+   "strain_parsed": "R-32158",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683988.1",
+   "isolate_group": "Eggerthella lenta|R-32133",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfe9e36dc591afed69762c00685000bf",
+   "strain_parsed": "R-32133",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683987.1",
+   "isolate_group": "Eggerthella lenta|R-32049",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fa4cd0c55aca9fd6c4d31328690a19b",
+   "strain_parsed": "R-32049",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683986.1",
+   "isolate_group": "Eggerthella lenta|R-31986",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f2a63366247b7ff696c0adaa0ba04c3",
+   "strain_parsed": "R-31986",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683985.1",
+   "isolate_group": "Eggerthella lenta|R-31863",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90be8ba66162dbe4918b302a19bfdce2",
+   "strain_parsed": "R-31863",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683984.1",
+   "isolate_group": "Eggerthella lenta|R-31824",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5994c29dd27d3268347741feca9e2a43",
+   "strain_parsed": "R-31824",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683983.1",
+   "isolate_group": "Eggerthella lenta|R-31597",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe8ec17589a546e59a6027b259f36c50",
+   "strain_parsed": "R-31597",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683982.1",
+   "isolate_group": "Eggerthella lenta|R-31575",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77d1a1369c6a477b56630f5f20027589",
+   "strain_parsed": "R-31575",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683981.1",
+   "isolate_group": "Eggerthella lenta|R-31561",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7ae793c342d0e237f3ab2b3e81ce95a",
+   "strain_parsed": "R-31561",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683980.1",
+   "isolate_group": "Eggerthella lenta|R-31426",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b8b2ee08ffa7af421b458cdc73e5c8f",
+   "strain_parsed": "R-31426",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683979.1",
+   "isolate_group": "Eggerthella lenta|R-31412",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f6e720f0ff69fc01f65edef01b69c9d",
+   "strain_parsed": "R-31412",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683978.1",
+   "isolate_group": "Eggerthella lenta|R-31334",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "22e36671879109844268107a554b856c",
+   "strain_parsed": "R-31334",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683977.1",
+   "isolate_group": "Eggerthella lenta|R-31302",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "475b0928f1db1c523d0bb71c9eccbad1",
+   "strain_parsed": "R-31302",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683976.1",
+   "isolate_group": "Eggerthella lenta|R-30979",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "acd444c39ee71fe1625d921345c41f72",
+   "strain_parsed": "R-30979",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683975.1",
+   "isolate_group": "Eggerthella lenta|R-30858",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ca6505628b53011a3ac359c65b7c819",
+   "strain_parsed": "R-30858",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683974.1",
+   "isolate_group": "Eggerthella lenta|R-30835",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRS",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "899a551a1051a7c9a0489fcaf34a6bc4",
+   "strain_parsed": "R-30835",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683973.1",
+   "isolate_group": "Eggerthella lenta|R-30800",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a67e03cd436706124c6a91390eee21f3",
+   "strain_parsed": "R-30800",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683972.1",
+   "isolate_group": "Eggerthella lenta|R-30658",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77d1a1369c6a477b56630f5f20027589",
+   "strain_parsed": "R-30658",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683971.1",
+   "isolate_group": "Eggerthella lenta|R-30476",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5994c29dd27d3268347741feca9e2a43",
+   "strain_parsed": "R-30476",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683970.1",
+   "isolate_group": "Eggerthella lenta|R-30416",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ddc5cc5c84ad419401225e79d91c21c",
+   "strain_parsed": "R-30416",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683969.1",
+   "isolate_group": "Eggerthella lenta|R-30183",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "031464fca844a27dc29bfb6c3d972a3d",
+   "strain_parsed": "R-30183",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683968.1",
+   "isolate_group": "Eggerthella lenta|R-30013",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a5f927ffbe16372d4c789712753ad69",
+   "strain_parsed": "R-30013",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683967.1",
+   "isolate_group": "Eggerthella lenta|R-29857",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "da66d1ced95ba5da756769380bfa5aa2",
+   "strain_parsed": "R-29857",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683966.1",
+   "isolate_group": "Eggerthella lenta|R-29817",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5dd666958a26ba4f4d3e945bd4466be",
+   "strain_parsed": "R-29817",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683965.1",
+   "isolate_group": "Eggerthella lenta|R-29797",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "575b83faa1202b7f1d542a15b3a21999",
+   "strain_parsed": "R-29797",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683964.1",
+   "isolate_group": "Eggerthella lenta|R-29735",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1009a2c1ee7f2517d4935dc28ea4b825",
+   "strain_parsed": "R-29735",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683963.1",
+   "isolate_group": "Eggerthella lenta|R-29733",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9fe0513aac28eec7916532407021a63",
+   "strain_parsed": "R-29733",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683962.1",
+   "isolate_group": "Eggerthella lenta|R-29713",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d95c3903ae867d0bab6b02dcaf8916e",
+   "strain_parsed": "R-29713",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683961.1",
+   "isolate_group": "Eggerthella lenta|R-29691",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77d1a1369c6a477b56630f5f20027589",
+   "strain_parsed": "R-29691",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683960.1",
+   "isolate_group": "Eggerthella lenta|R-29470",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77d1a1369c6a477b56630f5f20027589",
+   "strain_parsed": "R-29470",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683959.1",
+   "isolate_group": "Eggerthella lenta|R-29350",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KNR",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "371b5304209657ba6c5c3ca4db255e5a",
+   "strain_parsed": "R-29350",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683958.1",
+   "isolate_group": "Eggerthella lenta|R-29304",
+   "label": "Eggerthella lenta",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2fa39965abd5ba64750eece680476a1",
+   "strain_parsed": "R-29304",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683957.1",
+   "isolate_group": "Eggerthella lenta|R-29138",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4307c3b1f80b5624ac741c3a36a6c307",
+   "strain_parsed": "R-29138",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683956.1",
+   "isolate_group": "Eggerthella lenta|R-29065",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef512136cbcc81b6145e7d8f1290f271",
+   "strain_parsed": "R-29065",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683955.1",
+   "isolate_group": "Eggerthella lenta|R-28677",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b8fd710c8525fead0d012b2ad003fbe",
+   "strain_parsed": "R-28677",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683954.1",
+   "isolate_group": "Eggerthella lenta|R-28470",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "KMNRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0123f00a4dfe5bb96e6ba580a5a3b12",
+   "strain_parsed": "R-28470",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683953.1",
+   "isolate_group": "Eggerthella lenta|R-28443",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "R-28443",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683952.1",
+   "isolate_group": "Eggerthella lenta|R-28442",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77d1a1369c6a477b56630f5f20027589",
+   "strain_parsed": "R-28442",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683951.1",
+   "isolate_group": "Eggerthella lenta|R-28402",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "MRSWY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "958d36345d81242f3f4ca421f718c9ac",
+   "strain_parsed": "R-28402",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683950.1",
+   "isolate_group": "Eggerthella lenta|R-28351",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe8ec17589a546e59a6027b259f36c50",
+   "strain_parsed": "R-28351",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683949.1",
+   "isolate_group": "Eggerthella lenta|R-28349",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "10bce60b8df5e41d09729d0da475391e",
+   "strain_parsed": "R-28349",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683948.1",
+   "isolate_group": "Eggerthella lenta|R-28347",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "MRS",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcf207cde3b5b8ec50afca03f8a72309",
+   "strain_parsed": "R-28347",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683947.1",
+   "isolate_group": "Eggerthella lenta|R-28346",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "MRS",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "890f73e98d008935247babfbaa64bdb6",
+   "strain_parsed": "R-28346",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683946.1",
+   "isolate_group": "Eggerthella lenta|R-28345",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "da4d96ad80dc41dad983275025a9c13e",
+   "strain_parsed": "R-28345",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683945.1",
+   "isolate_group": "Eggerthella lenta|R-28323",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d95c3903ae867d0bab6b02dcaf8916e",
+   "strain_parsed": "R-28323",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683944.1",
+   "isolate_group": "Eggerthella lenta|R-28294",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82700af10b02c7bdf77cd391e7223545",
+   "strain_parsed": "R-28294",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683943.1",
+   "isolate_group": "Eggerthella lenta|R-28281",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "437a1c189f3e39fbc379529630dea74c",
+   "strain_parsed": "R-28281",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683942.1",
+   "isolate_group": "Eggerthella lenta|R-28240",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8fb592095abe7bcfc58548dd7ea1d6aa",
+   "strain_parsed": "R-28240",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683941.1",
+   "isolate_group": "Eggerthella lenta|R-28166",
+   "label": "Eggerthella lenta",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bda6b631fe9ce77933e5a930c23332c7",
+   "strain_parsed": "R-28166",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683940.1",
+   "isolate_group": "Eggerthella lenta|R-28075",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b630ed19683e6ed7a881e0b4d776ed0",
+   "strain_parsed": "R-28075",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683939.1",
+   "isolate_group": "Eggerthella lenta|R-28073",
+   "label": "Eggerthella lenta",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "77b42145af7c3d7b9b2069709a86fce2",
+   "strain_parsed": "R-28073",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683938.1",
+   "isolate_group": "Eggerthella lenta|R-28028",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "221e6532f95a1b993dd19a0f96a45820",
+   "strain_parsed": "R-28028",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683937.1",
+   "isolate_group": "Eggerthella lenta|R-27871",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7eefcd93a8eeb0c2caca3345be0cfb7",
+   "strain_parsed": "R-27871",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683936.1",
+   "isolate_group": "Eggerthella lenta|R-27835",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "R-27835",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683935.1",
+   "isolate_group": "Eggerthella lenta|R-27783",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KNRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d04f16e2ee532a7901e3f0fa7c79f80",
+   "strain_parsed": "R-27783",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683934.1",
+   "isolate_group": "Eggerthella lenta|R-27782",
+   "label": "Eggerthella lenta",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "41ff8dca2ced0f3d54fe0461c97f2f61",
+   "strain_parsed": "R-27782",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683933.1",
+   "isolate_group": "Eggerthella lenta|R-27755",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4df2265cde086d2d7c2adbfd1f88a0af",
+   "strain_parsed": "R-27755",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683932.1",
+   "isolate_group": "Eggerthella lenta|R-27647",
+   "label": "Eggerthella lenta",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b7b6e42ca1558291413d5da2224a306",
+   "strain_parsed": "R-27647",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683930.1",
+   "isolate_group": "Eggerthella lenta|R-27260",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2464e6f9d6a3010b4db0198dead7aa02",
+   "strain_parsed": "R-27260",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683929.1",
+   "isolate_group": "Eggerthella lenta|R-27219",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "abd5c94527d0ade26ced623c7719c097",
+   "strain_parsed": "R-27219",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683928.1",
+   "isolate_group": "Eggerthella lenta|R-27196",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRVWY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "df49b372b13db3c051ecb789f9e737b2",
+   "strain_parsed": "R-27196",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683927.1",
+   "isolate_group": "Eggerthella lenta|R-27182",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5af95cce55e7b07775341bc249df61a5",
+   "strain_parsed": "R-27182",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683926.1",
+   "isolate_group": "Eggerthella lenta|R-26992",
+   "label": "Eggerthella lenta",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "778c2936a6fb7f5ac522699135176f35",
+   "strain_parsed": "R-26992",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683925.1",
+   "isolate_group": "Eggerthella lenta|R-26990",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7eefcd93a8eeb0c2caca3345be0cfb7",
+   "strain_parsed": "R-26990",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683924.1",
+   "isolate_group": "Eggerthella lenta|R-26925",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "DKRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d50b14cd07c203cd7404cfde9c089c89",
+   "strain_parsed": "R-26925",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683923.1",
+   "isolate_group": "Eggerthella lenta|R-26729",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9f471edc3dbe91152b54054a140b488",
+   "strain_parsed": "R-26729",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683922.1",
+   "isolate_group": "Eggerthella lenta|R-26693",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRWY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e2f5a35e1214e2bc1e00801db133be8",
+   "strain_parsed": "R-26693",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683921.1",
+   "isolate_group": "Eggerthella lenta|R-26612",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "475b0928f1db1c523d0bb71c9eccbad1",
+   "strain_parsed": "R-26612",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683920.1",
+   "isolate_group": "Eggerthella lenta|R-26520",
+   "label": "Eggerthella lenta",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2849824469da5971eb4e77a029a4683",
+   "strain_parsed": "R-26520",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683919.1",
+   "isolate_group": "Eggerthella lenta|R-26513",
+   "label": "Eggerthella lenta",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eeb34da09e887f4508e45d60461b17a9",
+   "strain_parsed": "R-26513",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683918.1",
+   "isolate_group": "Eggerthella lenta|R-26074",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8895f71f7c0873c59ab89114d61830b",
+   "strain_parsed": "R-26074",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683917.1",
+   "isolate_group": "Eggerthella lenta|R-23472",
+   "label": "Eggerthella lenta",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90be8ba66162dbe4918b302a19bfdce2",
+   "strain_parsed": "R-23472",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683916.1",
+   "isolate_group": "Eggerthella lenta|R-21800",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9731ce17c98a0dea542055c02bf3c255",
+   "strain_parsed": "R-21800",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683915.1",
+   "isolate_group": "Eggerthella lenta|R-21765",
+   "label": "Eggerthella lenta",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "475b0928f1db1c523d0bb71c9eccbad1",
+   "strain_parsed": "R-21765",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683914.1",
+   "isolate_group": "Eggerthella lenta|R-19206",
+   "label": "Eggerthella lenta",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "42a758c5166dc06901b53e277282265f",
+   "strain_parsed": "R-19206",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683913.1",
+   "isolate_group": "Eggerthella lenta|D3-3",
+   "label": "Eggerthella lenta",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd306b8187ec78c069f906cb1bcfabce",
+   "strain_parsed": "D3-3",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683912.1",
+   "isolate_group": "Eggerthella lenta|CCUG 60629",
+   "label": "Eggerthella lenta",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b113b315e31ee4fbcfc507cb4787ba6",
+   "strain_parsed": "CCUG 60629",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683911.1",
+   "isolate_group": "Eggerthella lenta|CCUG 59395",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ca6505628b53011a3ac359c65b7c819",
+   "strain_parsed": "CCUG 59395",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683910.1",
+   "isolate_group": "Eggerthella lenta|CCUG 59263",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "41bc54138196a6d5e0624931515b5e6a",
+   "strain_parsed": "CCUG 59263",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683909.1",
+   "isolate_group": "Eggerthella lenta|CCUG 59206",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6082912d9d0536ca7e2f97862dd10ca4",
+   "strain_parsed": "CCUG 59206",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683908.1",
+   "isolate_group": "Eggerthella lenta|CCUG 58169",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "CCUG 58169",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683907.1",
+   "isolate_group": "Eggerthella lenta|CCUG 54751",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSWY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "774bee34b337722944b9c3c17b4b732a",
+   "strain_parsed": "CCUG 54751",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683906.1",
+   "isolate_group": "Eggerthella lenta|CCUG 54678",
+   "label": "Eggerthella lenta",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb5c3380024ce4e13bc397b1e90e174f",
+   "strain_parsed": "CCUG 54678",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683905.1",
+   "isolate_group": "Eggerthella lenta|CCUG 54550",
+   "label": "Eggerthella lenta",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdb6fc9cfd9545ead6003574d7fa683a",
+   "strain_parsed": "CCUG 54550",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683904.1",
+   "isolate_group": "Eggerthella lenta|CCUG 53778",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdceca195d1a20e2b5f47bec2b2d30ac",
+   "strain_parsed": "CCUG 53778",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683903.1",
+   "isolate_group": "Eggerthella lenta|CCUG 52118",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "CCUG 52118",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683902.1",
+   "isolate_group": "Eggerthella lenta|CCUG 51738",
+   "label": "Eggerthella lenta",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb8b080456581494f572c5662d29adaa",
+   "strain_parsed": "CCUG 51738",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683901.1",
+   "isolate_group": "Eggerthella lenta|CCUG 51488",
+   "label": "Eggerthella lenta",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f7a6a54efb7cb4d70784dbf1cd5b45a",
+   "strain_parsed": "CCUG 51488",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683900.1",
+   "isolate_group": "Eggerthella lenta|CCUG 49066",
+   "label": "Eggerthella lenta",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "KRSWY",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "147977d674b8611273a6684fc4d3aa77",
+   "strain_parsed": "CCUG 49066",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683899.1",
+   "isolate_group": "Eggerthella lenta|CCUG 48783",
+   "label": "Eggerthella lenta",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82b2a547350545b75feea3475b305530",
+   "strain_parsed": "CCUG 48783",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683898.1",
+   "isolate_group": "Eggerthella lenta|CCUG 48467",
+   "label": "Eggerthella lenta",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b3fbb1484bc83c38e0a6f4822e69cca",
+   "strain_parsed": "CCUG 48467",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683897.1",
+   "isolate_group": "Eggerthella lenta|CCUG 47030",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "CCUG 47030",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683896.1",
+   "isolate_group": "Eggerthella lenta|CCUG 46751",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9f5a46cee8d2b34955f941fbd072cca",
+   "strain_parsed": "CCUG 46751",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683894.1",
+   "isolate_group": "Eggerthella lenta|CCUG 45762",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f164579286555dcd30f84e18751582e1",
+   "strain_parsed": "CCUG 45762",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683893.1",
+   "isolate_group": "Eggerthella lenta|CCUG 45737",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "CCUG 45737",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683892.1",
+   "isolate_group": "Eggerthella lenta|CCUG 45577A",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "KMSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bac46179b38f0fdefd06a6a7939d0811",
+   "strain_parsed": "CCUG 45577A",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683891.1",
+   "isolate_group": "Eggerthella lenta|CCUG 45342C",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fa4cd0c55aca9fd6c4d31328690a19b",
+   "strain_parsed": "CCUG 45342C",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683890.1",
+   "isolate_group": "Eggerthella lenta|CCUG 43682",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "CCUG 43682",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683889.1",
+   "isolate_group": "Eggerthella lenta|CCUG 43187",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "65d0867d6a84973e24ef788e80de2e1e",
+   "strain_parsed": "CCUG 43187",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683888.1",
+   "isolate_group": "Eggerthella lenta|CCUG 43153",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba2bb856aefbe9745d2139da09caaf1d",
+   "strain_parsed": "CCUG 43153",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683887.1",
+   "isolate_group": "Eggerthella lenta|CCUG 41760",
+   "label": "Eggerthella lenta",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd47d910a5776cfa765d54609a96299a",
+   "strain_parsed": "CCUG 41760",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683886.1",
+   "isolate_group": "Eggerthella lenta|CCUG 34779",
+   "label": "Eggerthella lenta",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17d5adea4845687589b226d1dd625762",
+   "strain_parsed": "CCUG 34779",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683885.1",
+   "isolate_group": "Eggerthella lenta|CCUG 33760",
+   "label": "Eggerthella lenta",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0276c177bb9467d14e37f827e69e2d2f",
+   "strain_parsed": "CCUG 33760",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KX683884.1",
+   "isolate_group": "Eggerthella lenta|CCUG 17323A",
+   "label": "Eggerthella lenta",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09178ddf1e48b976a503fd98b9ebfc89",
+   "strain_parsed": "CCUG 17323A",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC153553.1",
+   "isolate_group": "Eggerthella lenta|LC153553.1",
+   "label": "Eggerthella lenta",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d3853163239c9063fb588cf0f46e9c4e",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC145581.1",
+   "isolate_group": "Eggerthella lenta|LC145581.1",
+   "label": "Eggerthella lenta",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d29af995abbf5cb60b8df41bc9e10453",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC145580.1",
+   "isolate_group": "Eggerthella lenta|LC145580.1",
+   "label": "Eggerthella lenta",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3de43a96310edd6574111cc125af6659",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC145579.1",
+   "isolate_group": "Eggerthella lenta|LC145579.1",
+   "label": "Eggerthella lenta",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d4bb13eab9689109e2462dfec93dcc92",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC145578.1",
+   "isolate_group": "Eggerthella lenta|LC145578.1",
+   "label": "Eggerthella lenta",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bf4ac489c8b306125ce4da86ab280ee8",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC145577.1",
+   "isolate_group": "Eggerthella lenta|LC145577.1",
+   "label": "Eggerthella lenta",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2aa26d979baacf530cb6664b54be2a28",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "LC145576.1",
+   "isolate_group": "Eggerthella lenta|LC145576.1",
+   "label": "Eggerthella lenta",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "de57037e2dd31d2ec3de8f59eb3b37b6",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "JN874873.1",
+   "isolate_group": "Eggerthella lenta|AUH-Julong365",
+   "label": "Eggerthella lenta",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e54ad81d9b93c1e44ed71c0c9ba77f31",
+   "strain_parsed": "AUH-Julong365",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944193.1",
+   "isolate_group": "Eggerthella lenta|W02018C",
+   "label": "Eggerthella lenta",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "694ccc8e7d787996c42716d1dba4c897",
+   "strain_parsed": "W02018C",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944192.1",
+   "isolate_group": "Eggerthella lenta|1103-27111",
+   "label": "Eggerthella lenta",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b3bf8bc250d811989f232fea6d6a482",
+   "strain_parsed": "1103-27111",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944191.1",
+   "isolate_group": "Eggerthella lenta|1005-22168",
+   "label": "Eggerthella lenta",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b3bf8bc250d811989f232fea6d6a482",
+   "strain_parsed": "1005-22168",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944190.1",
+   "isolate_group": "Eggerthella lenta|1305-03408",
+   "label": "Eggerthella lenta",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04f6703efd23724ec9f688dd83e9593a",
+   "strain_parsed": "1305-03408",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944189.1",
+   "isolate_group": "Eggerthella lenta|W05002X-1",
+   "label": "Eggerthella lenta",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "424cc894944cc62d4d7f405b1fc5bc94",
+   "strain_parsed": "W05002X-1",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944188.1",
+   "isolate_group": "Eggerthella lenta|W05002X",
+   "label": "Eggerthella lenta",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "424cc894944cc62d4d7f405b1fc5bc94",
+   "strain_parsed": "W05002X",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944187.1",
+   "isolate_group": "Eggerthella lenta|W01058",
+   "label": "Eggerthella lenta",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b5785ac8ee69422d4faf9374d57c13c",
+   "strain_parsed": "W01058",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP944186.1",
+   "isolate_group": "Eggerthella lenta|1307-14116",
+   "label": "Eggerthella lenta",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31995065fba20549fea5528688de4222",
+   "strain_parsed": "1307-14116",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP233451.1",
+   "isolate_group": "Eggerthella lenta|D9-63",
+   "label": "Eggerthella lenta",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b28f128aa9987d489e30b81292bdb9e4",
+   "strain_parsed": "D9-63",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP233404.1",
+   "isolate_group": "Eggerthella lenta|D6-71",
+   "label": "Eggerthella lenta",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c31bb985361f4fcfd7f5254a95d42891",
+   "strain_parsed": "D6-71",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP233386.1",
+   "isolate_group": "Eggerthella lenta|D3-96",
+   "label": "Eggerthella lenta",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "01bba2e4f7afe2b7b277824af3b06153",
+   "strain_parsed": "D3-96",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP233384.1",
+   "isolate_group": "Eggerthella lenta|D3-8",
+   "label": "Eggerthella lenta",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "20555a5d23bf518c24155c7c7fe20f8a",
+   "strain_parsed": "D3-8",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP233382.1",
+   "isolate_group": "Eggerthella lenta|D3-65",
+   "label": "Eggerthella lenta",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "03e3db96896a268eedc5a2c84cb42c7a",
+   "strain_parsed": "D3-65",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "KP233381.1",
+   "isolate_group": "Eggerthella lenta|D3-6",
+   "label": "Eggerthella lenta",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "373169e9f66814f34b8c2e8d3027c1b9",
+   "strain_parsed": "D3-6",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "JF798636.1",
+   "isolate_group": "Eggerthella lenta|CAT-1",
+   "label": "Eggerthella lenta",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d438e132e3702fcad45bcb467c5c3e09",
+   "strain_parsed": "CAT-1",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "GU968179.1",
+   "isolate_group": "Eggerthella lenta|34",
+   "label": "Eggerthella lenta",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "685fba607423250f675348cf21b03a15",
+   "strain_parsed": "34",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "AB558167.1",
+   "isolate_group": "Eggerthella lenta|AB558167.1",
+   "label": "Eggerthella lenta",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d636eae187a6e957d2a7babc95c512c1",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "JQ085756.1",
+   "isolate_group": "Eggerthella lenta|ZL3",
+   "label": "Eggerthella lenta",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5549467c03dbcdf1b5de2f0c871a5300",
+   "strain_parsed": "ZL3",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "HQ455039.1",
+   "isolate_group": "Eggerthella lenta|rK3",
+   "label": "Eggerthella lenta",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4206b7650b93abad0b33bd20232904ac",
+   "strain_parsed": "rK3",
+   "strand": "+",
+   "taxid": "84112"
+  },
+  {
+   "accession": "AF292375.1",
+   "isolate_group": "Eggerthella lenta|AF292375.1",
+   "label": "Eggerthella lenta",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ee98d461af5dc593494e67e3e7884fcd",
+   "strain_parsed": null,
+   "taxid": "84112"
+  },
+  {
+   "accession": "AY937380.1",
+   "isolate_group": "Eggerthella lenta|SECO-Mt75m2",
+   "label": "Eggerthella lenta",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f828aaaa1f075fbb86076639613d4e2",
+   "strain_parsed": "SECO-Mt75m2",
+   "strand": "+",
+   "taxid": "84112"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_84112.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "84112",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

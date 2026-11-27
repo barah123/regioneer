@@ -1,0 +1,287 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Dorea longicatena",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Dorea longicatena",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978091.1",
+   "isolate_group": "Dorea longicatena|CLA-KB-H94",
+   "label": "Dorea longicatena",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c7bef52369856cf2d145bdafa025be6",
+   "strain_parsed": "CLA-KB-H94",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "PP978090.1",
+   "isolate_group": "Dorea longicatena|CLA-KB-H89",
+   "label": "Dorea longicatena",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7a61d0d570d087dfec5f5db02d36321",
+   "strain_parsed": "CLA-KB-H89",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "PP977820.1",
+   "isolate_group": "Dorea longicatena|CLA-AA-H158",
+   "label": "Dorea longicatena",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52ba4f1acf4929b1f8a0b48ff62ccc84",
+   "strain_parsed": "CLA-AA-H158",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "PQ236687.1",
+   "isolate_group": "Dorea longicatena|C4-N-5s-46",
+   "label": "Dorea longicatena",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1adbc209ea3ceb93165dfdafb92c031",
+   "strain_parsed": "C4-N-5s-46",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "PQ236684.1",
+   "isolate_group": "Dorea longicatena|C4-N-5s-37",
+   "label": "Dorea longicatena",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8eee2ab79013fe6f730c7194c60a505",
+   "strain_parsed": "C4-N-5s-37",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "OR879975.1",
+   "isolate_group": "Dorea longicatena|BBH 029",
+   "label": "Dorea longicatena",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1c1d45512e542e909c727e782eaea5f",
+   "strain_parsed": "BBH 029",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "OK510309.1",
+   "isolate_group": "Dorea longicatena|CLA-AA-H262",
+   "label": "Dorea longicatena",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db62c3eb43d293ddc7cbf565c603100f",
+   "strain_parsed": "CLA-AA-H262",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "MT903133.1",
+   "isolate_group": "Dorea longicatena|5_CP_MRS_D4_33.mj",
+   "label": "Dorea longicatena",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9766d3ad3286b56d88c142ed396e9645",
+   "strain_parsed": "5_CP_MRS_D4_33.mj",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "LC515617.1",
+   "isolate_group": "Dorea longicatena|LC515617.1",
+   "label": "Dorea longicatena",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "73d4e2f264b33e5a586b4eef783835b6",
+   "strain_parsed": null,
+   "taxid": "88431"
+  },
+  {
+   "accession": "NR_028883.1",
+   "isolate_group": "Dorea longicatena|111-35",
+   "label": "Dorea longicatena",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9f9922583b122513d4a9431f50e0281",
+   "strain_parsed": "111-35",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "LC037228.1",
+   "isolate_group": "Dorea longicatena|LC037228.1",
+   "label": "Dorea longicatena",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b4d11b2f2c63bb2ca844edcd3ee1b04",
+   "strain_parsed": null,
+   "taxid": "88431"
+  },
+  {
+   "accession": "EU770628.2",
+   "isolate_group": "Dorea longicatena|LEMG11",
+   "label": "Dorea longicatena",
+   "length": 1239,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1239,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92bd84c6d5dd3e625062f6782fecc9c7",
+   "strain_parsed": "LEMG11",
+   "strand": "+",
+   "taxid": "88431"
+  },
+  {
+   "accession": "HQ259728.1",
+   "isolate_group": "Dorea longicatena|LCR19",
+   "label": "Dorea longicatena",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d56fb6150405556ad65ac5898e7ea140",
+   "strain_parsed": "LCR19",
+   "strand": "+",
+   "taxid": "88431"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_88431.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "88431",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

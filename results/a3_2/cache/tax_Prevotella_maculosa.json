@@ -1,0 +1,105 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.274212
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella maculosa",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "439703"
+   ],
+   "term": "Prevotella maculosa"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Segatella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Segatella",
+    "rank": "genus",
+    "taxid": "2974251"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Segatella maculosa\" (Downes et al. 2007) Hitch et al. 2022",
+    "Prevotella maculosa Downes et al. 2007",
+    "CCUG 54766",
+    "CCUG:54766",
+    "DSM 19339",
+    "DSM:19339",
+    "JCM 15638",
+    "JCM:15638",
+    "personal::W1609",
+    "strain W1609"
+   ],
+   "Synonym": [
+    "Prevotella genomosp. T3",
+    "Prevotella maculosa"
+   ]
+  },
+  "parent_taxid": "2974251",
+  "rank": "species",
+  "scientific_name": "Segatella maculosa",
+  "taxid": "439703"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "439703"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

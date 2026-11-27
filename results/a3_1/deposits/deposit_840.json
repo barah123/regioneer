@@ -1,0 +1,266 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella loescheii",
+ "n_declared": 12,
+ "n_failed_batches": 0,
+ "n_fetched": 12,
+ "n_listed": 12,
+ "n_pdb_excluded": 0,
+ "n_seq": 12,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Hoylesella loescheii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR294540.1",
+   "isolate_group": "Prevotella loescheii|OMI1378-C7",
+   "label": "Prevotella loescheii",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4f135a9b0a60388846130590d32f83e",
+   "strain_parsed": "OMI1378-C7",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "MW652661.1",
+   "isolate_group": "Prevotella loescheii|KCOM 3784 (= JS640)",
+   "label": "Prevotella loescheii",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c978892cff771b5abd2fea94e20c2a1",
+   "strain_parsed": "KCOM 3784 (= JS640)",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "MT269511.1",
+   "isolate_group": "Prevotella loescheii|KCOM 3051 (=ChDC 24Pg)",
+   "label": "Prevotella loescheii",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fde364f6759a9898b95f4d82895ffbea",
+   "strain_parsed": "KCOM 3051 (=ChDC 24Pg)",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "NR_113109.1",
+   "isolate_group": "Prevotella loescheii|JCM 8530",
+   "label": "Prevotella loescheii",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be1b8d3c1145e0173fa50caa46b32b08",
+   "strain_parsed": "JCM 8530",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "NR_113108.1",
+   "isolate_group": "Prevotella loescheii|JCM 12249",
+   "label": "Prevotella loescheii",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ef5f6907cf9c815a4d773436e2ff104",
+   "strain_parsed": "JCM 12249",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "NR_043216.1",
+   "isolate_group": "Prevotella loescheii|NCTC 11321",
+   "label": "Prevotella loescheii",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "abed881954500bf4dfe3638f25e4e4ea",
+   "strain_parsed": "NCTC 11321",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "AB547689.1",
+   "isolate_group": "Prevotella loescheii|AB547689.1",
+   "label": "Prevotella loescheii",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "be1b8d3c1145e0173fa50caa46b32b08",
+   "strain_parsed": null,
+   "taxid": "840"
+  },
+  {
+   "accession": "AB547688.1",
+   "isolate_group": "Prevotella loescheii|AB547688.1",
+   "label": "Prevotella loescheii",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4ef5f6907cf9c815a4d773436e2ff104",
+   "strain_parsed": null,
+   "taxid": "840"
+  },
+  {
+   "accession": "JN867231.1",
+   "isolate_group": "Prevotella loescheii|SEQ062",
+   "label": "Prevotella loescheii",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "MRSWY",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa6c8c06e937eaae9a908b050c5dd880",
+   "strain_parsed": "SEQ062",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "GU561349.1",
+   "isolate_group": "Prevotella loescheii|SG4",
+   "label": "Prevotella loescheii",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "543f66fbd420099a57f021dbd3f73ead",
+   "strain_parsed": "SG4",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "AY836508.1",
+   "isolate_group": "Prevotella loescheii|NCTC 11321",
+   "label": "Prevotella loescheii",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "abed881954500bf4dfe3638f25e4e4ea",
+   "strain_parsed": "NCTC 11321",
+   "strand": "+",
+   "taxid": "840"
+  },
+  {
+   "accession": "L16481.1",
+   "isolate_group": "Prevotella loescheii|L16481.1",
+   "label": "Prevotella loescheii",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bb6e82d7c5df99983728e625b4ff864e",
+   "strain_parsed": null,
+   "taxid": "840"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_840.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "840",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

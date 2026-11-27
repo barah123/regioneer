@@ -1,0 +1,905 @@
+{
+ "habitats": "oral",
+ "label": "Neisseria perflava",
+ "n_declared": 44,
+ "n_failed_batches": 0,
+ "n_fetched": 44,
+ "n_listed": 44,
+ "n_pdb_excluded": 0,
+ "n_seq": 44,
+ "n_seq_passing_6_4_evaluated_dimensions": 44,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 40,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Neisseria perflava",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV951604.1",
+   "isolate_group": "Neisseria perflava|Q2G",
+   "label": "Neisseria perflava",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c5483fc21f309e23e9827a9267e3b86",
+   "strain_parsed": "Q2G",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "PP731971.1",
+   "isolate_group": "Neisseria perflava|CEMTC_4120",
+   "label": "Neisseria perflava",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e4cfb867eb1e995d34f55e15c986244",
+   "strain_parsed": "CEMTC_4120",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "PP658548.1",
+   "isolate_group": "Neisseria perflava|CEMTC_3910",
+   "label": "Neisseria perflava",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f8231106f5b70eae54d07f8ee8377e3",
+   "strain_parsed": "CEMTC_3910",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "PP408987.1",
+   "isolate_group": "Neisseria perflava|E36",
+   "label": "Neisseria perflava",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9bc4e4a128ac6053b86283fd0033740",
+   "strain_parsed": "E36",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "PP406818.1",
+   "isolate_group": "Neisseria perflava|SD36",
+   "label": "Neisseria perflava",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9bc4e4a128ac6053b86283fd0033740",
+   "strain_parsed": "SD36",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "OR234374.1",
+   "isolate_group": "Neisseria perflava|H3",
+   "label": "Neisseria perflava",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b731b1457841ccb5c61a05a905f90bfd",
+   "strain_parsed": "H3",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "OM319713.1",
+   "isolate_group": "Neisseria perflava|AHTR23",
+   "label": "Neisseria perflava",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d103a63ff66c158d6f4e50a39b95f1a2",
+   "strain_parsed": "AHTR23",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "ON386164.1",
+   "isolate_group": "Neisseria perflava|3 DPP-1",
+   "label": "Neisseria perflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "048e074dac96d769a6b5f5082fbeed19",
+   "strain_parsed": "3 DPP-1",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "ON055688.1",
+   "isolate_group": "Neisseria perflava|RMB093",
+   "label": "Neisseria perflava",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51b1ba12b0118605bc4e52883ea8ae19",
+   "strain_parsed": "RMB093",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "ON055687.1",
+   "isolate_group": "Neisseria perflava|RMB092",
+   "label": "Neisseria perflava",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c770016f6afe1e73bd0d9d44d598f01",
+   "strain_parsed": "RMB092",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "ON055679.1",
+   "isolate_group": "Neisseria perflava|RMB084",
+   "label": "Neisseria perflava",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b4f692ac843808f5b7f6d71fd333059",
+   "strain_parsed": "RMB084",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "ON055656.1",
+   "isolate_group": "Neisseria perflava|RMB061",
+   "label": "Neisseria perflava",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e69dcde30efe254b23390e7fb37c1d0d",
+   "strain_parsed": "RMB061",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "ON055655.1",
+   "isolate_group": "Neisseria perflava|RMB060",
+   "label": "Neisseria perflava",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5690739ae9e712bb7bf09ed7c5de65a",
+   "strain_parsed": "RMB060",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MZ191898.1",
+   "isolate_group": "Neisseria perflava|P17",
+   "label": "Neisseria perflava",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "406863bdffe69b3ecc2ec57856f16696",
+   "strain_parsed": "P17",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MT994773.1",
+   "isolate_group": "Neisseria perflava|381C",
+   "label": "Neisseria perflava",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28d3f22575e1b959189105b3dcdeaaca",
+   "strain_parsed": "381C",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MT271960.1",
+   "isolate_group": "Neisseria perflava|KCOM 3060 (=ChDC 34Tf)",
+   "label": "Neisseria perflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d978fd446447f6115d93f1fd40732d6",
+   "strain_parsed": "KCOM 3060 (=ChDC 34Tf)",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MT271958.1",
+   "isolate_group": "Neisseria perflava|KCOM 3059 (=ChDC 32Tf)",
+   "label": "Neisseria perflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a87daf8d93ff8622229bd76b0b3a65a1",
+   "strain_parsed": "KCOM 3059 (=ChDC 32Tf)",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MT229315.1",
+   "isolate_group": "Neisseria perflava|SKC/VA-3",
+   "label": "Neisseria perflava",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df05aed1f03ab4789e737564635985f8",
+   "strain_parsed": "SKC/VA-3",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MF374824.1",
+   "isolate_group": "Neisseria perflava|17-P17",
+   "label": "Neisseria perflava",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4da929cc3cd8382e194f2a7522153b03",
+   "strain_parsed": "17-P17",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MF374823.1",
+   "isolate_group": "Neisseria perflava|16-P17",
+   "label": "Neisseria perflava",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4da929cc3cd8382e194f2a7522153b03",
+   "strain_parsed": "16-P17",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MF374821.1",
+   "isolate_group": "Neisseria perflava|13-P15",
+   "label": "Neisseria perflava",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d94321e194732a1330869f1d7b4d1298",
+   "strain_parsed": "13-P15",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MF374816.1",
+   "isolate_group": "Neisseria perflava|8-P16",
+   "label": "Neisseria perflava",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa51e28230f071421258e3c2f9295a00",
+   "strain_parsed": "8-P16",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MF374814.1",
+   "isolate_group": "Neisseria perflava|3-P16",
+   "label": "Neisseria perflava",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05cc139021da5ed8a014143dda97c147",
+   "strain_parsed": "3-P16",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MN220521.1",
+   "isolate_group": "Neisseria perflava|EnN-4",
+   "label": "Neisseria perflava",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "320ee4f2223e0f87c099fd2abc686c3e",
+   "strain_parsed": "EnN-4",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MN220520.1",
+   "isolate_group": "Neisseria perflava|EnN-3",
+   "label": "Neisseria perflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99bb0ffe467ed12e4f92aa7887c8e8cd",
+   "strain_parsed": "EnN-3",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "NR_117694.1",
+   "isolate_group": "Neisseria perflava|Branham 7078",
+   "label": "Neisseria perflava",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "106b42c2e10fb47d1807b0eaeee7e891",
+   "strain_parsed": "Branham 7078",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MK368776.1",
+   "isolate_group": "Neisseria perflava|Rh32",
+   "label": "Neisseria perflava",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a56779b10d2276bac76a8f19a1dc7ae2",
+   "strain_parsed": "Rh32",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH999435.1",
+   "isolate_group": "Neisseria perflava|15",
+   "label": "Neisseria perflava",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1768a9d232dd63ea266987a1b671077c",
+   "strain_parsed": "15",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MG383376.1",
+   "isolate_group": "Neisseria perflava|HMF7346",
+   "label": "Neisseria perflava",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d08752a9aa4ae17889769ea9035d6420",
+   "strain_parsed": "HMF7346",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447069.1",
+   "isolate_group": "Neisseria perflava|L0023-01R",
+   "label": "Neisseria perflava",
+   "length": 1239,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1239,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b44c5c18687078ac9fe50ff3ceea708",
+   "strain_parsed": "L0023-01R",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447068.1",
+   "isolate_group": "Neisseria perflava|L0023-01F",
+   "label": "Neisseria perflava",
+   "length": 1290,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1290,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fab9a9e5a692ea232edf35e734c6c6ca",
+   "strain_parsed": "L0023-01F",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447067.1",
+   "isolate_group": "Neisseria perflava|B0023-03R",
+   "label": "Neisseria perflava",
+   "length": 1234,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1234,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1332a87a699099a311fc55b120c5ba8d",
+   "strain_parsed": "B0023-03R",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447066.1",
+   "isolate_group": "Neisseria perflava|B0023-03F",
+   "label": "Neisseria perflava",
+   "length": 1218,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1218,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "849f27aa6eb768c7bb752f3f51d49af9",
+   "strain_parsed": "B0023-03F",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447061.1",
+   "isolate_group": "Neisseria perflava|B0020-02R",
+   "label": "Neisseria perflava",
+   "length": 1237,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1237,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92d9753eb601caaf31488edd103d7b83",
+   "strain_parsed": "B0020-02R",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447060.1",
+   "isolate_group": "Neisseria perflava|B0020-02F",
+   "label": "Neisseria perflava",
+   "length": 1253,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1253,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0b20a3938b5197d5279fd6b4fc1d124",
+   "strain_parsed": "B0020-02F",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447059.1",
+   "isolate_group": "Neisseria perflava|B0020-01R",
+   "label": "Neisseria perflava",
+   "length": 1230,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1230,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2309e4203e1627e6267d51183c2f613",
+   "strain_parsed": "B0020-01R",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447058.1",
+   "isolate_group": "Neisseria perflava|B0020-01F",
+   "label": "Neisseria perflava",
+   "length": 1257,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1257,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a956b6a027d0506707b9ab08e3b4dddf",
+   "strain_parsed": "B0020-01F",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447055.1",
+   "isolate_group": "Neisseria perflava|C0023-01R",
+   "label": "Neisseria perflava",
+   "length": 1256,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1256,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f37707b3e13596c820b83e5fb582bea",
+   "strain_parsed": "C0023-01R",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "MH447054.1",
+   "isolate_group": "Neisseria perflava|C0023-01F",
+   "label": "Neisseria perflava",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96810e853c62d6aaa169b63504455952",
+   "strain_parsed": "C0023-01F",
+   "strand": "+",
+   "taxid": "33053"
+  },
+  {
+   "accession": "KX096334.1",
+   "isolate_group": "Neisseria perflava|KX096334.1",
+   "label": "Neisseria perflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "25f5c1f4a0fb4d64708aaa4e3a4c2252",
+   "strain_parsed": null,
+   "taxid": "33053"
+  },
+  {
+   "accession": "KX096333.1",
+   "isolate_group": "Neisseria perflava|KX096333.1",
+   "label": "Neisseria perflava",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3543bcea201f98f0bef1ff1a3c809286",
+   "strain_parsed": null,
+   "taxid": "33053"
+  },
+  {
+   "accession": "KX096326.1",
+   "isolate_group": "Neisseria perflava|KX096326.1",
+   "label": "Neisseria perflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "57181083d18f07f9ac388fa073e06a1a",
+   "strain_parsed": null,
+   "taxid": "33053"
+  },
+  {
+   "accession": "KX096313.1",
+   "isolate_group": "Neisseria perflava|KX096313.1",
+   "label": "Neisseria perflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b6b86c137928c1344ad3833b7952c372",
+   "strain_parsed": null,
+   "taxid": "33053"
+  },
+  {
+   "accession": "KF111700.1",
+   "isolate_group": "Neisseria perflava|Pa11",
+   "label": "Neisseria perflava",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d9ab7d94c83ac7a215a9ebdcf47d8d8",
+   "strain_parsed": "Pa11",
+   "strand": "+",
+   "taxid": "33053"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33053.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33053",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

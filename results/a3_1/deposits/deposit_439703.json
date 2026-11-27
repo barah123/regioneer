@@ -1,0 +1,288 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella maculosa",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 12,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 12,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Segatella maculosa",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR294523.1",
+   "isolate_group": "Prevotella maculosa|OMI1395-P4",
+   "label": "Prevotella maculosa",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1cec5d06ee1b6000d1d86b7abfc5de84",
+   "strain_parsed": "OMI1395-P4",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "MW729394.1",
+   "isolate_group": "Prevotella maculosa|KCOM 3978 (=ChDC P046-Pg4)",
+   "label": "Prevotella maculosa",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47895a35dd5a813e645f36f3d8ad27aa",
+   "strain_parsed": "KCOM 3978 (=ChDC P046-Pg4)",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "MT510240.1",
+   "isolate_group": "Prevotella maculosa|KCOM 3399 (=ChDC P013-6)",
+   "label": "Prevotella maculosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c533f40d404def9c33746055e039125c",
+   "strain_parsed": "KCOM 3399 (=ChDC P013-6)",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "MT509861.1",
+   "isolate_group": "Prevotella maculosa|KCOM 3398 (=ChDC P013-4)",
+   "label": "Prevotella maculosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b304d0f2af09cb3c5e2220106e6a166",
+   "strain_parsed": "KCOM 3398 (=ChDC P013-4)",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "MT482684.1",
+   "isolate_group": "Prevotella maculosa|KCOM 2290 (= ChDC F48)",
+   "label": "Prevotella maculosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b006e502f98847348dfd8735fd2fb2c",
+   "strain_parsed": "KCOM 2290 (= ChDC F48)",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "NR_116050.1",
+   "isolate_group": "Prevotella maculosa|W1609",
+   "label": "Prevotella maculosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b3753261168599ee02b3fc6b244b9c1",
+   "strain_parsed": "W1609",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "NR_044270.1",
+   "isolate_group": "Prevotella maculosa|W1609",
+   "label": "Prevotella maculosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82a506cd70276c86971fd25260861188",
+   "strain_parsed": "W1609",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "NR_113110.1",
+   "isolate_group": "Prevotella maculosa|JCM 15638",
+   "label": "Prevotella maculosa",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10d0f9a24fe3098c2444ad97ccde9186",
+   "strain_parsed": "JCM 15638",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "AB547690.1",
+   "isolate_group": "Prevotella maculosa|AB547690.1",
+   "label": "Prevotella maculosa",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "10d0f9a24fe3098c2444ad97ccde9186",
+   "strain_parsed": null,
+   "taxid": "439703"
+  },
+  {
+   "accession": "GU561350.1",
+   "isolate_group": "Prevotella maculosa|GEJ14",
+   "label": "Prevotella maculosa",
+   "length": 1268,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1268,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fbd85d67e7a0482e1cd5dd8a6fd47cc",
+   "strain_parsed": "GEJ14",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "GU561342.1",
+   "isolate_group": "Prevotella maculosa|GEJ21",
+   "label": "Prevotella maculosa",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6feeba1efa9e3ae7c0aa9dfc9c1b17bf",
+   "strain_parsed": "GEJ21",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "EF534315.1",
+   "isolate_group": "Prevotella maculosa|W1609",
+   "label": "Prevotella maculosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b3753261168599ee02b3fc6b244b9c1",
+   "strain_parsed": "W1609",
+   "strand": "+",
+   "taxid": "439703"
+  },
+  {
+   "accession": "EF534314.1",
+   "isolate_group": "Prevotella maculosa|W1609",
+   "label": "Prevotella maculosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82a506cd70276c86971fd25260861188",
+   "strain_parsed": "W1609",
+   "strand": "+",
+   "taxid": "439703"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_439703.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "439703",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

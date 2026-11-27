@@ -1,0 +1,2659 @@
+{
+ "habitats": "adult_gut;infant_gut;oral;skin",
+ "label": "Streptococcus parasanguinis",
+ "n_declared": 132,
+ "n_failed_batches": 0,
+ "n_fetched": 132,
+ "n_listed": 132,
+ "n_pdb_excluded": 0,
+ "n_seq": 132,
+ "n_seq_passing_6_4_evaluated_dimensions": 103,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 122,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Streptococcus parasanguinis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB179905.1",
+   "isolate_group": "Streptococcus parasanguinis|St-090",
+   "label": "Streptococcus parasanguinis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f16266039b920abdbe9c640e612efa73",
+   "strain_parsed": "St-090",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PZ566187.1",
+   "isolate_group": "Streptococcus parasanguinis|32241",
+   "label": "Streptococcus parasanguinis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "150bd4ced953ab0d3e5d7ef8b42224bc",
+   "strain_parsed": "32241",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419790.1",
+   "isolate_group": "Streptococcus parasanguinis|30190",
+   "label": "Streptococcus parasanguinis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aae54ffcae974a3e99e57bb7fc8bc254",
+   "strain_parsed": "30190",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419759.1",
+   "isolate_group": "Streptococcus parasanguinis|30155",
+   "label": "Streptococcus parasanguinis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3af20fa4442dfca25ad61067659efbc",
+   "strain_parsed": "30155",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419711.1",
+   "isolate_group": "Streptococcus parasanguinis|30107",
+   "label": "Streptococcus parasanguinis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18192d70c716fd460cc2b43e1249c024",
+   "strain_parsed": "30107",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419684.1",
+   "isolate_group": "Streptococcus parasanguinis|30080",
+   "label": "Streptococcus parasanguinis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33d9fb7665457be21f5c79222bc2257d",
+   "strain_parsed": "30080",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419637.1",
+   "isolate_group": "Streptococcus parasanguinis|30033",
+   "label": "Streptococcus parasanguinis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ee3d20c30ec5d6de797ee8e48439af2",
+   "strain_parsed": "30033",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419634.1",
+   "isolate_group": "Streptococcus parasanguinis|30030",
+   "label": "Streptococcus parasanguinis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18d4f26928136cf6dd27ccf7aa5c3880",
+   "strain_parsed": "30030",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419594.1",
+   "isolate_group": "Streptococcus parasanguinis|29990",
+   "label": "Streptococcus parasanguinis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "057ffb852f9902c4e60ba83e30f63884",
+   "strain_parsed": "29990",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419592.1",
+   "isolate_group": "Streptococcus parasanguinis|29988",
+   "label": "Streptococcus parasanguinis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c031a47ed5fd490f12c18f5aa3d0302e",
+   "strain_parsed": "29988",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419580.1",
+   "isolate_group": "Streptococcus parasanguinis|29976",
+   "label": "Streptococcus parasanguinis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5776610934b08cf15750b76200c89c25",
+   "strain_parsed": "29976",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419559.1",
+   "isolate_group": "Streptococcus parasanguinis|29955",
+   "label": "Streptococcus parasanguinis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "587f2ad2c1bf621f0fd035ce0fdb865f",
+   "strain_parsed": "29955",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419552.1",
+   "isolate_group": "Streptococcus parasanguinis|29948",
+   "label": "Streptococcus parasanguinis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c031a47ed5fd490f12c18f5aa3d0302e",
+   "strain_parsed": "29948",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PX419547.1",
+   "isolate_group": "Streptococcus parasanguinis|29943",
+   "label": "Streptococcus parasanguinis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bedbef92b7b85981f635de483418fe60",
+   "strain_parsed": "29943",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PV954374.1",
+   "isolate_group": "Streptococcus parasanguinis|27612",
+   "label": "Streptococcus parasanguinis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd611b7731e81069dcd3c1aa977e9cd7",
+   "strain_parsed": "27612",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PV416829.1",
+   "isolate_group": "Streptococcus parasanguinis|GuKhEr-14",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cd5552fc80d2b6e4610f6aaf2c7a120",
+   "strain_parsed": "GuKhEr-14",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236825.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-N-0s-8",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "KMRSW",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7782dfb2883c20000a5d4517719b79c7",
+   "strain_parsed": "C5-N-0s-8",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236781.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-64",
+   "label": "Streptococcus parasanguinis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "KM",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a373263c2656ec106356f43f2b45e878",
+   "strain_parsed": "C5-A-0-64",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236780.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-56",
+   "label": "Streptococcus parasanguinis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2f17490df5e26d4a3df7c837e3fcb1f",
+   "strain_parsed": "C5-A-0-56",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236777.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-80",
+   "label": "Streptococcus parasanguinis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f60ab5a45bcc596ef842cfbdde45ebb",
+   "strain_parsed": "C5-A-0-80",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236774.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-23",
+   "label": "Streptococcus parasanguinis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b8dbf311f5da6f1d7d834e86f0bcfa6",
+   "strain_parsed": "C5-A-0-23",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236773.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-15",
+   "label": "Streptococcus parasanguinis",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4753359788e9cc83f775839825f100bb",
+   "strain_parsed": "C5-A-0-15",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236771.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-54",
+   "label": "Streptococcus parasanguinis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "133638b9ae2a8373825fdcf2a9bfe890",
+   "strain_parsed": "C5-A-0-54",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236769.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-78",
+   "label": "Streptococcus parasanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "KMY",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "09be636b4e14742e8fc0a546ff7c99c0",
+   "strain_parsed": "C5-A-0-78",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236768.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-29",
+   "label": "Streptococcus parasanguinis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4638e9bc4566c3f73035df8d70c5027e",
+   "strain_parsed": "C5-A-0-29",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236767.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-85",
+   "label": "Streptococcus parasanguinis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "75ef0e7d0e87d201945f23069ad2092e",
+   "strain_parsed": "C5-A-0-85",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236766.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-60",
+   "label": "Streptococcus parasanguinis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "052f3905893d20b1aa7088735666a670",
+   "strain_parsed": "C5-A-0-60",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236765.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-52",
+   "label": "Streptococcus parasanguinis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf764a9c0e1e28e014c30efc2160f873",
+   "strain_parsed": "C5-A-0-52",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236764.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-91",
+   "label": "Streptococcus parasanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0a87af68c3f6598dbc622c95d284efb",
+   "strain_parsed": "C5-A-0-91",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236763.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-83",
+   "label": "Streptococcus parasanguinis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e14c7fc95639a0b42717a3461669c2f3",
+   "strain_parsed": "C5-A-0-83",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236762.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-58",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "KMRSW",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d730342d6cd5d52b3672d7830d195f4",
+   "strain_parsed": "C5-A-0-58",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236761.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-42",
+   "label": "Streptococcus parasanguinis",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8891cc09d765b100af65126e6d24c592",
+   "strain_parsed": "C5-A-0-42",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ236760.1",
+   "isolate_group": "Streptococcus parasanguinis|C5-A-0-9",
+   "label": "Streptococcus parasanguinis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c172f27df99b76c9275ffc12ce4d45c",
+   "strain_parsed": "C5-A-0-9",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ222963.1",
+   "isolate_group": "Streptococcus parasanguinis|D3-A-0-4",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9734b678b202fa8e4139daad85955d85",
+   "strain_parsed": "D3-A-0-4",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PQ222925.1",
+   "isolate_group": "Streptococcus parasanguinis|D2-A-1-42",
+   "label": "Streptococcus parasanguinis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7b25da82dd56f37e174002e55feb277",
+   "strain_parsed": "D2-A-1-42",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "PP439968.1",
+   "isolate_group": "Streptococcus parasanguinis|CEMTC_74",
+   "label": "Streptococcus parasanguinis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0a6f0fcb2e0d57dc9e785050176e6d0",
+   "strain_parsed": "CEMTC_74",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "OQ450335.1",
+   "isolate_group": "Streptococcus parasanguinis|MB47",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "098a0bd4f1d18b829b2983f3904e8cd6",
+   "strain_parsed": "MB47",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "OR501337.1",
+   "isolate_group": "Streptococcus parasanguinis|ATCC 15909",
+   "label": "Streptococcus parasanguinis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d99208735bc6fe8886724b9224b696b",
+   "strain_parsed": "ATCC 15909",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "OR501319.1",
+   "isolate_group": "Streptococcus parasanguinis|V103",
+   "label": "Streptococcus parasanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e15d2b73133feb979278ab81c8b8b7a0",
+   "strain_parsed": "V103",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "OR501310.1",
+   "isolate_group": "Streptococcus parasanguinis|V93",
+   "label": "Streptococcus parasanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1abc95fd9b322cff5bfab77ea323414",
+   "strain_parsed": "V93",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "OP067932.1",
+   "isolate_group": "Streptococcus parasanguinis|40QC2CO",
+   "label": "Streptococcus parasanguinis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9723af98a44f8c20c7049b9c7509d0a6",
+   "strain_parsed": "40QC2CO",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "OM368582.1",
+   "isolate_group": "Streptococcus parasanguinis|FC6536",
+   "label": "Streptococcus parasanguinis",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a72982d7fa92eec292fc316f6e0d52c6",
+   "strain_parsed": "FC6536",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "OK355426.1",
+   "isolate_group": "Streptococcus parasanguinis|HMCB55",
+   "label": "Streptococcus parasanguinis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de85c162e4ab29b49d578649760a20ac",
+   "strain_parsed": "HMCB55",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MZ563007.1",
+   "isolate_group": "Streptococcus parasanguinis|HMCS33",
+   "label": "Streptococcus parasanguinis",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "217caca33f47adb10a9526f13e62170a",
+   "strain_parsed": "HMCS33",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MW730524.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 4013 (=ChDC P049-SPg6)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aff97d27a4f276f6f6cce7339d5a50a5",
+   "strain_parsed": "KCOM 4013 (=ChDC P049-SPg6)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MW658904.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 3833 (=ChDC P034-Tf2)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92e9bc793eb5e372c8ebead49e808f00",
+   "strain_parsed": "KCOM 3833 (=ChDC P034-Tf2)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT535875.1",
+   "isolate_group": "Streptococcus parasanguinis|1374_11",
+   "label": "Streptococcus parasanguinis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13734b7478ec215adb97be86f79240cd",
+   "strain_parsed": "1374_11",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT954618.1",
+   "isolate_group": "Streptococcus parasanguinis|MT954618.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2cb96bbfd78f39b94d97465c7e0f3112",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT903072.1",
+   "isolate_group": "Streptococcus parasanguinis|1_MRS_DE_D3_70",
+   "label": "Streptococcus parasanguinis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e2316975648a4054b428eff93956799",
+   "strain_parsed": "1_MRS_DE_D3_70",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807805.1",
+   "isolate_group": "Streptococcus parasanguinis|104.2T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a3204b823c60abb0d726a82473b314a",
+   "strain_parsed": "104.2T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807804.1",
+   "isolate_group": "Streptococcus parasanguinis|104.1T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75aa8a715d8193773b2600cd882769e9",
+   "strain_parsed": "104.1T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807738.1",
+   "isolate_group": "Streptococcus parasanguinis|73.3T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "49adda64e2b26da1a0d0134ae67ba736",
+   "strain_parsed": "73.3T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807729.1",
+   "isolate_group": "Streptococcus parasanguinis|69.1T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b58bf28b68b2101b6d3d75e8ca820ba2",
+   "strain_parsed": "69.1T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807720.1",
+   "isolate_group": "Streptococcus parasanguinis|64.4T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "174435b6dc75230a64244e5b9356fa22",
+   "strain_parsed": "64.4T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807719.1",
+   "isolate_group": "Streptococcus parasanguinis|64.3T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d747020929d3a279a83170e776b38eb",
+   "strain_parsed": "64.3T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807718.1",
+   "isolate_group": "Streptococcus parasanguinis|64.2T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "SWY",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f67de40b01716d2bbccfef92081b03f",
+   "strain_parsed": "64.2T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807675.1",
+   "isolate_group": "Streptococcus parasanguinis|42.1T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2eeca054560d9c7661cc6c5ff93b8517",
+   "strain_parsed": "42.1T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807674.1",
+   "isolate_group": "Streptococcus parasanguinis|41.2T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b28165136d1dc5cd20b71cd8ab7a73e",
+   "strain_parsed": "41.2T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807648.1",
+   "isolate_group": "Streptococcus parasanguinis|32.1T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f284a0e800abbf23e6494c808f3019be",
+   "strain_parsed": "32.1T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807643.1",
+   "isolate_group": "Streptococcus parasanguinis|30.2T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a82523744b8854ce3b20175069d88e9a",
+   "strain_parsed": "30.2T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807642.1",
+   "isolate_group": "Streptococcus parasanguinis|30.1T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ed7695843dc35ba66a3d461c6f08fe0",
+   "strain_parsed": "30.1T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807571.1",
+   "isolate_group": "Streptococcus parasanguinis|13.4T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "262fc53bf0712a656d87b7e88e5a718d",
+   "strain_parsed": "13.4T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807570.1",
+   "isolate_group": "Streptococcus parasanguinis|13.3T",
+   "label": "Streptococcus parasanguinis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b5a4dba8fb25900fda0bce81b8910a4",
+   "strain_parsed": "13.3T",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807353.1",
+   "isolate_group": "Streptococcus parasanguinis|375.4",
+   "label": "Streptococcus parasanguinis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1eb86c4abcda1eca8cfada2b9164142a",
+   "strain_parsed": "375.4",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807164.1",
+   "isolate_group": "Streptococcus parasanguinis|280.2",
+   "label": "Streptococcus parasanguinis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19ef3eedbd15a67d3248428602f1f6ad",
+   "strain_parsed": "280.2",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT807143.1",
+   "isolate_group": "Streptococcus parasanguinis|275.3AE",
+   "label": "Streptococcus parasanguinis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b81ad25140078d5ec9c74aba8b6ce380",
+   "strain_parsed": "275.3AE",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MK330538.1",
+   "isolate_group": "Streptococcus parasanguinis|2605_14",
+   "label": "Streptococcus parasanguinis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c31bb4c3d59d56bb44cd6452b8c9770",
+   "strain_parsed": "2605_14",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT791358.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2552 (= ChDC F295)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3bbe7342c3f0838d414590226b28355",
+   "strain_parsed": "KCOM 2552 (= ChDC F295)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT757919.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2535 (= ChDC F274)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30ca216c4fb3f9cd0ad55cd730a22021",
+   "strain_parsed": "KCOM 2535 (= ChDC F274)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT678762.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2522 (= ChDC F259)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7aaab0a82a92c35ac88ef7acb01a9be7",
+   "strain_parsed": "KCOM 2522 (= ChDC F259)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT678580.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2503 (= ChDC F238)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ec97c25276446ecb15138b011855217",
+   "strain_parsed": "KCOM 2503 (= ChDC F238)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT672795.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2496 (= ChDC F231)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "613530dc0f157ab8fed119b89e06cb0f",
+   "strain_parsed": "KCOM 2496 (= ChDC F231)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT672794.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2495 (= ChDC F230)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b461e251de3cdab0bfbcb11d58303ee",
+   "strain_parsed": "KCOM 2495 (= ChDC F230)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT672793.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2492 (= ChDC F226)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90cd427728320d351baedb6bdfd829a9",
+   "strain_parsed": "KCOM 2492 (= ChDC F226)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664115.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2483 (= ChDC F214)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b52ed0cc9cce9d5b76d42cc101b8492",
+   "strain_parsed": "KCOM 2483 (= ChDC F214)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664113.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2479 (= ChDC F209)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "047e288032f1968a175694a68ae1b9aa",
+   "strain_parsed": "KCOM 2479 (= ChDC F209)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664110.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2473 (= ChDC F203)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ce703db35be840c06c1dcbbd92e1259",
+   "strain_parsed": "KCOM 2473 (= ChDC F203)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664079.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2468 (= ChDC F198)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f989524daff0984afd846ee4cd289ae1",
+   "strain_parsed": "KCOM 2468 (= ChDC F198)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664078.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2471 (= ChDC F201)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ccdf8a7fafce0d16215c975545bd0c8b",
+   "strain_parsed": "KCOM 2471 (= ChDC F201)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664076.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2465 (= ChDC F195)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "123620df7f70e70b79c696388db92520",
+   "strain_parsed": "KCOM 2465 (= ChDC F195)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664074.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2463 (= ChDC F193)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ef82e4c35287806d10ef7e94ddd499d",
+   "strain_parsed": "KCOM 2463 (= ChDC F193)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT664073.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2460 (= ChDC F190)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60bed6fbde5dff28814ea12cdbc6bd5b",
+   "strain_parsed": "KCOM 2460 (= ChDC F190)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT658713.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2442 (= ChDC F168)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "461574c0cf657d1a6e3a83427c97f8ec",
+   "strain_parsed": "KCOM 2442 (= ChDC F168)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT658661.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2426 (= ChDC F151)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a9046852f8695a832d36ce79f1bc73d",
+   "strain_parsed": "KCOM 2426 (= ChDC F151)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT658567.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2379 (= ChDC PV-F97)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a89364f851e4054dd42da54106736d2",
+   "strain_parsed": "KCOM 2379 (= ChDC PV-F97)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT605313.1",
+   "isolate_group": "Streptococcus parasanguinis|YAA 19",
+   "label": "Streptococcus parasanguinis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "690b7474ad816a9780111e1626d8a783",
+   "strain_parsed": "YAA 19",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT544746.1",
+   "isolate_group": "Streptococcus parasanguinis|4184",
+   "label": "Streptococcus parasanguinis",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa5e47cc65d57272c928a8845612653a",
+   "strain_parsed": "4184",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT538440.1",
+   "isolate_group": "Streptococcus parasanguinis|3547",
+   "label": "Streptococcus parasanguinis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ea9cc2f70f81e819a6735c1fb174ad8",
+   "strain_parsed": "3547",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT477821.1",
+   "isolate_group": "Streptococcus parasanguinis|4184",
+   "label": "Streptococcus parasanguinis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb335b112db1cc15cd4b088a21348023",
+   "strain_parsed": "4184",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT463710.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2220 (= ChDC C28)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c670c81268ff9972ab6810312c6b3870",
+   "strain_parsed": "KCOM 2220 (= ChDC C28)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT463700.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2215 (= ChDC C23)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b8c669c2e382bce3379f0e9e4055723",
+   "strain_parsed": "KCOM 2215 (= ChDC C23)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT459262.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2153 (= ChDC B804)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fd7b74c9a2ba2dea4bf1f14fb4fe5e3",
+   "strain_parsed": "KCOM 2153 (= ChDC B804)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT433819.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 1990 (= ChDC B74)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2be69e51212ef7683a9daeb8c96e7867",
+   "strain_parsed": "KCOM 1990 (= ChDC B74)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT271932.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 1676 (= ChDC B322)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0bed5bdd208b0fce0640ef03ebaa6e8",
+   "strain_parsed": "KCOM 1676 (= ChDC B322)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT261805.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 3019 (=ChDC PVNT-B18)",
+   "label": "Streptococcus parasanguinis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc299de3a19ba3cde3c0a5133c01f600",
+   "strain_parsed": "KCOM 3019 (=ChDC PVNT-B18)",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MT242520.1",
+   "isolate_group": "Streptococcus parasanguinis|KCOM 2981",
+   "label": "Streptococcus parasanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7100fda65cda7f0c259f665c226299a3",
+   "strain_parsed": "KCOM 2981",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MN372138.1",
+   "isolate_group": "Streptococcus parasanguinis|Y-4",
+   "label": "Streptococcus parasanguinis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ce045178938698f826e1c99992f8caf",
+   "strain_parsed": "Y-4",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KF733725.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC B585",
+   "label": "Streptococcus parasanguinis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f82e794af5036648342710bd5d5489f7",
+   "strain_parsed": "ChDC B585",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KF733692.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC B368",
+   "label": "Streptococcus parasanguinis",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c14a4d0fd61112f54cf5a0555e077b3",
+   "strain_parsed": "ChDC B368",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KF733681.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC B356",
+   "label": "Streptococcus parasanguinis",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b3bbc703d0d7e9ac63465d4db6855536",
+   "strain_parsed": "ChDC B356",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "NR_116211.1",
+   "isolate_group": "Streptococcus parasanguinis|NR_116211.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8375ac820401a60c2f4dedb3342fbfda",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "NR_115735.1",
+   "isolate_group": "Streptococcus parasanguinis|NR_115735.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "75887a4acf44f14dae313b14b677242c",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "NR_115241.1",
+   "isolate_group": "Streptococcus parasanguinis|NR_115241.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2e16cda239de303eadab9d7b210063c7",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "NR_024842.1",
+   "isolate_group": "Streptococcus parasanguinis|NR_024842.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3f1ab675f60ff04a816b25117453b4ab",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "MH447051.1",
+   "isolate_group": "Streptococcus parasanguinis|C0021-04R",
+   "label": "Streptococcus parasanguinis",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4d5f3644cd7cf8566702bbc2624662a",
+   "strain_parsed": "C0021-04R",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MH447050.1",
+   "isolate_group": "Streptococcus parasanguinis|C0021-04F",
+   "label": "Streptococcus parasanguinis",
+   "length": 1256,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1256,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb95c565a0d7cb4db65e2c244aeaba35",
+   "strain_parsed": "C0021-04F",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MH447037.1",
+   "isolate_group": "Streptococcus parasanguinis|L0020-02R",
+   "label": "Streptococcus parasanguinis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c1bb5671947999816ae9a04a357bced",
+   "strain_parsed": "L0020-02R",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "MH447036.1",
+   "isolate_group": "Streptococcus parasanguinis|L0020-02F",
+   "label": "Streptococcus parasanguinis",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d57919af6b667dfb49b2f5ae4fe76be",
+   "strain_parsed": "L0020-02F",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KY038191.1",
+   "isolate_group": "Streptococcus parasanguinis|F278",
+   "label": "Streptococcus parasanguinis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e81a41fac35081bf28942eec6c02f686",
+   "strain_parsed": "F278",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KF933795.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC B671",
+   "label": "Streptococcus parasanguinis",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b3ae56bb4f7140099c75f97745bebd6",
+   "strain_parsed": "ChDC B671",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KC817257.1",
+   "isolate_group": "Streptococcus parasanguinis|M78",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "66fc91e232299f74c3dac778ef60db4f",
+   "strain_parsed": "M78",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KC817249.1",
+   "isolate_group": "Streptococcus parasanguinis|M48",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "66fc91e232299f74c3dac778ef60db4f",
+   "strain_parsed": "M48",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KC817218.1",
+   "isolate_group": "Streptococcus parasanguinis|C357",
+   "label": "Streptococcus parasanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "66fc91e232299f74c3dac778ef60db4f",
+   "strain_parsed": "C357",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KC589372.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC F229",
+   "label": "Streptococcus parasanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b7fb7826b6ab4b52f8ca1f33fccb5ae",
+   "strain_parsed": "ChDC F229",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KC589371.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC B670",
+   "label": "Streptococcus parasanguinis",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06076f0f7abd64f0b09cc1a41c4df2ba",
+   "strain_parsed": "ChDC B670",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KC589370.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC B285",
+   "label": "Streptococcus parasanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ed0c2c0edfc68ef336ec8e45d927a3b",
+   "strain_parsed": "ChDC B285",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "KC589369.1",
+   "isolate_group": "Streptococcus parasanguinis|ChDC B185",
+   "label": "Streptococcus parasanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3f8e0c61c04eea345ff1e70ccdd6f1a",
+   "strain_parsed": "ChDC B185",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "JF803526.1",
+   "isolate_group": "Streptococcus parasanguinis|M143",
+   "label": "Streptococcus parasanguinis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3546e3623f80c777f1e5b7fcc0b4aaa",
+   "strain_parsed": "M143",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "AY281087.1",
+   "isolate_group": "Streptococcus parasanguinis|AY281087.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fb3ad94647e927c410f219a10003db99",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "AY281078.1",
+   "isolate_group": "Streptococcus parasanguinis|AY281078.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9041558b22bb80d0aeb0d916b8c22ed2",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "HM596296.1",
+   "isolate_group": "Streptococcus parasanguinis|F0405",
+   "label": "Streptococcus parasanguinis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d87e8458d54e264bd39a25b0124cf74",
+   "strain_parsed": "F0405",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "EU156771.1",
+   "isolate_group": "Streptococcus parasanguinis|ATCC 15912",
+   "label": "Streptococcus parasanguinis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8375ac820401a60c2f4dedb3342fbfda",
+   "strain_parsed": "ATCC 15912",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "GU561393.1",
+   "isolate_group": "Streptococcus parasanguinis|PTO12",
+   "label": "Streptococcus parasanguinis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4a71f6792aaa436624dd90e90c11063",
+   "strain_parsed": "PTO12",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "GU561392.1",
+   "isolate_group": "Streptococcus parasanguinis|PTE7",
+   "label": "Streptococcus parasanguinis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e886558e58ad9d17063dcdbda6fea0c6",
+   "strain_parsed": "PTE7",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "GU561391.1",
+   "isolate_group": "Streptococcus parasanguinis|PTO4",
+   "label": "Streptococcus parasanguinis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8405e06bc164ce913c1838d2359fd651",
+   "strain_parsed": "PTO4",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "GU561390.1",
+   "isolate_group": "Streptococcus parasanguinis|PTO10",
+   "label": "Streptococcus parasanguinis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d458b303a780ea3817e5bd217219eee0",
+   "strain_parsed": "PTO10",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "AF543299.1",
+   "isolate_group": "Streptococcus parasanguinis|AF543299.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5e9428d33c32a3204df5ec25a8efc989",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "DQ303191.1",
+   "isolate_group": "Streptococcus parasanguinis|ATCC 15912",
+   "label": "Streptococcus parasanguinis",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75887a4acf44f14dae313b14b677242c",
+   "strain_parsed": "ATCC 15912",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "GU907524.1",
+   "isolate_group": "Streptococcus parasanguinis|C86",
+   "label": "Streptococcus parasanguinis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec778293d207a1439890024105964227",
+   "strain_parsed": "C86",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "EU834255.1",
+   "isolate_group": "Streptococcus parasanguinis|DS32",
+   "label": "Streptococcus parasanguinis",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6120dace0b2af6845668b9d4fd92184b",
+   "strain_parsed": "DS32",
+   "strand": "+",
+   "taxid": "1318"
+  },
+  {
+   "accession": "X53652.1",
+   "isolate_group": "Streptococcus parasanguinis|X53652.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dff963192c258da2bfc450f2be7a859b",
+   "strain_parsed": null,
+   "taxid": "1318"
+  },
+  {
+   "accession": "AF003933.1",
+   "isolate_group": "Streptococcus parasanguinis|AF003933.1",
+   "label": "Streptococcus parasanguinis",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3f1ab675f60ff04a816b25117453b4ab",
+   "strain_parsed": null,
+   "taxid": "1318"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1318.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1318",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

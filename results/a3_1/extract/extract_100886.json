@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_025148785.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2514878v1",
+   "biosample": "SAMN20222672",
+   "n_16s": 9,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988234145.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "GF3HA24001B",
+   "biosample": "SAMEA123409817",
+   "n_16s": 10,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988235565.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "HF3HA24004B",
+   "biosample": "SAMEA123409825",
+   "n_16s": 10,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Catenibacterium mitsuokai",
+ "metadata_file": "meta_100886.json",
+ "n_16s": 29,
+ "n_16s_passing_6_4": 29,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Catenibacterium mitsuokai",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_100886.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "100886",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

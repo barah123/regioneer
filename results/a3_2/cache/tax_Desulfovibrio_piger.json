@@ -1,0 +1,90 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.214654
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Desulfovibrio piger",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "901"
+   ],
+   "term": "Desulfovibrio piger"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Thermodesulfobacteriota; Desulfovibrionia; Desulfovibrionales; Desulfovibrionaceae; Desulfovibrio",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Thermodesulfobacteriota",
+    "rank": "phylum",
+    "taxid": "200940"
+   },
+   {
+    "name": "Desulfovibrionia",
+    "rank": "class",
+    "taxid": "3031449"
+   },
+   {
+    "name": "Desulfovibrionales",
+    "rank": "order",
+    "taxid": "213115"
+   },
+   {
+    "name": "Desulfovibrionaceae",
+    "rank": "family",
+    "taxid": "194924"
+   },
+   {
+    "name": "Desulfovibrio",
+    "rank": "genus",
+    "taxid": "872"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Desulfomonas pigra Moore et al. 1976 (Approved Lists 1980)",
+    "Desulfovibrio piger (Moore et al. 1976) Loubinoux et al. 2002",
+    "ATCC 29098",
+    "ATCC:29098",
+    "DSM 749",
+    "DSM:749"
+   ],
+   "Synonym": [
+    "Desulfomonas pigra"
+   ]
+  },
+  "parent_taxid": "872",
+  "rank": "species",
+  "scientific_name": "Desulfovibrio piger",
+  "taxid": "901"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "901"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

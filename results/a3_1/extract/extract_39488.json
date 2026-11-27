@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_036419155.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM3641915v1",
+   "biosample": "SAMN22167559",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_900209925.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "EH1",
+   "biosample": "SAMEA104233736",
+   "n_16s": 8,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988233415.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "AM115-61_contig_1_np1",
+   "biosample": "SAMEA123409627",
+   "n_16s": 9,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut;infant_gut",
+ "label": "Anaerobutyricum hallii",
+ "metadata_file": "meta_39488.json",
+ "n_16s": 25,
+ "n_16s_passing_6_4": 25,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Anaerobutyricum hallii",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_39488.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "39488",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

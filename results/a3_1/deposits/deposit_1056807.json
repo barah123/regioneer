@@ -1,0 +1,207 @@
+{
+ "habitats": "oral",
+ "label": "Morococcus cerebrosus",
+ "n_declared": 9,
+ "n_failed_batches": 0,
+ "n_fetched": 9,
+ "n_listed": 9,
+ "n_pdb_excluded": 0,
+ "n_seq": 9,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Morococcus cerebrosus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "KF733720.1",
+   "isolate_group": "Morococcus cerebrosus|ChDC B579",
+   "label": "Morococcus cerebrosus",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df6bc6e05050f366c56fc85d03707959",
+   "strain_parsed": "ChDC B579",
+   "strand": "+",
+   "taxid": "1056807"
+  },
+  {
+   "accession": "KF733670.1",
+   "isolate_group": "Morococcus cerebrosus|ChDC B328",
+   "label": "Morococcus cerebrosus",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37a689faeb94f1930711450e0b5ae913",
+   "strain_parsed": "ChDC B328",
+   "strand": "+",
+   "taxid": "1056807"
+  },
+  {
+   "accession": "KF733664.1",
+   "isolate_group": "Morococcus cerebrosus|ChDC B320",
+   "label": "Morococcus cerebrosus",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd930e0ccb0c6e9a835232bcc85b2d79",
+   "strain_parsed": "ChDC B320",
+   "strand": "+",
+   "taxid": "1056807"
+  },
+  {
+   "accession": "NR_104947.1",
+   "isolate_group": "Morococcus cerebrosus|CIP 81.93",
+   "label": "Morococcus cerebrosus",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc7da2013ead2efd576c0f76ffe151f2",
+   "strain_parsed": "CIP 81.93",
+   "strand": "+",
+   "taxid": "1056807"
+  },
+  {
+   "accession": "MF578817.1",
+   "isolate_group": "Morococcus cerebrosus|K60",
+   "label": "Morococcus cerebrosus",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13e2f2cd3f8d0b8d670d6e7cc0e6673d",
+   "strain_parsed": "K60",
+   "strand": "+",
+   "taxid": "1056807"
+  },
+  {
+   "accession": "MF578788.1",
+   "isolate_group": "Morococcus cerebrosus|K24",
+   "label": "Morococcus cerebrosus",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bc507afadd6def6acb5ffd94b3178c8",
+   "strain_parsed": "K24",
+   "strand": "+",
+   "taxid": "1056807"
+  },
+  {
+   "accession": "KX096267.1",
+   "isolate_group": "Morococcus cerebrosus|KX096267.1",
+   "label": "Morococcus cerebrosus",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c7a501afaccec8cf34ae12256b5d2ec2",
+   "strain_parsed": null,
+   "taxid": "1056807"
+  },
+  {
+   "accession": "KT695861.1",
+   "isolate_group": "Morococcus cerebrosus|KT695861.1",
+   "label": "Morococcus cerebrosus",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c0be0016b849ce4e630530d6b60a854d",
+   "strain_parsed": null,
+   "taxid": "1056807"
+  },
+  {
+   "accession": "JN175352.1",
+   "isolate_group": "Morococcus cerebrosus|CIP 81.93",
+   "label": "Morococcus cerebrosus",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc7da2013ead2efd576c0f76ffe151f2",
+   "strain_parsed": "CIP 81.93",
+   "strand": "+",
+   "taxid": "1056807"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1056807.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1056807",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

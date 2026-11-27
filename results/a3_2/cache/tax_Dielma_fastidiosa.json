@@ -1,0 +1,91 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.166524
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Dielma fastidiosa",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1034346"
+   ],
+   "term": "Dielma fastidiosa"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; Dielma",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Erysipelotrichaceae",
+    "rank": "family",
+    "taxid": "128827"
+   },
+   {
+    "name": "Dielma",
+    "rank": "genus",
+    "taxid": "1472649"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Clostridiaceae bacterium JC13"
+   ],
+   "Name": [
+    "Dielma fastidiosa Ramasamy et al. 2016",
+    "CSUR P149",
+    "CSUR:P149",
+    "DSM 26099",
+    "DSM:26099",
+    "personal::JC13",
+    "strain JC13"
+   ]
+  },
+  "parent_taxid": "1472649",
+  "rank": "species",
+  "scientific_name": "Dielma fastidiosa",
+  "taxid": "1034346"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1034346"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,104 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.218823
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Enterocloster lavalensis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "460384"
+   ],
+   "term": "Enterocloster lavalensis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Enterocloster",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Enterocloster",
+    "rank": "genus",
+    "taxid": "2719313"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium lavalense Domingo et al. 2009",
+    "Enterocloster lavalensis (Domingo et al. 2009) Haas and Blanchard 2020",
+    "CCUG 54291",
+    "CCUG:54291",
+    "DSM 19851",
+    "DSM-19851",
+    "DSM19851",
+    "DSM:19851",
+    "DSM:19851",
+    "JCM 14986",
+    "JCM:14986",
+    "KCTC 15153",
+    "KCTC-15153",
+    "KCTC15153",
+    "KCTC:15153",
+    "KCTC:15153",
+    "NML 03-A-015",
+    "NML:03-A-015",
+    "personal::CCRI-9842",
+    "strain CCRI-9842"
+   ],
+   "Synonym": [
+    "Clostridium lavalense"
+   ]
+  },
+  "parent_taxid": "2719313",
+  "rank": "species",
+  "scientific_name": "Enterocloster lavalensis",
+  "taxid": "460384"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "460384"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

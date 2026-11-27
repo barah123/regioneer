@@ -1,0 +1,129 @@
+{
+ "habitats": "skin",
+ "label": "Peptoniphilus harei",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Peptoniphilus harei",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OP968032.1",
+   "isolate_group": "Peptoniphilus harei|8",
+   "label": "Peptoniphilus harei",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bdf584cca569fda3092c9eb140f661b",
+   "strain_parsed": "8",
+   "strand": "+",
+   "taxid": "54005"
+  },
+  {
+   "accession": "MT903189.1",
+   "isolate_group": "Peptoniphilus harei|1-DE-D40-21",
+   "label": "Peptoniphilus harei",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e73b3e22e7383723bb434f5e82868145",
+   "strain_parsed": "1-DE-D40-21",
+   "strand": "+",
+   "taxid": "54005"
+  },
+  {
+   "accession": "MK424035.1",
+   "isolate_group": "Peptoniphilus harei|DCW_SL_32C",
+   "label": "Peptoniphilus harei",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f0cbcb7a07a4b9d411cc55ba37f9c61",
+   "strain_parsed": "DCW_SL_32C",
+   "strand": "+",
+   "taxid": "54005"
+  },
+  {
+   "accession": "MK424030.1",
+   "isolate_group": "Peptoniphilus harei|DCW_SL_25A",
+   "label": "Peptoniphilus harei",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe51ff17191846c8757ffc72e28f8abc",
+   "strain_parsed": "DCW_SL_25A",
+   "strand": "+",
+   "taxid": "54005"
+  },
+  {
+   "accession": "NR_026358.1",
+   "isolate_group": "Peptoniphilus harei|DSM 10020",
+   "label": "Peptoniphilus harei",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a63b3092930218a98c3d22f4b3ea106",
+   "strain_parsed": "DSM 10020",
+   "strand": "+",
+   "taxid": "54005"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_54005.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "54005",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

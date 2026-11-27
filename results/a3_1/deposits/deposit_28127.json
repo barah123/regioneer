@@ -1,0 +1,585 @@
+{
+ "habitats": "skin",
+ "label": "Prevotella buccalis",
+ "n_declared": 28,
+ "n_failed_batches": 0,
+ "n_fetched": 28,
+ "n_listed": 28,
+ "n_pdb_excluded": 0,
+ "n_seq": 28,
+ "n_seq_passing_6_4_evaluated_dimensions": 19,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 24,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Hoylesella buccalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ223257.1",
+   "isolate_group": "Prevotella buccalis|D10-N-20-8",
+   "label": "Prevotella buccalis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c04ecf3d1cafe8ee11bda9d04580d495",
+   "strain_parsed": "D10-N-20-8",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223256.1",
+   "isolate_group": "Prevotella buccalis|D10-N-10-54",
+   "label": "Prevotella buccalis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25291bbcee94acf5e1d2e903cf01cbe8",
+   "strain_parsed": "D10-N-10-54",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223254.1",
+   "isolate_group": "Prevotella buccalis|D10-N-15-63",
+   "label": "Prevotella buccalis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afbf11b2feab453b969b1356067ff2d4",
+   "strain_parsed": "D10-N-15-63",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223253.1",
+   "isolate_group": "Prevotella buccalis|D10-N-10-39",
+   "label": "Prevotella buccalis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1c60410530d79b3f72bdc5ab8b12ab3",
+   "strain_parsed": "D10-N-10-39",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223251.1",
+   "isolate_group": "Prevotella buccalis|D10-N-20-36",
+   "label": "Prevotella buccalis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72d88a79f7e8833ff37f9d0e470d9489",
+   "strain_parsed": "D10-N-20-36",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223247.1",
+   "isolate_group": "Prevotella buccalis|D10-N-15-57",
+   "label": "Prevotella buccalis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "995fa3c22d765cde2f90fa24d247881b",
+   "strain_parsed": "D10-N-15-57",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223246.1",
+   "isolate_group": "Prevotella buccalis|D10-N-10-20",
+   "label": "Prevotella buccalis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0dfd4d86d4f2bafb0c0c5b0d6adc9344",
+   "strain_parsed": "D10-N-10-20",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223245.1",
+   "isolate_group": "Prevotella buccalis|D10-N-30-31",
+   "label": "Prevotella buccalis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a89176bb89cd948186dc8d1ccd39497",
+   "strain_parsed": "D10-N-30-31",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223244.1",
+   "isolate_group": "Prevotella buccalis|D10-N-20-21",
+   "label": "Prevotella buccalis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f6407d25c5d8d9cbae2c1c3d579a245",
+   "strain_parsed": "D10-N-20-21",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223243.1",
+   "isolate_group": "Prevotella buccalis|D10-N-15-55",
+   "label": "Prevotella buccalis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a3c319a9ec9012714247347ab1b88f7",
+   "strain_parsed": "D10-N-15-55",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223242.1",
+   "isolate_group": "Prevotella buccalis|D10-N-10-15",
+   "label": "Prevotella buccalis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc985c43d998e1d0c3762de457813f05",
+   "strain_parsed": "D10-N-10-15",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223239.1",
+   "isolate_group": "Prevotella buccalis|D10-N-15-46",
+   "label": "Prevotella buccalis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdaf468006cd6f3f61b646acb4fc326e",
+   "strain_parsed": "D10-N-15-46",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ223235.1",
+   "isolate_group": "Prevotella buccalis|D10-N-15-3",
+   "label": "Prevotella buccalis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "363ba89788539cac795cd68b1073b739",
+   "strain_parsed": "D10-N-15-3",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ222979.1",
+   "isolate_group": "Prevotella buccalis|D3-N-29-11",
+   "label": "Prevotella buccalis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f97d948c6e5fd06be78265b1b65849d1",
+   "strain_parsed": "D3-N-29-11",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ222877.1",
+   "isolate_group": "Prevotella buccalis|D19-N-30-1",
+   "label": "Prevotella buccalis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c02093504267933a949bdac253f0897e",
+   "strain_parsed": "D19-N-30-1",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ222876.1",
+   "isolate_group": "Prevotella buccalis|D19-N-20-14",
+   "label": "Prevotella buccalis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99f125edd56edcc4570b240d31583100",
+   "strain_parsed": "D19-N-20-14",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ222875.1",
+   "isolate_group": "Prevotella buccalis|D19-N-20-63",
+   "label": "Prevotella buccalis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a21dd77c99e4567276613a4b2d84fb5d",
+   "strain_parsed": "D19-N-20-63",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ222872.1",
+   "isolate_group": "Prevotella buccalis|D19-N-20-57",
+   "label": "Prevotella buccalis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "207a4095577344a9ca8ca90bfea462a2",
+   "strain_parsed": "D19-N-20-57",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "PQ222869.1",
+   "isolate_group": "Prevotella buccalis|D19-N-20-56",
+   "label": "Prevotella buccalis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe2f5a3fbe7d2bade3a7df5a1eeb5d58",
+   "strain_parsed": "D19-N-20-56",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "MK424033.1",
+   "isolate_group": "Prevotella buccalis|DCW_SL_32A",
+   "label": "Prevotella buccalis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ccff8fe10702871efaacfde537f1beef",
+   "strain_parsed": "DCW_SL_32A",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "NR_113098.1",
+   "isolate_group": "Prevotella buccalis|JCM 12246",
+   "label": "Prevotella buccalis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7484cfde5b1fc5d2811544018f341438",
+   "strain_parsed": "JCM 12246",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "NR_044630.1",
+   "isolate_group": "Prevotella buccalis|NR_044630.1",
+   "label": "Prevotella buccalis",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "176de6800938c4cda880e5cfd73cac79",
+   "strain_parsed": null,
+   "taxid": "28127"
+  },
+  {
+   "accession": "L16476.1",
+   "isolate_group": "Prevotella buccalis|L16476.1",
+   "label": "Prevotella buccalis",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "176de6800938c4cda880e5cfd73cac79",
+   "strain_parsed": null,
+   "taxid": "28127"
+  },
+  {
+   "accession": "KF280305.1",
+   "isolate_group": "Prevotella buccalis|KF280305.1",
+   "label": "Prevotella buccalis",
+   "length": 1220,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1220,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dbf8526831f72c479610220441847294",
+   "strain_parsed": null,
+   "taxid": "28127"
+  },
+  {
+   "accession": "AB547676.1",
+   "isolate_group": "Prevotella buccalis|AB547676.1",
+   "label": "Prevotella buccalis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7484cfde5b1fc5d2811544018f341438",
+   "strain_parsed": null,
+   "taxid": "28127"
+  },
+  {
+   "accession": "JN867261.1",
+   "isolate_group": "Prevotella buccalis|SEQ186",
+   "label": "Prevotella buccalis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4c160997cc267893843d76d4ecf6fc9",
+   "strain_parsed": "SEQ186",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "JN867243.1",
+   "isolate_group": "Prevotella buccalis|SEQ077",
+   "label": "Prevotella buccalis",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "MRWY",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a260a817f2449da6b4c3321a6074e81",
+   "strain_parsed": "SEQ077",
+   "strand": "+",
+   "taxid": "28127"
+  },
+  {
+   "accession": "JN867226.1",
+   "isolate_group": "Prevotella buccalis|SEQ057",
+   "label": "Prevotella buccalis",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdda46c4b94352fea9a63c015dc05609",
+   "strain_parsed": "SEQ057",
+   "strand": "+",
+   "taxid": "28127"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28127.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28127",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

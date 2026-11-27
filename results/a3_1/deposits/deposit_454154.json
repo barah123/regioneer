@@ -1,0 +1,186 @@
+{
+ "habitats": "adult_gut",
+ "label": "Paraprevotella clara",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Paraprevotella clara",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978008.1",
+   "isolate_group": "Paraprevotella clara|CLA-JM-H13",
+   "label": "Paraprevotella clara",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c57a05153b2f44ad371ba172339b3a5e",
+   "strain_parsed": "CLA-JM-H13",
+   "strand": "+",
+   "taxid": "454154"
+  },
+  {
+   "accession": "PQ242714.1",
+   "isolate_group": "Paraprevotella clara|C7-N-0s-5",
+   "label": "Paraprevotella clara",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9f52558cc1e22241d3272861c477292",
+   "strain_parsed": "C7-N-0s-5",
+   "strand": "+",
+   "taxid": "454154"
+  },
+  {
+   "accession": "PQ242705.1",
+   "isolate_group": "Paraprevotella clara|C7-N-0s-18",
+   "label": "Paraprevotella clara",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "60e07260cbb0c2d0d088f7ca5d161e8f",
+   "strain_parsed": "C7-N-0s-18",
+   "strand": "+",
+   "taxid": "454154"
+  },
+  {
+   "accession": "PQ236883.1",
+   "isolate_group": "Paraprevotella clara|C6-N-0s-27",
+   "label": "Paraprevotella clara",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0bb6e5369db0e16cbcd9a3107ed074e",
+   "strain_parsed": "C6-N-0s-27",
+   "strand": "+",
+   "taxid": "454154"
+  },
+  {
+   "accession": "NR_113077.1",
+   "isolate_group": "Paraprevotella clara|JCM 14859",
+   "label": "Paraprevotella clara",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e5f5695127d6788ac4b3466a2927187",
+   "strain_parsed": "JCM 14859",
+   "strand": "+",
+   "taxid": "454154"
+  },
+  {
+   "accession": "NR_041626.1",
+   "isolate_group": "Paraprevotella clara|NR_041626.1",
+   "label": "Paraprevotella clara",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "afa803b2d7487c01f62710a681050419",
+   "strain_parsed": null,
+   "taxid": "454154"
+  },
+  {
+   "accession": "AB547651.1",
+   "isolate_group": "Paraprevotella clara|AB547651.1",
+   "label": "Paraprevotella clara",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8e5f5695127d6788ac4b3466a2927187",
+   "strain_parsed": null,
+   "taxid": "454154"
+  },
+  {
+   "accession": "AB331896.1",
+   "isolate_group": "Paraprevotella clara|AB331896.1",
+   "label": "Paraprevotella clara",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "afa803b2d7487c01f62710a681050419",
+   "strain_parsed": null,
+   "taxid": "454154"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_454154.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "454154",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

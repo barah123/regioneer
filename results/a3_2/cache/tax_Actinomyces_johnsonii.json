@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.347725
+  ],
+  [
+   "skin",
+   0.10119
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Actinomyces johnsonii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "544581"
+   ],
+   "term": "Actinomyces johnsonii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Actinomycetales; Actinomycetaceae; Actinomyces",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Actinomycetales",
+    "rank": "order",
+    "taxid": "2037"
+   },
+   {
+    "name": "Actinomycetaceae",
+    "rank": "family",
+    "taxid": "2049"
+   },
+   {
+    "name": "Actinomyces",
+    "rank": "genus",
+    "taxid": "1654"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Actinomyces johnsonii Henssge et al. 2009",
+    "ATCC 49338",
+    "ATCC:49338",
+    "CCUG 34287",
+    "CCUG:34287",
+    "DSM 23038",
+    "DSM:23038",
+    "JCM 16129",
+    "JCM:16129"
+   ],
+   "Synonym": [
+    "Actinomyces naeslundii genospecies WVA 963"
+   ]
+  },
+  "parent_taxid": "1654",
+  "rank": "species",
+  "scientific_name": "Actinomyces johnsonii",
+  "taxid": "544581"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "544581"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

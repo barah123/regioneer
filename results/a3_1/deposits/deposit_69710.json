@@ -1,0 +1,423 @@
+{
+ "habitats": "oral",
+ "label": "Treponema vincentii",
+ "n_declared": 20,
+ "n_failed_batches": 0,
+ "n_fetched": 20,
+ "n_listed": 20,
+ "n_pdb_excluded": 0,
+ "n_seq": 20,
+ "n_seq_passing_6_4_evaluated_dimensions": 18,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Treponema vincentii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "KT192159.1",
+   "isolate_group": "Treponema vincentii|OMZ 906",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e57e51be373692e71c6d6a7149191e8e",
+   "strain_parsed": "OMZ 906",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192158.1",
+   "isolate_group": "Treponema vincentii|OMZ 899",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55681c63e05994b3092f8b79fadb2a74",
+   "strain_parsed": "OMZ 899",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192157.1",
+   "isolate_group": "Treponema vincentii|OMZ 863",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "341bff1406080d03d785f9dd0865aeb3",
+   "strain_parsed": "OMZ 863",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192156.1",
+   "isolate_group": "Treponema vincentii|OMZ 862",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7952ced17052a8540e5aeb19218c593",
+   "strain_parsed": "OMZ 862",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192155.1",
+   "isolate_group": "Treponema vincentii|OMZ 861",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7952ced17052a8540e5aeb19218c593",
+   "strain_parsed": "OMZ 861",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192154.1",
+   "isolate_group": "Treponema vincentii|OMZ 859",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "341bff1406080d03d785f9dd0865aeb3",
+   "strain_parsed": "OMZ 859",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192153.1",
+   "isolate_group": "Treponema vincentii|OMZ 858",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7952ced17052a8540e5aeb19218c593",
+   "strain_parsed": "OMZ 858",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192152.1",
+   "isolate_group": "Treponema vincentii|OMZ 802",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9bfee2353aa38980a0127cb3cf55660",
+   "strain_parsed": "OMZ 802",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192151.1",
+   "isolate_group": "Treponema vincentii|OMZ 801",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "341bff1406080d03d785f9dd0865aeb3",
+   "strain_parsed": "OMZ 801",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KT192150.1",
+   "isolate_group": "Treponema vincentii|OMZ 800",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef5d3364aa8cc6b997d072fbadee51a6",
+   "strain_parsed": "OMZ 800",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "KP101522.1",
+   "isolate_group": "Treponema vincentii|KP101522.1",
+   "label": "Treponema vincentii",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a5de8cd10d4216bfc6c856a59ccdf7dd",
+   "strain_parsed": null,
+   "taxid": "69710"
+  },
+  {
+   "accession": "JN713523.1",
+   "isolate_group": "Treponema vincentii|JN713523.1",
+   "label": "Treponema vincentii",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7c596764120f547bed15e4e91b36a920",
+   "strain_parsed": null,
+   "taxid": "69710"
+  },
+  {
+   "accession": "GU397952.1",
+   "isolate_group": "Treponema vincentii|GU397952.1",
+   "label": "Treponema vincentii",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "812ebe1922a79daca56e420d3725a30a",
+   "strain_parsed": null,
+   "taxid": "69710"
+  },
+  {
+   "accession": "AF033310.1",
+   "isolate_group": "Treponema vincentii|AF033310.1",
+   "label": "Treponema vincentii",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "63cfe2633ffd133c71204f2e266932ee",
+   "strain_parsed": null,
+   "taxid": "69710"
+  },
+  {
+   "accession": "AF033309.1",
+   "isolate_group": "Treponema vincentii|AF033309.1",
+   "label": "Treponema vincentii",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4a1bada70d015010573d98868c963605",
+   "strain_parsed": null,
+   "taxid": "69710"
+  },
+  {
+   "accession": "AY369253.1",
+   "isolate_group": "Treponema vincentii|OMZ 862",
+   "label": "Treponema vincentii",
+   "length": 1541,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1541,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6686880af5278977b16ef5d118f7d15b",
+   "strain_parsed": "OMZ 862",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "AY369252.1",
+   "isolate_group": "Treponema vincentii|OMZ 861",
+   "label": "Treponema vincentii",
+   "length": 1541,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1541,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6686880af5278977b16ef5d118f7d15b",
+   "strain_parsed": "OMZ 861",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "AY369251.1",
+   "isolate_group": "Treponema vincentii|OMZ 860",
+   "label": "Treponema vincentii",
+   "length": 1543,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1543,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93bd52c1f3872100b4d41a257177b97b",
+   "strain_parsed": "OMZ 860",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "AY369250.1",
+   "isolate_group": "Treponema vincentii|OMZ 858",
+   "label": "Treponema vincentii",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "233c8f81c4ba56f6e46a498b8e0fb1fc",
+   "strain_parsed": "OMZ 858",
+   "strand": "+",
+   "taxid": "69710"
+  },
+  {
+   "accession": "AY119690.1",
+   "isolate_group": "Treponema vincentii|AY119690.1",
+   "label": "Treponema vincentii",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c40624f688aa29077c05c3afc287f533",
+   "strain_parsed": null,
+   "taxid": "69710"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_69710.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "69710",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

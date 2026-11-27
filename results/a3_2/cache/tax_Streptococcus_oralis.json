@@ -1,0 +1,116 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.148498
+  ],
+  [
+   "oral",
+   0.908985
+  ],
+  [
+   "skin",
+   0.486111
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus oralis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1303"
+   ],
+   "term": "Streptococcus oralis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus oralis Bridge and Sneath 1982",
+    "Streptococcus oralis Bridge and Sneath 1982 emend. Jensen et al. 2016",
+    "Streptococcus oralis Bridge and Sneath 1982 emend. Kilian et al. 1989",
+    "Streptococcus oralis Bridge and Sneath 1982 emend. Kilpper-Ba\u0308lz et al. 1985",
+    "ATCC 35037",
+    "ATCC:35037",
+    "BCCM/LMG:14532",
+    "CCUG 13229",
+    "CCUG 24891",
+    "CCUG:13229",
+    "CCUG:24891",
+    "CIP 102922",
+    "CIP:102922",
+    "DSM 20627",
+    "DSM:20627",
+    "JCM 12997",
+    "JCM:12997",
+    "LMG 14532",
+    "LMG:14532",
+    "NCTC 11427",
+    "NCTC:11427",
+    "personal::LVG 1",
+    "personal::PB 182",
+    "personal::SK23",
+    "strain LVG 1",
+    "strain PB 182",
+    "strain SK23"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus oralis",
+  "taxid": "1303"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1303"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

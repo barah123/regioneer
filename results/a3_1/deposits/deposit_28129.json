@@ -1,0 +1,724 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella denticola",
+ "n_declared": 35,
+ "n_failed_batches": 0,
+ "n_fetched": 35,
+ "n_listed": 35,
+ "n_pdb_excluded": 0,
+ "n_seq": 35,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 30,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Prevotella denticola",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ008369.1",
+   "isolate_group": "Prevotella denticola|CMAR 10",
+   "label": "Prevotella denticola",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0baded308bca7b5ae1ba62a4f088774c",
+   "strain_parsed": "CMAR 10",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "ON248549.1",
+   "isolate_group": "Prevotella denticola|Granada",
+   "label": "Prevotella denticola",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b3995c430bc8f5c65a041e4c0da87b3",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MW725222.1",
+   "isolate_group": "Prevotella denticola|KCOM 3961 (=ChDC P042-SPg1)",
+   "label": "Prevotella denticola",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e830300fe8a3777ded8cdb8bd366a01",
+   "strain_parsed": "KCOM 3961 (=ChDC P042-SPg1)",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MW600454.1",
+   "isolate_group": "Prevotella denticola|KCOM 3831 (=ChDC P034-Pg3)",
+   "label": "Prevotella denticola",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e238a84bd15550b93e15c21b110e20f6",
+   "strain_parsed": "KCOM 3831 (=ChDC P034-Pg3)",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MW581922.1",
+   "isolate_group": "Prevotella denticola|KCOM 3798 (=ChDC P031-Pg2)",
+   "label": "Prevotella denticola",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "176c934b98bb5f0a253e8e5e9c16edda",
+   "strain_parsed": "KCOM 3798 (=ChDC P031-Pg2)",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MW404587.1",
+   "isolate_group": "Prevotella denticola|KCOM 2745 (= ChDC B831)",
+   "label": "Prevotella denticola",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08058a140dcfb0a27f4ba66ecf894410",
+   "strain_parsed": "KCOM 2745 (= ChDC B831)",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MW391751.1",
+   "isolate_group": "Prevotella denticola|KCOM 2712 (= ChDC KB51)",
+   "label": "Prevotella denticola",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80f6f0d9ebfbe4edeeddf595efc850d9",
+   "strain_parsed": "KCOM 2712 (= ChDC KB51)",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MT807849.1",
+   "isolate_group": "Prevotella denticola|117.2T",
+   "label": "Prevotella denticola",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f883e3922ca25ab9a97899e6de4fd5a1",
+   "strain_parsed": "117.2T",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MT807848.1",
+   "isolate_group": "Prevotella denticola|117.1T",
+   "label": "Prevotella denticola",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec1de2fc296cc840b11f817a720107a4",
+   "strain_parsed": "117.1T",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MT807745.1",
+   "isolate_group": "Prevotella denticola|77.2T",
+   "label": "Prevotella denticola",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c91eae9a2db7851a9d8c5d66a50bc2dc",
+   "strain_parsed": "77.2T",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MT807685.1",
+   "isolate_group": "Prevotella denticola|45.4T",
+   "label": "Prevotella denticola",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d679897c9216a510f243de6fc5fadd8e",
+   "strain_parsed": "45.4T",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MT807684.1",
+   "isolate_group": "Prevotella denticola|45.3T",
+   "label": "Prevotella denticola",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd0ec71aecc332b66f0ff7e4deb14ed3",
+   "strain_parsed": "45.3T",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MT807375.1",
+   "isolate_group": "Prevotella denticola|386.1",
+   "label": "Prevotella denticola",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f78568a063e101656e56d4e7cca78ec7",
+   "strain_parsed": "386.1",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "MT807374.1",
+   "isolate_group": "Prevotella denticola|385.4",
+   "label": "Prevotella denticola",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "056e2df39a16e68004458764c7f5d5b7",
+   "strain_parsed": "385.4",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "NR_113101.1",
+   "isolate_group": "Prevotella denticola|JCM 13449",
+   "label": "Prevotella denticola",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51806f901c2ff7672400c09025fcbbdd",
+   "strain_parsed": "JCM 13449",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "NR_042842.1",
+   "isolate_group": "Prevotella denticola|ATCC 35308",
+   "label": "Prevotella denticola",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "44279ee7a69076d2cbf105eee8767207",
+   "strain_parsed": "ATCC 35308",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "KF933799.1",
+   "isolate_group": "Prevotella denticola|ChDC B698",
+   "label": "Prevotella denticola",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee0c3ce5da3550b0f6b18c8d49ffbc31",
+   "strain_parsed": "ChDC B698",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "KP326380.1",
+   "isolate_group": "Prevotella denticola|67-4a",
+   "label": "Prevotella denticola",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b6802599d2ae565c96006a098a0dafd",
+   "strain_parsed": "67-4a",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "KF280304.1",
+   "isolate_group": "Prevotella denticola|DNF00960",
+   "label": "Prevotella denticola",
+   "length": 1230,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1230,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "38003fdd4f77cdd8e03b7043ba76acdb",
+   "strain_parsed": "DNF00960",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "AB547680.1",
+   "isolate_group": "Prevotella denticola|AB547680.1",
+   "label": "Prevotella denticola",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "67e8abe05054fdea0e4de91f6b838651",
+   "strain_parsed": null,
+   "taxid": "28129"
+  },
+  {
+   "accession": "AB547679.1",
+   "isolate_group": "Prevotella denticola|AB547679.1",
+   "label": "Prevotella denticola",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "51806f901c2ff7672400c09025fcbbdd",
+   "strain_parsed": null,
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867320.1",
+   "isolate_group": "Prevotella denticola|SEQ247",
+   "label": "Prevotella denticola",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a487e44ca1c452a8ad8f9ac4e586fde",
+   "strain_parsed": "SEQ247",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867285.1",
+   "isolate_group": "Prevotella denticola|SEQ210",
+   "label": "Prevotella denticola",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e1a85f60c625ac9bd79f3a5b92639a5",
+   "strain_parsed": "SEQ210",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867281.1",
+   "isolate_group": "Prevotella denticola|SEQ206",
+   "label": "Prevotella denticola",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "KMRY",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce97479237db4e55bff02d90531a6f77",
+   "strain_parsed": "SEQ206",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867277.1",
+   "isolate_group": "Prevotella denticola|SEQ202",
+   "label": "Prevotella denticola",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3630fe320ac82e2be23ef067dbd0f59f",
+   "strain_parsed": "SEQ202",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867275.1",
+   "isolate_group": "Prevotella denticola|SEQ200",
+   "label": "Prevotella denticola",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c75c74b9ca1160f794e40b069b9a941f",
+   "strain_parsed": "SEQ200",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867272.1",
+   "isolate_group": "Prevotella denticola|SEQ197",
+   "label": "Prevotella denticola",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "KMRWY",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3dd979087b8d14fbc575739551d6bdec",
+   "strain_parsed": "SEQ197",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867263.1",
+   "isolate_group": "Prevotella denticola|SEQ188",
+   "label": "Prevotella denticola",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "KMRY",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9f42ad78f6a6aed71c321763535e426",
+   "strain_parsed": "SEQ188",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867242.1",
+   "isolate_group": "Prevotella denticola|SEQ076",
+   "label": "Prevotella denticola",
+   "length": 1225,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1225,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb56c2fef7203674975830142e50f7a0",
+   "strain_parsed": "SEQ076",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "JN867232.1",
+   "isolate_group": "Prevotella denticola|SEQ063",
+   "label": "Prevotella denticola",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f07e242c6e8a7c19bf6ddc2062a46587",
+   "strain_parsed": "SEQ063",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "GU561351.1",
+   "isolate_group": "Prevotella denticola|ST27",
+   "label": "Prevotella denticola",
+   "length": 1255,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1255,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "643cc32ac8a3b6bbcdc0dea79cbb9558",
+   "strain_parsed": "ST27",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "GU470898.1",
+   "isolate_group": "Prevotella denticola|F0289",
+   "label": "Prevotella denticola",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78eca4af5911ab88c1a44a4ed2904952",
+   "strain_parsed": "F0289",
+   "strand": "+",
+   "taxid": "28129"
+  },
+  {
+   "accession": "AY323524.1",
+   "isolate_group": "Prevotella denticola|AY323524.1",
+   "label": "Prevotella denticola",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "44279ee7a69076d2cbf105eee8767207",
+   "strain_parsed": null,
+   "taxid": "28129"
+  },
+  {
+   "accession": "L16467.1",
+   "isolate_group": "Prevotella denticola|L16467.1",
+   "label": "Prevotella denticola",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "69c4d24eb8ea7659bee22c74d94ddfb1",
+   "strain_parsed": null,
+   "taxid": "28129"
+  },
+  {
+   "accession": "L16466.1",
+   "isolate_group": "Prevotella denticola|L16466.1",
+   "label": "Prevotella denticola",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2886e7109035341f0256183e5da1c8bc",
+   "strain_parsed": null,
+   "taxid": "28129"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28129.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28129",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

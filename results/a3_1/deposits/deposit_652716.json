@@ -1,0 +1,47 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella sp. oral taxon 299",
+ "n_declared": 1,
+ "n_failed_batches": 0,
+ "n_fetched": 1,
+ "n_listed": 1,
+ "n_pdb_excluded": 0,
+ "n_seq": 1,
+ "n_seq_passing_6_4_evaluated_dimensions": 1,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 0,
+ "n_strand_unresolved": 0,
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Prevotella sp. oral taxon 299",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "FJ577257.2",
+   "isolate_group": "Prevotella sp. oral taxon 299|FJ577257.2",
+   "label": "Prevotella sp. oral taxon 299",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fbce739204e1d83477a59c9bf03e020b",
+   "strain_parsed": null,
+   "taxid": "652716"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_652716.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "652716",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

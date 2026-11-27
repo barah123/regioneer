@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.649942
+  ],
+  [
+   "skin",
+   0.14881
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Haemophilus haemolyticus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "726"
+   ],
+   "term": "Haemophilus haemolyticus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Pasteurellales; Pasteurellaceae; Haemophilus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Gammaproteobacteria",
+    "rank": "class",
+    "taxid": "1236"
+   },
+   {
+    "name": "Pasteurellales",
+    "rank": "order",
+    "taxid": "135625"
+   },
+   {
+    "name": "Pasteurellaceae",
+    "rank": "family",
+    "taxid": "712"
+   },
+   {
+    "name": "Haemophilus",
+    "rank": "genus",
+    "taxid": "724"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacillus X\" Pritchett and Stillman 1919",
+    "Haemophilus haemolyticus Bergey et al. 1923",
+    "ATCC 33390",
+    "ATCC:33390",
+    "CCUG 12834",
+    "CCUG:12834",
+    "CIP 103290",
+    "CIP:103290",
+    "NCTC 10659",
+    "NCTC:10659"
+   ],
+   "Synonym": [
+    "Bacillus X"
+   ]
+  },
+  "parent_taxid": "724",
+  "rank": "species",
+  "scientific_name": "Haemophilus haemolyticus",
+  "taxid": "726"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "726"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

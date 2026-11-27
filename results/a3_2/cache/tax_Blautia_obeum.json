@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.830779
+  ],
+  [
+   "infant_gut",
+   0.14995
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Blautia obeum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "40520"
+   ],
+   "term": "Blautia obeum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Blautia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Blautia",
+    "rank": "genus",
+    "taxid": "572511"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Blautia obeum (Moore et al. 1976) Lawson and Finegold 2015",
+    "Ruminococcus obeum Moore et al. 1976 (Approved Lists 1980)",
+    "ATCC 29174",
+    "ATCC:29174",
+    "DSM 25238",
+    "DSM:25238",
+    "KCTC 15206",
+    "KCTC:15206",
+    "Eubacterium obeum"
+   ],
+   "Synonym": [
+    "Ruminococcus obeum"
+   ]
+  },
+  "parent_taxid": "572511",
+  "rank": "species",
+  "scientific_name": "Blautia obeum",
+  "taxid": "40520"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "40520"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,108 @@
+{
+ "habitats": "adult_gut",
+ "label": "Allisonella histaminiformans",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Dialister histaminiformans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ236550.1",
+   "isolate_group": "Allisonella histaminiformans|C4-N-0-4-15",
+   "label": "Allisonella histaminiformans",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0d188bed1644578e5f8dccae44aa770",
+   "strain_parsed": "C4-N-0-4-15",
+   "strand": "+",
+   "taxid": "209880"
+  },
+  {
+   "accession": "MT903180.1",
+   "isolate_group": "Allisonella histaminiformans|ban5-RP-D5-46",
+   "label": "Allisonella histaminiformans",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cff1bc7430ed53175698199c0407bccf",
+   "strain_parsed": "ban5-RP-D5-46",
+   "strand": "+",
+   "taxid": "209880"
+  },
+  {
+   "accession": "NR_028862.1",
+   "isolate_group": "Allisonella histaminiformans|MR2",
+   "label": "Allisonella histaminiformans",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37a2cd694e027a7cdbd497f880c4302a",
+   "strain_parsed": "MR2",
+   "strand": "+",
+   "taxid": "209880"
+  },
+  {
+   "accession": "AF548373.1",
+   "isolate_group": "Allisonella histaminiformans|AF548373.1",
+   "label": "Allisonella histaminiformans",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "37a2cd694e027a7cdbd497f880c4302a",
+   "strain_parsed": null,
+   "taxid": "209880"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_209880.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "209880",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

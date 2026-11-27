@@ -1,0 +1,124 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.63944
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella oris",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Prevotella oris"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "28135"
+   ],
+   "reason": "",
+   "term": "Prevotella oris"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Segatella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Segatella",
+    "rank": "genus",
+    "taxid": "2974251"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Bacteroides oris Holdeman et al. 1982",
+    "ATCC 33573",
+    "ATCC:33573",
+    "CCUG 15405",
+    "CCUG:15405",
+    "CIP 104480",
+    "CIP:104480",
+    "DSM 18711",
+    "DSM:18711",
+    "JCM 12252",
+    "JCM 8540",
+    "JCM:12252",
+    "JCM:8540",
+    "NCTC 13071",
+    "NCTC:13071",
+    "VPI D1A-1A",
+    "VPI-D1A-1A",
+    "VPI:D1A-1A",
+    "VPI:D1A-1A",
+    "VPID1A-1A"
+   ],
+   "Synonym": [
+    "Bacteroides oris",
+    "Prevotella oris (Holdeman et al. 1982) Shah and Collins 1990",
+    "Segatella oris (Holdeman et al. 1982) Hitch et al. 2023"
+   ]
+  },
+  "parent_taxid": "2974251",
+  "rank": "species",
+  "scientific_name": "Segatella oris",
+  "taxid": "28135"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28135"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,91 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.347725
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Oribacterium parvum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1501329"
+   ],
+   "term": "Oribacterium parvum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Oribacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Oribacterium",
+    "rank": "genus",
+    "taxid": "265975"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Oribacterium parvum Sizova et al. 2014",
+    "ATCC BAA-2638",
+    "ATCC:BAA-2638",
+    "ATCC:BAA:2638",
+    "DSM 24637",
+    "DSM:24637",
+    "personal::ACB1",
+    "personal::HM-481",
+    "strain ACB1",
+    "strain HM-481"
+   ]
+  },
+  "parent_taxid": "265975",
+  "rank": "species",
+  "scientific_name": "Oribacterium parvum",
+  "taxid": "1501329"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1501329"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

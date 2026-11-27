@@ -1,0 +1,4079 @@
+{
+ "habitats": "adult_gut;oral;skin",
+ "label": "Streptococcus sanguinis",
+ "n_declared": 203,
+ "n_failed_batches": 0,
+ "n_fetched": 203,
+ "n_listed": 203,
+ "n_pdb_excluded": 0,
+ "n_seq": 203,
+ "n_seq_passing_6_4_evaluated_dimensions": 188,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 193,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Streptococcus sanguinis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB226436.1",
+   "isolate_group": "Streptococcus sanguinis|SU1G",
+   "label": "Streptococcus sanguinis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "SW",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cb4d59c7e67e1cf63a3d49549a0cdf3",
+   "strain_parsed": "SU1G",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PZ094152.1",
+   "isolate_group": "Streptococcus sanguinis|BM48",
+   "label": "Streptococcus sanguinis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4b4e6ea6484884c6db617542c24feae",
+   "strain_parsed": "BM48",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PX419782.1",
+   "isolate_group": "Streptococcus sanguinis|30180",
+   "label": "Streptococcus sanguinis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "442d68f32d330876c69b67360db67bf1",
+   "strain_parsed": "30180",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PX419719.1",
+   "isolate_group": "Streptococcus sanguinis|30115",
+   "label": "Streptococcus sanguinis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4769b69e6c9085e92bd026c2c61f368a",
+   "strain_parsed": "30115",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PX419718.1",
+   "isolate_group": "Streptococcus sanguinis|30114",
+   "label": "Streptococcus sanguinis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e8910a84b6239803a9617fd6c0cb7df",
+   "strain_parsed": "30114",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PX419575.1",
+   "isolate_group": "Streptococcus sanguinis|29971",
+   "label": "Streptococcus sanguinis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f8eae8af14a30e67311fc72df0c9ecf",
+   "strain_parsed": "29971",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PX419574.1",
+   "isolate_group": "Streptococcus sanguinis|29970",
+   "label": "Streptococcus sanguinis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57d297ccc757186e0a96bbdc10e484e7",
+   "strain_parsed": "29970",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PQ505086.1",
+   "isolate_group": "Streptococcus sanguinis|GA_Ae.alb06",
+   "label": "Streptococcus sanguinis",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95275e41b8f81e0d7fde4a3e05da86f1",
+   "strain_parsed": "GA_Ae.alb06",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PQ236775.1",
+   "isolate_group": "Streptococcus sanguinis|C5-A-0-47",
+   "label": "Streptococcus sanguinis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdac4aa274b9f822203e542ccc80aad4",
+   "strain_parsed": "C5-A-0-47",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825759.1",
+   "isolate_group": "Streptococcus sanguinis|MP19-1",
+   "label": "Streptococcus sanguinis",
+   "length": 1201,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1201,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45ea0c7d7c3a065fa354a4f3cd3795ae",
+   "strain_parsed": "MP19-1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825706.1",
+   "isolate_group": "Streptococcus sanguinis|HP26-1",
+   "label": "Streptococcus sanguinis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55d580a00cdd5f42a052b057c14c3e04",
+   "strain_parsed": "HP26-1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825472.1",
+   "isolate_group": "Streptococcus sanguinis|HP25-1",
+   "label": "Streptococcus sanguinis",
+   "length": 1232,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1232,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0735d5b71af3d844b836e3fe001d255d",
+   "strain_parsed": "HP25-1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825425.1",
+   "isolate_group": "Streptococcus sanguinis|HP22-2",
+   "label": "Streptococcus sanguinis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1935070282f27f5b98ccbd37dc86249",
+   "strain_parsed": "HP22-2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825376.1",
+   "isolate_group": "Streptococcus sanguinis|HP19-1",
+   "label": "Streptococcus sanguinis",
+   "length": 1249,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1249,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a7954b6d31d012650c16470746bc390",
+   "strain_parsed": "HP19-1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825361.1",
+   "isolate_group": "Streptococcus sanguinis|HP18-1",
+   "label": "Streptococcus sanguinis",
+   "length": 1200,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1200,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04304a01075e3fdafc08a91147762fdd",
+   "strain_parsed": "HP18-1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825054.1",
+   "isolate_group": "Streptococcus sanguinis|HP16-9",
+   "label": "Streptococcus sanguinis",
+   "length": 1255,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1255,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8af010238964f1712b65710a8077d71f",
+   "strain_parsed": "HP16-9",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825051.1",
+   "isolate_group": "Streptococcus sanguinis|HP16-8",
+   "label": "Streptococcus sanguinis",
+   "length": 1267,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1267,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3605e5109dc8591fe7e8f34355c3a9c9",
+   "strain_parsed": "HP16-8",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP825047.1",
+   "isolate_group": "Streptococcus sanguinis|HP16-7",
+   "label": "Streptococcus sanguinis",
+   "length": 1272,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1272,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcfea469c001467534fee67452bee50e",
+   "strain_parsed": "HP16-7",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP819153.1",
+   "isolate_group": "Streptococcus sanguinis|HP16-5",
+   "label": "Streptococcus sanguinis",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e9700d7377b6030965fb51a9adb419e",
+   "strain_parsed": "HP16-5",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "PP818984.1",
+   "isolate_group": "Streptococcus sanguinis|HP16-2",
+   "label": "Streptococcus sanguinis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09eded3c66b10ce373fb36312271e76c",
+   "strain_parsed": "HP16-2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OR501336.1",
+   "isolate_group": "Streptococcus sanguinis|ATCC 10556",
+   "label": "Streptococcus sanguinis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1895c8ee55da377664ce0eab8d48b90e",
+   "strain_parsed": "ATCC 10556",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OR501296.1",
+   "isolate_group": "Streptococcus sanguinis|V77",
+   "label": "Streptococcus sanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ac9bc58acb3fbb163d57a6ad44cc9fa",
+   "strain_parsed": "V77",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OR501278.1",
+   "isolate_group": "Streptococcus sanguinis|V59",
+   "label": "Streptococcus sanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "835a2f70323b15c6cc967ff54e7b9d0c",
+   "strain_parsed": "V59",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OR501272.1",
+   "isolate_group": "Streptococcus sanguinis|V53",
+   "label": "Streptococcus sanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d9cc1c7463a19f71ff22921ec3f7de2",
+   "strain_parsed": "V53",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OQ947866.1",
+   "isolate_group": "Streptococcus sanguinis|Sdc_ortho29",
+   "label": "Streptococcus sanguinis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79ed4949b73d2e2d1655e14d9a076be0",
+   "strain_parsed": "Sdc_ortho29",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OQ947774.1",
+   "isolate_group": "Streptococcus sanguinis|Sdc_ortho12",
+   "label": "Streptococcus sanguinis",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07e9a6612e9c2aa95df211968c91e534",
+   "strain_parsed": "Sdc_ortho12",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "ON055635.1",
+   "isolate_group": "Streptococcus sanguinis|RMB040",
+   "label": "Streptococcus sanguinis",
+   "length": 1298,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1298,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc4e355537cd3c9c3fd123a5605d39f3",
+   "strain_parsed": "RMB040",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OL636244.1",
+   "isolate_group": "Streptococcus sanguinis|S_WE.A9.048",
+   "label": "Streptococcus sanguinis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82504e98e7a3fdccb9402d94ec6df9df",
+   "strain_parsed": "S_WE.A9.048",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OL440738.1",
+   "isolate_group": "Streptococcus sanguinis|S_WK.AM23.003",
+   "label": "Streptococcus sanguinis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19067c1bc7f71f7e604181cf04aff3d8",
+   "strain_parsed": "S_WK.AM23.003",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "OK103944.1",
+   "isolate_group": "Streptococcus sanguinis|Baghdad.cov.4",
+   "label": "Streptococcus sanguinis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f85782951d273547b39616d2f932fd5",
+   "strain_parsed": "Baghdad.cov.4",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MZ723747.1",
+   "isolate_group": "Streptococcus sanguinis|MUS27",
+   "label": "Streptococcus sanguinis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d17e3ac5c52eff2cb45f81dcceeebb33",
+   "strain_parsed": "MUS27",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW730526.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 4012 (=ChDC P049-SPg5)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ede540014f2d9146764d0a491a0d1a19",
+   "strain_parsed": "KCOM 4012 (=ChDC P049-SPg5)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW690181.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC P036-Aa1",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f2a87bb16b7c7689b5fdf45b2633766",
+   "strain_parsed": "ChDC P036-Aa1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW581858.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3727 (= JS591)",
+   "label": "Streptococcus sanguinis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f0fd9099d0427294328e3a6945381c8",
+   "strain_parsed": "KCOM 3727 (= JS591)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW581855.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3725 (= JS589)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc7db97b6e3a85ddbda51dddb8ac6f8f",
+   "strain_parsed": "KCOM 3725 (= JS589)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW578852.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3717 (= JS581)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4e0c423fd76e3d9a5ef4b21724b9e15",
+   "strain_parsed": "KCOM 3717 (= JS581)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW570875.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3698 (= JS562)",
+   "label": "Streptococcus sanguinis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fd15023c1c9dca51eba3166b8a5ba86",
+   "strain_parsed": "KCOM 3698 (= JS562)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW548715.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2901 (= JS82)",
+   "label": "Streptococcus sanguinis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5d573903c8a7495470d47d203076c8c",
+   "strain_parsed": "KCOM 2901 (= JS82)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW548489.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3593 (=JS499)",
+   "label": "Streptococcus sanguinis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18b0233c77804412d16dca363a5c7069",
+   "strain_parsed": "KCOM 3593 (=JS499)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW527130.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3527 (=JS439)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9eabe8288a7a0b88edd1bf429a7dea0",
+   "strain_parsed": "KCOM 3527 (=JS439)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW463366.1",
+   "isolate_group": "Streptococcus sanguinis|SDCM 4805",
+   "label": "Streptococcus sanguinis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3a0ae4b65791e73f444c75a1f13e902",
+   "strain_parsed": "SDCM 4805",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MW444891.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3490 (=ChDC P018)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "353ba42f37da66ac85efc9ea666037f0",
+   "strain_parsed": "KCOM 3490 (=ChDC P018)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT903075.1",
+   "isolate_group": "Streptococcus sanguinis|4_CP_SP_17.mj",
+   "label": "Streptococcus sanguinis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "822c21e1183796eda6c0f1f27cb4492e",
+   "strain_parsed": "4_CP_SP_17.mj",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807867.1",
+   "isolate_group": "Streptococcus sanguinis|123.5T",
+   "label": "Streptococcus sanguinis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f877777c5d70247eb9bcfe669db2ac32",
+   "strain_parsed": "123.5T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807807.1",
+   "isolate_group": "Streptococcus sanguinis|105.2T",
+   "label": "Streptococcus sanguinis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73982a062738b1e677261d4262d74875",
+   "strain_parsed": "105.2T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807748.1",
+   "isolate_group": "Streptococcus sanguinis|81.1T",
+   "label": "Streptococcus sanguinis",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "005d0bf9609916f4b4337e2e65074507",
+   "strain_parsed": "81.1T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807747.1",
+   "isolate_group": "Streptococcus sanguinis|79.2T",
+   "label": "Streptococcus sanguinis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64b652a6b859d3434376c32f49f1ebdb",
+   "strain_parsed": "79.2T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807716.1",
+   "isolate_group": "Streptococcus sanguinis|63.2T",
+   "label": "Streptococcus sanguinis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a55da1d3445510cacef692cb927e7def",
+   "strain_parsed": "63.2T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807669.1",
+   "isolate_group": "Streptococcus sanguinis|38.6T",
+   "label": "Streptococcus sanguinis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0b1621b6046d5b6b2de7cab233b3346",
+   "strain_parsed": "38.6T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807573.1",
+   "isolate_group": "Streptococcus sanguinis|14.2T",
+   "label": "Streptococcus sanguinis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "520d6197bfd2967641c648b34c36e9a1",
+   "strain_parsed": "14.2T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807572.1",
+   "isolate_group": "Streptococcus sanguinis|14.1T",
+   "label": "Streptococcus sanguinis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0662165c28482f3fdcd4352aba565835",
+   "strain_parsed": "14.1T",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807520.1",
+   "isolate_group": "Streptococcus sanguinis|473.3",
+   "label": "Streptococcus sanguinis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81923804ac46a764b77a63cb767cb7ba",
+   "strain_parsed": "473.3",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807450.1",
+   "isolate_group": "Streptococcus sanguinis|437.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77f0227159b41321dfe7ad99e86315fc",
+   "strain_parsed": "437.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807421.1",
+   "isolate_group": "Streptococcus sanguinis|422.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1291bd163e33e811195970dd5cfc703a",
+   "strain_parsed": "422.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807420.1",
+   "isolate_group": "Streptococcus sanguinis|422.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18b79855cab800f98eefcbda67e87611",
+   "strain_parsed": "422.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807419.1",
+   "isolate_group": "Streptococcus sanguinis|420.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b80ceba344daa3bf4137669e6d15b32c",
+   "strain_parsed": "420.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807395.1",
+   "isolate_group": "Streptococcus sanguinis|408.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92781bea928c34c2700fd159fa1d06a9",
+   "strain_parsed": "408.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807367.1",
+   "isolate_group": "Streptococcus sanguinis|384.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "987b68fb273545a27c3b8e0fb59aabe3",
+   "strain_parsed": "384.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807347.1",
+   "isolate_group": "Streptococcus sanguinis|373.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d3bd1a02b9ecd02ede856abb6f251d7",
+   "strain_parsed": "373.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807294.1",
+   "isolate_group": "Streptococcus sanguinis|340.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3171cc883ad5c486aac9cc987cb9a03e",
+   "strain_parsed": "340.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807291.1",
+   "isolate_group": "Streptococcus sanguinis|335.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce03f777f952b2a4ca0abe17e1ded1cf",
+   "strain_parsed": "335.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807290.1",
+   "isolate_group": "Streptococcus sanguinis|332.4",
+   "label": "Streptococcus sanguinis",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ce951127aca62d52cb217ccff86b206",
+   "strain_parsed": "332.4",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807270.1",
+   "isolate_group": "Streptococcus sanguinis|320.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7aeb9cd9e4949daa8133a32b6d749a26",
+   "strain_parsed": "320.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807269.1",
+   "isolate_group": "Streptococcus sanguinis|320.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9f3616c3e2230b9b8bbe5272c0b2662",
+   "strain_parsed": "320.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807259.1",
+   "isolate_group": "Streptococcus sanguinis|318.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f65c980aa8cc2712710b3ce718f323be",
+   "strain_parsed": "318.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807253.1",
+   "isolate_group": "Streptococcus sanguinis|317.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dab6c11bafd2f54bab9e35b4f0737474",
+   "strain_parsed": "317.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807252.1",
+   "isolate_group": "Streptococcus sanguinis|316.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92e629cdfcb5abf9f556258b7770a8a9",
+   "strain_parsed": "316.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807217.1",
+   "isolate_group": "Streptococcus sanguinis|297.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91da50d011bb6d4795d9b3465fc3e94d",
+   "strain_parsed": "297.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807188.1",
+   "isolate_group": "Streptococcus sanguinis|286.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7d48eb19d910b3335da0997d5ab1abd",
+   "strain_parsed": "286.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807187.1",
+   "isolate_group": "Streptococcus sanguinis|286.1AE",
+   "label": "Streptococcus sanguinis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7d48eb19d910b3335da0997d5ab1abd",
+   "strain_parsed": "286.1AE",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807185.1",
+   "isolate_group": "Streptococcus sanguinis|285.2AE",
+   "label": "Streptococcus sanguinis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eff4ffaf3199b6978cbf069b19172e58",
+   "strain_parsed": "285.2AE",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807184.1",
+   "isolate_group": "Streptococcus sanguinis|285.2",
+   "label": "Streptococcus sanguinis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed9bf2c3ede46f22438af82c6d3d1ddf",
+   "strain_parsed": "285.2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807183.1",
+   "isolate_group": "Streptococcus sanguinis|285.1AE",
+   "label": "Streptococcus sanguinis",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17cb0e728473c9e5a77fd125b610af81",
+   "strain_parsed": "285.1AE",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807182.1",
+   "isolate_group": "Streptococcus sanguinis|285.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17cb0e728473c9e5a77fd125b610af81",
+   "strain_parsed": "285.1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807181.1",
+   "isolate_group": "Streptococcus sanguinis|284.3",
+   "label": "Streptococcus sanguinis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed9bf2c3ede46f22438af82c6d3d1ddf",
+   "strain_parsed": "284.3",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807179.1",
+   "isolate_group": "Streptococcus sanguinis|283.4",
+   "label": "Streptococcus sanguinis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c2cffa8fed8df788a5300954444c4e8",
+   "strain_parsed": "283.4",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807144.1",
+   "isolate_group": "Streptococcus sanguinis|275.4AE",
+   "label": "Streptococcus sanguinis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59b25b5e2c89064d1cb1cea0df3e9e8f",
+   "strain_parsed": "275.4AE",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT807142.1",
+   "isolate_group": "Streptococcus sanguinis|275.2AE",
+   "label": "Streptococcus sanguinis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a01aa0fce6412fe8cdb10f15e2359b97",
+   "strain_parsed": "275.2AE",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MK330548.1",
+   "isolate_group": "Streptococcus sanguinis|4416_10",
+   "label": "Streptococcus sanguinis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a5141f77cc78d08945e435281e3bcfa",
+   "strain_parsed": "4416_10",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT678663.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2511 (= ChDC F247)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2af50db41c21094aa70c32c28252a7a5",
+   "strain_parsed": "KCOM 2511 (= ChDC F247)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT658659.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2421 (= ChDC F146)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d0ea0010f7bd8a7434b95563ea20a69",
+   "strain_parsed": "KCOM 2421 (= ChDC F146)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT658654.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2418 (= ChDC F142)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "771e65baa9e18fbbdc0c4c9269abab51",
+   "strain_parsed": "KCOM 2418 (= ChDC F142)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT549304.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3441 (=JS409)",
+   "label": "Streptococcus sanguinis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a62f5f9994eba11d9c39866d6c80dde1",
+   "strain_parsed": "KCOM 3441 (=JS409)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT512121.1",
+   "isolate_group": "Streptococcus sanguinis|5020",
+   "label": "Streptococcus sanguinis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7d0e436c6deb8917503fe2c48943bc0",
+   "strain_parsed": "5020",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT512106.1",
+   "isolate_group": "Streptococcus sanguinis|5002",
+   "label": "Streptococcus sanguinis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "043ba89bc781e321b37e35a459e5afd4",
+   "strain_parsed": "5002",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT512102.1",
+   "isolate_group": "Streptococcus sanguinis|4995",
+   "label": "Streptococcus sanguinis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5404de4a1ede0b1f3f6f10ae7039f1df",
+   "strain_parsed": "4995",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT512101.1",
+   "isolate_group": "Streptococcus sanguinis|4994",
+   "label": "Streptococcus sanguinis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f411a27e119311e36827c802aa041bb",
+   "strain_parsed": "4994",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT512087.1",
+   "isolate_group": "Streptococcus sanguinis|4972",
+   "label": "Streptococcus sanguinis",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3d4c62bf98400de902a9fb86e0bcad2",
+   "strain_parsed": "4972",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT500688.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2317 (= ChDC PV-F12)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f2a87bb16b7c7689b5fdf45b2633766",
+   "strain_parsed": "KCOM 2317 (= ChDC PV-F12)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT500685.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2331 (= ChDC PV-F27)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f2a87bb16b7c7689b5fdf45b2633766",
+   "strain_parsed": "KCOM 2331 (= ChDC PV-F27)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT498466.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2314 (= ChDC PV-F9)",
+   "label": "Streptococcus sanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "192aea853594c3aee3f2b6dd616e7c3a",
+   "strain_parsed": "KCOM 2314 (= ChDC PV-F9)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT497001.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2310 (= ChDC PV-F5)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f2a87bb16b7c7689b5fdf45b2633766",
+   "strain_parsed": "KCOM 2310 (= ChDC PV-F5)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT490865.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2306 (= ChDC PV-F1)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23e83f57a7c41969a81b2e9d8f23587c",
+   "strain_parsed": "KCOM 2306 (= ChDC PV-F1)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT477779.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3317 (=ChDC P005-1)",
+   "label": "Streptococcus sanguinis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa2c36da6e6a9f320fae05093ee7f743",
+   "strain_parsed": "KCOM 3317 (=ChDC P005-1)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT471994.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2226 (= ChDC C34)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0b395397ebeb3755170dbe582cfc97c",
+   "strain_parsed": "KCOM 2226 (= ChDC C34)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT463456.1",
+   "isolate_group": "Streptococcus sanguinis|5295",
+   "label": "Streptococcus sanguinis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "269dce0e47226fdd0dbbbbd89a4cd79e",
+   "strain_parsed": "5295",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT459285.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3236 (JS343)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bd0d0e74cbe6dcabb990362cf1260f8",
+   "strain_parsed": "KCOM 3236 (JS343)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT459274.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2167 (= ChDC B818)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55ae8bf39ae30228dfb98410c3995262",
+   "strain_parsed": "KCOM 2167 (= ChDC B818)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT459264.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2151 (= ChDC B802)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "465098b099e8ed4a3043fc6bbe3069b0",
+   "strain_parsed": "KCOM 2151 (= ChDC B802)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT459202.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2099 (= ChDC B728)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8691d3db24f8bdee7b677ea473da24dc",
+   "strain_parsed": "KCOM 2099 (= ChDC B728)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT448998.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2071 (= ChDC B509)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4adbfec394bfae9e86dade6ea091ddff",
+   "strain_parsed": "KCOM 2071 (= ChDC B509)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT448990.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2058 (= ChDC B496)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59562b03ec4f3a83573a42c3aab4a11b",
+   "strain_parsed": "KCOM 2058 (= ChDC B496)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT436772.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3201 (=JS308)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89f42aa12ae9d1404e61329e8b8053d6",
+   "strain_parsed": "KCOM 3201 (=JS308)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MG062900.2",
+   "isolate_group": "Streptococcus sanguinis|TRO50",
+   "label": "Streptococcus sanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3aaa09048d06d4c276855531bf06d6a2",
+   "strain_parsed": "TRO50",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT328689.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 1985 (= ChDC B69)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5fbac66a0bdcfe6eced2cb727f2bf4f4",
+   "strain_parsed": "KCOM 1985 (= ChDC B69)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT328650.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 1959 (= ChDC B43)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63bd32385b603fb27a086b12926ff9f7",
+   "strain_parsed": "KCOM 1959 (= ChDC B43)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT328656.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3175 (=JS282)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b775ae42c8dc3623908cc4f68f3fe533",
+   "strain_parsed": "KCOM 3175 (=JS282)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT318587.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 1926 (= ChDC B4)",
+   "label": "Streptococcus sanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "625b9b38268996f9b161060777bbb709",
+   "strain_parsed": "KCOM 1926 (= ChDC B4)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT312836.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3125 (=JS232)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94487fc6cd657ab3f4307c5fd6d0a95e",
+   "strain_parsed": "KCOM 3125 (=JS232)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT299719.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 1794 (= ChDC B475)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22afbbf60b8e676b7a0bb117f3291123",
+   "strain_parsed": "KCOM 1794 (= ChDC B475)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT275686.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 1714 (= ChDC B427)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33f8335390b860dd0f01f03b61b2c67d",
+   "strain_parsed": "KCOM 1714 (= ChDC B427)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT271969.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3066 (=JS184)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f2a87bb16b7c7689b5fdf45b2633766",
+   "strain_parsed": "KCOM 3066 (=JS184)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT261820.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3029 (=ChDC PVNT-B28)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ec69e8ff0bcd9afc5defa6d58f4ffa0",
+   "strain_parsed": "KCOM 3029 (=ChDC PVNT-B28)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT261801.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3018 (=ChDC PVNT-B17)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "908c617c44181883892eb8a6101ce220",
+   "strain_parsed": "KCOM 3018 (=ChDC PVNT-B17)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT261791.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3015 (=ChDC PVNT-B14)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89731f660f03a97ef4d03dcc7f868670",
+   "strain_parsed": "KCOM 3015 (=ChDC PVNT-B14)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT261787.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 3010 (=ChDC PVNT-B9)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b3db56d269ecd68914f710e885268652",
+   "strain_parsed": "KCOM 3010 (=ChDC PVNT-B9)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT256190.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2987 (=JS164)",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48e818d644699310b96f2120d093c232",
+   "strain_parsed": "KCOM 2987 (=JS164)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT250841.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2986 (=JS163)",
+   "label": "Streptococcus sanguinis",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "acbee4ed574d116fad7d969a5f144b7d",
+   "strain_parsed": "KCOM 2986 (=JS163)",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT239540.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2957",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3a5c710cdb9e0ccfe9e6d5ea330089a",
+   "strain_parsed": "KCOM 2957",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT239537.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2955",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "489d171f644fa104d9ac7cb4df2ae905",
+   "strain_parsed": "KCOM 2955",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT239512.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2951",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61885a5041d8df8f9a52c60b2bcae805",
+   "strain_parsed": "KCOM 2951",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT239509.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2947",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "905b31f94493b0e2b18be9cbdc8f1786",
+   "strain_parsed": "KCOM 2947",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT233325.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2935",
+   "label": "Streptococcus sanguinis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a78d5ec449ac1e50eab11beb59db49a",
+   "strain_parsed": "KCOM 2935",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MT233317.1",
+   "isolate_group": "Streptococcus sanguinis|KCOM 2932",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "753b5bc031fe5a3d98792033c813f27d",
+   "strain_parsed": "KCOM 2932",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MN372110.1",
+   "isolate_group": "Streptococcus sanguinis|E-7",
+   "label": "Streptococcus sanguinis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3071df832e515de2f65827c189d52d4",
+   "strain_parsed": "E-7",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KF733682.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B357",
+   "label": "Streptococcus sanguinis",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d3b6c6cb0c46a8bce717256e3f4fa9b",
+   "strain_parsed": "ChDC B357",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MK681451.1",
+   "isolate_group": "Streptococcus sanguinis|28S",
+   "label": "Streptococcus sanguinis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4227df98fbdb12e4463dee871196de90",
+   "strain_parsed": "28S",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "NR_115736.1",
+   "isolate_group": "Streptococcus sanguinis|NR_115736.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "BN",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "05e9104f8f4fb21a42d99f81766dae9c",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "NR_113260.1",
+   "isolate_group": "Streptococcus sanguinis|JCM 5708",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f2a87bb16b7c7689b5fdf45b2633766",
+   "strain_parsed": "JCM 5708",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "NR_111994.1",
+   "isolate_group": "Streptococcus sanguinis|NR_111994.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2d6c819dd07af8f546262d086c1c4985",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "NR_024841.1",
+   "isolate_group": "Streptococcus sanguinis|NR_024841.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5e13af0fbb8a992cb73a6a4aac330cb1",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "MK253274.1",
+   "isolate_group": "Streptococcus sanguinis|MS5g",
+   "label": "Streptococcus sanguinis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ac7b9e7384fb176d0cdaa24b3d0eb74",
+   "strain_parsed": "MS5g",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MK226162.1",
+   "isolate_group": "Streptococcus sanguinis|UDEC_USS ASMT6",
+   "label": "Streptococcus sanguinis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e622dd456e2a6c4607b3dd4daeb4448",
+   "strain_parsed": "UDEC_USS ASMT6",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MK027245.1",
+   "isolate_group": "Streptococcus sanguinis|1",
+   "label": "Streptococcus sanguinis",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a46cb42ca9d4616847b7d58a5f560efc",
+   "strain_parsed": "1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MH974112.1",
+   "isolate_group": "Streptococcus sanguinis|MP4",
+   "label": "Streptococcus sanguinis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdac056d2efa58c523df9d6d8f356899",
+   "strain_parsed": "MP4",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MH930446.1",
+   "isolate_group": "Streptococcus sanguinis|LPB0227",
+   "label": "Streptococcus sanguinis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6773b594bdc4e8eb2a8cb44d5e6b4ea",
+   "strain_parsed": "LPB0227",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MF578809.1",
+   "isolate_group": "Streptococcus sanguinis|K52",
+   "label": "Streptococcus sanguinis",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d35a9c89b5919bb8e88f307475cba4e1",
+   "strain_parsed": "K52",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MF578804.1",
+   "isolate_group": "Streptococcus sanguinis|K47",
+   "label": "Streptococcus sanguinis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef74b6abed276dfa93663c2a8ead6863",
+   "strain_parsed": "K47",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MG675050.1",
+   "isolate_group": "Streptococcus sanguinis|BM39",
+   "label": "Streptococcus sanguinis",
+   "length": 1274,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1274,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ffbcb54c63eccf5ec9426b3f52a14eb",
+   "strain_parsed": "BM39",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MG675049.1",
+   "isolate_group": "Streptococcus sanguinis|BM37",
+   "label": "Streptococcus sanguinis",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d930411f09e1800d3c13f204f130838e",
+   "strain_parsed": "BM37",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MG675048.1",
+   "isolate_group": "Streptococcus sanguinis|BM35",
+   "label": "Streptococcus sanguinis",
+   "length": 1290,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1290,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4eeafd63f1d85b543548d814bcde121",
+   "strain_parsed": "BM35",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "MG675047.1",
+   "isolate_group": "Streptococcus sanguinis|BM25",
+   "label": "Streptococcus sanguinis",
+   "length": 1285,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1285,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce677cf85c08eebe9190b993219d8f90",
+   "strain_parsed": "BM25",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KY347885.1",
+   "isolate_group": "Streptococcus sanguinis|HKG 264",
+   "label": "Streptococcus sanguinis",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15c4936b5c82c6358ec1825fb58dc15f",
+   "strain_parsed": "HKG 264",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661125.1",
+   "isolate_group": "Streptococcus sanguinis|PUA083",
+   "label": "Streptococcus sanguinis",
+   "length": 1238,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1238,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d0c288c3ba417d538445fb577977ed6",
+   "strain_parsed": "PUA083",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661118.1",
+   "isolate_group": "Streptococcus sanguinis|PUA076",
+   "label": "Streptococcus sanguinis",
+   "length": 1238,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1238,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d0c288c3ba417d538445fb577977ed6",
+   "strain_parsed": "PUA076",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661117.1",
+   "isolate_group": "Streptococcus sanguinis|PUA075",
+   "label": "Streptococcus sanguinis",
+   "length": 1238,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1238,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d0c288c3ba417d538445fb577977ed6",
+   "strain_parsed": "PUA075",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661116.1",
+   "isolate_group": "Streptococcus sanguinis|PUA074",
+   "label": "Streptococcus sanguinis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42303e3f83adafb5585bc26b2b8a178a",
+   "strain_parsed": "PUA074",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661115.1",
+   "isolate_group": "Streptococcus sanguinis|PUA073",
+   "label": "Streptococcus sanguinis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24a9033536c4af3203d9469575de78ad",
+   "strain_parsed": "PUA073",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661114.1",
+   "isolate_group": "Streptococcus sanguinis|PUA072",
+   "label": "Streptococcus sanguinis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d81533740bf1bd0fa81fc0833ea8e7d4",
+   "strain_parsed": "PUA072",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661086.1",
+   "isolate_group": "Streptococcus sanguinis|PUA044",
+   "label": "Streptococcus sanguinis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b89a10d3b9182d8a7d7059bf6e6b7926",
+   "strain_parsed": "PUA044",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KX661045.1",
+   "isolate_group": "Streptococcus sanguinis|PUA003",
+   "label": "Streptococcus sanguinis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e2f0aceb1898041858a4b8fc4f4906f",
+   "strain_parsed": "PUA003",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "LC145554.1",
+   "isolate_group": "Streptococcus sanguinis|LC145554.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9798bbc9757fe163ab643ac4c1d8abb8",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "KR819500.1",
+   "isolate_group": "Streptococcus sanguinis|SS162",
+   "label": "Streptococcus sanguinis",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec990e5a5fc1fbfb297db16b6f2c1ac9",
+   "strain_parsed": "SS162",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KT887244.1",
+   "isolate_group": "Streptococcus sanguinis|IMAU11196",
+   "label": "Streptococcus sanguinis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e606fda99004c9b843f802643ce347a6",
+   "strain_parsed": "IMAU11196",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KF933777.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B304-III",
+   "label": "Streptococcus sanguinis",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab5004aabe876e6425426b39c381ce52",
+   "strain_parsed": "ChDC B304-III",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KF933773.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B259",
+   "label": "Streptococcus sanguinis",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0965f441e8268e51075458c7134b43e",
+   "strain_parsed": "ChDC B259",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KJ803951.1",
+   "isolate_group": "Streptococcus sanguinis|CCFM8394",
+   "label": "Streptococcus sanguinis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06cccb8156011c623eda0e22455980b1",
+   "strain_parsed": "CCFM8394",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KJ803950.1",
+   "isolate_group": "Streptococcus sanguinis|CCFM8393",
+   "label": "Streptococcus sanguinis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf841656c9a0f1be45abd73cca03300b",
+   "strain_parsed": "CCFM8393",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KJ803949.1",
+   "isolate_group": "Streptococcus sanguinis|CCFM8392",
+   "label": "Streptococcus sanguinis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2d7720f160edad5bef3d24218e96f7a",
+   "strain_parsed": "CCFM8392",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KF928787.1",
+   "isolate_group": "Streptococcus sanguinis|GD31",
+   "label": "Streptococcus sanguinis",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "SW",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e87c523fc5174c97939b829508780f0",
+   "strain_parsed": "GD31",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KM225761.1",
+   "isolate_group": "Streptococcus sanguinis|S13",
+   "label": "Streptococcus sanguinis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cb783a9ad2d8679730081f9a2a79cf7",
+   "strain_parsed": "S13",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KM225755.1",
+   "isolate_group": "Streptococcus sanguinis|S3",
+   "label": "Streptococcus sanguinis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cb783a9ad2d8679730081f9a2a79cf7",
+   "strain_parsed": "S3",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817294.1",
+   "isolate_group": "Streptococcus sanguinis|M634",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "M634",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817291.1",
+   "isolate_group": "Streptococcus sanguinis|M607",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "M607",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817287.1",
+   "isolate_group": "Streptococcus sanguinis|M575",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "M575",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817286.1",
+   "isolate_group": "Streptococcus sanguinis|M563",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "M563",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817284.1",
+   "isolate_group": "Streptococcus sanguinis|M545",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "M545",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817281.1",
+   "isolate_group": "Streptococcus sanguinis|M453",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "M453",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817275.1",
+   "isolate_group": "Streptococcus sanguinis|M396",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "M396",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC817240.1",
+   "isolate_group": "Streptococcus sanguinis|C879",
+   "label": "Streptococcus sanguinis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe6dabf0eb75a0f86bf96e24a91d426",
+   "strain_parsed": "C879",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC628757.1",
+   "isolate_group": "Streptococcus sanguinis|D12",
+   "label": "Streptococcus sanguinis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b140e8ec230686ce5061a012a40f9c4d",
+   "strain_parsed": "D12",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC628756.1",
+   "isolate_group": "Streptococcus sanguinis|D11",
+   "label": "Streptococcus sanguinis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45f3ceb262250e263475d1c2665ce6ca",
+   "strain_parsed": "D11",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC628751.1",
+   "isolate_group": "Streptococcus sanguinis|D6",
+   "label": "Streptococcus sanguinis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ae7f398a81bd48fec6913d3bb46008c",
+   "strain_parsed": "D6",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "AB821291.1",
+   "isolate_group": "Streptococcus sanguinis|AB821291.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fef7b91c86940a866e714e162ed8c106",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "AB821292.1",
+   "isolate_group": "Streptococcus sanguinis|AB821292.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3b62ee01704e61d345631a24df0e40d4",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589384.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B219",
+   "label": "Streptococcus sanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "19d8b814bc657366434b4ae25167a6ff",
+   "strain_parsed": "ChDC B219",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589383.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B571",
+   "label": "Streptococcus sanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "551dfe290f38ea3b9870141b8d845b4c",
+   "strain_parsed": "ChDC B571",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589382.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B25",
+   "label": "Streptococcus sanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcb163ee89ef3d0644ae058ce6091244",
+   "strain_parsed": "ChDC B25",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589381.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC YSA201",
+   "label": "Streptococcus sanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "adf1d3b96ecd4afbd2b27a14e4c784f0",
+   "strain_parsed": "ChDC YSA201",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589380.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC YSA4",
+   "label": "Streptococcus sanguinis",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "234a11907fa408be700d056417592ede",
+   "strain_parsed": "ChDC YSA4",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589379.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC YSA1",
+   "label": "Streptococcus sanguinis",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "580eff410377f6e5bdc975287d504143",
+   "strain_parsed": "ChDC YSA1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589378.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B331",
+   "label": "Streptococcus sanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60ec7aede9f579baa190a464ef956c8a",
+   "strain_parsed": "ChDC B331",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC589377.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B294",
+   "label": "Streptococcus sanguinis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb2916d4fd63cb515bb5efc9f7d2960c",
+   "strain_parsed": "ChDC B294",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "KC113148.1",
+   "isolate_group": "Streptococcus sanguinis|KSI 1650",
+   "label": "Streptococcus sanguinis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "970ea55ea98c7ec466a20f3c7d1db08a",
+   "strain_parsed": "KSI 1650",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "JX678700.1",
+   "isolate_group": "Streptococcus sanguinis|P33",
+   "label": "Streptococcus sanguinis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b149370acf5de8511bf50ae074b0bf06",
+   "strain_parsed": "P33",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "HQ219658.1",
+   "isolate_group": "Streptococcus sanguinis|HQ219658.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4b7264a299049aa0c1cd4639bdfd7ede",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "AY281085.1",
+   "isolate_group": "Streptococcus sanguinis|AY281085.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8e608130d8a32d78a745c0325f623027",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "DQ303192.1",
+   "isolate_group": "Streptococcus sanguinis|ATCC 10556",
+   "label": "Streptococcus sanguinis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "BN",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "05e9104f8f4fb21a42d99f81766dae9c",
+   "strain_parsed": "ATCC 10556",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "EU156789.1",
+   "isolate_group": "Streptococcus sanguinis|CCRI-282",
+   "label": "Streptococcus sanguinis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f378334f3e4da8c11be747564a2d59c0",
+   "strain_parsed": "CCRI-282",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "FJ823140.1",
+   "isolate_group": "Streptococcus sanguinis|TeTG",
+   "label": "Streptococcus sanguinis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2108c1ec3717aaca2aad4511e94c19cf",
+   "strain_parsed": "TeTG",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "GU561373.1",
+   "isolate_group": "Streptococcus sanguinis|TeJ10",
+   "label": "Streptococcus sanguinis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba3fdacf95f644ec1a38e8931f851e3e",
+   "strain_parsed": "TeJ10",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "GU561372.1",
+   "isolate_group": "Streptococcus sanguinis|TTE17",
+   "label": "Streptococcus sanguinis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a74841eb91af93893c6b99262e990f4",
+   "strain_parsed": "TTE17",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "GU561371.1",
+   "isolate_group": "Streptococcus sanguinis|GRTE15B",
+   "label": "Streptococcus sanguinis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f703f6b2227a7f2a433102710a48dc86",
+   "strain_parsed": "GRTE15B",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "GU561370.1",
+   "isolate_group": "Streptococcus sanguinis|GumJ19",
+   "label": "Streptococcus sanguinis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73c97ce24e0a1f3d315ccbff8917f11d",
+   "strain_parsed": "GumJ19",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "AF543290.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC OS38",
+   "label": "Streptococcus sanguinis",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e78b832aa5e523d945411786577d7a0b",
+   "strain_parsed": "ChDC OS38",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "AF543281.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC B203",
+   "label": "Streptococcus sanguinis",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2b6a860942395e5fede4d21fde49218",
+   "strain_parsed": "ChDC B203",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "GU907527.1",
+   "isolate_group": "Streptococcus sanguinis|C62",
+   "label": "Streptococcus sanguinis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "695e07ed74b020ef8c0f4d97a43d64d9",
+   "strain_parsed": "C62",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "FJ655817.1",
+   "isolate_group": "Streptococcus sanguinis|B60",
+   "label": "Streptococcus sanguinis",
+   "length": 1300,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1300,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "beaa243fcc3deebd2ec6dc43eaa0f0a7",
+   "strain_parsed": "B60",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "AY691542.1",
+   "isolate_group": "Streptococcus sanguinis|ChDC YSA1",
+   "label": "Streptococcus sanguinis",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0946b49434875c72882acb1beb849682",
+   "strain_parsed": "ChDC YSA1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "GQ995676.1",
+   "isolate_group": "Streptococcus sanguinis|Hanzhong-A2",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf92730879f9aa0132a38521bd8a4cf3",
+   "strain_parsed": "Hanzhong-A2",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "GQ995675.1",
+   "isolate_group": "Streptococcus sanguinis|Hanzhong-A1",
+   "label": "Streptococcus sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1f5c84e41dbacb8cd0ea4c3a8ce8241",
+   "strain_parsed": "Hanzhong-A1",
+   "strand": "+",
+   "taxid": "1305"
+  },
+  {
+   "accession": "X53653.1",
+   "isolate_group": "Streptococcus sanguinis|X53653.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7e4568d3600ea2ad6a90964aff830de4",
+   "strain_parsed": null,
+   "taxid": "1305"
+  },
+  {
+   "accession": "AF003928.1",
+   "isolate_group": "Streptococcus sanguinis|AF003928.1",
+   "label": "Streptococcus sanguinis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5e13af0fbb8a992cb73a6a4aac330cb1",
+   "strain_parsed": null,
+   "taxid": "1305"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1305.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1305",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

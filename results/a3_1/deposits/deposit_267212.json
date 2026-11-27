@@ -1,0 +1,188 @@
+{
+ "habitats": "oral",
+ "label": "Neisseria bacilliformis",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Neisseria bacilliformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW658923.1",
+   "isolate_group": "Neisseria bacilliformis|KCOM 3836 (=ChDC P034-Aa2)",
+   "label": "Neisseria bacilliformis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d40f8ed455885b6bc23180e27e7b3ea",
+   "strain_parsed": "KCOM 3836 (=ChDC P034-Aa2)",
+   "strand": "+",
+   "taxid": "267212"
+  },
+  {
+   "accession": "MT477777.1",
+   "isolate_group": "Neisseria bacilliformis|KCOM 3316 (=ChDC P004-Aa)",
+   "label": "Neisseria bacilliformis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "175f3f0d20790538a9df3467cf4bc658",
+   "strain_parsed": "KCOM 3316 (=ChDC P004-Aa)",
+   "strand": "+",
+   "taxid": "267212"
+  },
+  {
+   "accession": "MG062906.2",
+   "isolate_group": "Neisseria bacilliformis|TRO114",
+   "label": "Neisseria bacilliformis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "MNSY",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f840cf786f2613866446ad025922b52",
+   "strain_parsed": "TRO114",
+   "strand": "+",
+   "taxid": "267212"
+  },
+  {
+   "accession": "MG062894.2",
+   "isolate_group": "Neisseria bacilliformis|TRO7",
+   "label": "Neisseria bacilliformis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "KNY",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec5992a3d2f9a66a781a187b41cd0df0",
+   "strain_parsed": "TRO7",
+   "strand": "+",
+   "taxid": "267212"
+  },
+  {
+   "accession": "NR_042978.1",
+   "isolate_group": "Neisseria bacilliformis|MDA2833",
+   "label": "Neisseria bacilliformis",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66adc8845c7b44a1ff98a9d20f06e081",
+   "strain_parsed": "MDA2833",
+   "strand": "+",
+   "taxid": "267212"
+  },
+  {
+   "accession": "AY560519.1",
+   "isolate_group": "Neisseria bacilliformis|AY560519.1",
+   "label": "Neisseria bacilliformis",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "66adc8845c7b44a1ff98a9d20f06e081",
+   "strain_parsed": null,
+   "taxid": "267212"
+  },
+  {
+   "accession": "DQ117531.1",
+   "isolate_group": "Neisseria bacilliformis|MDA1552",
+   "label": "Neisseria bacilliformis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4aec306cc1868b6285cab300a7cd1f7e",
+   "strain_parsed": "MDA1552",
+   "strand": "+",
+   "taxid": "267212"
+  },
+  {
+   "accession": "DQ117530.1",
+   "isolate_group": "Neisseria bacilliformis|CCUG38158",
+   "label": "Neisseria bacilliformis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "863ac72897bc29223b1f8eba8c5a8fe3",
+   "strain_parsed": "CCUG38158",
+   "strand": "+",
+   "taxid": "267212"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_267212.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "267212",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

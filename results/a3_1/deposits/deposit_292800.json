@@ -1,0 +1,848 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Flavonifractor plautii",
+ "n_declared": 41,
+ "n_failed_batches": 0,
+ "n_fetched": 41,
+ "n_listed": 41,
+ "n_pdb_excluded": 0,
+ "n_seq": 41,
+ "n_seq_passing_6_4_evaluated_dimensions": 38,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 40,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Flavonifractor plautii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV523157.1",
+   "isolate_group": "Flavonifractor plautii|960YY1",
+   "label": "Flavonifractor plautii",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45c77bdc3b6f9354da163fac26b2d612",
+   "strain_parsed": "960YY1",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "PQ222784.1",
+   "isolate_group": "Flavonifractor plautii|D17-N-12-38",
+   "label": "Flavonifractor plautii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad4b65fe3341dab5d85484b56d93dfb5",
+   "strain_parsed": "D17-N-12-38",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "PQ222533.1",
+   "isolate_group": "Flavonifractor plautii|D12-N-7-11",
+   "label": "Flavonifractor plautii",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72e1a09a20cff832b1b2ab40c31d8010",
+   "strain_parsed": "D12-N-7-11",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "PP512916.1",
+   "isolate_group": "Flavonifractor plautii|55-95",
+   "label": "Flavonifractor plautii",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "460dff98f0fe6ca0e5a85626d534d282",
+   "strain_parsed": "55-95",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "OP727756.1",
+   "isolate_group": "Flavonifractor plautii|CPBR46",
+   "label": "Flavonifractor plautii",
+   "length": 1236,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1236,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "193b9147e628e37eb0b16a9e12ce30c1",
+   "strain_parsed": "CPBR46",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "OP727755.1",
+   "isolate_group": "Flavonifractor plautii|CPBR35",
+   "label": "Flavonifractor plautii",
+   "length": 1257,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1257,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "223b0e4a91017d00f89a728340cb558c",
+   "strain_parsed": "CPBR35",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "OK510343.1",
+   "isolate_group": "Flavonifractor plautii|CLA-AA-H219",
+   "label": "Flavonifractor plautii",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56a049f66e3e7e8e8ef473cbd2d515ff",
+   "strain_parsed": "CLA-AA-H219",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MT903164.1",
+   "isolate_group": "Flavonifractor plautii|4_CP_SJ_64.mj",
+   "label": "Flavonifractor plautii",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5ec6b14da3dd6a6c22d122fc252f1b3",
+   "strain_parsed": "4_CP_SJ_64.mj",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "LC515569.1",
+   "isolate_group": "Flavonifractor plautii|LC515569.1",
+   "label": "Flavonifractor plautii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "89e3f1e80e8c4f98e7a66089d5d474ab",
+   "strain_parsed": null,
+   "taxid": "292800"
+  },
+  {
+   "accession": "MN055958.1",
+   "isolate_group": "Flavonifractor plautii|ClaCZ140",
+   "label": "Flavonifractor plautii",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2651366ce0a2a3c512cc058e72c9a93a",
+   "strain_parsed": "ClaCZ140",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MN913848.1",
+   "isolate_group": "Flavonifractor plautii|PCK134",
+   "label": "Flavonifractor plautii",
+   "length": 1298,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1298,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "084d7c3f4c6afed1f4c015086f3ca171",
+   "strain_parsed": "PCK134",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MN913843.1",
+   "isolate_group": "Flavonifractor plautii|PCK106",
+   "label": "Flavonifractor plautii",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e96daa436b9188e836d93146fb3d048",
+   "strain_parsed": "PCK106",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MN913842.1",
+   "isolate_group": "Flavonifractor plautii|PCK096",
+   "label": "Flavonifractor plautii",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f7f8141be85e4e0954e9d8c19d81398",
+   "strain_parsed": "PCK096",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MN913814.1",
+   "isolate_group": "Flavonifractor plautii|PCK048",
+   "label": "Flavonifractor plautii",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c454dce7119dcbe0668ade096386ac82",
+   "strain_parsed": "PCK048",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MN913785.1",
+   "isolate_group": "Flavonifractor plautii|PCK014",
+   "label": "Flavonifractor plautii",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25fbc89a95a3c4d34f439f32ce15d2f7",
+   "strain_parsed": "PCK014",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "NR_029356.1",
+   "isolate_group": "Flavonifractor plautii|265",
+   "label": "Flavonifractor plautii",
+   "length": 1550,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1550,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25e8b3d6fad1d2ada38af5487dea3ca8",
+   "strain_parsed": "265",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "NR_043142.1",
+   "isolate_group": "Flavonifractor plautii|Prevot S1",
+   "label": "Flavonifractor plautii",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61e22fe61b840572e3ea52eeb6632f76",
+   "strain_parsed": "Prevot S1",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MH282455.1",
+   "isolate_group": "Flavonifractor plautii|35Y33",
+   "label": "Flavonifractor plautii",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "428f5c3dd581eec8a8b0870e82c9e1d1",
+   "strain_parsed": "35Y33",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "MH282448.1",
+   "isolate_group": "Flavonifractor plautii|30Y25",
+   "label": "Flavonifractor plautii",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb395df2f1360f7308c8a9b8bdfd09fd",
+   "strain_parsed": "30Y25",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "KR364773.1",
+   "isolate_group": "Flavonifractor plautii|YL31",
+   "label": "Flavonifractor plautii",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "123bce5ad6679571d9282866e8ddc8a8",
+   "strain_parsed": "YL31",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "KR364772.1",
+   "isolate_group": "Flavonifractor plautii|mOs-SRB-10A-2011",
+   "label": "Flavonifractor plautii",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ef66a8248c0051124ecee52002a1b28",
+   "strain_parsed": "mOs-SRB-10A-2011",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "KU196086.1",
+   "isolate_group": "Flavonifractor plautii|DSM 29136",
+   "label": "Flavonifractor plautii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "744121b2e0f228d55594be6597300200",
+   "strain_parsed": "DSM 29136",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "GU968170.1",
+   "isolate_group": "Flavonifractor plautii|17",
+   "label": "Flavonifractor plautii",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "872158d4e862382fc9dcdbffc4b289be",
+   "strain_parsed": "17",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "GU968163.1",
+   "isolate_group": "Flavonifractor plautii|3",
+   "label": "Flavonifractor plautii",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a15f64cb232c6cca304ebd79c12d8d0",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "HQ455040.1",
+   "isolate_group": "Flavonifractor plautii|aK2",
+   "label": "Flavonifractor plautii",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba9529cf356ce649e0c7c767bf90d80a",
+   "strain_parsed": "aK2",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "EU874848.1",
+   "isolate_group": "Flavonifractor plautii|NML 070830",
+   "label": "Flavonifractor plautii",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5fb91ac0eba41d89c47d2c4914d8ecfa",
+   "strain_parsed": "NML 070830",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "GU086208.1",
+   "isolate_group": "Flavonifractor plautii|LBN 208",
+   "label": "Flavonifractor plautii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5acda84be6283aa7f5f8037b63dfc3b",
+   "strain_parsed": "LBN 208",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "GU086207.1",
+   "isolate_group": "Flavonifractor plautii|LBN 207",
+   "label": "Flavonifractor plautii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f3f91855b11009ddc76b5f58b32dc64",
+   "strain_parsed": "LBN 207",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "GU086206.1",
+   "isolate_group": "Flavonifractor plautii|LBN 203",
+   "label": "Flavonifractor plautii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86c95446ed78138e420aa06bf1bc3113",
+   "strain_parsed": "LBN 203",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "GU086205.1",
+   "isolate_group": "Flavonifractor plautii|LBN 201",
+   "label": "Flavonifractor plautii",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cbfeae50851d3bdfef1665a46582bd4",
+   "strain_parsed": "LBN 201",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "GU086204.1",
+   "isolate_group": "Flavonifractor plautii|LBN 200",
+   "label": "Flavonifractor plautii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a563774be517c057ebe9f351466b58e",
+   "strain_parsed": "LBN 200",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "EU541439.1",
+   "isolate_group": "Flavonifractor plautii|AIP029.07",
+   "label": "Flavonifractor plautii",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "580fd9bd0b9259c017c9c62bb2a3cd72",
+   "strain_parsed": "AIP029.07",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "EU541438.1",
+   "isolate_group": "Flavonifractor plautii|AIP204.04",
+   "label": "Flavonifractor plautii",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7a29dea559fd7d5e55349d86c810118",
+   "strain_parsed": "AIP204.04",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "EU541437.1",
+   "isolate_group": "Flavonifractor plautii|AIP028.07",
+   "label": "Flavonifractor plautii",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81cf23eda1669f78ea1429dfbf426807",
+   "strain_parsed": "AIP028.07",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "EU541436.1",
+   "isolate_group": "Flavonifractor plautii|AIP165.06",
+   "label": "Flavonifractor plautii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fb843f77a67cb158ee378a768f81e44",
+   "strain_parsed": "AIP165.06",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "EU541435.1",
+   "isolate_group": "Flavonifractor plautii|AIP162.06",
+   "label": "Flavonifractor plautii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5acda84be6283aa7f5f8037b63dfc3b",
+   "strain_parsed": "AIP162.06",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "AY730665.1",
+   "isolate_group": "Flavonifractor plautii|NML 01-A-077",
+   "label": "Flavonifractor plautii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5161ee2783ac74ed426da2ae72bd2971",
+   "strain_parsed": "NML 01-A-077",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "AY730664.1",
+   "isolate_group": "Flavonifractor plautii|NML 00-A-095",
+   "label": "Flavonifractor plautii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09326efca740d353f4887a2e40363a15",
+   "strain_parsed": "NML 00-A-095",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "AY730663.1",
+   "isolate_group": "Flavonifractor plautii|NML 00-A-082",
+   "label": "Flavonifractor plautii",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06d6aa368502d7449d542e34dee4a8db",
+   "strain_parsed": "NML 00-A-082",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "AY730662.1",
+   "isolate_group": "Flavonifractor plautii|NML 98-A-029",
+   "label": "Flavonifractor plautii",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac712683c556d7b7fc4377a4ae52d861",
+   "strain_parsed": "NML 98-A-029",
+   "strand": "+",
+   "taxid": "292800"
+  },
+  {
+   "accession": "AY724678.1",
+   "isolate_group": "Flavonifractor plautii|CCUG 28093",
+   "label": "Flavonifractor plautii",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61e22fe61b840572e3ea52eeb6632f76",
+   "strain_parsed": "CCUG 28093",
+   "strand": "+",
+   "taxid": "292800"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_292800.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "292800",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

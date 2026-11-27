@@ -1,0 +1,287 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Odoribacter splanchnicus",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Odoribacter splanchnicus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977805.1",
+   "isolate_group": "Odoribacter splanchnicus|CLA-AA-H118",
+   "label": "Odoribacter splanchnicus",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10929cee2d7281031ee31bed20291d18",
+   "strain_parsed": "CLA-AA-H118",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "OK626608.1",
+   "isolate_group": "Odoribacter splanchnicus|JCM 15220",
+   "label": "Odoribacter splanchnicus",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4a04c51eebfe175a53355a96d944ba8",
+   "strain_parsed": "JCM 15220",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "MW325948.1",
+   "isolate_group": "Odoribacter splanchnicus|GM65",
+   "label": "Odoribacter splanchnicus",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b273fb3bf546db516a201f698b8b706a",
+   "strain_parsed": "GM65",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "MT902989.1",
+   "isolate_group": "Odoribacter splanchnicus|CP2-D15-bu-80",
+   "label": "Odoribacter splanchnicus",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98d239ff20c02c0c83da7e005755430e",
+   "strain_parsed": "CP2-D15-bu-80",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "MT268993.1",
+   "isolate_group": "Odoribacter splanchnicus|ADE12",
+   "label": "Odoribacter splanchnicus",
+   "length": 1253,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1253,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3121b725b17d6203068b7010ed693e3a",
+   "strain_parsed": "ADE12",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "MN055951.1",
+   "isolate_group": "Odoribacter splanchnicus|ClaCZ121",
+   "label": "Odoribacter splanchnicus",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7e37f6a949b30643340d7fe5439e59e",
+   "strain_parsed": "ClaCZ121",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "NR_074535.1",
+   "isolate_group": "Odoribacter splanchnicus|DSM 220712",
+   "label": "Odoribacter splanchnicus",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb81e658d831376527ec375695597587",
+   "strain_parsed": "DSM 220712",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "NR_113075.1",
+   "isolate_group": "Odoribacter splanchnicus|JCM 15291",
+   "label": "Odoribacter splanchnicus",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85e3e274df7a5b481bd1f9ff58987e76",
+   "strain_parsed": "JCM 15291",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "NR_044636.1",
+   "isolate_group": "Odoribacter splanchnicus|NCTC 10825",
+   "label": "Odoribacter splanchnicus",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "NRSY",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d297a86e3ce8a2a6956afa02029617a9",
+   "strain_parsed": "NCTC 10825",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "MH282442.1",
+   "isolate_group": "Odoribacter splanchnicus|30A7",
+   "label": "Odoribacter splanchnicus",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d512bae6f8c3075c7c3fd3870b87147",
+   "strain_parsed": "30A7",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "EU728709.1",
+   "isolate_group": "Odoribacter splanchnicus|EU728709.1",
+   "label": "Odoribacter splanchnicus",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9ddc6137a570fa9cdaabbcfa912a4fec",
+   "strain_parsed": null,
+   "taxid": "28118"
+  },
+  {
+   "accession": "L16496.1",
+   "isolate_group": "Odoribacter splanchnicus|NCTC 10825",
+   "label": "Odoribacter splanchnicus",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "NRSY",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d297a86e3ce8a2a6956afa02029617a9",
+   "strain_parsed": "NCTC 10825",
+   "strand": "+",
+   "taxid": "28118"
+  },
+  {
+   "accession": "AB547649.1",
+   "isolate_group": "Odoribacter splanchnicus|AB547649.1",
+   "label": "Odoribacter splanchnicus",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "85e3e274df7a5b481bd1f9ff58987e76",
+   "strain_parsed": null,
+   "taxid": "28118"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28118.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28118",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

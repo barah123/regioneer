@@ -1,0 +1,36 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.607112
+  ],
+  [
+   "infant_gut",
+   0.130739
+  ]
+ ],
+ "hit_count": null,
+ "label": "Ruminococcus bicirculans",
+ "matched_form": null,
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Ruminococcus bicirculans"
+  },
+  {
+   "count": 0,
+   "form": "datasets:exact",
+   "idlist": [],
+   "reason": "The taxonomy name you specified (Ruminococcus bicirculans) is not a recognized NCBI Taxonomy name.",
+   "term": "Ruminococcus bicirculans"
+  }
+ ],
+ "record": null,
+ "resolver": "esearch",
+ "retrieved": "2026-11-24",
+ "taxids": [],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.166094
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Lacrimispora saccharolytica",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "84030"
+   ],
+   "term": "Lacrimispora saccharolytica"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Lacrimispora",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Lacrimispora",
+    "rank": "genus",
+    "taxid": "2719231"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "s__Otoolea saccharolyticum_A"
+   ],
+   "Name": [
+    "Clostridium saccharolyticum Murray et al. 1982",
+    "Lacrimispora saccharolytica (Murray et al. 1982) Haas and Blanchard 2020",
+    "ATCC 35040",
+    "ATCC:35040",
+    "DSM 2544",
+    "DSM:2544",
+    "NRC 2533",
+    "NRC:2533",
+    "personal::WM1",
+    "strain WM1"
+   ],
+   "Synonym": [
+    "Clostridium saccharolyticum"
+   ]
+  },
+  "parent_taxid": "2719231",
+  "rank": "species",
+  "scientific_name": "Lacrimispora saccharolytica",
+  "taxid": "84030"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "84030"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

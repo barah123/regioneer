@@ -1,0 +1,88 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_900636915.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "45532_F02",
+   "biosample": "SAMEA3919800",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_982384155.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "Aggregatibacter_aphrophilus_HK415",
+   "biosample": "SAMEA122097191",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_001262035.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM126203v1",
+   "biosample": "SAMN03704034",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_900478265.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "33962_C02",
+   "biosample": "SAMEA3207622",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_001188835.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM118883v1",
+   "biosample": "SAMN02988840",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_000022985.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2298v1",
+   "biosample": "SAMN02602980",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "oral",
+ "label": "Aggregatibacter aphrophilus",
+ "metadata_file": "meta_732.json",
+ "n_16s": 36,
+ "n_16s_passing_6_4": 36,
+ "n_assemblies_declared": 6,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 6,
+ "n_assemblies_ok": 6,
+ "ncbi_name": "Aggregatibacter aphrophilus",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_732.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "732",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

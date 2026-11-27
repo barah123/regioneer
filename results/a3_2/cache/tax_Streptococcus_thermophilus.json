@@ -1,0 +1,112 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.426426
+  ],
+  [
+   "infant_gut",
+   0.212824
+  ],
+  [
+   "skin",
+   0.144841
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus thermophilus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1308"
+   ],
+   "term": "Streptococcus thermophilus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus salivarius subsp. thermophilus (Orla-Jensen 1919) Farrow and Collins 1984",
+    "Streptococcus thermophilus (Orla-Jensen 1919) Schleifer et al. 1995",
+    "Streptococcus thermophilus Orla-Jensen 1919 (Approved Lists 1980)",
+    "ATCC 19258",
+    "ATCC:19258",
+    "BCCM/LMG:6896",
+    "CCUG 21957",
+    "CCUG:21957",
+    "CIP 102303",
+    "CIP:102303",
+    "DSM 20617",
+    "DSM:20617",
+    "JCM 17834",
+    "JCM:17834",
+    "LMG 6896",
+    "LMG:6896",
+    "NCDO 573",
+    "NCDO:573",
+    "NCIMB 8510",
+    "NCIMB:8510"
+   ],
+   "Synonym": [
+    "Streptococcus salivarius subsp. thermophilus"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus thermophilus",
+  "taxid": "1308"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1308"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

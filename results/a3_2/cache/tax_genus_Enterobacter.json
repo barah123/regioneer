@@ -1,0 +1,32 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.127994
+  ]
+ ],
+ "hit_count": null,
+ "label": "genus:Enterobacter",
+ "matched_form": null,
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "genus:Enterobacter"
+  },
+  {
+   "count": 0,
+   "form": "datasets:exact",
+   "idlist": [],
+   "reason": "The taxonomy name you specified (genus:Enterobacter) is not a recognized NCBI Taxonomy name.",
+   "term": "genus:Enterobacter"
+  }
+ ],
+ "record": null,
+ "resolver": "esearch",
+ "retrieved": "2026-11-24",
+ "taxids": [],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

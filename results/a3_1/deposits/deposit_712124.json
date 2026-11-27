@@ -1,0 +1,49 @@
+{
+ "habitats": "oral",
+ "label": "Actinomyces sp. oral taxon 448",
+ "n_declared": 1,
+ "n_failed_batches": 0,
+ "n_fetched": 1,
+ "n_listed": 1,
+ "n_pdb_excluded": 0,
+ "n_seq": 1,
+ "n_seq_passing_6_4_evaluated_dimensions": 1,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 1,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Actinomyces sp. oral taxon 448",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "HM596273.1",
+   "isolate_group": "Actinomyces sp. oral taxon 448|F0400",
+   "label": "Actinomyces sp. oral taxon 448",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6bd451ccafa222dfe3197beb67a9136",
+   "strain_parsed": "F0400",
+   "strand": "+",
+   "taxid": "712124"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_712124.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "712124",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

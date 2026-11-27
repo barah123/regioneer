@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.387983
+  ],
+  [
+   "infant_gut",
+   0.177645
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Enterocloster bolteae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "208479"
+   ],
+   "term": "Enterocloster bolteae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Enterocloster",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Enterocloster",
+    "rank": "genus",
+    "taxid": "2719313"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium bolteae Song et al. 2003",
+    "Enterocloster bolteae (Song et al. 2003) Haas and Blanchard 2020",
+    "ATCC BAA-613",
+    "ATCC:BAA-613",
+    "ATCC:BAA:613",
+    "CCUG 46953",
+    "CCUG:46953",
+    "JCM 12243",
+    "JCM:12243",
+    "WAL 16351",
+    "WAL:16351",
+    "strain 16351",
+    "Clostridium boltei"
+   ],
+   "Synonym": [
+    "Clostridium bolteae"
+   ]
+  },
+  "parent_taxid": "2719313",
+  "rank": "species",
+  "scientific_name": "Enterocloster bolteae",
+  "taxid": "208479"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "208479"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

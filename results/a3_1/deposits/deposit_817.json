@@ -1,0 +1,4737 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bacteroides fragilis",
+ "n_declared": 236,
+ "n_failed_batches": 0,
+ "n_fetched": 236,
+ "n_listed": 236,
+ "n_pdb_excluded": 0,
+ "n_seq": 236,
+ "n_seq_passing_6_4_evaluated_dimensions": 222,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 224,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 12,
+ "ncbi_name": "Bacteroides fragilis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB081456.1",
+   "isolate_group": "Bacteroides fragilis|BF_CRC_02",
+   "label": "Bacteroides fragilis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce4979167e1284ae319908445c1c8b27",
+   "strain_parsed": "BF_CRC_02",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "QB081455.1",
+   "isolate_group": "Bacteroides fragilis|BF_CRC_01",
+   "label": "Bacteroides fragilis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce4979167e1284ae319908445c1c8b27",
+   "strain_parsed": "BF_CRC_01",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "QB078916.1",
+   "isolate_group": "Bacteroides fragilis|BF_CRC_03",
+   "label": "Bacteroides fragilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f641fe2e11a44ba01bb3fdc02e818604",
+   "strain_parsed": "BF_CRC_03",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ566121.1",
+   "isolate_group": "Bacteroides fragilis|31954",
+   "label": "Bacteroides fragilis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8592371e2436ca09c6e05a17f893d4ee",
+   "strain_parsed": "31954",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ558189.1",
+   "isolate_group": "Bacteroides fragilis|32521",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0321809323c85c945239eaf385a2985",
+   "strain_parsed": "32521",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ558187.1",
+   "isolate_group": "Bacteroides fragilis|32519",
+   "label": "Bacteroides fragilis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2bf34216b5673dda3428fbc597a958a",
+   "strain_parsed": "32519",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ558176.1",
+   "isolate_group": "Bacteroides fragilis|32504",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c66abccc2e702ad046312d76e0d41349",
+   "strain_parsed": "32504",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ558175.1",
+   "isolate_group": "Bacteroides fragilis|32503",
+   "label": "Bacteroides fragilis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a366b26aff0bcdf55cf33aa5e71a7bbc",
+   "strain_parsed": "32503",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ557999.1",
+   "isolate_group": "Bacteroides fragilis|31951",
+   "label": "Bacteroides fragilis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7008bb39aeee92497eeeedd0f4deb974",
+   "strain_parsed": "31951",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ546641.1",
+   "isolate_group": "Bacteroides fragilis|31441",
+   "label": "Bacteroides fragilis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a520284f36ed2df17b24fdda3ee5a83",
+   "strain_parsed": "31441",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PZ413941.1",
+   "isolate_group": "Bacteroides fragilis|LHF2E16",
+   "label": "Bacteroides fragilis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a02e43c87e7e0016682aec28fd43d00",
+   "strain_parsed": "LHF2E16",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PX617841.1",
+   "isolate_group": "Bacteroides fragilis|HC4",
+   "label": "Bacteroides fragilis",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65eb8bb40df58e68152b2c4abb258fb5",
+   "strain_parsed": "HC4",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PX591452.1",
+   "isolate_group": "Bacteroides fragilis|H4",
+   "label": "Bacteroides fragilis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c13d2d0ca287f407c06067e54e4f0cf5",
+   "strain_parsed": "H4",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PX121625.1",
+   "isolate_group": "Bacteroides fragilis|EJ",
+   "label": "Bacteroides fragilis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "34a66b3a5a1deb6069390fe36c1c2af7",
+   "strain_parsed": "EJ",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960337.1",
+   "isolate_group": "Bacteroides fragilis|27859",
+   "label": "Bacteroides fragilis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f54bb4b9e4178298ff63bfd2d4e4cd8",
+   "strain_parsed": "27859",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960336.1",
+   "isolate_group": "Bacteroides fragilis|27854",
+   "label": "Bacteroides fragilis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f54bb4b9e4178298ff63bfd2d4e4cd8",
+   "strain_parsed": "27854",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960334.1",
+   "isolate_group": "Bacteroides fragilis|27831",
+   "label": "Bacteroides fragilis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c0faf086db62b82a5c7595a376cfa7a",
+   "strain_parsed": "27831",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960332.1",
+   "isolate_group": "Bacteroides fragilis|27821",
+   "label": "Bacteroides fragilis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22ae4368768ed227b04e86f1d71c82f2",
+   "strain_parsed": "27821",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960325.1",
+   "isolate_group": "Bacteroides fragilis|27734",
+   "label": "Bacteroides fragilis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "acd862be8e453c219303926207c6d27a",
+   "strain_parsed": "27734",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960323.1",
+   "isolate_group": "Bacteroides fragilis|27732",
+   "label": "Bacteroides fragilis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "acd862be8e453c219303926207c6d27a",
+   "strain_parsed": "27732",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960306.1",
+   "isolate_group": "Bacteroides fragilis|27424",
+   "label": "Bacteroides fragilis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85c08c6c52bd7494680c960716e4cff8",
+   "strain_parsed": "27424",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960084.1",
+   "isolate_group": "Bacteroides fragilis|27456",
+   "label": "Bacteroides fragilis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28e1970b7104c18a89618533a8d01dea",
+   "strain_parsed": "27456",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960067.1",
+   "isolate_group": "Bacteroides fragilis|27434",
+   "label": "Bacteroides fragilis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a7a6709020bb581fec479d40eb593bf",
+   "strain_parsed": "27434",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960062.1",
+   "isolate_group": "Bacteroides fragilis|27429",
+   "label": "Bacteroides fragilis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9ce8fbb1390feec846a372195aa5d98",
+   "strain_parsed": "27429",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960060.1",
+   "isolate_group": "Bacteroides fragilis|27427",
+   "label": "Bacteroides fragilis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3839ee70a13d8964fb7a9c7369429ab",
+   "strain_parsed": "27427",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960059.1",
+   "isolate_group": "Bacteroides fragilis|27426",
+   "label": "Bacteroides fragilis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15d7cd8ef72aa8305d8be253ebc93363",
+   "strain_parsed": "27426",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960058.1",
+   "isolate_group": "Bacteroides fragilis|27421",
+   "label": "Bacteroides fragilis",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b51c1d15d85c4b7cadb42cff544669ce",
+   "strain_parsed": "27421",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960057.1",
+   "isolate_group": "Bacteroides fragilis|27420",
+   "label": "Bacteroides fragilis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "adcbd687f1a242f9309648ea69b321a2",
+   "strain_parsed": "27420",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960055.1",
+   "isolate_group": "Bacteroides fragilis|27418",
+   "label": "Bacteroides fragilis",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc47cade15fc56782e626e52de8c0b81",
+   "strain_parsed": "27418",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960054.1",
+   "isolate_group": "Bacteroides fragilis|27417",
+   "label": "Bacteroides fragilis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "851c2a2a16e281eba5d5c57409b45158",
+   "strain_parsed": "27417",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960051.1",
+   "isolate_group": "Bacteroides fragilis|27413",
+   "label": "Bacteroides fragilis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab1ef95e6cad025f87c2d5c4a72264a9",
+   "strain_parsed": "27413",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960050.1",
+   "isolate_group": "Bacteroides fragilis|27411",
+   "label": "Bacteroides fragilis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6fcf3fc32dbed26bd9a9e8e4fa12f86",
+   "strain_parsed": "27411",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960039.1",
+   "isolate_group": "Bacteroides fragilis|27393",
+   "label": "Bacteroides fragilis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62919c3a948c3948dcaff6eb1a983fd6",
+   "strain_parsed": "27393",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960038.1",
+   "isolate_group": "Bacteroides fragilis|27392",
+   "label": "Bacteroides fragilis",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee8f62556575fca7346e72bce4bca1b5",
+   "strain_parsed": "27392",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960029.1",
+   "isolate_group": "Bacteroides fragilis|27383",
+   "label": "Bacteroides fragilis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e21b79dbc661b64cc1829ff6c9d0f6f6",
+   "strain_parsed": "27383",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960028.1",
+   "isolate_group": "Bacteroides fragilis|27382",
+   "label": "Bacteroides fragilis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28a579931c367f40920fa744f1cf11d4",
+   "strain_parsed": "27382",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960027.1",
+   "isolate_group": "Bacteroides fragilis|27381",
+   "label": "Bacteroides fragilis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27d326734c5484fea2dfbf29943b53d9",
+   "strain_parsed": "27381",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960025.1",
+   "isolate_group": "Bacteroides fragilis|27379",
+   "label": "Bacteroides fragilis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bd1e7bda4413d1e0330e3c75d9a6336",
+   "strain_parsed": "27379",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV960023.1",
+   "isolate_group": "Bacteroides fragilis|27377",
+   "label": "Bacteroides fragilis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "795d54007dd6d323a027287ab7d34298",
+   "strain_parsed": "27377",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954549.1",
+   "isolate_group": "Bacteroides fragilis|27875",
+   "label": "Bacteroides fragilis",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebd69ffd194b65339fc9a44e52e13ee9",
+   "strain_parsed": "27875",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954534.1",
+   "isolate_group": "Bacteroides fragilis|27856",
+   "label": "Bacteroides fragilis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed3dc1b259c41e6f58d8eccb56a1cbf9",
+   "strain_parsed": "27856",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954533.1",
+   "isolate_group": "Bacteroides fragilis|27855",
+   "label": "Bacteroides fragilis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19fdb6c700d22cf2b3e3c3eb4f7f79d1",
+   "strain_parsed": "27855",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954531.1",
+   "isolate_group": "Bacteroides fragilis|27851",
+   "label": "Bacteroides fragilis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2945dc9d455a97aab2087fe7d0fa40a",
+   "strain_parsed": "27851",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954519.1",
+   "isolate_group": "Bacteroides fragilis|27828",
+   "label": "Bacteroides fragilis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cc3af017c7aa9eb252e11e4ad05177a",
+   "strain_parsed": "27828",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954518.1",
+   "isolate_group": "Bacteroides fragilis|27827",
+   "label": "Bacteroides fragilis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f82a29c74f105d8ad406e06b0078725",
+   "strain_parsed": "27827",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954517.1",
+   "isolate_group": "Bacteroides fragilis|27826",
+   "label": "Bacteroides fragilis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ace773ae7b6ac6fe098becae249e3f99",
+   "strain_parsed": "27826",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954516.1",
+   "isolate_group": "Bacteroides fragilis|27825",
+   "label": "Bacteroides fragilis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee05f18d4caca89ebb15364aff434ae3",
+   "strain_parsed": "27825",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954514.1",
+   "isolate_group": "Bacteroides fragilis|27822",
+   "label": "Bacteroides fragilis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4f7b7b1493709372066c0b32d98d6c9",
+   "strain_parsed": "27822",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954466.1",
+   "isolate_group": "Bacteroides fragilis|27744",
+   "label": "Bacteroides fragilis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e89752481893181ef6c997bdb3082dc8",
+   "strain_parsed": "27744",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954458.1",
+   "isolate_group": "Bacteroides fragilis|27721",
+   "label": "Bacteroides fragilis",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2774b79251b37afcd568a9beb72bd5f",
+   "strain_parsed": "27721",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954457.1",
+   "isolate_group": "Bacteroides fragilis|27720",
+   "label": "Bacteroides fragilis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "109cd2fbd6df8e16b042679ab30376ac",
+   "strain_parsed": "27720",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954384.1",
+   "isolate_group": "Bacteroides fragilis|27624",
+   "label": "Bacteroides fragilis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a7510508b8cfd97dca77c5c9e8b49ed",
+   "strain_parsed": "27624",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954190.1",
+   "isolate_group": "Bacteroides fragilis|28154",
+   "label": "Bacteroides fragilis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb833437b50783f324b9b697adc6697c",
+   "strain_parsed": "28154",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954189.1",
+   "isolate_group": "Bacteroides fragilis|28153",
+   "label": "Bacteroides fragilis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ecf7bc96c3b43f556bf60fcf00cd738",
+   "strain_parsed": "28153",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954188.1",
+   "isolate_group": "Bacteroides fragilis|28152",
+   "label": "Bacteroides fragilis",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4a0544d972cf865df83b057ef4d935f",
+   "strain_parsed": "28152",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954187.1",
+   "isolate_group": "Bacteroides fragilis|28151",
+   "label": "Bacteroides fragilis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd12dd23c31eac9e750cd8cafa452332",
+   "strain_parsed": "28151",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954186.1",
+   "isolate_group": "Bacteroides fragilis|28150",
+   "label": "Bacteroides fragilis",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dd231678b36c34bec88edca9b45afff",
+   "strain_parsed": "28150",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954185.1",
+   "isolate_group": "Bacteroides fragilis|28149",
+   "label": "Bacteroides fragilis",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dafc581e7bf303146b84902ac7faca9b",
+   "strain_parsed": "28149",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954184.1",
+   "isolate_group": "Bacteroides fragilis|28148",
+   "label": "Bacteroides fragilis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78fa6a4364924f21582e5fa24d38617f",
+   "strain_parsed": "28148",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954067.1",
+   "isolate_group": "Bacteroides fragilis|27872",
+   "label": "Bacteroides fragilis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e945a2d6e7a4f8f7a1ce4a7ace63b0b",
+   "strain_parsed": "27872",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953970.1",
+   "isolate_group": "Bacteroides fragilis|28398",
+   "label": "Bacteroides fragilis",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bdcf7be8dee3d4df02514f913d27777",
+   "strain_parsed": "28398",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954057.1",
+   "isolate_group": "Bacteroides fragilis|27823",
+   "label": "Bacteroides fragilis",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d32e6951d262a274751d5731b084cf3b",
+   "strain_parsed": "27823",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV954040.1",
+   "isolate_group": "Bacteroides fragilis|27708",
+   "label": "Bacteroides fragilis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f04526cc05d2f6319d152abec83a830f",
+   "strain_parsed": "27708",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953798.1",
+   "isolate_group": "Bacteroides fragilis|27554",
+   "label": "Bacteroides fragilis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e22cabe82de7a915dc46ed67e10283dd",
+   "strain_parsed": "27554",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953797.1",
+   "isolate_group": "Bacteroides fragilis|27553",
+   "label": "Bacteroides fragilis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb857cb63d7b6f2afd74d221c50dde7f",
+   "strain_parsed": "27553",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953795.1",
+   "isolate_group": "Bacteroides fragilis|27551",
+   "label": "Bacteroides fragilis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "918bbb5c6b345be239ea0f42a8203896",
+   "strain_parsed": "27551",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953790.1",
+   "isolate_group": "Bacteroides fragilis|27546",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fdc4bb691d98def86ff430882edfef9",
+   "strain_parsed": "27546",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953789.1",
+   "isolate_group": "Bacteroides fragilis|27545",
+   "label": "Bacteroides fragilis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a405714bd7edb80313ccab95952c2b0",
+   "strain_parsed": "27545",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953788.1",
+   "isolate_group": "Bacteroides fragilis|27543",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0921341f61bb1270684d5a242a2d66b",
+   "strain_parsed": "27543",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953756.1",
+   "isolate_group": "Bacteroides fragilis|27509",
+   "label": "Bacteroides fragilis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dab5d43756f359dbdc457d6b5b263238",
+   "strain_parsed": "27509",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953755.1",
+   "isolate_group": "Bacteroides fragilis|27507",
+   "label": "Bacteroides fragilis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df1fd640cc750a6598e7db3b9dfe43f4",
+   "strain_parsed": "27507",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953753.1",
+   "isolate_group": "Bacteroides fragilis|27505",
+   "label": "Bacteroides fragilis",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e17a84b4b56cfb9ecad53dec11d76a",
+   "strain_parsed": "27505",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953752.1",
+   "isolate_group": "Bacteroides fragilis|27504",
+   "label": "Bacteroides fragilis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9025832a05c1ae69453afbc97263e88",
+   "strain_parsed": "27504",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953715.1",
+   "isolate_group": "Bacteroides fragilis|27464",
+   "label": "Bacteroides fragilis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bbafd7ac8a49b01b143bdcf83a6091a",
+   "strain_parsed": "27464",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953714.1",
+   "isolate_group": "Bacteroides fragilis|27463",
+   "label": "Bacteroides fragilis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad2a7ad90f34a64b73484b382425bc4b",
+   "strain_parsed": "27463",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953713.1",
+   "isolate_group": "Bacteroides fragilis|27462",
+   "label": "Bacteroides fragilis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "beae62a4d129ea43b050590b82e2540f",
+   "strain_parsed": "27462",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953712.1",
+   "isolate_group": "Bacteroides fragilis|27461",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49d89be2482cd17bd0367404b0022057",
+   "strain_parsed": "27461",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953711.1",
+   "isolate_group": "Bacteroides fragilis|27460",
+   "label": "Bacteroides fragilis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97ce8c890bb7f49d36e1444770dab8d2",
+   "strain_parsed": "27460",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953710.1",
+   "isolate_group": "Bacteroides fragilis|27459",
+   "label": "Bacteroides fragilis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfeaf53e4fad1ec675c087988b195f74",
+   "strain_parsed": "27459",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953709.1",
+   "isolate_group": "Bacteroides fragilis|27458",
+   "label": "Bacteroides fragilis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b95b32aac5d5c0073479f8bd5ac031",
+   "strain_parsed": "27458",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV953683.1",
+   "isolate_group": "Bacteroides fragilis|27457",
+   "label": "Bacteroides fragilis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7abbf8d37e0717681632a57b1675afd",
+   "strain_parsed": "27457",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PQ775160.1",
+   "isolate_group": "Bacteroides fragilis|241181E",
+   "label": "Bacteroides fragilis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "27cf59081afde08871e78cbbd7a640dc",
+   "strain_parsed": "241181E",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PQ775156.1",
+   "isolate_group": "Bacteroides fragilis|241171E",
+   "label": "Bacteroides fragilis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "KS",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "58f9a1d84a1eebf49c727c43006ceb07",
+   "strain_parsed": "241171E",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PV270252.1",
+   "isolate_group": "Bacteroides fragilis|25590",
+   "label": "Bacteroides fragilis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9511ca9359ff327b4c2dbe0d53407299",
+   "strain_parsed": "25590",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP978089.1",
+   "isolate_group": "Bacteroides fragilis|CLA-KB-H83",
+   "label": "Bacteroides fragilis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "874f4e714e7fdd563e2f142bb9f4348b",
+   "strain_parsed": "CLA-KB-H83",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP978052.1",
+   "isolate_group": "Bacteroides fragilis|CLA-JM-H48",
+   "label": "Bacteroides fragilis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7efa4c266c52ecb8c9c5de68ae6d312e",
+   "strain_parsed": "CLA-JM-H48",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP977960.1",
+   "isolate_group": "Bacteroides fragilis|CLA-AA-H83",
+   "label": "Bacteroides fragilis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "874f4e714e7fdd563e2f142bb9f4348b",
+   "strain_parsed": "CLA-AA-H83",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PQ757281.1",
+   "isolate_group": "Bacteroides fragilis|PQ757281.1",
+   "label": "Bacteroides fragilis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ad1304f28778a4f9186702d82995e5c8",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465624.1",
+   "isolate_group": "Bacteroides fragilis|12-26--74",
+   "label": "Bacteroides fragilis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23cc5df45ec8e353f38a77042793f3ba",
+   "strain_parsed": "12-26--74",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465623.1",
+   "isolate_group": "Bacteroides fragilis|12-26--72",
+   "label": "Bacteroides fragilis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06ff1cb9fbe3f8ba83ef986a115a55c1",
+   "strain_parsed": "12-26--72",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465622.1",
+   "isolate_group": "Bacteroides fragilis|12-26--70",
+   "label": "Bacteroides fragilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ccd9f2fd886fccf2af7d9c71ecfe0b57",
+   "strain_parsed": "12-26--70",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465621.1",
+   "isolate_group": "Bacteroides fragilis|12-26--26",
+   "label": "Bacteroides fragilis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35caa36fff26b5ad43b0afe69ab01478",
+   "strain_parsed": "12-26--26",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465620.1",
+   "isolate_group": "Bacteroides fragilis|12-26--12",
+   "label": "Bacteroides fragilis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9ccf5095606fbc87f2f3c54d44414fa",
+   "strain_parsed": "12-26--12",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465619.1",
+   "isolate_group": "Bacteroides fragilis|12-26--1",
+   "label": "Bacteroides fragilis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbc26213e94d6e70ef3c47c91df4cf24",
+   "strain_parsed": "12-26--1",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465618.1",
+   "isolate_group": "Bacteroides fragilis|12-14--61",
+   "label": "Bacteroides fragilis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69e15b9b7e33b41a8ab6499777ade7bd",
+   "strain_parsed": "12-14--61",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465617.1",
+   "isolate_group": "Bacteroides fragilis|12-14--56",
+   "label": "Bacteroides fragilis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fbc12d270f4cf0077829b0d01a1dd35",
+   "strain_parsed": "12-14--56",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465616.1",
+   "isolate_group": "Bacteroides fragilis|12-14--52",
+   "label": "Bacteroides fragilis",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65536bf96fb48f90d01b7f04b461f8e1",
+   "strain_parsed": "12-14--52",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465615.1",
+   "isolate_group": "Bacteroides fragilis|12-14--51",
+   "label": "Bacteroides fragilis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a87972c2e2df392dd0ee07acb0fa954",
+   "strain_parsed": "12-14--51",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465614.1",
+   "isolate_group": "Bacteroides fragilis|12-14--24",
+   "label": "Bacteroides fragilis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45cfb53d154b1243f038d3460b940f38",
+   "strain_parsed": "12-14--24",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465613.1",
+   "isolate_group": "Bacteroides fragilis|12-14--5",
+   "label": "Bacteroides fragilis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8313e2d44a53ea1a212deb5b80a69fd9",
+   "strain_parsed": "12-14--5",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465612.1",
+   "isolate_group": "Bacteroides fragilis|12-13--42",
+   "label": "Bacteroides fragilis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39093687e1aa08133863490e818f76cb",
+   "strain_parsed": "12-13--42",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465611.1",
+   "isolate_group": "Bacteroides fragilis|12-13--40",
+   "label": "Bacteroides fragilis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "643ddc356bcd1ed6498c2289c9443978",
+   "strain_parsed": "12-13--40",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465610.1",
+   "isolate_group": "Bacteroides fragilis|12-13--37",
+   "label": "Bacteroides fragilis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e3681075cdc38832967132564d688a7",
+   "strain_parsed": "12-13--37",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465609.1",
+   "isolate_group": "Bacteroides fragilis|12-13--36",
+   "label": "Bacteroides fragilis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc67d47881462f4d88c2deed555085bf",
+   "strain_parsed": "12-13--36",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465608.1",
+   "isolate_group": "Bacteroides fragilis|12-13--31",
+   "label": "Bacteroides fragilis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3a3ec32c62ba4a186260d32ab33264c",
+   "strain_parsed": "12-13--31",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465607.1",
+   "isolate_group": "Bacteroides fragilis|12-13--30",
+   "label": "Bacteroides fragilis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8211d5540be0e0d5c72cec5bb53f2a1d",
+   "strain_parsed": "12-13--30",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465606.1",
+   "isolate_group": "Bacteroides fragilis|12-13--25",
+   "label": "Bacteroides fragilis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a75f1e9c67ff06a72533642cd9cc688",
+   "strain_parsed": "12-13--25",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465605.1",
+   "isolate_group": "Bacteroides fragilis|12-13--24",
+   "label": "Bacteroides fragilis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36aa44867fa7040a860b46cb7f43bba0",
+   "strain_parsed": "12-13--24",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465604.1",
+   "isolate_group": "Bacteroides fragilis|12-13--19",
+   "label": "Bacteroides fragilis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a403350ce4d0f0a2a16024a3699ce77",
+   "strain_parsed": "12-13--19",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465603.1",
+   "isolate_group": "Bacteroides fragilis|12-13--16",
+   "label": "Bacteroides fragilis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a6a478827d6c70668748a15dc588960",
+   "strain_parsed": "12-13--16",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465602.1",
+   "isolate_group": "Bacteroides fragilis|12-13--13",
+   "label": "Bacteroides fragilis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3916cf87cf48916be903d855ecaa035",
+   "strain_parsed": "12-13--13",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465601.1",
+   "isolate_group": "Bacteroides fragilis|12-13--12",
+   "label": "Bacteroides fragilis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69a3123a6a46b6e8e115435c96c8f70b",
+   "strain_parsed": "12-13--12",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465600.1",
+   "isolate_group": "Bacteroides fragilis|12-13--10",
+   "label": "Bacteroides fragilis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3207fb4a002d28f73c33246d48ebea5c",
+   "strain_parsed": "12-13--10",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465599.1",
+   "isolate_group": "Bacteroides fragilis|12-13--8",
+   "label": "Bacteroides fragilis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a37502be9d30b93aec6fcfc7e2e6a7bb",
+   "strain_parsed": "12-13--8",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465598.1",
+   "isolate_group": "Bacteroides fragilis|12-13--7",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "051c136640f3a525194f46dc9e11aada",
+   "strain_parsed": "12-13--7",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465597.1",
+   "isolate_group": "Bacteroides fragilis|12-13--5",
+   "label": "Bacteroides fragilis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dc9d5f8aab1ab3c19614734633e44e8",
+   "strain_parsed": "12-13--5",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465596.1",
+   "isolate_group": "Bacteroides fragilis|12-13--1-53",
+   "label": "Bacteroides fragilis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9833fc05a9c62091a074ecac1a2a204a",
+   "strain_parsed": "12-13--1-53",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465595.1",
+   "isolate_group": "Bacteroides fragilis|12-13--1-52",
+   "label": "Bacteroides fragilis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "088be0fbfd0645f8eea358c358280054",
+   "strain_parsed": "12-13--1-52",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465594.1",
+   "isolate_group": "Bacteroides fragilis|12-13--1-50",
+   "label": "Bacteroides fragilis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d87cb9a9b1be85628f358372d09aee35",
+   "strain_parsed": "12-13--1-50",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465593.1",
+   "isolate_group": "Bacteroides fragilis|12-13--1-44",
+   "label": "Bacteroides fragilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d84dcb126c87d292d860b2f2f044ab7e",
+   "strain_parsed": "12-13--1-44",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465592.1",
+   "isolate_group": "Bacteroides fragilis|12-13--1",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "330fa1361d12968593074dfbdb1ba703",
+   "strain_parsed": "12-13--1",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465591.1",
+   "isolate_group": "Bacteroides fragilis|12-12--60",
+   "label": "Bacteroides fragilis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3de72e5c02b83ad40c832a9db8e5d4a8",
+   "strain_parsed": "12-12--60",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465590.1",
+   "isolate_group": "Bacteroides fragilis|12-12--56",
+   "label": "Bacteroides fragilis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f7864b3c3ca331b6ab8e5b3db7ae5e8",
+   "strain_parsed": "12-12--56",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465589.1",
+   "isolate_group": "Bacteroides fragilis|12-12--50",
+   "label": "Bacteroides fragilis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7dd5476da1afe47b6ac10684f94bf971",
+   "strain_parsed": "12-12--50",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465588.1",
+   "isolate_group": "Bacteroides fragilis|12-12--43",
+   "label": "Bacteroides fragilis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "00c7d460ae561a31708d0facb88caf97",
+   "strain_parsed": "12-12--43",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465587.1",
+   "isolate_group": "Bacteroides fragilis|12-12--23",
+   "label": "Bacteroides fragilis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c348f391e8eb9405a5d6a45c22810602",
+   "strain_parsed": "12-12--23",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465586.1",
+   "isolate_group": "Bacteroides fragilis|12-12--20",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6bbbe4e9792c4008b00baf9b8ff3869",
+   "strain_parsed": "12-12--20",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465585.1",
+   "isolate_group": "Bacteroides fragilis|12-12--19",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0bf6e2c3073c8cb19ced3a5d0b66eed",
+   "strain_parsed": "12-12--19",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465584.1",
+   "isolate_group": "Bacteroides fragilis|12-12--18",
+   "label": "Bacteroides fragilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b10a4df63e74e74486b8ac087b0e5f34",
+   "strain_parsed": "12-12--18",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465583.1",
+   "isolate_group": "Bacteroides fragilis|12-12--17",
+   "label": "Bacteroides fragilis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9dfefc7c28e640eaca5d18687c8506e",
+   "strain_parsed": "12-12--17",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465582.1",
+   "isolate_group": "Bacteroides fragilis|12-12--16",
+   "label": "Bacteroides fragilis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f770b13eb18e2d4b8a00db706dec9276",
+   "strain_parsed": "12-12--16",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465581.1",
+   "isolate_group": "Bacteroides fragilis|12-12--15",
+   "label": "Bacteroides fragilis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2023fbc7fe12ae5d6340d7f08e3695d2",
+   "strain_parsed": "12-12--15",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465580.1",
+   "isolate_group": "Bacteroides fragilis|12-12--12",
+   "label": "Bacteroides fragilis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d12fe757ab7407fad02280a313849bf",
+   "strain_parsed": "12-12--12",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465579.1",
+   "isolate_group": "Bacteroides fragilis|12-12--11",
+   "label": "Bacteroides fragilis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e8d169d9571170cae3350968680f684",
+   "strain_parsed": "12-12--11",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465578.1",
+   "isolate_group": "Bacteroides fragilis|12-12--10",
+   "label": "Bacteroides fragilis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49a12d9fa0cb8261221aa5ecc44ee3b8",
+   "strain_parsed": "12-12--10",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465577.1",
+   "isolate_group": "Bacteroides fragilis|12-12--9",
+   "label": "Bacteroides fragilis",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "929b8489150267ecf3cf8573a07d004e",
+   "strain_parsed": "12-12--9",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465576.1",
+   "isolate_group": "Bacteroides fragilis|12-12--8",
+   "label": "Bacteroides fragilis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d8e83ee071f8bc65479ccc6164d46c0",
+   "strain_parsed": "12-12--8",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465575.1",
+   "isolate_group": "Bacteroides fragilis|12-12--7",
+   "label": "Bacteroides fragilis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2b100ec0235d1bd05fbc546f79c7e56",
+   "strain_parsed": "12-12--7",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465574.1",
+   "isolate_group": "Bacteroides fragilis|12-12--6",
+   "label": "Bacteroides fragilis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a50304189ecccdee08d6da210c61caa",
+   "strain_parsed": "12-12--6",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465573.1",
+   "isolate_group": "Bacteroides fragilis|12-12--5",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9f294eaa359d8a1737a51d63f7eb9bd",
+   "strain_parsed": "12-12--5",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465572.1",
+   "isolate_group": "Bacteroides fragilis|12-12--4",
+   "label": "Bacteroides fragilis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95290f2c4a8c848688dc2537ad58d6ae",
+   "strain_parsed": "12-12--4",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465571.1",
+   "isolate_group": "Bacteroides fragilis|12-12--3",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "844d8dcabbb97d0ef01eeedcea5cb1c1",
+   "strain_parsed": "12-12--3",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "PP465570.1",
+   "isolate_group": "Bacteroides fragilis|12-12--1",
+   "label": "Bacteroides fragilis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd57e5c10ed2c973fd90098a53405209",
+   "strain_parsed": "12-12--1",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945955.1",
+   "isolate_group": "Bacteroides fragilis|V4840",
+   "label": "Bacteroides fragilis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a36edf623e5b89359a26005f938fca3f",
+   "strain_parsed": "V4840",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945954.1",
+   "isolate_group": "Bacteroides fragilis|V4838",
+   "label": "Bacteroides fragilis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92477d5bf258b760a9501165e2b9069a",
+   "strain_parsed": "V4838",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945926.1",
+   "isolate_group": "Bacteroides fragilis|V4844",
+   "label": "Bacteroides fragilis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af3a9fe1675485ba8d61c2746d73b395",
+   "strain_parsed": "V4844",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945925.1",
+   "isolate_group": "Bacteroides fragilis|V4843",
+   "label": "Bacteroides fragilis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c5a2c13c0d65c18ad3494ff33aa46e7",
+   "strain_parsed": "V4843",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945924.1",
+   "isolate_group": "Bacteroides fragilis|V4842",
+   "label": "Bacteroides fragilis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c5a2c13c0d65c18ad3494ff33aa46e7",
+   "strain_parsed": "V4842",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945923.1",
+   "isolate_group": "Bacteroides fragilis|V4839",
+   "label": "Bacteroides fragilis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfbc0e1f5745a20653162c84100a7f83",
+   "strain_parsed": "V4839",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945922.1",
+   "isolate_group": "Bacteroides fragilis|V4837",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbc22cf6cc3d88c2070b5b35a4d63b68",
+   "strain_parsed": "V4837",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945921.1",
+   "isolate_group": "Bacteroides fragilis|V4834",
+   "label": "Bacteroides fragilis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee9024d66bda26989930b3e85144c188",
+   "strain_parsed": "V4834",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945895.1",
+   "isolate_group": "Bacteroides fragilis|V4828",
+   "label": "Bacteroides fragilis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41c387cec7099ef1fd8521826a6dbc41",
+   "strain_parsed": "V4828",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR945849.1",
+   "isolate_group": "Bacteroides fragilis|V4743",
+   "label": "Bacteroides fragilis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bc309e3ab45dc7353c018349f22b871",
+   "strain_parsed": "V4743",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR554146.1",
+   "isolate_group": "Bacteroides fragilis|NWAFU G5",
+   "label": "Bacteroides fragilis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96677c3055f791489591fef4a3b0d29b",
+   "strain_parsed": "NWAFU G5",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR554145.1",
+   "isolate_group": "Bacteroides fragilis|NWAFU G4",
+   "label": "Bacteroides fragilis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b7312482f69e4d151d8f1dd121cc681",
+   "strain_parsed": "NWAFU G4",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR554142.1",
+   "isolate_group": "Bacteroides fragilis|NWAFU G3",
+   "label": "Bacteroides fragilis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59abddb5c41d1d1584fcad86d6f2a552",
+   "strain_parsed": "NWAFU G3",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR398733.1",
+   "isolate_group": "Bacteroides fragilis|F42",
+   "label": "Bacteroides fragilis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4cca54fcbe09293a33e4754ba235d1d",
+   "strain_parsed": "F42",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR398732.1",
+   "isolate_group": "Bacteroides fragilis|F38",
+   "label": "Bacteroides fragilis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1aa24ddad602d49e19407dcb86c85a7e",
+   "strain_parsed": "F38",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OR398729.1",
+   "isolate_group": "Bacteroides fragilis|F10A",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc8ee552e2737124fe7e659c0baf6edf",
+   "strain_parsed": "F10A",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OQ781170.1",
+   "isolate_group": "Bacteroides fragilis|SJM220402",
+   "label": "Bacteroides fragilis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3de67e0b19c3cd3c9fe7573719e3d560",
+   "strain_parsed": "SJM220402",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OP458043.1",
+   "isolate_group": "Bacteroides fragilis|ZY0804",
+   "label": "Bacteroides fragilis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0cd2e3faa7c5d34e3d6a391658526c98",
+   "strain_parsed": "ZY0804",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OP458042.1",
+   "isolate_group": "Bacteroides fragilis|ZY0302",
+   "label": "Bacteroides fragilis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff587d2be320ab36f8208c4dc594bd97",
+   "strain_parsed": "ZY0302",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OK326450.1",
+   "isolate_group": "Bacteroides fragilis|TA-U-102",
+   "label": "Bacteroides fragilis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4dfdab66bbdb5f1b9509a49244e39d4c",
+   "strain_parsed": "TA-U-102",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OK326419.1",
+   "isolate_group": "Bacteroides fragilis|T2-U-105",
+   "label": "Bacteroides fragilis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a2cb85e7934873c1c4dc7b5486c4a4f",
+   "strain_parsed": "T2-U-105",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OK326036.1",
+   "isolate_group": "Bacteroides fragilis|BG-U-100",
+   "label": "Bacteroides fragilis",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d44873182ea17ada840bd99733cb03bb",
+   "strain_parsed": "BG-U-100",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "OK325715.1",
+   "isolate_group": "Bacteroides fragilis|B1-U-100",
+   "label": "Bacteroides fragilis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "44cc891a8a3b757412fb57ba31951ba2",
+   "strain_parsed": "B1-U-100",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MW150809.1",
+   "isolate_group": "Bacteroides fragilis|12217",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da8a2eca4c1b02e22388786e7290ee05",
+   "strain_parsed": "12217",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MW115246.1",
+   "isolate_group": "Bacteroides fragilis|9968",
+   "label": "Bacteroides fragilis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c4d6e4bec022a9a8c14035b3e5e94c2",
+   "strain_parsed": "9968",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MW084855.1",
+   "isolate_group": "Bacteroides fragilis|9935",
+   "label": "Bacteroides fragilis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c312020c3faab435794ba47c3f2e6c8",
+   "strain_parsed": "9935",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MW079971.1",
+   "isolate_group": "Bacteroides fragilis|11590",
+   "label": "Bacteroides fragilis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a37c9609245252ae71a5159ba746c82",
+   "strain_parsed": "11590",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MW041194.1",
+   "isolate_group": "Bacteroides fragilis|11685",
+   "label": "Bacteroides fragilis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2624395d6b8e22b020b9881e7c1c67f0",
+   "strain_parsed": "11685",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN567595.1",
+   "isolate_group": "Bacteroides fragilis|B26-7",
+   "label": "Bacteroides fragilis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d18279d6fb03a32b1cb29faae92ead2b",
+   "strain_parsed": "B26-7",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN567592.1",
+   "isolate_group": "Bacteroides fragilis|B26-2",
+   "label": "Bacteroides fragilis",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c001051473417d21ecafbf926912cc02",
+   "strain_parsed": "B26-2",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN567591.1",
+   "isolate_group": "Bacteroides fragilis|B26-1",
+   "label": "Bacteroides fragilis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe959d96ab3a73a0b3b5bb9ab9ec71fa",
+   "strain_parsed": "B26-1",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN567586.1",
+   "isolate_group": "Bacteroides fragilis|8-4",
+   "label": "Bacteroides fragilis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82ee05ea23c9fed38f571aec86225e62",
+   "strain_parsed": "8-4",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN567579.1",
+   "isolate_group": "Bacteroides fragilis|7-3",
+   "label": "Bacteroides fragilis",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9be17ff3ef8825044e521581ab965cc",
+   "strain_parsed": "7-3",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN567538.1",
+   "isolate_group": "Bacteroides fragilis|11-7",
+   "label": "Bacteroides fragilis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "20436aac6bf2c14f6c89bd4ada19c7c7",
+   "strain_parsed": "11-7",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN567535.1",
+   "isolate_group": "Bacteroides fragilis|11-2",
+   "label": "Bacteroides fragilis",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0675a39cee44db11c661b6b9f62ef53",
+   "strain_parsed": "11-2",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MT902969.1",
+   "isolate_group": "Bacteroides fragilis|FG-D1-16",
+   "label": "Bacteroides fragilis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d7dc90d23384cbae8274a4abc5bb74f",
+   "strain_parsed": "FG-D1-16",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MT749278.1",
+   "isolate_group": "Bacteroides fragilis|PB-SZSJC",
+   "label": "Bacteroides fragilis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84e08e080b4e55e84e5338aee89fd3fd",
+   "strain_parsed": "PB-SZSJC",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MT268985.1",
+   "isolate_group": "Bacteroides fragilis|ADE7",
+   "label": "Bacteroides fragilis",
+   "length": 1295,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1295,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e65873b422092579ae2a3387965d62f",
+   "strain_parsed": "ADE7",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "LC515601.1",
+   "isolate_group": "Bacteroides fragilis|LC515601.1",
+   "label": "Bacteroides fragilis",
+   "length": 1245,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1245,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dd3ea4242414efabc81a95383e1da4a1",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "MT152909.1",
+   "isolate_group": "Bacteroides fragilis|Bf",
+   "label": "Bacteroides fragilis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81085c92952cf1b2c283b6c621324b71",
+   "strain_parsed": "Bf",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN629228.1",
+   "isolate_group": "Bacteroides fragilis|LPB0329",
+   "label": "Bacteroides fragilis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30700177b5ea8f4eb03ae2d7b9fa546f",
+   "strain_parsed": "LPB0329",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "MN537460.1",
+   "isolate_group": "Bacteroides fragilis|DSM 103087",
+   "label": "Bacteroides fragilis",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6360df5ebe2017689543297eff3dc5b",
+   "strain_parsed": "DSM 103087",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "NR_074784.2",
+   "isolate_group": "Bacteroides fragilis|NR_074784.2",
+   "label": "Bacteroides fragilis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f474f3bb3df6ddb84b99e82041a9ee11",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "NR_119164.1",
+   "isolate_group": "Bacteroides fragilis|ATCC 25285",
+   "label": "Bacteroides fragilis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c94dde6bb4d3deb1f592327fb8dd8289",
+   "strain_parsed": "ATCC 25285",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "NR_112936.1",
+   "isolate_group": "Bacteroides fragilis|JCM 11019",
+   "label": "Bacteroides fragilis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84ceb69ca53f58363e82faae4851b19d",
+   "strain_parsed": "JCM 11019",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "NR_112141.1",
+   "isolate_group": "Bacteroides fragilis|DSM 2151",
+   "label": "Bacteroides fragilis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d753b224a3e2ee763d97f0ab1c3e7983",
+   "strain_parsed": "DSM 2151",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KX786682.1",
+   "isolate_group": "Bacteroides fragilis|771CL",
+   "label": "Bacteroides fragilis",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8707ca99d704332cf1ecbe39246cd1fd",
+   "strain_parsed": "771CL",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KU726649.1",
+   "isolate_group": "Bacteroides fragilis|DNF00264",
+   "label": "Bacteroides fragilis",
+   "length": 1276,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1276,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6cdecdc60b57e0bf687bf22a4990f73",
+   "strain_parsed": "DNF00264",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "EU728706.1",
+   "isolate_group": "Bacteroides fragilis|EU728706.1",
+   "label": "Bacteroides fragilis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2d4d195b0a337c5ef5b9bfb2e18c46f8",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "KT006898.1",
+   "isolate_group": "Bacteroides fragilis|NAU-145",
+   "label": "Bacteroides fragilis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "492721f10e9033c7e6e132a0fb9230e0",
+   "strain_parsed": "NAU-145",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KM502963.1",
+   "isolate_group": "Bacteroides fragilis|SP25",
+   "label": "Bacteroides fragilis",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8397d3ca12b224cb0b95e1b09254fbc2",
+   "strain_parsed": "SP25",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "LC033793.1",
+   "isolate_group": "Bacteroides fragilis|LC033793.1",
+   "label": "Bacteroides fragilis",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0451706d59bc102019a883d4e810a0e7",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944143.1",
+   "isolate_group": "Bacteroides fragilis|1012-17002",
+   "label": "Bacteroides fragilis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09c6fd09ad4b6f46e880ace48e8d523c",
+   "strain_parsed": "1012-17002",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944142.1",
+   "isolate_group": "Bacteroides fragilis|W299-5",
+   "label": "Bacteroides fragilis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60fefd8ed859b8094f8b0b83082cf148",
+   "strain_parsed": "W299-5",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944141.1",
+   "isolate_group": "Bacteroides fragilis|1303-01870",
+   "label": "Bacteroides fragilis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1c2d2c8bb39c03053edbbf5c2877f45",
+   "strain_parsed": "1303-01870",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944140.1",
+   "isolate_group": "Bacteroides fragilis|W12014D",
+   "label": "Bacteroides fragilis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11f4ec8b8bbc9c1b295dd8c66fb09585",
+   "strain_parsed": "W12014D",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944139.1",
+   "isolate_group": "Bacteroides fragilis|1202-19005",
+   "label": "Bacteroides fragilis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d75114dcac4a7446a73b4b827ae9242a",
+   "strain_parsed": "1202-19005",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944138.1",
+   "isolate_group": "Bacteroides fragilis|5788",
+   "label": "Bacteroides fragilis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "443669e8ff8bec560b3846c1ef7294f8",
+   "strain_parsed": "5788",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944137.1",
+   "isolate_group": "Bacteroides fragilis|1012-18078",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93dac137c840bc5e4ac46cd8837cf875",
+   "strain_parsed": "1012-18078",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944136.1",
+   "isolate_group": "Bacteroides fragilis|W03014",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47dae378d96e7539fd71288f2945a2ae",
+   "strain_parsed": "W03014",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944135.1",
+   "isolate_group": "Bacteroides fragilis|198-3X",
+   "label": "Bacteroides fragilis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f744691d9dcc3d44d0838f9510176769",
+   "strain_parsed": "198-3X",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944134.1",
+   "isolate_group": "Bacteroides fragilis|1207-19225",
+   "label": "Bacteroides fragilis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0183f5659b4e6579bda559444218509",
+   "strain_parsed": "1207-19225",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944133.1",
+   "isolate_group": "Bacteroides fragilis|W299-4",
+   "label": "Bacteroides fragilis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dd22c86a07833020aeadfd721f7caec",
+   "strain_parsed": "W299-4",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944132.1",
+   "isolate_group": "Bacteroides fragilis|W02030C",
+   "label": "Bacteroides fragilis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa61acc03a81c3579e4d6a7fed5b6b9e",
+   "strain_parsed": "W02030C",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944131.1",
+   "isolate_group": "Bacteroides fragilis|1207-21009",
+   "label": "Bacteroides fragilis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bdbe426eca4bb812af111f63c77fc48",
+   "strain_parsed": "1207-21009",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944130.1",
+   "isolate_group": "Bacteroides fragilis|1302-17278",
+   "label": "Bacteroides fragilis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc6741fef57b8e3fa75847293a08c998",
+   "strain_parsed": "1302-17278",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944129.1",
+   "isolate_group": "Bacteroides fragilis|crngj",
+   "label": "Bacteroides fragilis",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3a7d09aafbca70e53e2fac8a0a267fd",
+   "strain_parsed": "crngj",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944128.1",
+   "isolate_group": "Bacteroides fragilis|1102-23087",
+   "label": "Bacteroides fragilis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1386a9fd45af5b9538530d2dbcb91b1c",
+   "strain_parsed": "1102-23087",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944127.1",
+   "isolate_group": "Bacteroides fragilis|WQM-1",
+   "label": "Bacteroides fragilis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9cebdacaf30b10bcfb95259bb0da9b4c",
+   "strain_parsed": "WQM-1",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944126.1",
+   "isolate_group": "Bacteroides fragilis|1305-28485",
+   "label": "Bacteroides fragilis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24474a03c32beb8511e39970ba40872e",
+   "strain_parsed": "1305-28485",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944125.1",
+   "isolate_group": "Bacteroides fragilis|4123",
+   "label": "Bacteroides fragilis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "253359ffa5e1756ff96d71daac704c38",
+   "strain_parsed": "4123",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP944124.1",
+   "isolate_group": "Bacteroides fragilis|1201-05046D",
+   "label": "Bacteroides fragilis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af12c670fe1412407db5ec31c23a87a4",
+   "strain_parsed": "1201-05046D",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KP326374.1",
+   "isolate_group": "Bacteroides fragilis|ATCC 25285",
+   "label": "Bacteroides fragilis",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce9deb19fc7bba405bb933be7870e998",
+   "strain_parsed": "ATCC 25285",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KC311754.1",
+   "isolate_group": "Bacteroides fragilis|KC311754.1",
+   "label": "Bacteroides fragilis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3580af12a84f2f562b325512110c82ae",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "KP188833.1",
+   "isolate_group": "Bacteroides fragilis|C8",
+   "label": "Bacteroides fragilis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "414b5372f5265f6953eba8f62f3460f3",
+   "strain_parsed": "C8",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KJ082039.1",
+   "isolate_group": "Bacteroides fragilis|DNF00264",
+   "label": "Bacteroides fragilis",
+   "length": 1276,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1276,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "32092577f0667700bc04288742e1f3df",
+   "strain_parsed": "DNF00264",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KF727478.1",
+   "isolate_group": "Bacteroides fragilis|RabbitB04",
+   "label": "Bacteroides fragilis",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1a7e650d27a4cf779f35dfff8fcc34f",
+   "strain_parsed": "RabbitB04",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "KF706546.1",
+   "isolate_group": "Bacteroides fragilis|RabbitB07",
+   "label": "Bacteroides fragilis",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef7a8ba2db3733accd62fb4b9785ef94",
+   "strain_parsed": "RabbitB07",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "GU968174.1",
+   "isolate_group": "Bacteroides fragilis|25",
+   "label": "Bacteroides fragilis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e987bb9dfabccc7cfd272952bc5e9f3",
+   "strain_parsed": "25",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "GU968173.1",
+   "isolate_group": "Bacteroides fragilis|23",
+   "label": "Bacteroides fragilis",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ce277602e7e092313089b1af68d43b8",
+   "strain_parsed": "23",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "GU968171.1",
+   "isolate_group": "Bacteroides fragilis|21",
+   "label": "Bacteroides fragilis",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a4a81595563cd592a64d66778f47540",
+   "strain_parsed": "21",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "AB618793.1",
+   "isolate_group": "Bacteroides fragilis|AB618793.1",
+   "label": "Bacteroides fragilis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f2bbf78edbe2e01fc39c30921c3ad94a",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "AB618792.1",
+   "isolate_group": "Bacteroides fragilis|AB618792.1",
+   "label": "Bacteroides fragilis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "96ebbe65f61a09dbffdcafb124a21d44",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "AB618791.1",
+   "isolate_group": "Bacteroides fragilis|AB618791.1",
+   "label": "Bacteroides fragilis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "84ee15f372aa2db30e840decee44d58d",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "AB542764.1",
+   "isolate_group": "Bacteroides fragilis|AB542764.1",
+   "label": "Bacteroides fragilis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2ad9d1a815d43217a85fbbc6e9e3b69a",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "AB510701.1",
+   "isolate_group": "Bacteroides fragilis|AB510701.1",
+   "label": "Bacteroides fragilis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "84ceb69ca53f58363e82faae4851b19d",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "HM007585.1",
+   "isolate_group": "Bacteroides fragilis|DSM 9671",
+   "label": "Bacteroides fragilis",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "876f8fe2873f93f09a6bc287f305c65c",
+   "strain_parsed": "DSM 9671",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "JN084200.1",
+   "isolate_group": "Bacteroides fragilis|NMBE-14",
+   "label": "Bacteroides fragilis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "008bfd7f7b2353d372ef0c0d8a3fd54f",
+   "strain_parsed": "NMBE-14",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "JN084199.1",
+   "isolate_group": "Bacteroides fragilis|BLPYG-9",
+   "label": "Bacteroides fragilis",
+   "length": 1238,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1238,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c209d7ab920ff634b7158da38ac5cde9",
+   "strain_parsed": "BLPYG-9",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "JN084198.1",
+   "isolate_group": "Bacteroides fragilis|VLBE-7",
+   "label": "Bacteroides fragilis",
+   "length": 1229,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1229,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7013c78cee9f11a42c93632b2612598f",
+   "strain_parsed": "VLBE-7",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "EU722742.1",
+   "isolate_group": "Bacteroides fragilis|EU722742.1",
+   "label": "Bacteroides fragilis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "308f9f00d75d95afdb1cf1e8c38e44f1",
+   "strain_parsed": null,
+   "taxid": "817"
+  },
+  {
+   "accession": "DQ100448.1",
+   "isolate_group": "Bacteroides fragilis|SDG-Mt85-5B",
+   "label": "Bacteroides fragilis",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9817be17a6b94ad898117aedbd725f60",
+   "strain_parsed": "SDG-Mt85-5B",
+   "strand": "+",
+   "taxid": "817"
+  },
+  {
+   "accession": "DQ100447.1",
+   "isolate_group": "Bacteroides fragilis|SDG-Mt85-4C",
+   "label": "Bacteroides fragilis",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c966176c3a568d29b5ab94bbfe34e60",
+   "strain_parsed": "SDG-Mt85-4C",
+   "strand": "+",
+   "taxid": "817"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_817.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "817",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

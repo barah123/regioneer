@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.415573
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Intestinimonas butyriciproducens",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1297617"
+   ],
+   "term": "Intestinimonas butyriciproducens"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Eubacteriales incertae sedis; Intestinimonas",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Eubacteriales incertae sedis",
+    "rank": "no rank",
+    "taxid": "538999"
+   },
+   {
+    "name": "Intestinimonas",
+    "rank": "genus",
+    "taxid": "1392389"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Pseudoflavonifractor sp. 2-1.1",
+    "Pseudoflavonifractor sp. SRB-521-5-I"
+   ],
+   "Name": [
+    "\"Candidatus Clostridium anorexicus\" Pfleiderer et al. 2013",
+    "Intestinimonas butyriciproducens Klaring et al. 2013",
+    "CCUG 63529",
+    "CCUG:63529",
+    "DSM 26588",
+    "DSM:26588",
+    "personal::SRB-521-5-I",
+    "strain SRB-521-5-I",
+    "Clostridium anorexicus",
+    "Pseudoflavonifractor sp. SRB521"
+   ],
+   "Synonym": [
+    "Candidatus Clostridium anorexicus"
+   ]
+  },
+  "parent_taxid": "1392389",
+  "rank": "species",
+  "scientific_name": "Intestinimonas butyriciproducens",
+  "taxid": "1297617"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1297617"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

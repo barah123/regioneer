@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.17523
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Enterocloster clostridioformis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1531"
+   ],
+   "term": "Enterocloster clostridioformis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Enterocloster",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Enterocloster",
+    "rank": "genus",
+    "taxid": "2719313"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacterium clostridiiforme\" Burri and Ankersmit 1906",
+    "\"Bacteroides clostridiiformis\" (Burri and Ankersmit 1906) Holdeman and Moore 1970",
+    "\"Eggerthella clostridiiformis\" (Burri and Ankersmit 1906) Beerens et al. 1962",
+    "\"Ristella clostridiiformis\" (Burri and Ankersmit 1906) Prevot 1938",
+    "Enterocloster clostridioformis (Burri and Ankersmit 1906) Haas and Blanchard 2020",
+    "Clostridium clostridiiformes"
+   ],
+   "Synonym": [
+    "Bacterium clostridiiforme",
+    "Bacteroides clostridiiformis",
+    "Clostridium clostridiiforme",
+    "Eggerthella clostridiiformis",
+    "Ristella clostridiiformis"
+   ]
+  },
+  "parent_taxid": "2719313",
+  "rank": "species",
+  "scientific_name": "Enterocloster clostridioformis",
+  "taxid": "1531"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1531"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,118 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.848253
+  ],
+  [
+   "infant_gut",
+   0.344311
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Parabacteroides distasonis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "823"
+   ],
+   "term": "Parabacteroides distasonis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Tannerellaceae; Parabacteroides",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Tannerellaceae",
+    "rank": "family",
+    "taxid": "2005525"
+   },
+   {
+    "name": "Parabacteroides",
+    "rank": "genus",
+    "taxid": "375288"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacteroides fragilis subsp. distasonis\" (Eggerth and Gagnon 1933) Holdeman and Moore 1970",
+    "\"Pseudobacterium distasonis\" (Eggerth and Gagnon 1933) Krasil'nikov 1949",
+    "\"Ristella distasonis\" (Eggerth and Gagnon 1933) Pre\u0301vot 1938",
+    "Bacteroides distasonis Eggerth and Gagnon 1933 (Approved Lists 1980)",
+    "Parabacteroides distasonis (Eggerth and Gagnon 1933) Sakamoto and Benno 2006 emend. Hahnke et al. 2016",
+    "ATCC 8503",
+    "ATCC:8503",
+    "CCUG 4941",
+    "CCUG:4941",
+    "CIP 104284",
+    "CIP:104284",
+    "DSM 20701",
+    "DSM:20701",
+    "JCM 5825",
+    "JCM:5825",
+    "NCTC 11152",
+    "NCTC:11152"
+   ],
+   "Synonym": [
+    "Bacteroides distasonis",
+    "Bacteroides fragilis subsp. distasonis",
+    "Pseudobacterium distasonis",
+    "Ristella distasonis"
+   ]
+  },
+  "parent_taxid": "375288",
+  "rank": "species",
+  "scientific_name": "Parabacteroides distasonis",
+  "taxid": "823"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "823"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

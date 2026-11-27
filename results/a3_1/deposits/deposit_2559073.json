@@ -1,0 +1,128 @@
+{
+ "habitats": "skin",
+ "label": "Cutibacterium modestum",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Cutibacterium modestum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP338082.1",
+   "isolate_group": "Cutibacterium modestum|M22/57(4)",
+   "label": "Cutibacterium modestum",
+   "length": 1261,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1261,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3e709af8382e816ff96d07268fff876",
+   "strain_parsed": "M22/57(4)",
+   "strand": "+",
+   "taxid": "2559073"
+  },
+  {
+   "accession": "NR_174227.1",
+   "isolate_group": "Cutibacterium modestum|M12",
+   "label": "Cutibacterium modestum",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8aa465f88e5006c028f06e003e72c6f",
+   "strain_parsed": "M12",
+   "strand": "+",
+   "taxid": "2559073"
+  },
+  {
+   "accession": "MW527124.1",
+   "isolate_group": "Cutibacterium modestum|KCOM 3523 (=JS435)",
+   "label": "Cutibacterium modestum",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6113a7aa05eb6a78dc44e3ad9430a0ac",
+   "strain_parsed": "KCOM 3523 (=JS435)",
+   "strand": "+",
+   "taxid": "2559073"
+  },
+  {
+   "accession": "LC466959.1",
+   "isolate_group": "Cutibacterium modestum|LC466959.1",
+   "label": "Cutibacterium modestum",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e8aa465f88e5006c028f06e003e72c6f",
+   "strain_parsed": null,
+   "taxid": "2559073"
+  },
+  {
+   "accession": "GQ422729.1",
+   "isolate_group": "Cutibacterium modestum|Met-C3",
+   "label": "Cutibacterium modestum",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc4503464c2ab4222931d5afda8dc2a7",
+   "strain_parsed": "Met-C3",
+   "strand": "+",
+   "taxid": "2559073"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_2559073.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "2559073",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

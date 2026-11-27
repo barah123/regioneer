@@ -1,0 +1,2434 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bifidobacterium adolescentis",
+ "n_declared": 121,
+ "n_failed_batches": 0,
+ "n_fetched": 121,
+ "n_listed": 121,
+ "n_pdb_excluded": 0,
+ "n_seq": 121,
+ "n_seq_passing_6_4_evaluated_dimensions": 97,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 106,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 15,
+ "ncbi_name": "Bifidobacterium adolescentis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX796440.1",
+   "isolate_group": "Bifidobacterium adolescentis|BQ-G66",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "614ba4b4eb6325555cdb0d831d347e2b",
+   "strain_parsed": "BQ-G66",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP179826.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI28",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8605387140ab8fd9ddca11dc32d77f1c",
+   "strain_parsed": "RACS_DI28",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP179824.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI26",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db6373bd854ee473799ef86f7ceba270",
+   "strain_parsed": "RACS_DI26",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP179800.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI02",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50fdef173a1aee7961668e4543595d89",
+   "strain_parsed": "RACS_DI02",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX683701.1",
+   "isolate_group": "Bifidobacterium adolescentis|QI0450",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bcfa0ddcac3abb766af8e79bdea0ecc",
+   "strain_parsed": "QI0450",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX683700.1",
+   "isolate_group": "Bifidobacterium adolescentis|QI0449",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c423a1577b076a2ce57c535f0a52f91",
+   "strain_parsed": "QI0449",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX683699.1",
+   "isolate_group": "Bifidobacterium adolescentis|QI0448",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf55f77b99ece3d83035e619b7304c36",
+   "strain_parsed": "QI0448",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX683698.1",
+   "isolate_group": "Bifidobacterium adolescentis|QI0300",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdc324c5a70fc6fa8240a9f79caaf168",
+   "strain_parsed": "QI0300",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX683697.1",
+   "isolate_group": "Bifidobacterium adolescentis|QI0281",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37d887d07363d6a2ac1f96d6e41f72be",
+   "strain_parsed": "QI0281",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX683696.1",
+   "isolate_group": "Bifidobacterium adolescentis|QI0195",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "829a281f6ed0e64174e2aa66a5ff9ca2",
+   "strain_parsed": "QI0195",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX683695.1",
+   "isolate_group": "Bifidobacterium adolescentis|QI0148",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9d5fdf8ee5931890ddea83ef1e9ce6a",
+   "strain_parsed": "QI0148",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX619164.1",
+   "isolate_group": "Bifidobacterium adolescentis|DR10",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "413dbf6d88503112a274107d317e26fc",
+   "strain_parsed": "DR10",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX591142.1",
+   "isolate_group": "Bifidobacterium adolescentis|R10",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5eb438135927c225856810fb0f4b8d7",
+   "strain_parsed": "R10",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PX443653.1",
+   "isolate_group": "Bifidobacterium adolescentis|L6",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a62353be0f9d0d85c8e9c67a4b3a6815",
+   "strain_parsed": "L6",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PV876538.1",
+   "isolate_group": "Bifidobacterium adolescentis|CCTCC NO:M2025638",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2accf97f29454b43c4cc41bab7b1d476",
+   "strain_parsed": "CCTCC NO:M2025638",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PV875835.1",
+   "isolate_group": "Bifidobacterium adolescentis|CCTCC NO:M20241746",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99630d6cdaaa487f595898192e808b28",
+   "strain_parsed": "CCTCC NO:M20241746",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC515562.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC515562.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "53060037f4e1139fb575fd462a12a38e",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "PP978095.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLA-SR-H001",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3006ef0118e09a72d53a0ff949166a0",
+   "strain_parsed": "CLA-SR-H001",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PP978030.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLA-JM-H28",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93e9b9aae7ae76e8bc0cdbe517fc3b65",
+   "strain_parsed": "CLA-JM-H28",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PP977967.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLA-AP-H11",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3edaa24c9c70800a7e3e2b295c876f4",
+   "strain_parsed": "CLA-AP-H11",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PP977937.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLA-AA-H289",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8468e8c28188af52bf9e4f9bb9be7e54",
+   "strain_parsed": "CLA-AA-H289",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PP977931.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLA-AA-H280",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1d514eec467c8b244caf1a169a05cd5",
+   "strain_parsed": "CLA-AA-H280",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PP977883.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLA-AA-H230",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3edaa24c9c70800a7e3e2b295c876f4",
+   "strain_parsed": "CLA-AA-H230",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ722503.1",
+   "isolate_group": "Bifidobacterium adolescentis|TP_c14",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1222,
+   "qc": {
+    "ambiguous_bases": "KMSY",
+    "chimera_evaluated": false,
+    "length": 1222,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dfc37e5a2ab97cae1d539811fc41e99",
+   "strain_parsed": "TP_c14",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ722497.1",
+   "isolate_group": "Bifidobacterium adolescentis|TP_c8",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1226,
+   "qc": {
+    "ambiguous_bases": "KMSY",
+    "chimera_evaluated": false,
+    "length": 1226,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "73da73e711dc090da881417a58e66733",
+   "strain_parsed": "TP_c8",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ722495.1",
+   "isolate_group": "Bifidobacterium adolescentis|TP_c6",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1228,
+   "qc": {
+    "ambiguous_bases": "MSY",
+    "chimera_evaluated": false,
+    "length": 1228,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b15e91390397d7cf2204d7846bef2bc6",
+   "strain_parsed": "TP_c6",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ350420.1",
+   "isolate_group": "Bifidobacterium adolescentis|YGMCC3912",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "573878d2f48225115096fbabc5e7f105",
+   "strain_parsed": "YGMCC3912",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236889.1",
+   "isolate_group": "Bifidobacterium adolescentis|C6-N-0s-79",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e60fef833da6e048a8b57783668edf91",
+   "strain_parsed": "C6-N-0s-79",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236888.1",
+   "isolate_group": "Bifidobacterium adolescentis|C6-N-0s-7",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e89f1baedd9fcf990df0aced8cbecdf8",
+   "strain_parsed": "C6-N-0s-7",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236884.1",
+   "isolate_group": "Bifidobacterium adolescentis|C6-N-0s-85",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "785cdad6f36bf6c09d69aa7c2a79701a",
+   "strain_parsed": "C6-N-0s-85",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236823.1",
+   "isolate_group": "Bifidobacterium adolescentis|C5-N-0s-29",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6a3fcf7b4cfd2e2a1221d987159f680",
+   "strain_parsed": "C5-N-0s-29",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236821.1",
+   "isolate_group": "Bifidobacterium adolescentis|C5-N-0s-36",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0aaa19b676f7d37dd87d0101e39e87e2",
+   "strain_parsed": "C5-N-0s-36",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236563.1",
+   "isolate_group": "Bifidobacterium adolescentis|C4-N-0-4-46",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72a0ae7e9748156e1b140c511db2153e",
+   "strain_parsed": "C4-N-0-4-46",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236561.1",
+   "isolate_group": "Bifidobacterium adolescentis|C4-N-0-4-43",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75c4fc52b2604f224320906114423887",
+   "strain_parsed": "C4-N-0-4-43",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ236557.1",
+   "isolate_group": "Bifidobacterium adolescentis|C4-N-0-4-36",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a0a3e4d573dae8c4832eecdb7db9ef3",
+   "strain_parsed": "C4-N-0-4-36",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ225837.1",
+   "isolate_group": "Bifidobacterium adolescentis|C2-BN-1-2-9",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "KRSWY",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e83774bf0bf8fe88903f085b016a575d",
+   "strain_parsed": "C2-BN-1-2-9",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ225826.1",
+   "isolate_group": "Bifidobacterium adolescentis|C2-BN-1-2-33",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a2ede25fe439bd3eb586c54dab54ed3",
+   "strain_parsed": "C2-BN-1-2-33",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PQ222895.1",
+   "isolate_group": "Bifidobacterium adolescentis|D20-N-0-93",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "KMSY",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc4c235754b45df75d080e0e522777d2",
+   "strain_parsed": "D20-N-0-93",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "PP830001.1",
+   "isolate_group": "Bifidobacterium adolescentis|CICC 10187R (=JCM 19861T)",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c43f6613165fe1e55edabc33a506bfb",
+   "strain_parsed": "CICC 10187R (=JCM 19861T)",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "AB437354.1",
+   "isolate_group": "Bifidobacterium adolescentis|AB437354.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9bbbef2343d57684e08eb19d871b18a0",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183545.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI119",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "716ac2fb08facf85479925d14dad3b3d",
+   "strain_parsed": "RACS_DI119",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183542.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI116",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d61fe70055e86d6baf5478e7915e1400",
+   "strain_parsed": "RACS_DI116",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183541.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI115",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd8cecb962736e8d10b94fc686390aa6",
+   "strain_parsed": "RACS_DI115",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183539.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI113",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecaa8bcd2b1beb812c11851c1f0934ae",
+   "strain_parsed": "RACS_DI113",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183538.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI112",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5af349c113c65331663249b286a9bb3",
+   "strain_parsed": "RACS_DI112",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183537.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI111",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd8cecb962736e8d10b94fc686390aa6",
+   "strain_parsed": "RACS_DI111",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183533.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI107",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c0e389be6f48e17c7a7f83ec210627f",
+   "strain_parsed": "RACS_DI107",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183527.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI101",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "daeec313e0352aed400df39d903e2ab8",
+   "strain_parsed": "RACS_DI101",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183526.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI100",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c534707c97fc3f0c257333e348156e3",
+   "strain_parsed": "RACS_DI100",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183519.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI93",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e370c44f78184fccb7be51517b79264",
+   "strain_parsed": "RACS_DI93",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183515.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI89",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c40af51744a160148c942b18ff6cebe",
+   "strain_parsed": "RACS_DI89",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183514.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI88",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9508b2ec6b2072e7936be9b7441358d",
+   "strain_parsed": "RACS_DI88",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183512.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI86",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "443e0fa86e7489a7cdf2c9b98076cf56",
+   "strain_parsed": "RACS_DI86",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP183511.1",
+   "isolate_group": "Bifidobacterium adolescentis|RACS_DI85",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cde5e42203759e75c9fc70d466d8fd5b",
+   "strain_parsed": "RACS_DI85",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OQ737780.1",
+   "isolate_group": "Bifidobacterium adolescentis|Iraq-Basrah 4",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e93e3c0cb3bbd1bc4bb5535e807812a",
+   "strain_parsed": "Iraq-Basrah 4",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "ON815095.1",
+   "isolate_group": "Bifidobacterium adolescentis|PC385",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27049931d87af1e1d4b0cab4ece4cccd",
+   "strain_parsed": "PC385",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "OP510064.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLD22002",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7e319cbecd179d7c3e11e35839aa164",
+   "strain_parsed": "CLD22002",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC726256.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC726256.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3e22648235230e7039c4a7dfb9bbe062",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC726255.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC726255.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e2930f8f2be716970575f4ee9ca14d59",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC726253.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC726253.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9afe9fb07489e0dcc4bcb0af69ed7aa6",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC726250.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC726250.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "78c521cb6860a27c8118b6fe8fc58a8b",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "OL826857.1",
+   "isolate_group": "Bifidobacterium adolescentis|CLA-AA-H280",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "49397958f8ea196d7a3128872c533b6c",
+   "strain_parsed": "CLA-AA-H280",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MW866795.1",
+   "isolate_group": "Bifidobacterium adolescentis|17359",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f00c0a2df0947c54bed5dd8d1b5bdbf1",
+   "strain_parsed": "17359",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MW445041.1",
+   "isolate_group": "Bifidobacterium adolescentis|12536",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "120dc171c6cc078d9b95b4717795af91",
+   "strain_parsed": "12536",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT902946.1",
+   "isolate_group": "Bifidobacterium adolescentis|4_CP_SP_10.mj",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b67b5bf88cb1f66f3b3a0d5d566a7df0",
+   "strain_parsed": "4_CP_SP_10.mj",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT902943.1",
+   "isolate_group": "Bifidobacterium adolescentis|4-CP1-AT-SP-D3-35",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac2257fd222e10772fc17fd9d1b15e17",
+   "strain_parsed": "4-CP1-AT-SP-D3-35",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT902939.1",
+   "isolate_group": "Bifidobacterium adolescentis|MNR-D2-20",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d11430bd100f8ac0fc7093b966ee03a9",
+   "strain_parsed": "MNR-D2-20",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT611742.1",
+   "isolate_group": "Bifidobacterium adolescentis|2731",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55f4a26b98a648c0895f1d50132ffcf0",
+   "strain_parsed": "2731",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT611740.1",
+   "isolate_group": "Bifidobacterium adolescentis|2729",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29ef61e3b3839423ceed8ce5b5d0e603",
+   "strain_parsed": "2729",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT611739.1",
+   "isolate_group": "Bifidobacterium adolescentis|2728",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3356c376e0681edc17f3ded7d76305bc",
+   "strain_parsed": "2728",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT611705.1",
+   "isolate_group": "Bifidobacterium adolescentis|2687",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f1f9a35fd599710980b8b091498393d",
+   "strain_parsed": "2687",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT611697.1",
+   "isolate_group": "Bifidobacterium adolescentis|2678",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce7792060df7281c53162b2251f69f93",
+   "strain_parsed": "2678",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT611695.1",
+   "isolate_group": "Bifidobacterium adolescentis|2676",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2ed30cf356bedf15c43e02431692cdb",
+   "strain_parsed": "2676",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT604885.1",
+   "isolate_group": "Bifidobacterium adolescentis|2472",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbb000e9bb7a2873da4cf1c2e56ed6a6",
+   "strain_parsed": "2472",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT604883.1",
+   "isolate_group": "Bifidobacterium adolescentis|2466",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "266b9caa0e136057361556b7f6355616",
+   "strain_parsed": "2466",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT597531.1",
+   "isolate_group": "Bifidobacterium adolescentis|1652",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d0c56ff708b5f223f7faa9e80f1285b",
+   "strain_parsed": "1652",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT585630.1",
+   "isolate_group": "Bifidobacterium adolescentis|981",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6f3563892218476784ad265a9e72817",
+   "strain_parsed": "981",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT464131.1",
+   "isolate_group": "Bifidobacterium adolescentis|7564",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70bc1232cc82c3bbec7b1a9725ef353a",
+   "strain_parsed": "7564",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MT268979.1",
+   "isolate_group": "Bifidobacterium adolescentis|ADE1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1290,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1290,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4030a412675746b3ef6c04f3d7cb8c10",
+   "strain_parsed": "ADE1",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MN822690.1",
+   "isolate_group": "Bifidobacterium adolescentis|ZJ2",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb67d12fded4e8d1bf402e3d6638785d",
+   "strain_parsed": "ZJ2",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MN736392.1",
+   "isolate_group": "Bifidobacterium adolescentis|N127",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08ce74d956d4d2e16f162827ee86af3a",
+   "strain_parsed": "N127",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MN736379.1",
+   "isolate_group": "Bifidobacterium adolescentis|N101",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8615d13e78f559b5f51112aa55db82e7",
+   "strain_parsed": "N101",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MN736365.1",
+   "isolate_group": "Bifidobacterium adolescentis|N63",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8615d13e78f559b5f51112aa55db82e7",
+   "strain_parsed": "N63",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "NR_133982.1",
+   "isolate_group": "Bifidobacterium adolescentis|CU3-7",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f75728192324ff6c20c13d5c6c45d5f7",
+   "strain_parsed": "CU3-7",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "NR_074802.2",
+   "isolate_group": "Bifidobacterium adolescentis|NR_074802.2",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "99630d6cdaaa487f595898192e808b28",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "NR_118589.1",
+   "isolate_group": "Bifidobacterium adolescentis|Eg1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1629361ab1de3331699819955675e136",
+   "strain_parsed": "Eg1",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "NR_116746.1",
+   "isolate_group": "Bifidobacterium adolescentis|Eg1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4111a1b006c380891c9f375e2eea1cee",
+   "strain_parsed": "Eg1",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH003702.1",
+   "isolate_group": "Bifidobacterium adolescentis|CICC6176",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "682cd5cec0a56fcc254f5dc1f8688541",
+   "strain_parsed": "CICC6176",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH828351.1",
+   "isolate_group": "Bifidobacterium adolescentis|P2P3",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e74b232157dd3daf91ca7aa3f27d1045",
+   "strain_parsed": "P2P3",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH719061.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55102",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d110923cb7a0f4820c2d036223c951d9",
+   "strain_parsed": "HBUAS55102",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH719056.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55097",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fa815623b9a4f887039bef2b4650396",
+   "strain_parsed": "HBUAS55097",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH719046.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55087",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e71f0f87f54a860615805c3f4847c6e7",
+   "strain_parsed": "HBUAS55087",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH719045.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55086",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ce9bccd7f6ad18161419fbb351b7478",
+   "strain_parsed": "HBUAS55086",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH719041.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55082",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da5365a70030fc3d498df8e386b3ca61",
+   "strain_parsed": "HBUAS55082",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH685151.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55035",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcac24c5628ae6eb5e32f2f33e6e532d",
+   "strain_parsed": "HBUAS55035",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH685138.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55022",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "689a2a56d15963b9200bf9081751e448",
+   "strain_parsed": "HBUAS55022",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH685135.1",
+   "isolate_group": "Bifidobacterium adolescentis|HBUAS55019",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f99a2713cd298e779004f711736b33eb",
+   "strain_parsed": "HBUAS55019",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH569337.1",
+   "isolate_group": "Bifidobacterium adolescentis|JCS2",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b32cac9a6df9ff57c2c3bef10130635",
+   "strain_parsed": "JCS2",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH569336.1",
+   "isolate_group": "Bifidobacterium adolescentis|JCS16",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd28408008df6a2858e37c9f42d9dc5c",
+   "strain_parsed": "JCS16",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MF380366.1",
+   "isolate_group": "Bifidobacterium adolescentis|DMF2",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "290a3549a951ac10f547b532eabd9c17",
+   "strain_parsed": "DMF2",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "MH113153.1",
+   "isolate_group": "Bifidobacterium adolescentis|GMRS2",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5a2b617308bb372712c13af28dc525a",
+   "strain_parsed": "GMRS2",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC269351.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC269351.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f07185439e11822a3dbac187d32f3395",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC269350.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC269350.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1270,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1270,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ab7afca49a4bc7be898fb96c068e2b4e",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "KY705017.1",
+   "isolate_group": "Bifidobacterium adolescentis|VB-ES42",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cd60d4e826552156e73d6305e68009e",
+   "strain_parsed": "VB-ES42",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "KU593502.1",
+   "isolate_group": "Bifidobacterium adolescentis|FF065-1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1307,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1307,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffb04ace1e9645aa626dfe1b1251b212",
+   "strain_parsed": "FF065-1",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "KU593496.1",
+   "isolate_group": "Bifidobacterium adolescentis|BXH1-10",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05779cf59fa939f07fcb2fa59515cddb",
+   "strain_parsed": "BXH1-10",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "KU593495.1",
+   "isolate_group": "Bifidobacterium adolescentis|FF118-2",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b4efc48ef283c666695c3ba6f536c2e",
+   "strain_parsed": "FF118-2",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "AY305304.1",
+   "isolate_group": "Bifidobacterium adolescentis|AY305304.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b02b4a79961870974dbd56c242257a33",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "KF990498.1",
+   "isolate_group": "Bifidobacterium adolescentis|CU3-7",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f75728192324ff6c20c13d5c6c45d5f7",
+   "strain_parsed": "CU3-7",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "LC071806.1",
+   "isolate_group": "Bifidobacterium adolescentis|LC071806.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1243,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1243,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c0444d7d632fcfcb2f2f928bcdce1343",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "KJ833596.1",
+   "isolate_group": "Bifidobacterium adolescentis|CICC6070",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f995d001c90897a38b2837567c8fab46",
+   "strain_parsed": "CICC6070",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "AB932542.1",
+   "isolate_group": "Bifidobacterium adolescentis|AB932542.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "115edc09365efe2c16533c1f3fd4041d",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "KF147852.1",
+   "isolate_group": "Bifidobacterium adolescentis|Eg1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1629361ab1de3331699819955675e136",
+   "strain_parsed": "Eg1",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "FJ611793.2",
+   "isolate_group": "Bifidobacterium adolescentis|Eg1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4111a1b006c380891c9f375e2eea1cee",
+   "strain_parsed": "Eg1",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "JN020353.1",
+   "isolate_group": "Bifidobacterium adolescentis|H1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c76ec52c112961cf8b7c38aa40e2dcae",
+   "strain_parsed": "H1",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "GQ380694.1",
+   "isolate_group": "Bifidobacterium adolescentis|BBMN23",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8d7975d78bb82bbc0bbb4784ac228b2",
+   "strain_parsed": "BBMN23",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "HQ259739.1",
+   "isolate_group": "Bifidobacterium adolescentis|LCR4",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "KMY",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "33d997f41db65c2a5ed2b36c7de4f9bc",
+   "strain_parsed": "LCR4",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "EF207317.1",
+   "isolate_group": "Bifidobacterium adolescentis|KLDS 2.0609",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07501746993dad3b7c345b1b80d8b0c9",
+   "strain_parsed": "KLDS 2.0609",
+   "strand": "+",
+   "taxid": "1680"
+  },
+  {
+   "accession": "AF275882.1",
+   "isolate_group": "Bifidobacterium adolescentis|AF275882.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "43ebfc5aab7d9bdbf734671f69299284",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "AF275881.1",
+   "isolate_group": "Bifidobacterium adolescentis|AF275881.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0ebe2feb839e29549fb22ebff799c1f8",
+   "strain_parsed": null,
+   "taxid": "1680"
+  },
+  {
+   "accession": "M58729.1",
+   "isolate_group": "Bifidobacterium adolescentis|M58729.1",
+   "label": "Bifidobacterium adolescentis",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "90b48a9beeb8a002f560290ceceda3f9",
+   "strain_parsed": null,
+   "taxid": "1680"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1680.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1680",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

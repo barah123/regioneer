@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.108768
+  ],
+  [
+   "oral",
+   0.374562
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Fretibacterium fastidiosum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "651822"
+   ],
+   "term": "Fretibacterium fastidiosum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Thermotogati; Synergistota; Synergistia; Synergistales; Aminobacteriaceae; Fretibacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Thermotogati",
+    "rank": "kingdom",
+    "taxid": "3384194"
+   },
+   {
+    "name": "Synergistota",
+    "rank": "phylum",
+    "taxid": "508458"
+   },
+   {
+    "name": "Synergistia",
+    "rank": "class",
+    "taxid": "649775"
+   },
+   {
+    "name": "Synergistales",
+    "rank": "order",
+    "taxid": "649776"
+   },
+   {
+    "name": "Aminobacteriaceae",
+    "rank": "family",
+    "taxid": "3029087"
+   },
+   {
+    "name": "Fretibacterium",
+    "rank": "genus",
+    "taxid": "1434006"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Synergistetes bacterium SGP1"
+   ],
+   "Name": [
+    "Fretibacterium fastidiosum Vartoukian et al. 2013",
+    "DSM 25557",
+    "DSM:25557",
+    "JCM 16858",
+    "JCM:16858",
+    "personal::SGP1",
+    "strain SGP1",
+    "Synergistetes sp. SGP1"
+   ]
+  },
+  "parent_taxid": "1434006",
+  "rank": "species",
+  "scientific_name": "Fretibacterium fastidiosum",
+  "taxid": "651822"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "651822"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

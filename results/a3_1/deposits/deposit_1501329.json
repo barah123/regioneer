@@ -1,0 +1,85 @@
+{
+ "habitats": "oral",
+ "label": "Oribacterium parvum",
+ "n_declared": 3,
+ "n_failed_batches": 0,
+ "n_fetched": 3,
+ "n_listed": 3,
+ "n_pdb_excluded": 0,
+ "n_seq": 3,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 0,
+ "n_strand_unresolved": 0,
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Oribacterium parvum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_125570.1",
+   "isolate_group": "Oribacterium parvum|NR_125570.1",
+   "label": "Oribacterium parvum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "49d84bb6eb1878cd95cef795231eb801",
+   "strain_parsed": null,
+   "taxid": "1501329"
+  },
+  {
+   "accession": "HM120212.1",
+   "isolate_group": "Oribacterium parvum|HM120212.1",
+   "label": "Oribacterium parvum",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f40279382f59061cfca7397422bffb4f",
+   "strain_parsed": null,
+   "taxid": "1501329"
+  },
+  {
+   "accession": "HM120210.1",
+   "isolate_group": "Oribacterium parvum|HM120210.1",
+   "label": "Oribacterium parvum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "49d84bb6eb1878cd95cef795231eb801",
+   "strain_parsed": null,
+   "taxid": "1501329"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1501329.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1501329",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

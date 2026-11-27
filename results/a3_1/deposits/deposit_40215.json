@@ -1,0 +1,5988 @@
+{
+ "habitats": "skin",
+ "label": "Acinetobacter junii",
+ "n_declared": 299,
+ "n_failed_batches": 0,
+ "n_fetched": 299,
+ "n_listed": 299,
+ "n_pdb_excluded": 0,
+ "n_seq": 299,
+ "n_seq_passing_6_4_evaluated_dimensions": 280,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 278,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 21,
+ "ncbi_name": "Acinetobacter junii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB303263.1",
+   "isolate_group": "Acinetobacter junii|EDR1E",
+   "label": "Acinetobacter junii",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d91e7124613f10606ed64154c1ffbb6",
+   "strain_parsed": "EDR1E",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803846.1",
+   "isolate_group": "Acinetobacter junii|AcW2117",
+   "label": "Acinetobacter junii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30542b276fdf2c674f4402dd9f77ee33",
+   "strain_parsed": "AcW2117",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803822.1",
+   "isolate_group": "Acinetobacter junii|AcW2076",
+   "label": "Acinetobacter junii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66215efedadccf4dffb935da4c0023bc",
+   "strain_parsed": "AcW2076",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803498.1",
+   "isolate_group": "Acinetobacter junii|AcW1168",
+   "label": "Acinetobacter junii",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2aab00b9749262ebd8c22c6e444e816d",
+   "strain_parsed": "AcW1168",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803405.1",
+   "isolate_group": "Acinetobacter junii|AcW949",
+   "label": "Acinetobacter junii",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5da5567b289ee28eaa3013630c60b08",
+   "strain_parsed": "AcW949",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803387.1",
+   "isolate_group": "Acinetobacter junii|AcW912",
+   "label": "Acinetobacter junii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9eeb5decae9cf2a92e4eb19c03d02db",
+   "strain_parsed": "AcW912",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803372.1",
+   "isolate_group": "Acinetobacter junii|AcW886",
+   "label": "Acinetobacter junii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df11cb418887cb34efa292ccff60fceb",
+   "strain_parsed": "AcW886",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803326.1",
+   "isolate_group": "Acinetobacter junii|AcW805",
+   "label": "Acinetobacter junii",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "979e338f9275082e205977797b0fe545",
+   "strain_parsed": "AcW805",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX803324.1",
+   "isolate_group": "Acinetobacter junii|AcW803",
+   "label": "Acinetobacter junii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39ea43cabfa6c52f557cc5b6af7c83d4",
+   "strain_parsed": "AcW803",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PZ798655.1",
+   "isolate_group": "Acinetobacter junii|MOGH1",
+   "label": "Acinetobacter junii",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d89e1bba0b9c8577b2a1f26d449333a",
+   "strain_parsed": "MOGH1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PZ780464.1",
+   "isolate_group": "Acinetobacter junii|EG16",
+   "label": "Acinetobacter junii",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64271b5208237b9332de494a13bd0802",
+   "strain_parsed": "EG16",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PZ734112.1",
+   "isolate_group": "Acinetobacter junii|Ruh 5",
+   "label": "Acinetobacter junii",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c5ec9a3062c6be781ff042b6415e624",
+   "strain_parsed": "Ruh 5",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PZ733988.1",
+   "isolate_group": "Acinetobacter junii|Ruh 2",
+   "label": "Acinetobacter junii",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e6985c7610115ea597f928cd25f6187",
+   "strain_parsed": "Ruh 2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PZ571290.1",
+   "isolate_group": "Acinetobacter junii|FL/RT",
+   "label": "Acinetobacter junii",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ba05cb1d09b56ec2a7253145cc278e2",
+   "strain_parsed": "FL/RT",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PZ489241.1",
+   "isolate_group": "Acinetobacter junii|wz-17",
+   "label": "Acinetobacter junii",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8e2983595973be0e340f7a8cbae2e01",
+   "strain_parsed": "wz-17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV490146.1",
+   "isolate_group": "Acinetobacter junii|COLMIS_280",
+   "label": "Acinetobacter junii",
+   "length": 1542,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1542,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "858b54726649e98347e0f9449e97a6ae",
+   "strain_parsed": "COLMIS_280",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PZ203942.1",
+   "isolate_group": "Acinetobacter junii|ES22",
+   "label": "Acinetobacter junii",
+   "length": 1225,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1225,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ef4d447d94abaa14a45ed5965574df7",
+   "strain_parsed": "ES22",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX986322.1",
+   "isolate_group": "Acinetobacter junii|25",
+   "label": "Acinetobacter junii",
+   "length": 1275,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1275,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "223cb2a87d7e71b04b7e3ff977209b8a",
+   "strain_parsed": "25",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX869238.1",
+   "isolate_group": "Acinetobacter junii|PM-17",
+   "label": "Acinetobacter junii",
+   "length": 1226,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1226,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c3b79b585f54525860301ea4498879d",
+   "strain_parsed": "PM-17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX760584.1",
+   "isolate_group": "Acinetobacter junii|PLAX-001",
+   "label": "Acinetobacter junii",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c0eb3867738a3caf76aecfe40db184b",
+   "strain_parsed": "PLAX-001",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX678342.1",
+   "isolate_group": "Acinetobacter junii|EGI(D)-VU112",
+   "label": "Acinetobacter junii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2b050e213fb93117c99a366822c5575",
+   "strain_parsed": "EGI(D)-VU112",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX518747.1",
+   "isolate_group": "Acinetobacter junii|SCSIO85518",
+   "label": "Acinetobacter junii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "885e0219cf48d05b36fc97e5e4de7f2d",
+   "strain_parsed": "SCSIO85518",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX453286.1",
+   "isolate_group": "Acinetobacter junii|WCECF",
+   "label": "Acinetobacter junii",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f84bc9f7d99ce29bc318b18b4cecbb79",
+   "strain_parsed": "WCECF",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX421550.1",
+   "isolate_group": "Acinetobacter junii|GHA-AJ 01",
+   "label": "Acinetobacter junii",
+   "length": 1249,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1249,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d209837d8492a197e5dc48a1e4d3deb",
+   "strain_parsed": "GHA-AJ 01",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PX069839.1",
+   "isolate_group": "Acinetobacter junii|MTCC 1686",
+   "label": "Acinetobacter junii",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc2c148c7fc826f0f96acda92e0d6a36",
+   "strain_parsed": "MTCC 1686",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ304005.1",
+   "isolate_group": "Acinetobacter junii|SHA",
+   "label": "Acinetobacter junii",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8c53c9193678ece839243cadb9bb391",
+   "strain_parsed": "SHA",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV759795.1",
+   "isolate_group": "Acinetobacter junii|4a c",
+   "label": "Acinetobacter junii",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bee5aa21abda4b1e361dcfe52a0e8886",
+   "strain_parsed": "4a c",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV687448.1",
+   "isolate_group": "Acinetobacter junii|WBI",
+   "label": "Acinetobacter junii",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2c4f767c661174bca338b5a0ad01aea",
+   "strain_parsed": "WBI",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV645918.1",
+   "isolate_group": "Acinetobacter junii|N84",
+   "label": "Acinetobacter junii",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d09c50b5e4bf57c8631ad1d7619aee6",
+   "strain_parsed": "N84",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV645915.1",
+   "isolate_group": "Acinetobacter junii|N80",
+   "label": "Acinetobacter junii",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5dee63a7f5b9949ea3826ed7d2e6ed34",
+   "strain_parsed": "N80",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV645895.1",
+   "isolate_group": "Acinetobacter junii|N59",
+   "label": "Acinetobacter junii",
+   "length": 1232,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1232,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3023e4c833cba5fb63a759c4f56db82e",
+   "strain_parsed": "N59",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV645878.1",
+   "isolate_group": "Acinetobacter junii|N37",
+   "label": "Acinetobacter junii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c34be7b1fafe86ec44f9d3c0f62aff8e",
+   "strain_parsed": "N37",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV596652.1",
+   "isolate_group": "Acinetobacter junii|FBC24-103",
+   "label": "Acinetobacter junii",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f38e35c3b84e187e4476568168a08fc",
+   "strain_parsed": "FBC24-103",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV523275.1",
+   "isolate_group": "Acinetobacter junii|EU-PRN-61",
+   "label": "Acinetobacter junii",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11882d87c039168e7114d73de280cadf",
+   "strain_parsed": "EU-PRN-61",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PV147308.1",
+   "isolate_group": "Acinetobacter junii|CWFB04",
+   "label": "Acinetobacter junii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abe18fbb51eb925785e7525feda3ae99",
+   "strain_parsed": "CWFB04",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP086596.1",
+   "isolate_group": "Acinetobacter junii|COLMIS 280",
+   "label": "Acinetobacter junii",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25e076f3430a688abe1b9c0ef62431cb",
+   "strain_parsed": "COLMIS 280",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PQ849050.1",
+   "isolate_group": "Acinetobacter junii|MS5B",
+   "label": "Acinetobacter junii",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "766d0ed0619234df157ba5d157c04406",
+   "strain_parsed": "MS5B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PQ849049.1",
+   "isolate_group": "Acinetobacter junii|MS5A",
+   "label": "Acinetobacter junii",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91a2e0b485c2afc4bb3a7ee3809ac9c6",
+   "strain_parsed": "MS5A",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PQ836596.1",
+   "isolate_group": "Acinetobacter junii|CEMTC_4113",
+   "label": "Acinetobacter junii",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1e78d0165212e09a1ab129dc44ec872",
+   "strain_parsed": "CEMTC_4113",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PQ782685.1",
+   "isolate_group": "Acinetobacter junii|WT433",
+   "label": "Acinetobacter junii",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "273b68a82d9c1089e6f988ff5a233250",
+   "strain_parsed": "WT433",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PQ782684.1",
+   "isolate_group": "Acinetobacter junii|WT432",
+   "label": "Acinetobacter junii",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a1ec670e194aa7e9e83d255179952ea",
+   "strain_parsed": "WT432",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PQ327560.1",
+   "isolate_group": "Acinetobacter junii|EU-LRN-68",
+   "label": "Acinetobacter junii",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11882d87c039168e7114d73de280cadf",
+   "strain_parsed": "EU-LRN-68",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP572866.1",
+   "isolate_group": "Acinetobacter junii|Haikou20",
+   "label": "Acinetobacter junii",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b387bf21a07537c954f69269d405ec88",
+   "strain_parsed": "Haikou20",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP952600.1",
+   "isolate_group": "Acinetobacter junii|AV117",
+   "label": "Acinetobacter junii",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa40ee11f718c5064bfb20e476f520f4",
+   "strain_parsed": "AV117",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP952586.1",
+   "isolate_group": "Acinetobacter junii|AV88",
+   "label": "Acinetobacter junii",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d45057b7a0b9bb27e601a2322ceaec4",
+   "strain_parsed": "AV88",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP916764.1",
+   "isolate_group": "Acinetobacter junii|IS6",
+   "label": "Acinetobacter junii",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cffa6c72c5ec2ca647abd344ac608a6b",
+   "strain_parsed": "IS6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP859176.1",
+   "isolate_group": "Acinetobacter junii|St10",
+   "label": "Acinetobacter junii",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4c07f7411398735819c0c7db4fa68ca",
+   "strain_parsed": "St10",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP819514.1",
+   "isolate_group": "Acinetobacter junii|MHH_RU",
+   "label": "Acinetobacter junii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ac73581411e64f0e16a6e8668052fa3",
+   "strain_parsed": "MHH_RU",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP813604.1",
+   "isolate_group": "Acinetobacter junii|D2",
+   "label": "Acinetobacter junii",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "feef75bc26fc5523d0db192d6873742b",
+   "strain_parsed": "D2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP515011.1",
+   "isolate_group": "Acinetobacter junii|M04",
+   "label": "Acinetobacter junii",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27862e303c106a68c05e5285ea477fad",
+   "strain_parsed": "M04",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP467474.1",
+   "isolate_group": "Acinetobacter junii|CEMTC_4443",
+   "label": "Acinetobacter junii",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0041f1a3bec333b986c5723ea0b2b537",
+   "strain_parsed": "CEMTC_4443",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP439615.1",
+   "isolate_group": "Acinetobacter junii|CEMTC_1092",
+   "label": "Acinetobacter junii",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1e78d0165212e09a1ab129dc44ec872",
+   "strain_parsed": "CEMTC_1092",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP425889.1",
+   "isolate_group": "Acinetobacter junii|907RC_704F_",
+   "label": "Acinetobacter junii",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c68ccd96c208a0e7c09f4f0690d37ac",
+   "strain_parsed": "907RC_704F_",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "PP349650.1",
+   "isolate_group": "Acinetobacter junii|J1-22",
+   "label": "Acinetobacter junii",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae470e514957cd313dc4a9d4c6558265",
+   "strain_parsed": "J1-22",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON491122.1",
+   "isolate_group": "Acinetobacter junii|Cichlid T21",
+   "label": "Acinetobacter junii",
+   "length": 1299,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1299,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b34d3bf102b0b7374e06809674a927ea",
+   "strain_parsed": "Cichlid T21",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON491116.1",
+   "isolate_group": "Acinetobacter junii|Guppy T12",
+   "label": "Acinetobacter junii",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a66a4edcba4d4d35cbc3ce0826c919c4",
+   "strain_parsed": "Guppy T12",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON491093.1",
+   "isolate_group": "Acinetobacter junii|Rohu M24",
+   "label": "Acinetobacter junii",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b92a1c7d1b464e4174b25a705ef3319",
+   "strain_parsed": "Rohu M24",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON491034.1",
+   "isolate_group": "Acinetobacter junii|Swordtail M12",
+   "label": "Acinetobacter junii",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "740ef81bc8e31bb8fbfadd0ce168c42e",
+   "strain_parsed": "Swordtail M12",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON491003.1",
+   "isolate_group": "Acinetobacter junii|Catla C17",
+   "label": "Acinetobacter junii",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe446857027d0419c7387fb516914c63",
+   "strain_parsed": "Catla C17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OR844314.1",
+   "isolate_group": "Acinetobacter junii|seq G-5",
+   "label": "Acinetobacter junii",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92453b0690e8df252bfd69d3a9000c81",
+   "strain_parsed": "seq G-5",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OR690914.1",
+   "isolate_group": "Acinetobacter junii|260",
+   "label": "Acinetobacter junii",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25ee6c02c5636d8959eeaa542f628d7a",
+   "strain_parsed": "260",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OR512922.1",
+   "isolate_group": "Acinetobacter junii|LS/2023/05/01",
+   "label": "Acinetobacter junii",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b7b276eb78721c27d037809a0f35928",
+   "strain_parsed": "LS/2023/05/01",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OR512921.1",
+   "isolate_group": "Acinetobacter junii|TASQ/2023/05/02",
+   "label": "Acinetobacter junii",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d27cb0f27ae863989b1e59ebf2611b10",
+   "strain_parsed": "TASQ/2023/05/02",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OR399118.1",
+   "isolate_group": "Acinetobacter junii|G5",
+   "label": "Acinetobacter junii",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1f4b0491e008a1e5478a280aea9cc2e",
+   "strain_parsed": "G5",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OR229890.1",
+   "isolate_group": "Acinetobacter junii|B115",
+   "label": "Acinetobacter junii",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b0baaea68bd501807f452e5ff900ecf",
+   "strain_parsed": "B115",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OR133540.1",
+   "isolate_group": "Acinetobacter junii|QLN201710OPB4",
+   "label": "Acinetobacter junii",
+   "length": 1229,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1229,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a5f0615532903b30019a8bf33e9b322",
+   "strain_parsed": "QLN201710OPB4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ914307.1",
+   "isolate_group": "Acinetobacter junii|IPL/IH/B085",
+   "label": "Acinetobacter junii",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b13e3316ec197eb3882e0d09193a9a0",
+   "strain_parsed": "IPL/IH/B085",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ851933.1",
+   "isolate_group": "Acinetobacter junii|CEMTC_3914",
+   "label": "Acinetobacter junii",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37f0e162289f20613f7a7172751b00b2",
+   "strain_parsed": "CEMTC_3914",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ780946.1",
+   "isolate_group": "Acinetobacter junii|BASN67",
+   "label": "Acinetobacter junii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c00742d3c837260c9f7de772a45e40c",
+   "strain_parsed": "BASN67",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ780945.1",
+   "isolate_group": "Acinetobacter junii|BASN65",
+   "label": "Acinetobacter junii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5045d0458ea486129304c7f3f4e160cc",
+   "strain_parsed": "BASN65",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ780944.1",
+   "isolate_group": "Acinetobacter junii|BASN61",
+   "label": "Acinetobacter junii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5dec9eb6d5e411f8d370201a9e8c9a73",
+   "strain_parsed": "BASN61",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ780942.1",
+   "isolate_group": "Acinetobacter junii|BASN28",
+   "label": "Acinetobacter junii",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8d2e22a4f696abaa2507f2f790965c8",
+   "strain_parsed": "BASN28",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ753131.1",
+   "isolate_group": "Acinetobacter junii|E2-15",
+   "label": "Acinetobacter junii",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73631e40dd197c061100f1a461605209",
+   "strain_parsed": "E2-15",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MK779070.1",
+   "isolate_group": "Acinetobacter junii|JL4",
+   "label": "Acinetobacter junii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1438965c5d66d4e066c06911d69754c",
+   "strain_parsed": "JL4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OQ338570.1",
+   "isolate_group": "Acinetobacter junii|SHR4",
+   "label": "Acinetobacter junii",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16fc750a5abcfd0781814127175c0377",
+   "strain_parsed": "SHR4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OL454655.1",
+   "isolate_group": "Acinetobacter junii|Cichlid2",
+   "label": "Acinetobacter junii",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3ad0c68693ae0a42dd62726106e7439",
+   "strain_parsed": "Cichlid2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP835831.1",
+   "isolate_group": "Acinetobacter junii|XD020",
+   "label": "Acinetobacter junii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "959d8d29f19254c8cb2367cd8887ed48",
+   "strain_parsed": "XD020",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP835829.1",
+   "isolate_group": "Acinetobacter junii|XD021",
+   "label": "Acinetobacter junii",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2be8209fd1a7b823d06e9abf52e8076d",
+   "strain_parsed": "XD021",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP778692.1",
+   "isolate_group": "Acinetobacter junii|LB-Hg-HNA1-4",
+   "label": "Acinetobacter junii",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "020f02a3c077d1b5c29aae9dac78ceaa",
+   "strain_parsed": "LB-Hg-HNA1-4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP716186.1",
+   "isolate_group": "Acinetobacter junii|Z1729-2",
+   "label": "Acinetobacter junii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ac73581411e64f0e16a6e8668052fa3",
+   "strain_parsed": "Z1729-2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP658857.1",
+   "isolate_group": "Acinetobacter junii|FBC1167",
+   "label": "Acinetobacter junii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54ceca515aeb12434ccdd84a9ae893b6",
+   "strain_parsed": "FBC1167",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP646929.1",
+   "isolate_group": "Acinetobacter junii|E09",
+   "label": "Acinetobacter junii",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "769474124d48ea76979a334428003ee0",
+   "strain_parsed": "E09",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP603846.1",
+   "isolate_group": "Acinetobacter junii|FBC67",
+   "label": "Acinetobacter junii",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d980b735a7fd59b991b45b3eff5cd2c3",
+   "strain_parsed": "FBC67",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP457184.1",
+   "isolate_group": "Acinetobacter junii|DQ-3",
+   "label": "Acinetobacter junii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c1062d553719f32e2fd7fbc4e1201d7",
+   "strain_parsed": "DQ-3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP363646.1",
+   "isolate_group": "Acinetobacter junii|2A-10",
+   "label": "Acinetobacter junii",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23dcf22333ecb1d7f28553cbaf2cbe7e",
+   "strain_parsed": "2A-10",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP265396.1",
+   "isolate_group": "Acinetobacter junii|ISRKG01",
+   "label": "Acinetobacter junii",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1969c21a3d7a8bd5794c8dea7d4be66",
+   "strain_parsed": "ISRKG01",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP117265.1",
+   "isolate_group": "Acinetobacter junii|Z3",
+   "label": "Acinetobacter junii",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "feac6f167852ea66179f3143db805a43",
+   "strain_parsed": "Z3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OP093756.1",
+   "isolate_group": "Acinetobacter junii|TKRC3",
+   "label": "Acinetobacter junii",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2e2624fdfcb59d899baa33a0c13cf40",
+   "strain_parsed": "TKRC3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON799436.1",
+   "isolate_group": "Acinetobacter junii|Z 45",
+   "label": "Acinetobacter junii",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68b213862ba8d14e87f568ebdd57d628",
+   "strain_parsed": "Z 45",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON159574.1",
+   "isolate_group": "Acinetobacter junii|EU-WRP-41",
+   "label": "Acinetobacter junii",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8c58c89d2ca3bdff0e8c78dbfd1c8a4",
+   "strain_parsed": "EU-WRP-41",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "ON065765.1",
+   "isolate_group": "Acinetobacter junii|A2-1",
+   "label": "Acinetobacter junii",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b13e3316ec197eb3882e0d09193a9a0",
+   "strain_parsed": "A2-1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OK235615.1",
+   "isolate_group": "Acinetobacter junii|3-97",
+   "label": "Acinetobacter junii",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "532d7b458405f178d520184c7278fb49",
+   "strain_parsed": "3-97",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OK235606.1",
+   "isolate_group": "Acinetobacter junii|1-24",
+   "label": "Acinetobacter junii",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cdfe6970b8b253c23ce674d0cbdfe5b",
+   "strain_parsed": "1-24",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OM943020.1",
+   "isolate_group": "Acinetobacter junii|Dg27",
+   "label": "Acinetobacter junii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54618d64d1c796e207da341b2f67daae",
+   "strain_parsed": "Dg27",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW617890.1",
+   "isolate_group": "Acinetobacter junii|FO75",
+   "label": "Acinetobacter junii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce919f286d187fefaee645598fcd78f9",
+   "strain_parsed": "FO75",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OM234648.1",
+   "isolate_group": "Acinetobacter junii|C69",
+   "label": "Acinetobacter junii",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34434f85aa79eef0324b2a5d2972a887",
+   "strain_parsed": "C69",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OM232771.1",
+   "isolate_group": "Acinetobacter junii|C62",
+   "label": "Acinetobacter junii",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03822a5070d32ef851fb2b243a3eea5d",
+   "strain_parsed": "C62",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OL440728.1",
+   "isolate_group": "Acinetobacter junii|S_WK.AG21.011",
+   "label": "Acinetobacter junii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "381274a5cdf8f2b6a290fa6b0b44d5a4",
+   "strain_parsed": "S_WK.AG21.011",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "OK178932.1",
+   "isolate_group": "Acinetobacter junii|ZHG-1",
+   "label": "Acinetobacter junii",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64bdf0b32e14d810c0d3b8665f166111",
+   "strain_parsed": "ZHG-1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MZ976794.1",
+   "isolate_group": "Acinetobacter junii|B1",
+   "label": "Acinetobacter junii",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e1dfa3dee7c4d4074d086b27af050e2",
+   "strain_parsed": "B1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MZ430159.1",
+   "isolate_group": "Acinetobacter junii|EB13",
+   "label": "Acinetobacter junii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "eada5a44e59825de7cabc593840b7fcf",
+   "strain_parsed": "EB13",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW092383.1",
+   "isolate_group": "Acinetobacter junii|YZ16",
+   "label": "Acinetobacter junii",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8fa92508e45a92550f6669c3c95a738b",
+   "strain_parsed": "YZ16",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MZ540310.1",
+   "isolate_group": "Acinetobacter junii|P3",
+   "label": "Acinetobacter junii",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2166e8042ea4b6f5b76fc4c1f61e884c",
+   "strain_parsed": "P3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MZ467315.1",
+   "isolate_group": "Acinetobacter junii|NPAJ-1",
+   "label": "Acinetobacter junii",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07d485084e6cd47b8d8058cda151cd5d",
+   "strain_parsed": "NPAJ-1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT453936.1",
+   "isolate_group": "Acinetobacter junii|RB2-119",
+   "label": "Acinetobacter junii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54716fe1376f1a0f2c872700f1a90e40",
+   "strain_parsed": "RB2-119",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT453935.1",
+   "isolate_group": "Acinetobacter junii|RB2-080",
+   "label": "Acinetobacter junii",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db6a8c5b16727ef1d24dd0d62b4bb3b6",
+   "strain_parsed": "RB2-080",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MZ389068.1",
+   "isolate_group": "Acinetobacter junii|ZM06",
+   "label": "Acinetobacter junii",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "094f9b860c81fda59ef04c5d199704ba",
+   "strain_parsed": "ZM06",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MN809271.1",
+   "isolate_group": "Acinetobacter junii|JPG8",
+   "label": "Acinetobacter junii",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "554c23aff798d6eb6cb2ef721220e2cb",
+   "strain_parsed": "JPG8",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW888485.1",
+   "isolate_group": "Acinetobacter junii|HBU30212",
+   "label": "Acinetobacter junii",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c49340e4e36e223552d9c959ca84f10",
+   "strain_parsed": "HBU30212",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW888484.1",
+   "isolate_group": "Acinetobacter junii|HBU30211",
+   "label": "Acinetobacter junii",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a04d92ca3444b3592eae94444e729918",
+   "strain_parsed": "HBU30211",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW418196.1",
+   "isolate_group": "Acinetobacter junii|L1",
+   "label": "Acinetobacter junii",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "144e5997fcb904254381189bd173fd04",
+   "strain_parsed": "L1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW356830.1",
+   "isolate_group": "Acinetobacter junii|A-SD21",
+   "label": "Acinetobacter junii",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1400276faec0b1af1e6a9e4249e2495f",
+   "strain_parsed": "A-SD21",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW356829.1",
+   "isolate_group": "Acinetobacter junii|A-SD20",
+   "label": "Acinetobacter junii",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74888b0b7fa4913ba933c9fa88d575c2",
+   "strain_parsed": "A-SD20",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW301078.1",
+   "isolate_group": "Acinetobacter junii|CIFRI-AKSHG9",
+   "label": "Acinetobacter junii",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1784b98fd252f716a7a0c10923bac833",
+   "strain_parsed": "CIFRI-AKSHG9",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW255147.1",
+   "isolate_group": "Acinetobacter junii|CMCC(B)25150",
+   "label": "Acinetobacter junii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a00aedf675aa96ea69adb5f8dde082d9",
+   "strain_parsed": "CMCC(B)25150",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MK184296.1",
+   "isolate_group": "Acinetobacter junii|ATCC 17908",
+   "label": "Acinetobacter junii",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11882d87c039168e7114d73de280cadf",
+   "strain_parsed": "ATCC 17908",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MW055677.1",
+   "isolate_group": "Acinetobacter junii|GWM1",
+   "label": "Acinetobacter junii",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee706b35d89e49d681238bcaf5b5caa5",
+   "strain_parsed": "GWM1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT993631.1",
+   "isolate_group": "Acinetobacter junii|NA4-1",
+   "label": "Acinetobacter junii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97d6d7f43091f3257b313f86bd521189",
+   "strain_parsed": "NA4-1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT613873.1",
+   "isolate_group": "Acinetobacter junii|DKD",
+   "label": "Acinetobacter junii",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ff4212532b0e00d90b2c7673c2545f0",
+   "strain_parsed": "DKD",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT588850.1",
+   "isolate_group": "Acinetobacter junii|PPS-16",
+   "label": "Acinetobacter junii",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "850bcdb00a52ef88d269fec8572c19b1",
+   "strain_parsed": "PPS-16",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT588849.1",
+   "isolate_group": "Acinetobacter junii|PNP-5",
+   "label": "Acinetobacter junii",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "833760ea16f569f031a26a807f2635ba",
+   "strain_parsed": "PNP-5",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT588846.1",
+   "isolate_group": "Acinetobacter junii|PPS-3",
+   "label": "Acinetobacter junii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bae29b52aaef0d2df69a414523507a2f",
+   "strain_parsed": "PPS-3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT577366.1",
+   "isolate_group": "Acinetobacter junii|JST46",
+   "label": "Acinetobacter junii",
+   "length": 1250,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1250,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43ebd86abb9ba8e2a8dd031636798398",
+   "strain_parsed": "JST46",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT367859.1",
+   "isolate_group": "Acinetobacter junii|OsEp_A&N_30A17",
+   "label": "Acinetobacter junii",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1182ae7014df88c553e8400ee843a47",
+   "strain_parsed": "OsEp_A&N_30A17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT341807.1",
+   "isolate_group": "Acinetobacter junii|CHP13",
+   "label": "Acinetobacter junii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9c53bd7c026008310c5ecb14bea36b2",
+   "strain_parsed": "CHP13",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MT192364.1",
+   "isolate_group": "Acinetobacter junii|96LC23",
+   "label": "Acinetobacter junii",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "024f7b6133cdc60d366027a9943505ab",
+   "strain_parsed": "96LC23",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF462967.1",
+   "isolate_group": "Acinetobacter junii|65",
+   "label": "Acinetobacter junii",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8a6ddb244542ad8e0f0c698001b20bc",
+   "strain_parsed": "65",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF462955.1",
+   "isolate_group": "Acinetobacter junii|53",
+   "label": "Acinetobacter junii",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ece73b9a684300ac570ed3c0500c54f5",
+   "strain_parsed": "53",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MN581668.1",
+   "isolate_group": "Acinetobacter junii|4D_Anuja",
+   "label": "Acinetobacter junii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8062eb4c99cc12264130f5b363bb9944",
+   "strain_parsed": "4D_Anuja",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MH998021.1",
+   "isolate_group": "Acinetobacter junii|TLAJ 1",
+   "label": "Acinetobacter junii",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4adcd5a1824581de3b0ba7842cb4f55",
+   "strain_parsed": "TLAJ 1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MN421529.1",
+   "isolate_group": "Acinetobacter junii|SR6-12-2",
+   "label": "Acinetobacter junii",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cbcb7407f507ebc9d30ec4fe97c76081",
+   "strain_parsed": "SR6-12-2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MN386236.1",
+   "isolate_group": "Acinetobacter junii|wz-17",
+   "label": "Acinetobacter junii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fa4151517eb1031f65cc898cb7de98a",
+   "strain_parsed": "wz-17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MN250319.1",
+   "isolate_group": "Acinetobacter junii|15B0D1-A2",
+   "label": "Acinetobacter junii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0e2f79e4d8eff307b56f918a326f2de",
+   "strain_parsed": "15B0D1-A2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MN197761.1",
+   "isolate_group": "Acinetobacter junii|13-Bandar Abbas",
+   "label": "Acinetobacter junii",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a473c8d2a181254660eb450eb7c9d935",
+   "strain_parsed": "13-Bandar Abbas",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MN180840.1",
+   "isolate_group": "Acinetobacter junii|ESM23",
+   "label": "Acinetobacter junii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "878c4b4552ef283a9276f1b8886d405b",
+   "strain_parsed": "ESM23",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "NR_119360.1",
+   "isolate_group": "Acinetobacter junii|Mannheim 2723/59",
+   "label": "Acinetobacter junii",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b84390512764887b67da604279249378",
+   "strain_parsed": "Mannheim 2723/59",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "NR_117623.1",
+   "isolate_group": "Acinetobacter junii|ATCC 17908",
+   "label": "Acinetobacter junii",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11882d87c039168e7114d73de280cadf",
+   "strain_parsed": "ATCC 17908",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "NR_026208.1",
+   "isolate_group": "Acinetobacter junii|DSM 6964",
+   "label": "Acinetobacter junii",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1580e3c8ff02aa8e079435488b4e2a23",
+   "strain_parsed": "DSM 6964",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MK426830.1",
+   "isolate_group": "Acinetobacter junii|koi9",
+   "label": "Acinetobacter junii",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf07d0d6e2239aa3accf4156e885bd18",
+   "strain_parsed": "koi9",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MK418695.1",
+   "isolate_group": "Acinetobacter junii|DWS3",
+   "label": "Acinetobacter junii",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2982689387bd2279e2bc9b991813c384",
+   "strain_parsed": "DWS3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MK208521.1",
+   "isolate_group": "Acinetobacter junii|CS3",
+   "label": "Acinetobacter junii",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03207f22852d3308fc5841487594316e",
+   "strain_parsed": "CS3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MK089549.1",
+   "isolate_group": "Acinetobacter junii|FC2961",
+   "label": "Acinetobacter junii",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5b3c4eef7cdece2fa967ff5419caa6c",
+   "strain_parsed": "FC2961",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MK053916.1",
+   "isolate_group": "Acinetobacter junii|LH-1-1",
+   "label": "Acinetobacter junii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c83953bbf32baeb769c645b21f619a20",
+   "strain_parsed": "LH-1-1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY006113.1",
+   "isolate_group": "Acinetobacter junii|LH4",
+   "label": "Acinetobacter junii",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74fc46fca3eda7918640dd9d4056c002",
+   "strain_parsed": "LH4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MH532493.1",
+   "isolate_group": "Acinetobacter junii|FC2961",
+   "label": "Acinetobacter junii",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85f72b824c26b24b2ac3d88834b0310c",
+   "strain_parsed": "FC2961",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF681999.1",
+   "isolate_group": "Acinetobacter junii|F27",
+   "label": "Acinetobacter junii",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf07d0d6e2239aa3accf4156e885bd18",
+   "strain_parsed": "F27",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF681990.1",
+   "isolate_group": "Acinetobacter junii|F17",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61d48b189cc53cf7d5622fe99b1f0124",
+   "strain_parsed": "F17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF681986.1",
+   "isolate_group": "Acinetobacter junii|F13",
+   "label": "Acinetobacter junii",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b9dbb476f5071a2a8cccb922343a3eb",
+   "strain_parsed": "F13",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF478980.1",
+   "isolate_group": "Acinetobacter junii|NT-15",
+   "label": "Acinetobacter junii",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c095a22076db145b0e79758a7335dc16",
+   "strain_parsed": "NT-15",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF078630.1",
+   "isolate_group": "Acinetobacter junii|PDB-13",
+   "label": "Acinetobacter junii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fa38fe54ac519af6b7c2ad317d914af",
+   "strain_parsed": "PDB-13",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MH169326.1",
+   "isolate_group": "Acinetobacter junii|WAB2193",
+   "label": "Acinetobacter junii",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a23d7f6787b1aa712ffe033f004f33a",
+   "strain_parsed": "WAB2193",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MH169319.1",
+   "isolate_group": "Acinetobacter junii|WAB2249",
+   "label": "Acinetobacter junii",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "070163e32025f1f54e863cc7432591da",
+   "strain_parsed": "WAB2249",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MH021662.1",
+   "isolate_group": "Acinetobacter junii|YUS09 MCC 3100",
+   "label": "Acinetobacter junii",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "378c1f3086b876dd6c7e733409794d0b",
+   "strain_parsed": "YUS09 MCC 3100",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MH021658.1",
+   "isolate_group": "Acinetobacter junii|YU36SC2 MCC 3096",
+   "label": "Acinetobacter junii",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f30871f8bfcb7dedff9e504f571efc7",
+   "strain_parsed": "YU36SC2 MCC 3096",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG953303.1",
+   "isolate_group": "Acinetobacter junii|CR002",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80b827c535aa88e6273b2cb238654929",
+   "strain_parsed": "CR002",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG917740.1",
+   "isolate_group": "Acinetobacter junii|NP1",
+   "label": "Acinetobacter junii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "230f8ca5d22af8a361796faaf234a374",
+   "strain_parsed": "NP1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG871237.1",
+   "isolate_group": "Acinetobacter junii|FC1387",
+   "label": "Acinetobacter junii",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0664de8d0b4e64b0ea1169c915b837fe",
+   "strain_parsed": "FC1387",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF185211.1",
+   "isolate_group": "Acinetobacter junii|F5",
+   "label": "Acinetobacter junii",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0abffa3a83ecea517d375a4f40596b1",
+   "strain_parsed": "F5",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY495214.1",
+   "isolate_group": "Acinetobacter junii|CGAPGPBAS-041",
+   "label": "Acinetobacter junii",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c1c90e71eb866a67754bf413fc5c05d",
+   "strain_parsed": "CGAPGPBAS-041",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG551868.1",
+   "isolate_group": "Acinetobacter junii|KUPH6",
+   "label": "Acinetobacter junii",
+   "length": 1241,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1241,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac93881a1cf49ea93b7247a850d196b8",
+   "strain_parsed": "KUPH6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231230.1",
+   "isolate_group": "Acinetobacter junii|RBT31",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eeb057779f10cd4b8353611996fc8ad6",
+   "strain_parsed": "RBT31",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231194.1",
+   "isolate_group": "Acinetobacter junii|IBT40",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT40",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231193.1",
+   "isolate_group": "Acinetobacter junii|IBT39",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT39",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231192.1",
+   "isolate_group": "Acinetobacter junii|IBT36",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT36",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231191.1",
+   "isolate_group": "Acinetobacter junii|IBT33",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT33",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231190.1",
+   "isolate_group": "Acinetobacter junii|IBT31",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT31",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231189.1",
+   "isolate_group": "Acinetobacter junii|IBT30",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT30",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231188.1",
+   "isolate_group": "Acinetobacter junii|IBT29",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT29",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG231187.1",
+   "isolate_group": "Acinetobacter junii|IBT27",
+   "label": "Acinetobacter junii",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4788b8d4e5aab235f5fa19ffe6f6d20b",
+   "strain_parsed": "IBT27",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MG011589.1",
+   "isolate_group": "Acinetobacter junii|MnW1201007",
+   "label": "Acinetobacter junii",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc04184805b8a030473d7a29f5f9ef3c",
+   "strain_parsed": "MnW1201007",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY703219.1",
+   "isolate_group": "Acinetobacter junii|NK10",
+   "label": "Acinetobacter junii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ef8c0a49d51f0ae02c799a29af023be",
+   "strain_parsed": "NK10",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY049895.1",
+   "isolate_group": "Acinetobacter junii|LZH-XX6",
+   "label": "Acinetobacter junii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1f2e66275ee378762d97587470f9b2d",
+   "strain_parsed": "LZH-XX6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY049892.1",
+   "isolate_group": "Acinetobacter junii|LZH-X15",
+   "label": "Acinetobacter junii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa87eeeef3f19bab1dcd50f25374615d",
+   "strain_parsed": "LZH-X15",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF426266.1",
+   "isolate_group": "Acinetobacter junii|RR024",
+   "label": "Acinetobacter junii",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55551b677a79ede497c32e1b7708c4ec",
+   "strain_parsed": "RR024",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF426265.1",
+   "isolate_group": "Acinetobacter junii|RR016",
+   "label": "Acinetobacter junii",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c5fe79b11cbf15d4c11431e3bb3726b",
+   "strain_parsed": "RR016",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF426264.1",
+   "isolate_group": "Acinetobacter junii|RR012",
+   "label": "Acinetobacter junii",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f3ff986f9a07e7f658c722a840176b6",
+   "strain_parsed": "RR012",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF426263.1",
+   "isolate_group": "Acinetobacter junii|RR011",
+   "label": "Acinetobacter junii",
+   "length": 1271,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1271,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e866187db47aae062dd3d6e3b9bfe5d",
+   "strain_parsed": "RR011",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF426262.1",
+   "isolate_group": "Acinetobacter junii|RR008",
+   "label": "Acinetobacter junii",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1c1a08be31abc6c41819d3e3f594894",
+   "strain_parsed": "RR008",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF426261.1",
+   "isolate_group": "Acinetobacter junii|RR007",
+   "label": "Acinetobacter junii",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99e30de34c7935f99eb04e6e43c96209",
+   "strain_parsed": "RR007",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "LC314651.1",
+   "isolate_group": "Acinetobacter junii|LC314651.1",
+   "label": "Acinetobacter junii",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7efa52443ecfa5cb9c1aa7ac91deeffc",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY418004.1",
+   "isolate_group": "Acinetobacter junii|SB132",
+   "label": "Acinetobacter junii",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "678a14d53601e75e12e372dae9a7de6d",
+   "strain_parsed": "SB132",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF101155.1",
+   "isolate_group": "Acinetobacter junii|ZJG-12",
+   "label": "Acinetobacter junii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4c18cd5baf4adcf17bd7e6c4de84a60",
+   "strain_parsed": "ZJG-12",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF101070.1",
+   "isolate_group": "Acinetobacter junii|DJG-3",
+   "label": "Acinetobacter junii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "905c6eb73eccd87b923b59e319721b2d",
+   "strain_parsed": "DJG-3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "MF164027.1",
+   "isolate_group": "Acinetobacter junii|OTU-a6",
+   "label": "Acinetobacter junii",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f3444ab19293f5df7469a6100b04172",
+   "strain_parsed": "OTU-a6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY848852.1",
+   "isolate_group": "Acinetobacter junii|ND",
+   "label": "Acinetobacter junii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90ca544b4744aafd1a136377bac31ece",
+   "strain_parsed": "ND",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY767485.1",
+   "isolate_group": "Acinetobacter junii|JX16092",
+   "label": "Acinetobacter junii",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07d485084e6cd47b8d8058cda151cd5d",
+   "strain_parsed": "JX16092",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY660593.1",
+   "isolate_group": "Acinetobacter junii|PZS_B04",
+   "label": "Acinetobacter junii",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d7d244e5666c8f6d328670835e7da86",
+   "strain_parsed": "PZS_B04",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KU725734.1",
+   "isolate_group": "Acinetobacter junii|ASH01",
+   "label": "Acinetobacter junii",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8d20b507e14edef2112d71705306a0e",
+   "strain_parsed": "ASH01",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY458536.1",
+   "isolate_group": "Acinetobacter junii|KBO11",
+   "label": "Acinetobacter junii",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7bd48d8e8a59c671f909199f07b3a7ab",
+   "strain_parsed": "KBO11",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KU922244.1",
+   "isolate_group": "Acinetobacter junii|H70",
+   "label": "Acinetobacter junii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69fa1a4c0d53d19598bdae8069bb4bb1",
+   "strain_parsed": "H70",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY405840.1",
+   "isolate_group": "Acinetobacter junii|ANT_15",
+   "label": "Acinetobacter junii",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ea07a5a8c19c03e9801b777191e5241",
+   "strain_parsed": "ANT_15",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY072961.1",
+   "isolate_group": "Acinetobacter junii|BP 25",
+   "label": "Acinetobacter junii",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da13e27450bd4fdfec40b0064b4bb324",
+   "strain_parsed": "BP 25",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KY120958.1",
+   "isolate_group": "Acinetobacter junii|ZJ1",
+   "label": "Acinetobacter junii",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "503c851e21264d1b902cc5b2084c6236",
+   "strain_parsed": "ZJ1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB862152.1",
+   "isolate_group": "Acinetobacter junii|AB862152.1",
+   "label": "Acinetobacter junii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fe210a962fe9695de51af249f4529921",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB862150.1",
+   "isolate_group": "Acinetobacter junii|AB862150.1",
+   "label": "Acinetobacter junii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cc8817d3b50f8a37390ec411afed21a8",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "KR061893.1",
+   "isolate_group": "Acinetobacter junii|MV10",
+   "label": "Acinetobacter junii",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "336269de61d5c4d9cdb56c267742a1af",
+   "strain_parsed": "MV10",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KR061890.1",
+   "isolate_group": "Acinetobacter junii|MV13",
+   "label": "Acinetobacter junii",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5fe7a9abf443ad53ef16cbcf413e7597",
+   "strain_parsed": "MV13",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KX058411.1",
+   "isolate_group": "Acinetobacter junii|B2w",
+   "label": "Acinetobacter junii",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a53d8ce68ddc7be2319ddd45d3e76f4",
+   "strain_parsed": "B2w",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KP763473.1",
+   "isolate_group": "Acinetobacter junii|127",
+   "label": "Acinetobacter junii",
+   "length": 1226,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1226,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4b3ab4829870ff4ba6fd5a1dd603ad0",
+   "strain_parsed": "127",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KP170506.1",
+   "isolate_group": "Acinetobacter junii|5S1",
+   "label": "Acinetobacter junii",
+   "length": 1270,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1270,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78dff6bd249f925db9afa8d9aaed9688",
+   "strain_parsed": "5S1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KT946907.1",
+   "isolate_group": "Acinetobacter junii|B6",
+   "label": "Acinetobacter junii",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "KSWY",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2546d61d8ff4c4c1097830a344919de",
+   "strain_parsed": "B6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KU844044.1",
+   "isolate_group": "Acinetobacter junii|KMDH2",
+   "label": "Acinetobacter junii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3a71f83cb6ba04938044f6bb914423d",
+   "strain_parsed": "KMDH2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KT387356.1",
+   "isolate_group": "Acinetobacter junii|CL_122",
+   "label": "Acinetobacter junii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe210a962fe9695de51af249f4529921",
+   "strain_parsed": "CL_122",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC963028.2",
+   "isolate_group": "Acinetobacter junii|H8",
+   "label": "Acinetobacter junii",
+   "length": 1204,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1204,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c931d6d97359a5a736565d0e77b9630",
+   "strain_parsed": "H8",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ147092.1",
+   "isolate_group": "Acinetobacter junii|OTU-e4",
+   "label": "Acinetobacter junii",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c269cbc445ecfee928eb440288b6380b",
+   "strain_parsed": "OTU-e4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ147085.1",
+   "isolate_group": "Acinetobacter junii|OTU-c17",
+   "label": "Acinetobacter junii",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37c7d2bbaabd72c2021dd8158a245186",
+   "strain_parsed": "OTU-c17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ147060.1",
+   "isolate_group": "Acinetobacter junii|OTU-a6",
+   "label": "Acinetobacter junii",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "902e17f9f2491a076fe75a7726b5f91b",
+   "strain_parsed": "OTU-a6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KT273324.1",
+   "isolate_group": "Acinetobacter junii|AZ-4",
+   "label": "Acinetobacter junii",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4275116f755ac3bd129b02688ccf6ac0",
+   "strain_parsed": "AZ-4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KT720180.1",
+   "isolate_group": "Acinetobacter junii|W8B_2",
+   "label": "Acinetobacter junii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0adce8dd8e54a27d04d1e28d4cfd29df",
+   "strain_parsed": "W8B_2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "HM030746.1",
+   "isolate_group": "Acinetobacter junii|M-3",
+   "label": "Acinetobacter junii",
+   "length": 1531,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1531,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a69dad58a4733ddf0375c014e3ffeb8",
+   "strain_parsed": "M-3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "HM030745.1",
+   "isolate_group": "Acinetobacter junii|M-1",
+   "label": "Acinetobacter junii",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24897c6989c7dda9b83183aab6dd0512",
+   "strain_parsed": "M-1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KR809375.1",
+   "isolate_group": "Acinetobacter junii|KR809375.1",
+   "label": "Acinetobacter junii",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0399e7fb5d801b79ecfd9922078e8941",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "KT763370.1",
+   "isolate_group": "Acinetobacter junii|BD",
+   "label": "Acinetobacter junii",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f952155f186fb53c94a4a92a5470e142",
+   "strain_parsed": "BD",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KT260967.1",
+   "isolate_group": "Acinetobacter junii|RCB755",
+   "label": "Acinetobacter junii",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c5d4b72a381e2f2baff0fdab3c13bc1",
+   "strain_parsed": "RCB755",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KR024664.1",
+   "isolate_group": "Acinetobacter junii|IR8",
+   "label": "Acinetobacter junii",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1fe8e8516c89f491f0271a6ebbaa000",
+   "strain_parsed": "IR8",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "LC041161.1",
+   "isolate_group": "Acinetobacter junii|LC041161.1",
+   "label": "Acinetobacter junii",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "504338959d1d2564306b1e715e455a53",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "KT630871.1",
+   "isolate_group": "Acinetobacter junii|CH005",
+   "label": "Acinetobacter junii",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7e31862a4988441294e388d8cd0047a",
+   "strain_parsed": "CH005",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "GU593616.1",
+   "isolate_group": "Acinetobacter junii|1-D-2",
+   "label": "Acinetobacter junii",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9282fa1b4cd0efb65fd53c4fd829c3ba",
+   "strain_parsed": "1-D-2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KP284268.1",
+   "isolate_group": "Acinetobacter junii|Pb1",
+   "label": "Acinetobacter junii",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dee818c478319a317770f647602f1cdf",
+   "strain_parsed": "Pb1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KP257784.1",
+   "isolate_group": "Acinetobacter junii|N4_BW",
+   "label": "Acinetobacter junii",
+   "length": 1270,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1270,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71b8b652aee32576f9337361ea3d3a27",
+   "strain_parsed": "N4_BW",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KP100325.1",
+   "isolate_group": "Acinetobacter junii|VITSSJ",
+   "label": "Acinetobacter junii",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c87d98342a4db9a5f3e3c64a486d579a",
+   "strain_parsed": "VITSSJ",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "LC014149.1",
+   "isolate_group": "Acinetobacter junii|LC014149.1",
+   "label": "Acinetobacter junii",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7c2c8bd6db13a6649886fbd866021b84",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "KM281504.1",
+   "isolate_group": "Acinetobacter junii|555",
+   "label": "Acinetobacter junii",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e9010d49ea6f809c49adcad6057ceb5",
+   "strain_parsed": "555",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KM265120.1",
+   "isolate_group": "Acinetobacter junii|A2(1)",
+   "label": "Acinetobacter junii",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9dcb89df4c13ec3413f343e7d05bfd5",
+   "strain_parsed": "A2(1)",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KM113033.1",
+   "isolate_group": "Acinetobacter junii|NR_76",
+   "label": "Acinetobacter junii",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b87f87a0f572cd46a06127ed498fc01b",
+   "strain_parsed": "NR_76",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "JX840368.1",
+   "isolate_group": "Acinetobacter junii|CCNWQLS2",
+   "label": "Acinetobacter junii",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6f8c9d6470054ed28766f18e4e832f2",
+   "strain_parsed": "CCNWQLS2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ620866.1",
+   "isolate_group": "Acinetobacter junii|CYRH16",
+   "label": "Acinetobacter junii",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd585f0d8357d9dbcb1465414db5a681",
+   "strain_parsed": "CYRH16",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ620864.1",
+   "isolate_group": "Acinetobacter junii|CYRH17",
+   "label": "Acinetobacter junii",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fb94fb226f098e7f6a7a27a2668583d",
+   "strain_parsed": "CYRH17",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806516.1",
+   "isolate_group": "Acinetobacter junii|T-B9B",
+   "label": "Acinetobacter junii",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d125a3ee403f4fc54dd7503cb661da0",
+   "strain_parsed": "T-B9B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806506.1",
+   "isolate_group": "Acinetobacter junii|C-X3B",
+   "label": "Acinetobacter junii",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3dcb72a4b92efa8b16d23d572fdc315",
+   "strain_parsed": "C-X3B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806481.1",
+   "isolate_group": "Acinetobacter junii|C-X17B",
+   "label": "Acinetobacter junii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "170fee3ebe19ba9bf54699ee551c200a",
+   "strain_parsed": "C-X17B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806460.1",
+   "isolate_group": "Acinetobacter junii|T-B7B",
+   "label": "Acinetobacter junii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9cc4261a4f76bddc251394c8b28de64",
+   "strain_parsed": "T-B7B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806410.1",
+   "isolate_group": "Acinetobacter junii|S-X14B",
+   "label": "Acinetobacter junii",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5a2a6865b5de99dd215d1902c348c9f",
+   "strain_parsed": "S-X14B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806400.1",
+   "isolate_group": "Acinetobacter junii|S-B1B",
+   "label": "Acinetobacter junii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e491ef965caf354dd003615dd55bd1d",
+   "strain_parsed": "S-B1B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806388.1",
+   "isolate_group": "Acinetobacter junii|S-X10B",
+   "label": "Acinetobacter junii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77e5a648e45364249b76fb54aae9e5b8",
+   "strain_parsed": "S-X10B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806345.1",
+   "isolate_group": "Acinetobacter junii|T-X7A",
+   "label": "Acinetobacter junii",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e592de697cdfb0694422bb1ba9a24b9",
+   "strain_parsed": "T-X7A",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806328.1",
+   "isolate_group": "Acinetobacter junii|T-X3D",
+   "label": "Acinetobacter junii",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8d20b507e14edef2112d71705306a0e",
+   "strain_parsed": "T-X3D",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ806322.1",
+   "isolate_group": "Acinetobacter junii|T-X2B",
+   "label": "Acinetobacter junii",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d380ac0482dfebb4ba009e65a9c9fb76",
+   "strain_parsed": "T-X2B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ573528.1",
+   "isolate_group": "Acinetobacter junii|16-6",
+   "label": "Acinetobacter junii",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7812bbfd5d0c7f2791c918b570a88cea",
+   "strain_parsed": "16-6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KF270892.1",
+   "isolate_group": "Acinetobacter junii|VA2",
+   "label": "Acinetobacter junii",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45108b55af512d199e2dd926e6b7850e",
+   "strain_parsed": "VA2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC900895.1",
+   "isolate_group": "Acinetobacter junii|IBL-3",
+   "label": "Acinetobacter junii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f59ab2aa345c9500d88bc892c58e48a5",
+   "strain_parsed": "IBL-3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KJ174319.1",
+   "isolate_group": "Acinetobacter junii|GAC 16.2",
+   "label": "Acinetobacter junii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb75445b7300b36fe777d856a31a4942",
+   "strain_parsed": "GAC 16.2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KF856286.1",
+   "isolate_group": "Acinetobacter junii|ESR1",
+   "label": "Acinetobacter junii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9470c9425649762ad7a1236e52c15fd6",
+   "strain_parsed": "ESR1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "JN644576.1",
+   "isolate_group": "Acinetobacter junii|NB5_3B",
+   "label": "Acinetobacter junii",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "283f1d3b6623c15df6dc3ae2d8415f6c",
+   "strain_parsed": "NB5_3B",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "JQ995479.1",
+   "isolate_group": "Acinetobacter junii|ICS6",
+   "label": "Acinetobacter junii",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08dbdde7e40fe631deb021d9411d04e6",
+   "strain_parsed": "ICS6",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB859669.1",
+   "isolate_group": "Acinetobacter junii|AB859669.1",
+   "label": "Acinetobacter junii",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7c244ffc88b4d4534351e21df6136397",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB860303.1",
+   "isolate_group": "Acinetobacter junii|AB860303.1",
+   "label": "Acinetobacter junii",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7c244ffc88b4d4534351e21df6136397",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "KF588350.1",
+   "isolate_group": "Acinetobacter junii|FA10",
+   "label": "Acinetobacter junii",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1654ccb0325ea4ed226138ae7ef8ac28",
+   "strain_parsed": "FA10",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC900373.1",
+   "isolate_group": "Acinetobacter junii|F02-115.1_JO",
+   "label": "Acinetobacter junii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26cbd100913aa78b4db616f4447ec4ff",
+   "strain_parsed": "F02-115.1_JO",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC958580.1",
+   "isolate_group": "Acinetobacter junii|NB2012",
+   "label": "Acinetobacter junii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc8817d3b50f8a37390ec411afed21a8",
+   "strain_parsed": "NB2012",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KF055000.1",
+   "isolate_group": "Acinetobacter junii|IARI-JR-49",
+   "label": "Acinetobacter junii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14c2ff06424fbd78333ae54d8f78422c",
+   "strain_parsed": "IARI-JR-49",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB819854.1",
+   "isolate_group": "Acinetobacter junii|AB819854.1",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d92a913aaaf0fdef9f9726071e30811",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB819850.1",
+   "isolate_group": "Acinetobacter junii|AB819850.1",
+   "label": "Acinetobacter junii",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6949b104521e3b24486c9040bfa90c85",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB819371.1",
+   "isolate_group": "Acinetobacter junii|AB819371.1",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d92a913aaaf0fdef9f9726071e30811",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB819367.1",
+   "isolate_group": "Acinetobacter junii|AB819367.1",
+   "label": "Acinetobacter junii",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6949b104521e3b24486c9040bfa90c85",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB818655.1",
+   "isolate_group": "Acinetobacter junii|AB818655.1",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d92a913aaaf0fdef9f9726071e30811",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB735487.1",
+   "isolate_group": "Acinetobacter junii|AB735487.1",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d92a913aaaf0fdef9f9726071e30811",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC492094.1",
+   "isolate_group": "Acinetobacter junii|V7",
+   "label": "Acinetobacter junii",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bcc664e1ac28443eaecaac2c27e325a7",
+   "strain_parsed": "V7",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC161902.1",
+   "isolate_group": "Acinetobacter junii|CL2120",
+   "label": "Acinetobacter junii",
+   "length": 1221,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1221,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73da286ad82d1d84558b07293c7d7b9f",
+   "strain_parsed": "CL2120",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC422717.1",
+   "isolate_group": "Acinetobacter junii|zhy45",
+   "label": "Acinetobacter junii",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7360b7da83f0d9b48ce0551f7eb227e2",
+   "strain_parsed": "zhy45",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC422701.1",
+   "isolate_group": "Acinetobacter junii|zhy29",
+   "label": "Acinetobacter junii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8284466fcfea4bf1607071f28c0e9b6",
+   "strain_parsed": "zhy29",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "KC422700.1",
+   "isolate_group": "Acinetobacter junii|zhy28",
+   "label": "Acinetobacter junii",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7790e36694e3a0d9dc2a2b9460ca7674",
+   "strain_parsed": "zhy28",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB777646.1",
+   "isolate_group": "Acinetobacter junii|AB777646.1",
+   "label": "Acinetobacter junii",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e701e4eed687b753c39b0a76c3981363",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB777645.1",
+   "isolate_group": "Acinetobacter junii|AB777645.1",
+   "label": "Acinetobacter junii",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "504338959d1d2564306b1e715e455a53",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB720155.1",
+   "isolate_group": "Acinetobacter junii|AB720155.1",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d92a913aaaf0fdef9f9726071e30811",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "AB720154.1",
+   "isolate_group": "Acinetobacter junii|AB720154.1",
+   "label": "Acinetobacter junii",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6949b104521e3b24486c9040bfa90c85",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "JX897058.1",
+   "isolate_group": "Acinetobacter junii|TC-3",
+   "label": "Acinetobacter junii",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43604f2d06d7e6eb85efff6a810b1d57",
+   "strain_parsed": "TC-3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "JX307680.1",
+   "isolate_group": "Acinetobacter junii|VITMCD3",
+   "label": "Acinetobacter junii",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bcc664e1ac28443eaecaac2c27e325a7",
+   "strain_parsed": "VITMCD3",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "FJ607355.1",
+   "isolate_group": "Acinetobacter junii|SeaH-As6s",
+   "label": "Acinetobacter junii",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0582c2a7440168de258f10a5576438b0",
+   "strain_parsed": "SeaH-As6s",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EU821339.1",
+   "isolate_group": "Acinetobacter junii|EU821339.1",
+   "label": "Acinetobacter junii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "MS",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7042ab5946ede7af5a3b46a6bab5baf6",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "JX015372.1",
+   "isolate_group": "Acinetobacter junii|SDH-2",
+   "label": "Acinetobacter junii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07197b7515827c233d4ae65a1042869e",
+   "strain_parsed": "SDH-2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "FJ544395.1",
+   "isolate_group": "Acinetobacter junii|tu13",
+   "label": "Acinetobacter junii",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "daedd8863a13cec945f747428b06d784",
+   "strain_parsed": "tu13",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "FJ544392.1",
+   "isolate_group": "Acinetobacter junii|tu7-2",
+   "label": "Acinetobacter junii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27d396fe58dbadf2afeadfd295b65743",
+   "strain_parsed": "tu7-2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "FJ544374.1",
+   "isolate_group": "Acinetobacter junii|st26",
+   "label": "Acinetobacter junii",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f31a4fde7cbeac17e648c82e6c8b8368",
+   "strain_parsed": "st26",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "FJ544340.1",
+   "isolate_group": "Acinetobacter junii|824",
+   "label": "Acinetobacter junii",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7f1e3ce417254ef366bdc1bdd2ccf9b",
+   "strain_parsed": "824",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "GQ927169.1",
+   "isolate_group": "Acinetobacter junii|Z3-18",
+   "label": "Acinetobacter junii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "543cf0f30cac18bf94f5618596f16ec5",
+   "strain_parsed": "Z3-18",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "JN002386.1",
+   "isolate_group": "Acinetobacter junii|RCTy4",
+   "label": "Acinetobacter junii",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73bc56b8b9ebca1ed6d4cbf5b6293321",
+   "strain_parsed": "RCTy4",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "GU969042.1",
+   "isolate_group": "Acinetobacter junii|DA2",
+   "label": "Acinetobacter junii",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "138ae1fa23c1785dbd841904954de553",
+   "strain_parsed": "DA2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "JF915345.1",
+   "isolate_group": "Acinetobacter junii|NW123",
+   "label": "Acinetobacter junii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d92a913aaaf0fdef9f9726071e30811",
+   "strain_parsed": "NW123",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "HQ851065.1",
+   "isolate_group": "Acinetobacter junii|NBY48",
+   "label": "Acinetobacter junii",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2691b5e30e18d0a726cee9a43ea6c47",
+   "strain_parsed": "NBY48",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AF509828.1",
+   "isolate_group": "Acinetobacter junii|AF509828.1",
+   "label": "Acinetobacter junii",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1a7f06775a9022f778ad94b93c64c7b1",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "HQ439505.1",
+   "isolate_group": "Acinetobacter junii|PT32a",
+   "label": "Acinetobacter junii",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f56d2dce50f119f8f2e0089910354cb8",
+   "strain_parsed": "PT32a",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EU661693.1",
+   "isolate_group": "Acinetobacter junii|NBRAJG71",
+   "label": "Acinetobacter junii",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d4fd26b6494c605abb89569615cb704",
+   "strain_parsed": "NBRAJG71",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "HQ154562.1",
+   "isolate_group": "Acinetobacter junii|R7-5C",
+   "label": "Acinetobacter junii",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6949b104521e3b24486c9040bfa90c85",
+   "strain_parsed": "R7-5C",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "HM137727.1",
+   "isolate_group": "Acinetobacter junii|WS14",
+   "label": "Acinetobacter junii",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d74b94f227077b46615407a7cab1686",
+   "strain_parsed": "WS14",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "FJ889443.1",
+   "isolate_group": "Acinetobacter junii|Yu",
+   "label": "Acinetobacter junii",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c9472612451c74192877a86ae6157a8",
+   "strain_parsed": "Yu",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EU604241.1",
+   "isolate_group": "Acinetobacter junii|jfly-01",
+   "label": "Acinetobacter junii",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26c4e10fe4b2d8533b77a29ee2f2c168",
+   "strain_parsed": "jfly-01",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EU841484.1",
+   "isolate_group": "Acinetobacter junii|437",
+   "label": "Acinetobacter junii",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9ebfdfa87b41718dbda02f647bba6ce",
+   "strain_parsed": "437",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EF532910.1",
+   "isolate_group": "Acinetobacter junii|CECRI-12/07",
+   "label": "Acinetobacter junii",
+   "length": 1588,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1588,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92e9c98a80068a0f31fe6f88c864db69",
+   "strain_parsed": "CECRI-12/07",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EF178436.1",
+   "isolate_group": "Acinetobacter junii|2R11",
+   "label": "Acinetobacter junii",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65d49ea6f669f54862946491f0320b74",
+   "strain_parsed": "2R11",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AY881242.1",
+   "isolate_group": "Acinetobacter junii|SCH0409",
+   "label": "Acinetobacter junii",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "46201b73be3be91ef3909a522391396c",
+   "strain_parsed": "SCH0409",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AF417863.1",
+   "isolate_group": "Acinetobacter junii|AF417863.1",
+   "label": "Acinetobacter junii",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "12a20c424f145cf9a4bd09c457ae42ab",
+   "strain_parsed": null,
+   "taxid": "40215"
+  },
+  {
+   "accession": "FJ596644.1",
+   "isolate_group": "Acinetobacter junii|p1",
+   "label": "Acinetobacter junii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4847508a090dd68146057c1966745f5",
+   "strain_parsed": "p1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EU862296.1",
+   "isolate_group": "Acinetobacter junii|w-2",
+   "label": "Acinetobacter junii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4847508a090dd68146057c1966745f5",
+   "strain_parsed": "w-2",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EU918130.1",
+   "isolate_group": "Acinetobacter junii|PM-8",
+   "label": "Acinetobacter junii",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "812db984d345cf99edc1717f46a87f53",
+   "strain_parsed": "PM-8",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EF669479.1",
+   "isolate_group": "Acinetobacter junii|HC050630D-1",
+   "label": "Acinetobacter junii",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3040367bed20f4e0567e01483c15007a",
+   "strain_parsed": "HC050630D-1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "EF429000.1",
+   "isolate_group": "Acinetobacter junii|GIST-BD1",
+   "label": "Acinetobacter junii",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5b8cd15ced91e77462791907ac6ade2",
+   "strain_parsed": "GIST-BD1",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AY972479.1",
+   "isolate_group": "Acinetobacter junii|CCF00021",
+   "label": "Acinetobacter junii",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3c63303babda67e5845779c9090d2cf",
+   "strain_parsed": "CCF00021",
+   "strand": "+",
+   "taxid": "40215"
+  },
+  {
+   "accession": "AY787213.1",
+   "isolate_group": "Acinetobacter junii|HQ010320B-1",
+   "label": "Acinetobacter junii",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0894a6216edd72ed45735b1c955f6450",
+   "strain_parsed": "HQ010320B-1",
+   "strand": "+",
+   "taxid": "40215"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_40215.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "40215",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

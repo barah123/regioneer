@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.254445
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Alistipes inops",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1501391"
+   ],
+   "term": "Alistipes inops"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Rikenellaceae; Alistipes",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Rikenellaceae",
+    "rank": "family",
+    "taxid": "171550"
+   },
+   {
+    "name": "Alistipes",
+    "rank": "genus",
+    "taxid": "239759"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Alistipes sp. 627"
+   ],
+   "Name": [
+    "Alistipes inops Shkoporov et al. 2015",
+    "DSM 28863",
+    "DSM:28863",
+    "VKM B-2859",
+    "VKM:B-2859",
+    "VKM:B:2859",
+    "personal::627",
+    "strain 627"
+   ]
+  },
+  "parent_taxid": "239759",
+  "rank": "species",
+  "scientific_name": "Alistipes inops",
+  "taxid": "1501391"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1501391"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

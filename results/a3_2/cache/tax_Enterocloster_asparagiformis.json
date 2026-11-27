@@ -1,0 +1,92 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.165359
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Enterocloster asparagiformis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "333367"
+   ],
+   "term": "Enterocloster asparagiformis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Enterocloster",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Enterocloster",
+    "rank": "genus",
+    "taxid": "2719313"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium asparagiforme Mohan et al. 2007",
+    "Enterocloster asparagiformis (Mohan et al. 2007) Haas and Blanchard 2020",
+    "CCUG 48471",
+    "CCUG:48471",
+    "DSM 15981",
+    "DSM:15981",
+    "personal::N6",
+    "strain N6"
+   ],
+   "Synonym": [
+    "Clostridium asparagiforme"
+   ]
+  },
+  "parent_taxid": "2719313",
+  "rank": "species",
+  "scientific_name": "Enterocloster asparagiformis",
+  "taxid": "333367"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "333367"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

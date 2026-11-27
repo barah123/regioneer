@@ -1,0 +1,2835 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bacteroides thetaiotaomicron",
+ "n_declared": 141,
+ "n_failed_batches": 0,
+ "n_fetched": 141,
+ "n_listed": 141,
+ "n_pdb_excluded": 0,
+ "n_seq": 141,
+ "n_seq_passing_6_4_evaluated_dimensions": 125,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 127,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 14,
+ "ncbi_name": "Bacteroides thetaiotaomicron",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ566120.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31949",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14956a18e1901335bb1df4a3b3aeb412",
+   "strain_parsed": "31949",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ566118.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31947",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e79e1468f0df8ac2fb913eab8625746",
+   "strain_parsed": "31947",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ566116.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31945",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "442abb7d9b58de02814343387511655a",
+   "strain_parsed": "31945",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ566115.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31944",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94b333082f4ee16d6046d1fcf75d6cb2",
+   "strain_parsed": "31944",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ566114.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31943",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b848bfffd189993c74b1a32774687af",
+   "strain_parsed": "31943",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ566113.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31942",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd0c5f959908b73fe48ae603ac6102ee",
+   "strain_parsed": "31942",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ566112.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31941",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6eccef0bd3f77eb90854af8fd0fd535",
+   "strain_parsed": "31941",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ566047.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31469",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b443fe0e257f9a429bd9c6e82a7ffc0",
+   "strain_parsed": "31469",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ557074.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31470",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf55620cf1a11af2270d2f709ea42a69",
+   "strain_parsed": "31470",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ557073.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31467",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf55620cf1a11af2270d2f709ea42a69",
+   "strain_parsed": "31467",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ557072.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31466",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9cd929cb1d5e5def84bafdcd723593d",
+   "strain_parsed": "31466",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ546637.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31437",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75d525fad3185a38c1aa49052cf25cce",
+   "strain_parsed": "31437",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ543235.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31267",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2766441aab34988945c147dd96abf82",
+   "strain_parsed": "31267",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PZ543234.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|31266",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85fe4c60bc6b05bd1138ca3af5dd23f2",
+   "strain_parsed": "31266",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OP179809.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|RACS_DI11",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "69d5ab13a6038f6c9cfa53006b006b83",
+   "strain_parsed": "RACS_DI11",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV960342.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28128",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "478ef3a0644590caf0ae129ae35020bf",
+   "strain_parsed": "28128",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV960341.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28124",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1793b47896d39e56526621dee612b1be",
+   "strain_parsed": "28124",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV960338.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27870",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c5dbc36dad99ef2555584e263fd93dd",
+   "strain_parsed": "27870",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV960328.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27737",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ad43843f693c08367d95f338b23535c",
+   "strain_parsed": "27737",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV960310.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27453",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9c88036bc67fce00cea734af328863b",
+   "strain_parsed": "27453",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV960217.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28569",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "857fd2a28d7e85b4c55b1f2d92d01eac",
+   "strain_parsed": "28569",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954548.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27873",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d259ee9f16dad110349ff58476fdfb9",
+   "strain_parsed": "27873",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954547.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27871",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "675f9d336bf94fea53b5ae2cb292d2da",
+   "strain_parsed": "27871",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954546.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27869",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fbc37e3d7d062856bed6cfba56110aa",
+   "strain_parsed": "27869",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954544.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27867",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "deb8cb819a8b5fdffb89e0d65d0f7a07",
+   "strain_parsed": "27867",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954542.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27865",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "275d0c3c22408c6fd3d4416f61221752",
+   "strain_parsed": "27865",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954541.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27864",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d892909b5c8c1d44720230bceb3868f9",
+   "strain_parsed": "27864",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954540.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27863",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9a71487ecfc525796fbc8058c7b7b95",
+   "strain_parsed": "27863",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954172.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28136",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34cdafa7ad8d536f2f1fbd2ae86f7087",
+   "strain_parsed": "28136",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954165.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28129",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b79aedeeed213d81b958e156c11a6c51",
+   "strain_parsed": "28129",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954164.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28127",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fbc37e3d7d062856bed6cfba56110aa",
+   "strain_parsed": "28127",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954163.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28126",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab018d836958ad64bc80ae034d697e39",
+   "strain_parsed": "28126",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954162.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28125",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6d1caaea1df7dec9a4ffa2248b2536e",
+   "strain_parsed": "28125",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954161.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28122",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "946fb62bc0e1fe2c6abc00850df34ea1",
+   "strain_parsed": "28122",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954139.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|28099",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80cd509063e657454798e7d27115ebbb",
+   "strain_parsed": "28099",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954068.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27874",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e69d32afa57066f595af9dd39a776bcd",
+   "strain_parsed": "27874",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV954058.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27830",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1266,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1266,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14bdce797bb0112ff2713bbb1b74615f",
+   "strain_parsed": "27830",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953794.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27550",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "206698d23735489337110d06197497a8",
+   "strain_parsed": "27550",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953793.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27549",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fff994e6e3f519af2838f1c1d3ae209a",
+   "strain_parsed": "27549",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953792.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27548",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b44beac97d620c8c8f06972d9c4e81c6",
+   "strain_parsed": "27548",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953777.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27532",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "131548180f36735b794a5ad325b4508e",
+   "strain_parsed": "27532",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953775.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27529",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de782c63e852554fdb716e31937dd732",
+   "strain_parsed": "27529",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953773.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27527",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e762731c70e9a814ae80e4ba8340aee6",
+   "strain_parsed": "27527",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953772.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27525",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a94a4494312344b59861f4174b697751",
+   "strain_parsed": "27525",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953770.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27523",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f47936afd3642ae9142fbc087290900b",
+   "strain_parsed": "27523",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953761.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27514",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cddb896cea0d86dcb67f956dec8d5c1c",
+   "strain_parsed": "27514",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953757.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27510",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cad4f5d3d1ab3d510adb1aa9f90109f3",
+   "strain_parsed": "27510",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953754.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27506",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "359fa79d9b6f8a17dddddca2d8e10507",
+   "strain_parsed": "27506",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953751.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27503",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b560e55106b16fe395b251b3c49af17e",
+   "strain_parsed": "27503",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953724.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27473",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f61cf0cfecdd178a2e0f1657ff6c7cd1",
+   "strain_parsed": "27473",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953723.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27472",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68491099bbf688616327db33f07154d9",
+   "strain_parsed": "27472",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953722.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27471",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57f07cb25468e52fb0c3ae94cbde6372",
+   "strain_parsed": "27471",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953721.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27470",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9001e77f06af4ada61417cf8c0d641c2",
+   "strain_parsed": "27470",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953720.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27469",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89c762b2cbc087c3801ec4e2c76a2d15",
+   "strain_parsed": "27469",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953719.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27468",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95f9bb7cd75b6d9484c63e77f86077ee",
+   "strain_parsed": "27468",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953718.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27467",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4f637567e213b22270c6f02a4470a6b",
+   "strain_parsed": "27467",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953717.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27466",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9873815b100854faa0b3105c50d6b0b",
+   "strain_parsed": "27466",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953708.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27414",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34eeea068e71e6785627b9db447482fd",
+   "strain_parsed": "27414",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953707.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27412",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd50fadd80d1cd3ed894d4f6e8256af6",
+   "strain_parsed": "27412",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PV953706.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|27405",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "135ce2de25ebdb4e6612d31575c898d1",
+   "strain_parsed": "27405",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "LC877908.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|LC877908.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a0fb0aa9c121674713a011d468b2c0c5",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "PV274360.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|26262",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de90f9392b60787b5e41e66e4f215ac4",
+   "strain_parsed": "26262",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PP978104.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|CLA-SR-H011",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e1af22d6f4393e0db8544130f5f9593",
+   "strain_parsed": "CLA-SR-H011",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PP978010.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|CLA-JM-H14B",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f304ecbf8e4654711b27992a4b7260a",
+   "strain_parsed": "CLA-JM-H14B",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PP978009.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|CLA-JM-H14",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e1af22d6f4393e0db8544130f5f9593",
+   "strain_parsed": "CLA-JM-H14",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PP977885.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|CLA-AA-H23",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7fab246f661a580fddfe9ea48bd7a5b",
+   "strain_parsed": "CLA-AA-H23",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865242.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT9228",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4322f3aa9464d3d1e267d08ca4ee386",
+   "strain_parsed": "BT9228",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865237.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT15464726",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "886c0d25da20244eefd1b0f1a41b25cc",
+   "strain_parsed": "BT15464726",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865236.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT15208318",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4a41e105450f2133f2d24902a3e238e",
+   "strain_parsed": "BT15208318",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865235.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT14827589",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7de1d0a0f111e7860f3afeebd10cdb06",
+   "strain_parsed": "BT14827589",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865234.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT13642736",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "764a1a225c31855a23e2cf6c84293252",
+   "strain_parsed": "BT13642736",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865233.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT11002951",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9bccba8ffd9bde97ce57c644914af7c",
+   "strain_parsed": "BT11002951",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865228.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT7477",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2df3deed21c56127fdea5057121c5e24",
+   "strain_parsed": "BT7477",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ865226.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BT6883",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "44ac3671bb36cc0aeab8e6a99b42e50e",
+   "strain_parsed": "BT6883",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PQ223234.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|D10-N-8-61",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef4f25950a0e0de66d1c54facc64b49e",
+   "strain_parsed": "D10-N-8-61",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PP512819.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|5-290",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "196971c93b23dd7ca3760d692d5a2507",
+   "strain_parsed": "5-290",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "PP257207.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|V5693",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1c7c6a653c91938d78daea8629867bd",
+   "strain_parsed": "V5693",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OR945867.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|V4758",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce81b876e73429949209ff9ed56c2191",
+   "strain_parsed": "V4758",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OR945803.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|V4721",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3654931abfea106c8d595c56cdbd97fd",
+   "strain_parsed": "V4721",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OR554140.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|NWAFU G10",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "579f11594b67f24e58c528bc6ac68930",
+   "strain_parsed": "NWAFU G10",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OR186207.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|SJM220404",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5517d1700ab112d465657c761f666aab",
+   "strain_parsed": "SJM220404",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OP185294.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|GB8-1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "196971c93b23dd7ca3760d692d5a2507",
+   "strain_parsed": "GB8-1",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OM214017.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BUK_CFB_S3",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ff33612be677449e1698c40ba083526",
+   "strain_parsed": "BUK_CFB_S3",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "OM214016.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|BUK_CFA_S2",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "998886232f995081afa08f756065f482",
+   "strain_parsed": "BUK_CFA_S2",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "MW504858.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|17183",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a30486959b4fa875a424b06367abeeea",
+   "strain_parsed": "17183",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "MT902978.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|Y-CP-D3-23",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2ad7718ee2f336b1bb15a1b775518a7",
+   "strain_parsed": "Y-CP-D3-23",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "MT464345.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|8579",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4757d0cf97d9161259d367febf19d537",
+   "strain_parsed": "8579",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "MT464344.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|8578",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4757d0cf97d9161259d367febf19d537",
+   "strain_parsed": "8578",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "MK742887.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|DM-BT7",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "efab8d8a361d74f965a6368a88b54466",
+   "strain_parsed": "DM-BT7",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "NR_074277.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|VPI-5482",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e03a35c60beac362dafed30cb932c14",
+   "strain_parsed": "VPI-5482",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "NR_112944.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JCM 5827",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87f4e7c60acaee343028d46acadff0ac",
+   "strain_parsed": "JCM 5827",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "NR_112142.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JCM 5827",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70db7b5ec842264dbebddf1525cc018f",
+   "strain_parsed": "JCM 5827",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "MF506731.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|DMF",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e34c207221755a3bc6589baad618802",
+   "strain_parsed": "DMF",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KF374939.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|AUH-JLD104",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7bd9cda8a56a5177b0470fe1be49dfc",
+   "strain_parsed": "AUH-JLD104",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KU234409.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|82",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e91a91a5b7035fb3a1ac693519ff8ad2",
+   "strain_parsed": "82",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KU234407.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|J1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9bff1234bbf6181ad7234271dba28d0",
+   "strain_parsed": "J1",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KT452900.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|A12",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1133764a61c377711fdfcfe2e7bc1e86",
+   "strain_parsed": "A12",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KT221548.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|16.5",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fccc2dad836afc30a36a16315dd3be48",
+   "strain_parsed": "16.5",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KT221546.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|16.2",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6238c2824ea002d1976e2f91758a825a",
+   "strain_parsed": "16.2",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "LC033799.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|LC033799.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "26a09f8c0cdeadc741cfc268f7b1d855",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "KP944123.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|1203-27010",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97d610c1227b3e0f90c85c7c5bd4fb8b",
+   "strain_parsed": "1203-27010",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KP944122.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|1310-29386",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "989011005c77381b38e6764d25ee1016",
+   "strain_parsed": "1310-29386",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KP944121.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|1203-05140",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "989011005c77381b38e6764d25ee1016",
+   "strain_parsed": "1203-05140",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KP944120.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|1109-29094",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "989011005c77381b38e6764d25ee1016",
+   "strain_parsed": "1109-29094",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KP944119.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|MAME-1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "adbe4d1763952d9b72b3d61afdcfd02f",
+   "strain_parsed": "MAME-1",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "KP944118.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|1005-08020",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db918ed7bc0595723a32a23e2d69719e",
+   "strain_parsed": "1005-08020",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "JQ608279.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JQ608279.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cf37c39dfabc1ae6f25c4b7b2fcf06e9",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JQ608223.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JQ608223.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c823dd752e06c28182978365561c6034",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "AB510710.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|AB510710.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "87f4e7c60acaee343028d46acadff0ac",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JX006701.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JX006701.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8e57a348e88a7c024a62d8ccf8518298",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JX006674.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JX006674.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d7ff403f6ece2d4a28ad1fce54aa5fe",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JX006430.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JX006430.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "38bfa53b8b83b866ea27e473c10b35ce",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JX048308.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JX048308.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "50f099808e038f51527a52e328e1153c",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JQ607479.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JQ607479.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6082b96c0a7b6abf8362620a77f97dcd",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JQ606878.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|JQ606878.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "890e84295fee13f6118b3cf62b7ba7c0",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "JN084204.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|SaLBE-19",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d07552b61cb258f474373f044bab66cf",
+   "strain_parsed": "SaLBE-19",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "JN084203.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|SaLBE-8",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1650d7744ad290f21f294ae81836e9f",
+   "strain_parsed": "SaLBE-8",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "JN084201.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|VLBE-8",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1228,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1228,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "204dde40f89b8be991807875386e0c4e",
+   "strain_parsed": "VLBE-8",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "EU722739.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|EU722739.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0812633bc715a12ec9c18f8c86e59f1f",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895205.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|2926",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec595688651e26a297b15b7d5d6fce5a",
+   "strain_parsed": "2926",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895203.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|8736",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4046f837cb88ae33aaf5cc691c4926de",
+   "strain_parsed": "8736",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895202.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|8713",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa29ca7285f46631c0b4a01c0ad1f8bd",
+   "strain_parsed": "8713",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895201.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|8702",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2c8bc034ec60be7866ff3f6a4f01032",
+   "strain_parsed": "8702",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895200.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|8669",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "828e86d54873d3bf591a4d5233a8f44c",
+   "strain_parsed": "8669",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895199.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|7330",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1d7cbaa6d04bbb79a8d4545ade3622a",
+   "strain_parsed": "7330",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895198.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|5951",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee2859950f2edea2dffb168a72646360",
+   "strain_parsed": "5951",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895196.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|4111",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a185e85dad68bc49845d6f9ab0aa563",
+   "strain_parsed": "4111",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895195.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|4108",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "737d227f7c7bf3985d94e7b57954d673",
+   "strain_parsed": "4108",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895192.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|3751",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05553e5f719e0aefc050b5bade0c038a",
+   "strain_parsed": "3751",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895191.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|3731",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a02f61a93c181b5814c6b95a68dc449",
+   "strain_parsed": "3731",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895190.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|3730",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf26c870d997f34465afca777dc0ab21",
+   "strain_parsed": "3730",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895189.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|3443",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b4e68489b9a5966b14c16f27f411d82",
+   "strain_parsed": "3443",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895188.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|3164",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b90199b9f0c8fc3511b2c83e84bd252d",
+   "strain_parsed": "3164",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895187.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|0940",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ff098e3701c8959c06862be22713a06",
+   "strain_parsed": "0940",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895186.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|0633",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e4343a3ab42a73051f937a3e7739277",
+   "strain_parsed": "0633",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895183.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|19_343",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebdd64714b49fc2c5e48e32da85e87af",
+   "strain_parsed": "19_343",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY895182.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|DOT2",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f18b2e7c763b7b076f8f5625278cbbef",
+   "strain_parsed": "DOT2",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY319395.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|12.4",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe201961d14ae07a975b5192bed5bcd7",
+   "strain_parsed": "12.4",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "AY319392.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|17.4",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "69ab72bf2ee0a32d1af4c0280ae2fa45",
+   "strain_parsed": "17.4",
+   "strand": "+",
+   "taxid": "818"
+  },
+  {
+   "accession": "M58763.2",
+   "isolate_group": "Bacteroides thetaiotaomicron|M58763.2",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "aa7b9be2fdbc91355ca4e0498a7c385a",
+   "strain_parsed": null,
+   "taxid": "818"
+  },
+  {
+   "accession": "L16489.1",
+   "isolate_group": "Bacteroides thetaiotaomicron|L16489.1",
+   "label": "Bacteroides thetaiotaomicron",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5b1a6dbad3c5cb0d407c71af8975fe89",
+   "strain_parsed": null,
+   "taxid": "818"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_818.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "818",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

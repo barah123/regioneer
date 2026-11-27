@@ -1,0 +1,90 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.541692
+  ],
+  [
+   "infant_gut",
+   0.119511
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Lachnospira pectinoschiza",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "28052"
+   ],
+   "term": "Lachnospira pectinoschiza"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Lachnospira",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Lachnospira",
+    "rank": "genus",
+    "taxid": "28050"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Lachnospira pectinoschiza Cornick et al. 1994",
+    "ATCC 49827",
+    "ATCC:49827",
+    "personal::150-1",
+    "strain 150-1"
+   ]
+  },
+  "parent_taxid": "28050",
+  "rank": "species",
+  "scientific_name": "Lachnospira pectinoschiza",
+  "taxid": "28052"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28052"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

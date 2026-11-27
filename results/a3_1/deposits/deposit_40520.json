@@ -1,0 +1,304 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Blautia obeum",
+ "n_declared": 14,
+ "n_failed_batches": 0,
+ "n_fetched": 14,
+ "n_listed": 14,
+ "n_pdb_excluded": 0,
+ "n_seq": 14,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Blautia obeum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ242716.1",
+   "isolate_group": "Blautia obeum|C7-N-0s-45",
+   "label": "Blautia obeum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce653880d1635b4e7f93b6eb92bec89d",
+   "strain_parsed": "C7-N-0s-45",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "PQ236886.1",
+   "isolate_group": "Blautia obeum|C6-N-0s-86",
+   "label": "Blautia obeum",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7dac286ca9d646511e4409f42f24af3",
+   "strain_parsed": "C6-N-0s-86",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "PQ225825.1",
+   "isolate_group": "Blautia obeum|C2-N-0-4-25",
+   "label": "Blautia obeum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c815b21d7cf1b9947f33bcb6c66f483e",
+   "strain_parsed": "C2-N-0-4-25",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "PQ225820.1",
+   "isolate_group": "Blautia obeum|C2-N-0-2-9",
+   "label": "Blautia obeum",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "87345063b9e79b6c7910f4523c1a9d98",
+   "strain_parsed": "C2-N-0-2-9",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "PQ225816.1",
+   "isolate_group": "Blautia obeum|C2-N-0-2-55",
+   "label": "Blautia obeum",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "RW",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "66298e9c824142a34add8aca150291f5",
+   "strain_parsed": "C2-N-0-2-55",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "PQ222890.1",
+   "isolate_group": "Blautia obeum|D20-N-0-9",
+   "label": "Blautia obeum",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc18bf7a582e22f1e2b88daf48553bc8",
+   "strain_parsed": "D20-N-0-9",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "PQ222551.1",
+   "isolate_group": "Blautia obeum|D14-N-0-64",
+   "label": "Blautia obeum",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfd721de1ce0aa30d1c65a30fa94a95c",
+   "strain_parsed": "D14-N-0-64",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "OR267408.1",
+   "isolate_group": "Blautia obeum|BBH 021",
+   "label": "Blautia obeum",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ef38c3599435f71100d079aa2cf854a",
+   "strain_parsed": "BBH 021",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "MT903142.1",
+   "isolate_group": "Blautia obeum|9AT-G-D3-40",
+   "label": "Blautia obeum",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d98af263cecbf374447a24a8f08b3ae1",
+   "strain_parsed": "9AT-G-D3-40",
+   "strand": "+",
+   "taxid": "40520"
+  },
+  {
+   "accession": "LC515637.1",
+   "isolate_group": "Blautia obeum|LC515637.1",
+   "label": "Blautia obeum",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8bdba7b8cb34d0334b1b82f2ee5ec19f",
+   "strain_parsed": null,
+   "taxid": "40520"
+  },
+  {
+   "accession": "NR_118692.1",
+   "isolate_group": "Blautia obeum|NR_118692.1",
+   "label": "Blautia obeum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "KNR",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f12f74c499bd443562d39fc9aeea989f",
+   "strain_parsed": null,
+   "taxid": "40520"
+  },
+  {
+   "accession": "AY169424.1",
+   "isolate_group": "Blautia obeum|AY169424.1",
+   "label": "Blautia obeum",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "57196e42df9aa4b5d82317f1e749d4fb",
+   "strain_parsed": null,
+   "taxid": "40520"
+  },
+  {
+   "accession": "AY169419.1",
+   "isolate_group": "Blautia obeum|AY169419.1",
+   "label": "Blautia obeum",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b9cb2737879af39d6bb3bc125dc2e9e5",
+   "strain_parsed": null,
+   "taxid": "40520"
+  },
+  {
+   "accession": "AY169411.1",
+   "isolate_group": "Blautia obeum|AY169411.1",
+   "label": "Blautia obeum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6cbbeeb8eaa55493e93ab116e5097c4e",
+   "strain_parsed": null,
+   "taxid": "40520"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_40520.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "40520",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

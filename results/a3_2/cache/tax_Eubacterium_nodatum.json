@@ -1,0 +1,106 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.275379
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Eubacterium] nodatum",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Eubacterium] nodatum"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "35518"
+   ],
+   "term": "Eubacterium nodatum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Anaerovoracaceae; unclassified Anaerovoracaceae Incertae Sedis",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Anaerovoracaceae",
+    "rank": "family",
+    "taxid": "543314"
+   },
+   {
+    "name": "unclassified Anaerovoracaceae Incertae Sedis",
+    "rank": "no rank",
+    "taxid": "3106714"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Eubacterium nodatum Holdeman et al. 1980",
+    "ATCC 33099",
+    "ATCC:33099",
+    "CCUG 15996",
+    "CCUG:15996",
+    "CIP 104213",
+    "CIP:104213",
+    "DSM 3993",
+    "DSM:3993",
+    "JCM 14550",
+    "JCM 9977",
+    "JCM:14550",
+    "JCM:9977",
+    "VPI D6A-5",
+    "Hornefia nodata",
+    "s__Hornefia nodata"
+   ],
+   "Synonym": [
+    "Eubacterium nodatum"
+   ]
+  },
+  "parent_taxid": "3106714",
+  "rank": "species",
+  "scientific_name": "[Eubacterium] nodatum",
+  "taxid": "35518"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "35518"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.242121
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Eubacterium sp. CAG:251",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Eubacterium sp. CAG:251"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262886"
+   ],
+   "reason": "",
+   "term": "Eubacterium sp. CAG:251"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Eubacteriaceae; Eubacterium; unclassified Eubacterium (in: firmicutes)",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Eubacteriaceae",
+    "rank": "family",
+    "taxid": "186806"
+   },
+   {
+    "name": "Eubacterium",
+    "rank": "genus",
+    "taxid": "1730"
+   },
+   {
+    "name": "unclassified Eubacterium (in: firmicutes)",
+    "rank": "no rank",
+    "taxid": "2624479"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Eubacterium sp. MGS:251"
+   ]
+  },
+  "parent_taxid": "2624479",
+  "rank": "species",
+  "scientific_name": "Eubacterium sp. CAG:251",
+  "taxid": "1262886"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262886"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

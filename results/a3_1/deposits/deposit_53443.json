@@ -1,0 +1,128 @@
+{
+ "habitats": "adult_gut",
+ "label": "Blautia hydrogenotrophica",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Blautia hydrogenotrophica",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OQ749655.1",
+   "isolate_group": "Blautia hydrogenotrophica|P32-6",
+   "label": "Blautia hydrogenotrophica",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "747fd6ddc754f0b2e7c6190172b1b005",
+   "strain_parsed": "P32-6",
+   "strand": "+",
+   "taxid": "53443"
+  },
+  {
+   "accession": "MT903161.1",
+   "isolate_group": "Blautia hydrogenotrophica|ban1-DG-D15-90",
+   "label": "Blautia hydrogenotrophica",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "049673d17cd7485da2091105fa254146",
+   "strain_parsed": "ban1-DG-D15-90",
+   "strand": "+",
+   "taxid": "53443"
+  },
+  {
+   "accession": "NR_026314.1",
+   "isolate_group": "Blautia hydrogenotrophica|S5a36",
+   "label": "Blautia hydrogenotrophica",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "829c718b2c49e70e5fe6df9b606e2617",
+   "strain_parsed": "S5a36",
+   "strand": "+",
+   "taxid": "53443"
+  },
+  {
+   "accession": "AB910751.1",
+   "isolate_group": "Blautia hydrogenotrophica|AB910751.1",
+   "label": "Blautia hydrogenotrophica",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b593391e9e9c6aab63c624622d03afc0",
+   "strain_parsed": null,
+   "taxid": "53443"
+  },
+  {
+   "accession": "GU968169.1",
+   "isolate_group": "Blautia hydrogenotrophica|15",
+   "label": "Blautia hydrogenotrophica",
+   "length": 1562,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1562,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ceed6c0cf4d836934e55a9eedbfed49c",
+   "strain_parsed": "15",
+   "strand": "+",
+   "taxid": "53443"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_53443.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "53443",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

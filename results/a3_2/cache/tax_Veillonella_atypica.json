@@ -1,0 +1,103 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.261067
+  ],
+  [
+   "infant_gut",
+   0.327096
+  ],
+  [
+   "oral",
+   0.625438
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Veillonella atypica",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "39777"
+   ],
+   "term": "Veillonella atypica"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Veillonellales; Veillonellaceae; Veillonella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Veillonellales",
+    "rank": "order",
+    "taxid": "1843489"
+   },
+   {
+    "name": "Veillonellaceae",
+    "rank": "family",
+    "taxid": "31977"
+   },
+   {
+    "name": "Veillonella",
+    "rank": "genus",
+    "taxid": "29465"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Veillonella atypica (Rogosa 1965) Mays et al. 1982",
+    "Veillonella parvula subsp. atypica Rogosa 1965 (Approved Lists 1980)",
+    "ATCC 17744",
+    "ATCC:17744",
+    "DSM 20739",
+    "DSM:20739",
+    "NCTC 11830",
+    "NCTC:11830",
+    "personal::KON",
+    "strain KON",
+    "strain Kon"
+   ],
+   "Synonym": [
+    "Veillonella parvula subsp. atypica"
+   ]
+  },
+  "parent_taxid": "29465",
+  "rank": "species",
+  "scientific_name": "Veillonella atypica",
+  "taxid": "39777"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39777"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

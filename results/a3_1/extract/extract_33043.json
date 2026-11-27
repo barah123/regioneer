@@ -1,0 +1,44 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_025149915.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2514991v1",
+   "biosample": "SAMN20222687",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_020735705.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2073570v1",
+   "biosample": "SAMN22091678",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Coprococcus eutactus",
+ "metadata_file": "meta_33043.json",
+ "n_16s": 10,
+ "n_16s_passing_6_4": 10,
+ "n_assemblies_declared": 2,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 2,
+ "n_assemblies_ok": 2,
+ "ncbi_name": "Coprococcus eutactus",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_33043.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "33043",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

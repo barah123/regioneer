@@ -1,0 +1,606 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium jeikeium",
+ "n_declared": 29,
+ "n_failed_batches": 0,
+ "n_fetched": 29,
+ "n_listed": 29,
+ "n_pdb_excluded": 0,
+ "n_seq": 29,
+ "n_seq_passing_6_4_evaluated_dimensions": 25,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 26,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Corynebacterium jeikeium",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB331927.1",
+   "isolate_group": "Corynebacterium jeikeium|FK6",
+   "label": "Corynebacterium jeikeium",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a973a94060b2831489bacd3d94badb0f",
+   "strain_parsed": "FK6",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "PX631141.1",
+   "isolate_group": "Corynebacterium jeikeium|0003_32025102102471_(Z9257-29)",
+   "label": "Corynebacterium jeikeium",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32e57b9ebef53a3c7be8fcb57218d7bc",
+   "strain_parsed": "0003_32025102102471_(Z9257-29)",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "PZ364509.1",
+   "isolate_group": "Corynebacterium jeikeium|CJMDU212",
+   "label": "Corynebacterium jeikeium",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fb02bb7dcfe29d10617877a09919a78",
+   "strain_parsed": "CJMDU212",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "PV361914.1",
+   "isolate_group": "Corynebacterium jeikeium|VPA3",
+   "label": "Corynebacterium jeikeium",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2641b6c70ea32b8b8a5d067e113503f",
+   "strain_parsed": "VPA3",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "PQ845685.1",
+   "isolate_group": "Corynebacterium jeikeium|1084950",
+   "label": "Corynebacterium jeikeium",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c37bd6e957ca43593b7ffc0adf76e7e",
+   "strain_parsed": "1084950",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "PQ357231.1",
+   "isolate_group": "Corynebacterium jeikeium|ICIS17",
+   "label": "Corynebacterium jeikeium",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a891f2196b04075c443837cd71527c81",
+   "strain_parsed": "ICIS17",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "PP938154.1",
+   "isolate_group": "Corynebacterium jeikeium|KJC443",
+   "label": "Corynebacterium jeikeium",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8b8aa2ef418a1ec380fd4b8a23589e5",
+   "strain_parsed": "KJC443",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "PP843585.1",
+   "isolate_group": "Corynebacterium jeikeium|org1",
+   "label": "Corynebacterium jeikeium",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fb1b3b0388701716ed2c6089cbde7c8",
+   "strain_parsed": "org1",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "OR398878.1",
+   "isolate_group": "Corynebacterium jeikeium|NCT1015",
+   "label": "Corynebacterium jeikeium",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f10d392cacb000412f7d2335e3f02a6b",
+   "strain_parsed": "NCT1015",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "OP081424.1",
+   "isolate_group": "Corynebacterium jeikeium|CJ-GA",
+   "label": "Corynebacterium jeikeium",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6170912e3fa7c2c235f727ff0029cea",
+   "strain_parsed": "CJ-GA",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "OR237883.1",
+   "isolate_group": "Corynebacterium jeikeium|NCT969",
+   "label": "Corynebacterium jeikeium",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "467b8c6d75f38d874dbb486fa58684f1",
+   "strain_parsed": "NCT969",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "OQ271425.1",
+   "isolate_group": "Corynebacterium jeikeium|NCT28",
+   "label": "Corynebacterium jeikeium",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88f3c1538ded13fd1c331fa57f694d21",
+   "strain_parsed": "NCT28",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "OP467008.1",
+   "isolate_group": "Corynebacterium jeikeium|NCT291",
+   "label": "Corynebacterium jeikeium",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "079ede00efe921df471d04cf35f96349",
+   "strain_parsed": "NCT291",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MN175943.1",
+   "isolate_group": "Corynebacterium jeikeium|DSM 1915",
+   "label": "Corynebacterium jeikeium",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea4d4acda210b602206d053080cf3ec2",
+   "strain_parsed": "DSM 1915",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "NR_119137.1",
+   "isolate_group": "Corynebacterium jeikeium|CIP 103337",
+   "label": "Corynebacterium jeikeium",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "29ea4ed0e69bf5c08aaa76e91dbdfa4e",
+   "strain_parsed": "CIP 103337",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "NR_118863.1",
+   "isolate_group": "Corynebacterium jeikeium|ATCC 43734",
+   "label": "Corynebacterium jeikeium",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fb02bb7dcfe29d10617877a09919a78",
+   "strain_parsed": "ATCC 43734",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "NR_037035.1",
+   "isolate_group": "Corynebacterium jeikeium|A376/84",
+   "label": "Corynebacterium jeikeium",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "def8370cfb941c04c1ee686936f07985",
+   "strain_parsed": "A376/84",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MF925206.1",
+   "isolate_group": "Corynebacterium jeikeium|NAB47",
+   "label": "Corynebacterium jeikeium",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4e4cd708b12ef6e1e54f9390349606c",
+   "strain_parsed": "NAB47",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MH510235.1",
+   "isolate_group": "Corynebacterium jeikeium|2509",
+   "label": "Corynebacterium jeikeium",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32a116bcd214cf2772229d143063c7b1",
+   "strain_parsed": "2509",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MH510234.1",
+   "isolate_group": "Corynebacterium jeikeium|2444",
+   "label": "Corynebacterium jeikeium",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb61d158f205585ff592f3f774159e78",
+   "strain_parsed": "2444",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MH510233.1",
+   "isolate_group": "Corynebacterium jeikeium|2443B",
+   "label": "Corynebacterium jeikeium",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "818da049e38e986dc9e9985c0d6d5324",
+   "strain_parsed": "2443B",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MH510232.1",
+   "isolate_group": "Corynebacterium jeikeium|2325",
+   "label": "Corynebacterium jeikeium",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79cb187f88127fcbde5d7c0c929fef0d",
+   "strain_parsed": "2325",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MH109007.1",
+   "isolate_group": "Corynebacterium jeikeium|36PS4",
+   "label": "Corynebacterium jeikeium",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4474f46ec95a5eb76ad3024b27e83c6f",
+   "strain_parsed": "36PS4",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MH109006.1",
+   "isolate_group": "Corynebacterium jeikeium|21PS1",
+   "label": "Corynebacterium jeikeium",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2abf9e4265d2a211cb2ad0f07f02ce5",
+   "strain_parsed": "21PS1",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "MH109005.1",
+   "isolate_group": "Corynebacterium jeikeium|9PB3",
+   "label": "Corynebacterium jeikeium",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7802379376def82a025ec3aff2df0d2",
+   "strain_parsed": "9PB3",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "JQ963332.1",
+   "isolate_group": "Corynebacterium jeikeium|MK-4",
+   "label": "Corynebacterium jeikeium",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b5dee8f97c2b0409d8451b39a5ab39f",
+   "strain_parsed": "MK-4",
+   "strand": "+",
+   "taxid": "38289"
+  },
+  {
+   "accession": "U87823.1",
+   "isolate_group": "Corynebacterium jeikeium|U87823.1",
+   "label": "Corynebacterium jeikeium",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4fb02bb7dcfe29d10617877a09919a78",
+   "strain_parsed": null,
+   "taxid": "38289"
+  },
+  {
+   "accession": "U87816.1",
+   "isolate_group": "Corynebacterium jeikeium|U87816.1",
+   "label": "Corynebacterium jeikeium",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "18764cf22fb0716b93788aad3cbb08b5",
+   "strain_parsed": null,
+   "taxid": "38289"
+  },
+  {
+   "accession": "U87815.1",
+   "isolate_group": "Corynebacterium jeikeium|U87815.1",
+   "label": "Corynebacterium jeikeium",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8b1142fea978d1aa3475d54a92f770c9",
+   "strain_parsed": null,
+   "taxid": "38289"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_38289.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "38289",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

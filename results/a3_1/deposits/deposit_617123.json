@@ -1,0 +1,69 @@
+{
+ "habitats": "oral",
+ "label": "Lachnoanaerobaculum umeaense",
+ "n_declared": 2,
+ "n_failed_batches": 0,
+ "n_fetched": 2,
+ "n_listed": 2,
+ "n_pdb_excluded": 0,
+ "n_seq": 2,
+ "n_seq_passing_6_4_evaluated_dimensions": 2,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Lachnoanaerobaculum umeaense",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_116814.1",
+   "isolate_group": "Lachnoanaerobaculum umeaense|CD3: 22",
+   "label": "Lachnoanaerobaculum umeaense",
+   "length": 1594,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1594,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "296afd80097b3b7fbb20b0a59c636047",
+   "strain_parsed": "CD3: 22",
+   "strand": "+",
+   "taxid": "617123"
+  },
+  {
+   "accession": "FJ796700.1",
+   "isolate_group": "Lachnoanaerobaculum umeaense|CD3: 22",
+   "label": "Lachnoanaerobaculum umeaense",
+   "length": 1594,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1594,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "296afd80097b3b7fbb20b0a59c636047",
+   "strain_parsed": "CD3: 22",
+   "strand": "+",
+   "taxid": "617123"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_617123.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "617123",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

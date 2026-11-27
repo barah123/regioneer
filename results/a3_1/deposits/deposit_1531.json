@@ -1,0 +1,346 @@
+{
+ "habitats": "adult_gut",
+ "label": "Enterocloster clostridioformis",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 13,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Enterocloster clostridioformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978055.1",
+   "isolate_group": "Enterocloster clostridioformis|CLA-JM-H51",
+   "label": "Enterocloster clostridioformis",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97da572ba2c421c0751b907061af4370",
+   "strain_parsed": "CLA-JM-H51",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "PQ223347.1",
+   "isolate_group": "Enterocloster clostridioformis|D15-N-30-53",
+   "label": "Enterocloster clostridioformis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4f6d917d61ee0738e1828234bd700b0",
+   "strain_parsed": "D15-N-30-53",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "NR_118128.1",
+   "isolate_group": "Enterocloster clostridioformis|ATCC 25537",
+   "label": "Enterocloster clostridioformis",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ba7d30e95dfebda56e5b5e77698ecf2",
+   "strain_parsed": "ATCC 25537",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "NR_044715.2",
+   "isolate_group": "Enterocloster clostridioformis|ATCC 25537",
+   "label": "Enterocloster clostridioformis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "373c9785c2b94564df0405a27750205c",
+   "strain_parsed": "ATCC 25537",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "MT903086.1",
+   "isolate_group": "Enterocloster clostridioformis|ban2-XN-W4-D5-26",
+   "label": "Enterocloster clostridioformis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba1d77fa4aec9f96faf457bfffe903de",
+   "strain_parsed": "ban2-XN-W4-D5-26",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "LC515639.1",
+   "isolate_group": "Enterocloster clostridioformis|LC515639.1",
+   "label": "Enterocloster clostridioformis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "26c201c18ecaf7995c91fe5023d42c1a",
+   "strain_parsed": null,
+   "taxid": "1531"
+  },
+  {
+   "accession": "MF380367.1",
+   "isolate_group": "Enterocloster clostridioformis|DMF3",
+   "label": "Enterocloster clostridioformis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6431d22863f3a8ffe8e8eafea8f28eb",
+   "strain_parsed": "DMF3",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "KR364750.1",
+   "isolate_group": "Enterocloster clostridioformis|YL32",
+   "label": "Enterocloster clostridioformis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c78abba359387e7e475dd9f3f8adc40",
+   "strain_parsed": "YL32",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "LC036310.1",
+   "isolate_group": "Enterocloster clostridioformis|LC036310.1",
+   "label": "Enterocloster clostridioformis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "NRS",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ca2b2c785eaa2da9ca9b14c7fc021a60",
+   "strain_parsed": null,
+   "taxid": "1531"
+  },
+  {
+   "accession": "M59089.2",
+   "isolate_group": "Enterocloster clostridioformis|ATCC 25537",
+   "label": "Enterocloster clostridioformis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "373c9785c2b94564df0405a27750205c",
+   "strain_parsed": "ATCC 25537",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "KC143063.1",
+   "isolate_group": "Enterocloster clostridioformis|D4",
+   "label": "Enterocloster clostridioformis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb9d3299a0f03cb2d52492f8f0101561",
+   "strain_parsed": "D4",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "JF313109.1",
+   "isolate_group": "Enterocloster clostridioformis|ATCC 25537",
+   "label": "Enterocloster clostridioformis",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ba7d30e95dfebda56e5b5e77698ecf2",
+   "strain_parsed": "ATCC 25537",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "JF313108.1",
+   "isolate_group": "Enterocloster clostridioformis|CIP 110249",
+   "label": "Enterocloster clostridioformis",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "727042dac3d2833b5d8faf331a5e992c",
+   "strain_parsed": "CIP 110249",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "HQ259735.1",
+   "isolate_group": "Enterocloster clostridioformis|LCR24",
+   "label": "Enterocloster clostridioformis",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9d4ad3da67ce2f77170291d052a5a2e",
+   "strain_parsed": "LCR24",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "HM008264.1",
+   "isolate_group": "Enterocloster clostridioformis|136069/2010",
+   "label": "Enterocloster clostridioformis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8cb3ea28f8f47a4c820f77272b931fb7",
+   "strain_parsed": "136069/2010",
+   "strand": "+",
+   "taxid": "1531"
+  },
+  {
+   "accession": "AY169422.1",
+   "isolate_group": "Enterocloster clostridioformis|AY169422.1",
+   "label": "Enterocloster clostridioformis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "92d15764c82081752f4898078ecfc561",
+   "strain_parsed": null,
+   "taxid": "1531"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1531.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1531",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

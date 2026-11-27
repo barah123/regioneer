@@ -1,0 +1,642 @@
+{
+ "habitats": "oral",
+ "label": "Campylobacter rectus",
+ "n_declared": 31,
+ "n_failed_batches": 0,
+ "n_fetched": 31,
+ "n_listed": 31,
+ "n_pdb_excluded": 0,
+ "n_seq": 31,
+ "n_seq_passing_6_4_evaluated_dimensions": 27,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 24,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Campylobacter rectus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OQ948141.1",
+   "isolate_group": "Campylobacter rectus|Sdc_ortho26",
+   "label": "Campylobacter rectus",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2cbe3b5cff044d079e8f98b8b0bf8d4",
+   "strain_parsed": "Sdc_ortho26",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MT510377.1",
+   "isolate_group": "Campylobacter rectus|B-1-E-AP",
+   "label": "Campylobacter rectus",
+   "length": 1223,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1223,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "921019c5c6156b51047888c9ecb23f12",
+   "strain_parsed": "B-1-E-AP",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MW725406.1",
+   "isolate_group": "Campylobacter rectus|KCOM 3972 (=ChDC P045-Pg2)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b027c55ba462d7c92dc94c81a0851bb",
+   "strain_parsed": "KCOM 3972 (=ChDC P045-Pg2)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MW725234.1",
+   "isolate_group": "Campylobacter rectus|KCOM 3963 (=ChDC P043-Pg2)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b83796e91dd53a0ef1847f47a1ba087",
+   "strain_parsed": "KCOM 3963 (=ChDC P043-Pg2)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MW680904.1",
+   "isolate_group": "Campylobacter rectus|KCOM 3855 (=ChDC P036-Tf5)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ffe41965742ae46399d3adc056ca6b7",
+   "strain_parsed": "KCOM 3855 (=ChDC P036-Tf5)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MW647687.1",
+   "isolate_group": "Campylobacter rectus|KCOM 3751 (= JS607)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97ec1c63328627e582eeaac6ab7cc15a",
+   "strain_parsed": "KCOM 3751 (= JS607)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MT477156.1",
+   "isolate_group": "Campylobacter rectus|KCOM 2242 (= ChDC C50)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8d5d53a2ab9f285a6dfce511b8308e3",
+   "strain_parsed": "KCOM 2242 (= ChDC C50)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MT463499.1",
+   "isolate_group": "Campylobacter rectus|KCOM 2194 (= ChDC C2)",
+   "label": "Campylobacter rectus",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac314094d3c34d06828149f1ef38a13a",
+   "strain_parsed": "KCOM 2194 (= ChDC C2)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MT441760.1",
+   "isolate_group": "Campylobacter rectus|MT441760.1",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7606df8877f8ca9ad464ac3e438e2af7",
+   "strain_parsed": null,
+   "taxid": "203"
+  },
+  {
+   "accession": "MT323075.1",
+   "isolate_group": "Campylobacter rectus|KCOM 3166 (=JS273)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64436ef884dcb19ffb1730666280f9e8",
+   "strain_parsed": "KCOM 3166 (=JS273)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MT322997.1",
+   "isolate_group": "Campylobacter rectus|KCOM 3149 (=JS256)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2dd2e4a5900646f0bfe4ce773ca9a3e",
+   "strain_parsed": "KCOM 3149 (=JS256)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MT256196.1",
+   "isolate_group": "Campylobacter rectus|KCOM 2991 (=JS168)",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7606df8877f8ca9ad464ac3e438e2af7",
+   "strain_parsed": "KCOM 2991 (=JS168)",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MT242519.1",
+   "isolate_group": "Campylobacter rectus|JS157",
+   "label": "Campylobacter rectus",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d0a2bb28312064be2c0736b189a268d",
+   "strain_parsed": "JS157",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "NR_113247.1",
+   "isolate_group": "Campylobacter rectus|JCM 6301",
+   "label": "Campylobacter rectus",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2da3dc7138c5a4817d65ba11dc4798c8",
+   "strain_parsed": "JCM 6301",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "NR_043606.1",
+   "isolate_group": "Campylobacter rectus|CCUG 20446B",
+   "label": "Campylobacter rectus",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fc053dd889d2f2abe82b89a82f01c26",
+   "strain_parsed": "CCUG 20446B",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "MK063870.1",
+   "isolate_group": "Campylobacter rectus|306870839100",
+   "label": "Campylobacter rectus",
+   "length": 1249,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1249,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "633fa84bf9f87a4dcc044cb1bb0b7453",
+   "strain_parsed": "306870839100",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "KX096284.1",
+   "isolate_group": "Campylobacter rectus|KX096284.1",
+   "label": "Campylobacter rectus",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fceac2e006ba351bbeb197f87609cd2b",
+   "strain_parsed": null,
+   "taxid": "203"
+  },
+  {
+   "accession": "LC147456.1",
+   "isolate_group": "Campylobacter rectus|LC147456.1",
+   "label": "Campylobacter rectus",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1933001664b3d8164e0b9a57f5a85dcc",
+   "strain_parsed": null,
+   "taxid": "203"
+  },
+  {
+   "accession": "JX912524.1",
+   "isolate_group": "Campylobacter rectus|ATCC 33238",
+   "label": "Campylobacter rectus",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ea2869655eb6b4d2f876bf1f0cadc33",
+   "strain_parsed": "ATCC 33238",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "DQ174172.1",
+   "isolate_group": "Campylobacter rectus|CCUG 27948",
+   "label": "Campylobacter rectus",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f42a5dbfe676c17762dde9eb5f0dab7",
+   "strain_parsed": "CCUG 27948",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "DQ174171.1",
+   "isolate_group": "Campylobacter rectus|CCUG 11643",
+   "label": "Campylobacter rectus",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "468c2e6f464eb67ae2cead2a04e54242",
+   "strain_parsed": "CCUG 11643",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "DQ174170.1",
+   "isolate_group": "Campylobacter rectus|CCUG 11640",
+   "label": "Campylobacter rectus",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93d448746890ea491fcb3e2fd9a004e2",
+   "strain_parsed": "CCUG 11640",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "DQ174169.1",
+   "isolate_group": "Campylobacter rectus|CCUG 20446B",
+   "label": "Campylobacter rectus",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fc053dd889d2f2abe82b89a82f01c26",
+   "strain_parsed": "CCUG 20446B",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "KF030232.1",
+   "isolate_group": "Campylobacter rectus|OH2158",
+   "label": "Campylobacter rectus",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0ed78e227a533a58763bc61e23f589e",
+   "strain_parsed": "OH2158",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "AB595133.1",
+   "isolate_group": "Campylobacter rectus|AB595133.1",
+   "label": "Campylobacter rectus",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2da3dc7138c5a4817d65ba11dc4798c8",
+   "strain_parsed": null,
+   "taxid": "203"
+  },
+  {
+   "accession": "HQ890331.1",
+   "isolate_group": "Campylobacter rectus|PW1492",
+   "label": "Campylobacter rectus",
+   "length": 1562,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1562,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec7a02a8462e3451201f7648919691ac",
+   "strain_parsed": "PW1492",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "HQ890330.1",
+   "isolate_group": "Campylobacter rectus|PW1491",
+   "label": "Campylobacter rectus",
+   "length": 1551,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1551,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "607d5823e47478ebdb8712b24a66acd6",
+   "strain_parsed": "PW1491",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "HQ890329.1",
+   "isolate_group": "Campylobacter rectus|PW1484",
+   "label": "Campylobacter rectus",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f0a7d625605e0a1a37493c8d4ee4e36",
+   "strain_parsed": "PW1484",
+   "strand": "+",
+   "taxid": "203"
+  },
+  {
+   "accession": "GU425732.1",
+   "isolate_group": "Campylobacter rectus|GU425732.1",
+   "label": "Campylobacter rectus",
+   "length": 1241,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1241,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f282d97a4e5ed83d213bc04f97235e49",
+   "strain_parsed": null,
+   "taxid": "203"
+  },
+  {
+   "accession": "L04317.1",
+   "isolate_group": "Campylobacter rectus|L04317.1",
+   "label": "Campylobacter rectus",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4b709d39fc03d44e2f843020008bbbaa",
+   "strain_parsed": null,
+   "taxid": "203"
+  },
+  {
+   "accession": "L06973.1",
+   "isolate_group": "Campylobacter rectus|L06973.1",
+   "label": "Campylobacter rectus",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "KNR",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fe9459a3f61c38070326103e5cd36521",
+   "strain_parsed": null,
+   "taxid": "203"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_203.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "203",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

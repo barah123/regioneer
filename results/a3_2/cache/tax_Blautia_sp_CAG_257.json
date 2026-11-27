@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.201594
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Blautia sp. CAG:257",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Blautia sp. CAG:257"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262756"
+   ],
+   "reason": "",
+   "term": "Blautia sp. CAG:257"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Blautia; unclassified Blautia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Blautia",
+    "rank": "genus",
+    "taxid": "572511"
+   },
+   {
+    "name": "unclassified Blautia",
+    "rank": "no rank",
+    "taxid": "2648079"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Blautia sp. MGS:257"
+   ]
+  },
+  "parent_taxid": "2648079",
+  "rank": "species",
+  "scientific_name": "Blautia sp. CAG:257",
+  "taxid": "1262756"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262756"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,44 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_040364225.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM4036422v1",
+   "biosample": "SAMD00655054",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988236685.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "OF01-3",
+   "biosample": "SAMEA123410028",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "skin",
+ "label": "Anaerococcus nagyae",
+ "metadata_file": "meta_1755241.json",
+ "n_16s": 8,
+ "n_16s_passing_6_4": 8,
+ "n_assemblies_declared": 2,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 2,
+ "n_assemblies_ok": 2,
+ "ncbi_name": "Anaerococcus nagyae",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_1755241.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "1755241",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

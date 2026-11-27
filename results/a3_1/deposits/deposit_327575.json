@@ -1,0 +1,149 @@
+{
+ "habitats": "oral",
+ "label": "Capnocytophaga leadbetteri",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 0,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Capnocytophaga leadbetteri",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_043464.1",
+   "isolate_group": "Capnocytophaga leadbetteri|AHN8855",
+   "label": "Capnocytophaga leadbetteri",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b1b1ad17357ffac6251125ae001d714",
+   "strain_parsed": "AHN8855",
+   "strand": "+",
+   "taxid": "327575"
+  },
+  {
+   "accession": "DQ012361.2",
+   "isolate_group": "Capnocytophaga leadbetteri|AHN8996",
+   "label": "Capnocytophaga leadbetteri",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc542ba9734bb2b70e1313efc5c01db5",
+   "strain_parsed": "AHN8996",
+   "strand": "+",
+   "taxid": "327575"
+  },
+  {
+   "accession": "DQ012358.2",
+   "isolate_group": "Capnocytophaga leadbetteri|AHN8730",
+   "label": "Capnocytophaga leadbetteri",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "KRWY",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fe6f2718a96c1af82d02097f932e0f8",
+   "strain_parsed": "AHN8730",
+   "strand": "+",
+   "taxid": "327575"
+  },
+  {
+   "accession": "DQ012357.2",
+   "isolate_group": "Capnocytophaga leadbetteri|AHN8725",
+   "label": "Capnocytophaga leadbetteri",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "KRW",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0520693bd6b46b70a58e360dd81a353f",
+   "strain_parsed": "AHN8725",
+   "strand": "+",
+   "taxid": "327575"
+  },
+  {
+   "accession": "DQ012356.2",
+   "isolate_group": "Capnocytophaga leadbetteri|AHN8708",
+   "label": "Capnocytophaga leadbetteri",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "KRW",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "34ea41310d3653e23b3b2322fd3714a6",
+   "strain_parsed": "AHN8708",
+   "strand": "+",
+   "taxid": "327575"
+  },
+  {
+   "accession": "DQ009623.1",
+   "isolate_group": "Capnocytophaga leadbetteri|AHN8855",
+   "label": "Capnocytophaga leadbetteri",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b1b1ad17357ffac6251125ae001d714",
+   "strain_parsed": "AHN8855",
+   "strand": "+",
+   "taxid": "327575"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_327575.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "327575",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

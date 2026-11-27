@@ -1,0 +1,347 @@
+{
+ "habitats": "adult_gut",
+ "label": "Phocaeicola massiliensis",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 16,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Phocaeicola massiliensis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ543247.1",
+   "isolate_group": "Phocaeicola massiliensis|31281",
+   "label": "Phocaeicola massiliensis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26710d8bbf8e14f0f208925e609969bc",
+   "strain_parsed": "31281",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "PP977910.1",
+   "isolate_group": "Phocaeicola massiliensis|CLA-AA-H256",
+   "label": "Phocaeicola massiliensis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "733f27595d04725d552225aae38e628f",
+   "strain_parsed": "CLA-AA-H256",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "PQ225928.1",
+   "isolate_group": "Phocaeicola massiliensis|C3-BN-3-93",
+   "label": "Phocaeicola massiliensis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b44b6c74eb7348c1bf67947235a9aec",
+   "strain_parsed": "C3-BN-3-93",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "PQ225925.1",
+   "isolate_group": "Phocaeicola massiliensis|C3-BN-3-87",
+   "label": "Phocaeicola massiliensis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f29b5ae095c472244030419bc14c56e5",
+   "strain_parsed": "C3-BN-3-87",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "PQ225918.1",
+   "isolate_group": "Phocaeicola massiliensis|C3-BN-3-64",
+   "label": "Phocaeicola massiliensis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b4f46f27235438a752cb805314461d5",
+   "strain_parsed": "C3-BN-3-64",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "PQ225913.1",
+   "isolate_group": "Phocaeicola massiliensis|C3-BN-3-49",
+   "label": "Phocaeicola massiliensis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f29b5ae095c472244030419bc14c56e5",
+   "strain_parsed": "C3-BN-3-49",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "PQ225902.1",
+   "isolate_group": "Phocaeicola massiliensis|C3-N-0-1-73",
+   "label": "Phocaeicola massiliensis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e0297c17a7a3d758a545635bafe6975",
+   "strain_parsed": "C3-N-0-1-73",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "PQ225894.1",
+   "isolate_group": "Phocaeicola massiliensis|C3-N-0-2-53",
+   "label": "Phocaeicola massiliensis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b939251e684ebe1b052f75595b18a7a",
+   "strain_parsed": "C3-N-0-2-53",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "ON705218.1",
+   "isolate_group": "Phocaeicola massiliensis|CA-17",
+   "label": "Phocaeicola massiliensis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34f931bf09e5b05f99b3e436a1e1fd8e",
+   "strain_parsed": "CA-17",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "NR_112938.1",
+   "isolate_group": "Phocaeicola massiliensis|B84634",
+   "label": "Phocaeicola massiliensis",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5bcebbd802c901a0f957bcba6892599",
+   "strain_parsed": "B84634",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "NR_042745.1",
+   "isolate_group": "Phocaeicola massiliensis|B84634",
+   "label": "Phocaeicola massiliensis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c645b4f88feb0db39bd3979bb54da14c",
+   "strain_parsed": "B84634",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "MT902973.1",
+   "isolate_group": "Phocaeicola massiliensis|4GAM-DE-D20-76",
+   "label": "Phocaeicola massiliensis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4080d29958baba1cdf85ee387aba89a0",
+   "strain_parsed": "4GAM-DE-D20-76",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "LC515611.1",
+   "isolate_group": "Phocaeicola massiliensis|LC515611.1",
+   "label": "Phocaeicola massiliensis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b091b3eea2ca4b4deb24a83411294bcd",
+   "strain_parsed": null,
+   "taxid": "204516"
+  },
+  {
+   "accession": "MK424043.1",
+   "isolate_group": "Phocaeicola massiliensis|DCW_SL_46",
+   "label": "Phocaeicola massiliensis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9250985bfe9a732c67de373ed61dfb3d",
+   "strain_parsed": "DCW_SL_46",
+   "strand": "+",
+   "taxid": "204516"
+  },
+  {
+   "accession": "AB510703.1",
+   "isolate_group": "Phocaeicola massiliensis|AB510703.1",
+   "label": "Phocaeicola massiliensis",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e5bcebbd802c901a0f957bcba6892599",
+   "strain_parsed": null,
+   "taxid": "204516"
+  },
+  {
+   "accession": "AY126616.1",
+   "isolate_group": "Phocaeicola massiliensis|B84634",
+   "label": "Phocaeicola massiliensis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c645b4f88feb0db39bd3979bb54da14c",
+   "strain_parsed": "B84634",
+   "strand": "+",
+   "taxid": "204516"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_204516.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "204516",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

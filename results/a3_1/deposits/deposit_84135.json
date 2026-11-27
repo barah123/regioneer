@@ -1,0 +1,128 @@
+{
+ "habitats": "adult_gut;oral;skin",
+ "label": "Gemella sanguinis",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Gemella sanguinis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX760518.1",
+   "isolate_group": "Gemella sanguinis|ERUVET-S9",
+   "label": "Gemella sanguinis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5c235fbeafd792b3b9b49dbeec8533f",
+   "strain_parsed": "ERUVET-S9",
+   "strand": "+",
+   "taxid": "84135"
+  },
+  {
+   "accession": "MT318565.1",
+   "isolate_group": "Gemella sanguinis|KCOM 1862 (= ChDC B595)",
+   "label": "Gemella sanguinis",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "deb097e0344c1211656203b614fcc59d",
+   "strain_parsed": "KCOM 1862 (= ChDC B595)",
+   "strand": "+",
+   "taxid": "84135"
+  },
+  {
+   "accession": "NR_026419.1",
+   "isolate_group": "Gemella sanguinis|2045-94",
+   "label": "Gemella sanguinis",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d0ace394e5e74de90589de6985a50ee",
+   "strain_parsed": "2045-94",
+   "strand": "+",
+   "taxid": "84135"
+  },
+  {
+   "accession": "GU561409.1",
+   "isolate_group": "Gemella sanguinis|PTE3",
+   "label": "Gemella sanguinis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ef18ea77458e22f98d9a5716df29d78",
+   "strain_parsed": "PTE3",
+   "strand": "+",
+   "taxid": "84135"
+  },
+  {
+   "accession": "AY757357.1",
+   "isolate_group": "Gemella sanguinis|AY757357.1",
+   "label": "Gemella sanguinis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5088818c085de57973d2f967c48edef4",
+   "strain_parsed": null,
+   "taxid": "84135"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_84135.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "84135",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

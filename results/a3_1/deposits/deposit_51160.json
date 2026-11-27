@@ -1,0 +1,182 @@
+{
+ "habitats": "oral",
+ "label": "Treponema maltophilum",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 1,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Treponema maltophilum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_029296.1",
+   "isolate_group": "Treponema maltophilum|BR",
+   "label": "Treponema maltophilum",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1f5cecb5fa3ac668faffc862da86eec",
+   "strain_parsed": "BR",
+   "strand": "+",
+   "taxid": "51160"
+  },
+  {
+   "accession": "JN713522.1",
+   "isolate_group": "Treponema maltophilum|JN713522.1",
+   "label": "Treponema maltophilum",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "36db2ef7a53f0afa48c4542057b58379",
+   "strain_parsed": null,
+   "taxid": "51160"
+  },
+  {
+   "accession": "GU420700.1",
+   "isolate_group": "Treponema maltophilum|GU420700.1",
+   "label": "Treponema maltophilum",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "040c05a5c92c8bb54a9c422ba8395651",
+   "strain_parsed": null,
+   "taxid": "51160"
+  },
+  {
+   "accession": "GU420699.1",
+   "isolate_group": "Treponema maltophilum|GU420699.1",
+   "label": "Treponema maltophilum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7cb17e4570b634fb0d23645efbb71519",
+   "strain_parsed": null,
+   "taxid": "51160"
+  },
+  {
+   "accession": "GU420697.1",
+   "isolate_group": "Treponema maltophilum|GU420697.1",
+   "label": "Treponema maltophilum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6b76808db333927804576f6c389b744e",
+   "strain_parsed": null,
+   "taxid": "51160"
+  },
+  {
+   "accession": "GU420696.1",
+   "isolate_group": "Treponema maltophilum|GU420696.1",
+   "label": "Treponema maltophilum",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6b7e73bc747f90033bc775b7402585cc",
+   "strain_parsed": null,
+   "taxid": "51160"
+  },
+  {
+   "accession": "GU420695.1",
+   "isolate_group": "Treponema maltophilum|GU420695.1",
+   "label": "Treponema maltophilum",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5325ca8fad3e460bd921521191e40579",
+   "strain_parsed": null,
+   "taxid": "51160"
+  },
+  {
+   "accession": "GU420693.1",
+   "isolate_group": "Treponema maltophilum|GU420693.1",
+   "label": "Treponema maltophilum",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "78d99422fccc458db7d3f7f3c6070acf",
+   "strain_parsed": null,
+   "taxid": "51160"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_51160.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "51160",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

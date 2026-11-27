@@ -1,0 +1,126 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.490435
+  ],
+  [
+   "infant_gut",
+   0.173154
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella copri",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Prevotella copri"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "165179"
+   ],
+   "reason": "",
+   "term": "Prevotella copri"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Segatella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Segatella",
+    "rank": "genus",
+    "taxid": "2974251"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Prevotella sp. 'Indica Stool'",
+    "Prevotella sp. CB18",
+    "Prevotella sp. CB23",
+    "Prevotella sp. CB26",
+    "Prevotella sp. CB28",
+    "Prevotella sp. CB7"
+   ],
+   "Name": [
+    "DSM 18205",
+    "DSM:18205",
+    "JCM 13464",
+    "JCM 14646",
+    "JCM-14646",
+    "JCM14646",
+    "JCM:13464",
+    "JCM:14646",
+    "JCM:14646",
+    "personal::CB7",
+    "strain CB7"
+   ],
+   "Synonym": [
+    "Prevotella copri Hayashi et al. 2007",
+    "Segatella copri (Hayashi et al. 2007) Hitch et al. 2023"
+   ]
+  },
+  "parent_taxid": "2974251",
+  "rank": "species",
+  "scientific_name": "Segatella copri",
+  "taxid": "165179"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "165179"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

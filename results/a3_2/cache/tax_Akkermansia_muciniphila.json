@@ -1,0 +1,107 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.537707
+  ],
+  [
+   "infant_gut",
+   0.189621
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Akkermansia muciniphila",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "239935"
+   ],
+   "term": "Akkermansia muciniphila"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; PVC group; Verrucomicrobiota; Verrucomicrobiia; Verrucomicrobiales; Akkermansiaceae; Akkermansia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "PVC group",
+    "rank": "clade",
+    "taxid": "1783257"
+   },
+   {
+    "name": "Verrucomicrobiota",
+    "rank": "phylum",
+    "taxid": "74201"
+   },
+   {
+    "name": "Verrucomicrobiia",
+    "rank": "class",
+    "taxid": "203494"
+   },
+   {
+    "name": "Verrucomicrobiales",
+    "rank": "order",
+    "taxid": "48461"
+   },
+   {
+    "name": "Akkermansiaceae",
+    "rank": "family",
+    "taxid": "1647988"
+   },
+   {
+    "name": "Akkermansia",
+    "rank": "genus",
+    "taxid": "239934"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "s__VGWG01 sp945870025"
+   ],
+   "Includes": [
+    "Akkermansia sp. YL44"
+   ],
+   "Name": [
+    "Akkermansia muciniphila Derrien et al. 2004",
+    "Akkermansia muciniphila Derrien et al. 2004 emend. Hahnke et al. 2016",
+    "ATCC BAA-835",
+    "ATCC:BAA-835",
+    "ATCC:BAA:835",
+    "CIP 107961",
+    "CIP:107961",
+    "DSM 22959",
+    "DSM:22959",
+    "personal::Muc",
+    "strain Muc"
+   ]
+  },
+  "parent_taxid": "239934",
+  "rank": "species",
+  "scientific_name": "Akkermansia muciniphila",
+  "taxid": "239935"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "239935"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,89 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.540711
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Eubacterium ventriosum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "39496"
+   ],
+   "term": "Eubacterium ventriosum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Eubacteriaceae; Eubacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Eubacteriaceae",
+    "rank": "family",
+    "taxid": "186806"
+   },
+   {
+    "name": "Eubacterium",
+    "rank": "genus",
+    "taxid": "1730"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacillus ventriosus\" Tissier 1908",
+    "\"Bacteroides ventriosus\" (Tissier 1908) Eggerth 1935",
+    "\"Pseudobacterium ventriosum\" (Tissier 1908) Krasil'nikov 1949"
+   ],
+   "Synonym": [
+    "Bacillus ventriosus",
+    "Bacteroides ventriosus",
+    "Pseudobacterium ventriosum"
+   ]
+  },
+  "parent_taxid": "1730",
+  "rank": "species",
+  "scientific_name": "Eubacterium ventriosum",
+  "taxid": "39496"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39496"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

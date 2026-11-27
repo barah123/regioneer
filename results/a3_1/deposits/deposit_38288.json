@@ -1,0 +1,163 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium genitalium",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 1,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Corynebacterium genitalium",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "HM205109.1",
+   "isolate_group": "Corynebacterium genitalium|CCUG 59401",
+   "label": "Corynebacterium genitalium",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c2e79279cc929afb020789c461f3bdf",
+   "strain_parsed": "CCUG 59401",
+   "strand": "+",
+   "taxid": "38288"
+  },
+  {
+   "accession": "U87817.1",
+   "isolate_group": "Corynebacterium genitalium|U87817.1",
+   "label": "Corynebacterium genitalium",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4e4faf09ed20c0c4c5290b524aa82592",
+   "strain_parsed": null,
+   "taxid": "38288"
+  },
+  {
+   "accession": "U87824.1",
+   "isolate_group": "Corynebacterium genitalium|U87824.1",
+   "label": "Corynebacterium genitalium",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "59ffd8cf74848737572cf34bbd646ad6",
+   "strain_parsed": null,
+   "taxid": "38288"
+  },
+  {
+   "accession": "U87821.1",
+   "isolate_group": "Corynebacterium genitalium|U87821.1",
+   "label": "Corynebacterium genitalium",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a6a5f71ee8a5d1714436190bb1021698",
+   "strain_parsed": null,
+   "taxid": "38288"
+  },
+  {
+   "accession": "U87820.1",
+   "isolate_group": "Corynebacterium genitalium|U87820.1",
+   "label": "Corynebacterium genitalium",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a970d4785ce70c5df48767cae4cbcd0b",
+   "strain_parsed": null,
+   "taxid": "38288"
+  },
+  {
+   "accession": "U87819.1",
+   "isolate_group": "Corynebacterium genitalium|U87819.1",
+   "label": "Corynebacterium genitalium",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6a9d3199c06782a14a74beb2f4ba44de",
+   "strain_parsed": null,
+   "taxid": "38288"
+  },
+  {
+   "accession": "U87818.1",
+   "isolate_group": "Corynebacterium genitalium|U87818.1",
+   "label": "Corynebacterium genitalium",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5b8bd07a0985ed3fe31818cb5c71f009",
+   "strain_parsed": null,
+   "taxid": "38288"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_38288.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "38288",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

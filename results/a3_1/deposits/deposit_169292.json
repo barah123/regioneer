@@ -1,0 +1,507 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium aurimucosum",
+ "n_declared": 24,
+ "n_failed_batches": 0,
+ "n_fetched": 24,
+ "n_listed": 24,
+ "n_pdb_excluded": 0,
+ "n_seq": 24,
+ "n_seq_passing_6_4_evaluated_dimensions": 23,
+ "n_strand_flipped": 1,
+ "n_strand_plus": 21,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Corynebacterium aurimucosum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX631175.1",
+   "isolate_group": "Corynebacterium aurimucosum|0069_32025110101790_(Z9380-13)",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8235337276bd0ea5f26978d7b1a6416b",
+   "strain_parsed": "0069_32025110101790_(Z9380-13)",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "PQ870276.1",
+   "isolate_group": "Corynebacterium aurimucosum|CEMTC_1085",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffb56157427c18a309ba8d6e54e73664",
+   "strain_parsed": "CEMTC_1085",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "PQ870275.1",
+   "isolate_group": "Corynebacterium aurimucosum|CEMTC_705",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4de065a9dc9efcd20f5d2a1cc5c0d76",
+   "strain_parsed": "CEMTC_705",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "OK103760.1",
+   "isolate_group": "Corynebacterium aurimucosum|C815",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0b98eebf80ee4e5d6eb674ce9cefff5",
+   "strain_parsed": "C815",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MN545432.1",
+   "isolate_group": "Corynebacterium aurimucosum|ML103-1",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eac3dfb6c51e559d3ed0994d1f39b9cb",
+   "strain_parsed": "ML103-1",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MN545428.1",
+   "isolate_group": "Corynebacterium aurimucosum|ML101-1",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad8f59da4a1dd488bd0debf2dfdca098",
+   "strain_parsed": "ML101-1",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MN175945.1",
+   "isolate_group": "Corynebacterium aurimucosum|DSM 1912",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81529e51e12e68831ce4eac4fddb917a",
+   "strain_parsed": "DSM 1912",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MN175938.1",
+   "isolate_group": "Corynebacterium aurimucosum|DSM 1678",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "743e7daff55cfc4da23c63f17e9a27a8",
+   "strain_parsed": "DSM 1678",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MN175936.1",
+   "isolate_group": "Corynebacterium aurimucosum|DSM 1560",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dccde1ebdfcb4de7ce4a28e5b4038ed8",
+   "strain_parsed": "DSM 1560",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MN175932.1",
+   "isolate_group": "Corynebacterium aurimucosum|DSM 1913",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9e896fce5545ff2a7fd6a162a23ff1c",
+   "strain_parsed": "DSM 1913",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MN294476.1",
+   "isolate_group": "Corynebacterium aurimucosum|RBRJ006",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1256,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1256,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ab6925d606a39f595af4e973257dfd8",
+   "strain_parsed": "RBRJ006",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "MG997088.1",
+   "isolate_group": "Corynebacterium aurimucosum|BMC3N8_2",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "312670ed3abf4d9919815cf720d767ab",
+   "strain_parsed": "BMC3N8_2",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "NR_115262.1",
+   "isolate_group": "Corynebacterium aurimucosum|H2456",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81529e51e12e68831ce4eac4fddb917a",
+   "strain_parsed": "H2456",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "NR_028941.1",
+   "isolate_group": "Corynebacterium aurimucosum|IMMIB D-1488",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebdf2e849dd44924eeba88c6ee9f8170",
+   "strain_parsed": "IMMIB D-1488",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "KY347888.1",
+   "isolate_group": "Corynebacterium aurimucosum|HKG 267",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "840f1b2e6d49eb4e5bf38e9d9e0b215a",
+   "strain_parsed": "HKG 267",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "KT767836.1",
+   "isolate_group": "Corynebacterium aurimucosum|G1",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b78c38e56f7cbf7eb7eb75707ceeb121",
+   "strain_parsed": "G1",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "AF537608.1",
+   "isolate_group": "Corynebacterium aurimucosum|92-0360",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf1f0fca0a921c1c54b08e7741548156",
+   "strain_parsed": "92-0360",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "AY546096.1",
+   "isolate_group": "Corynebacterium aurimucosum|AY546096.1",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "eb60f684ddc3b57a384e18e633b56442",
+   "strain_parsed": null,
+   "taxid": "169292"
+  },
+  {
+   "accession": "AY536427.1",
+   "isolate_group": "Corynebacterium aurimucosum|NRRL B-24143",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81529e51e12e68831ce4eac4fddb917a",
+   "strain_parsed": "NRRL B-24143",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "AY536426.1",
+   "isolate_group": "Corynebacterium aurimucosum|ATCC 700975",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45dd5187f1be10e338c0eb67c0d5825f",
+   "strain_parsed": "ATCC 700975",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "AY321294.1",
+   "isolate_group": "Corynebacterium aurimucosum|91-0032",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aac369d3b33cdffd1b344733febb8c18",
+   "strain_parsed": "91-0032",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "AY227208.1",
+   "isolate_group": "Corynebacterium aurimucosum|AY227208.1",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f6c33afe1d215775be6aa6f4ab7e0889",
+   "strain_parsed": null,
+   "taxid": "169292"
+  },
+  {
+   "accession": "AF220220.2",
+   "isolate_group": "Corynebacterium aurimucosum|CN-1",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d34b076dab7655280471185c36654737",
+   "strain_parsed": "CN-1",
+   "strand": "+",
+   "taxid": "169292"
+  },
+  {
+   "accession": "AY271720.1",
+   "isolate_group": "Corynebacterium aurimucosum|CN-2",
+   "label": "Corynebacterium aurimucosum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d038cfecf5695a48467f483dff900f4",
+   "strain_parsed": "CN-2",
+   "strand": "-",
+   "taxid": "169292"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_169292.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "169292",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

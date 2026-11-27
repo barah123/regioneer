@@ -1,0 +1,109 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.634396
+  ],
+  [
+   "infant_gut",
+   0.269711
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Phocaeicola dorei",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "357276"
+   ],
+   "term": "Phocaeicola dorei"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Phocaeicola",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Bacteroidaceae",
+    "rank": "family",
+    "taxid": "815"
+   },
+   {
+    "name": "Phocaeicola",
+    "rank": "genus",
+    "taxid": "909656"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Bacteroides sp. 175T",
+    "Bacteroides sp. 219"
+   ],
+   "Name": [
+    "DSM 17855",
+    "DSM:17855",
+    "JCM 13471",
+    "JCM:13471",
+    "personal::175",
+    "strain 175"
+   ],
+   "Synonym": [
+    "Bacteroides dorei Bakir et al. 2006",
+    "Phocaeicola dorei (Bakir et al. 2006) Garci\u0301a-Lo\u0301pez et al. 2020"
+   ]
+  },
+  "parent_taxid": "909656",
+  "rank": "species",
+  "scientific_name": "Phocaeicola dorei",
+  "taxid": "357276"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "357276"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

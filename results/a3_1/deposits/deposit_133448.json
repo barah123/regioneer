@@ -1,0 +1,427 @@
+{
+ "habitats": "infant_gut",
+ "label": "Citrobacter youngae",
+ "n_declared": 20,
+ "n_failed_batches": 0,
+ "n_fetched": 20,
+ "n_listed": 20,
+ "n_pdb_excluded": 0,
+ "n_seq": 20,
+ "n_seq_passing_6_4_evaluated_dimensions": 20,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 18,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Citrobacter youngae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ359483.1",
+   "isolate_group": "Citrobacter youngae|CIY2026",
+   "label": "Citrobacter youngae",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c6879966cac757eff13d24e8a5eacb4",
+   "strain_parsed": "CIY2026",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "MK346263.1",
+   "isolate_group": "Citrobacter youngae|IBBSR2",
+   "label": "Citrobacter youngae",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f9ba1b62940fda04640f5dcc83b5d31",
+   "strain_parsed": "IBBSR2",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "LC781785.1",
+   "isolate_group": "Citrobacter youngae|LC781785.1",
+   "label": "Citrobacter youngae",
+   "length": 1248,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1248,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2c9ce1e6aa5da700b6e1ccd80ae555db",
+   "strain_parsed": null,
+   "taxid": "133448"
+  },
+  {
+   "accession": "MT215174.1",
+   "isolate_group": "Citrobacter youngae|VO29",
+   "label": "Citrobacter youngae",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35dbe9d35546921a126968de1501dc3f",
+   "strain_parsed": "VO29",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "MN252461.1",
+   "isolate_group": "Citrobacter youngae|CZ-AN12",
+   "label": "Citrobacter youngae",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e59424d2164de490793a57a3464db9c",
+   "strain_parsed": "CZ-AN12",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "NR_041527.1",
+   "isolate_group": "Citrobacter youngae|GTC 1314",
+   "label": "Citrobacter youngae",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d09564781070f9bbe7d6baef1a5ef58a",
+   "strain_parsed": "GTC 1314",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "MG428756.1",
+   "isolate_group": "Citrobacter youngae|F_46",
+   "label": "Citrobacter youngae",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "346c34ca23e4defa9a8daa01421b957c",
+   "strain_parsed": "F_46",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "MG428753.1",
+   "isolate_group": "Citrobacter youngae|F_43",
+   "label": "Citrobacter youngae",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d8ab88bd578c8a4d16304821a4df8ec",
+   "strain_parsed": "F_43",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KX639818.1",
+   "isolate_group": "Citrobacter youngae|ZF2",
+   "label": "Citrobacter youngae",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4cc57a68da66efd35c4c79f86115c63",
+   "strain_parsed": "ZF2",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KU722845.1",
+   "isolate_group": "Citrobacter youngae|NIHHS167",
+   "label": "Citrobacter youngae",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39c73dc85a7df4c8de502b6aa9133e1e",
+   "strain_parsed": "NIHHS167",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KU597519.1",
+   "isolate_group": "Citrobacter youngae|RD_DARAB_15",
+   "label": "Citrobacter youngae",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "608893f41bcba82ca8e7b0e5381d6b02",
+   "strain_parsed": "RD_DARAB_15",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KM817222.1",
+   "isolate_group": "Citrobacter youngae|IHB B 18012",
+   "label": "Citrobacter youngae",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0f7d791042594551cdb9c499cc85219",
+   "strain_parsed": "IHB B 18012",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KT440881.1",
+   "isolate_group": "Citrobacter youngae|OZK3",
+   "label": "Citrobacter youngae",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4eca8898f57e8456b9194a69ce238c8a",
+   "strain_parsed": "OZK3",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KT345637.1",
+   "isolate_group": "Citrobacter youngae|U252",
+   "label": "Citrobacter youngae",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52f653b86219a0979bc7c4ea58deddab",
+   "strain_parsed": "U252",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KP676111.1",
+   "isolate_group": "Citrobacter youngae|se992",
+   "label": "Citrobacter youngae",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "809052bf66270c9df43079f388e4735d",
+   "strain_parsed": "se992",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KP318471.1",
+   "isolate_group": "Citrobacter youngae|DUCC3724",
+   "label": "Citrobacter youngae",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a479cb21f6053a77f1e3e2de74e05f59",
+   "strain_parsed": "DUCC3724",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KM515975.1",
+   "isolate_group": "Citrobacter youngae|CIP 105016",
+   "label": "Citrobacter youngae",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92f0bf961c9357b2addd3f91a2642350",
+   "strain_parsed": "CIP 105016",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "KF641927.1",
+   "isolate_group": "Citrobacter youngae|Y1",
+   "label": "Citrobacter youngae",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9001992951c009ad439c4c12249810ae",
+   "strain_parsed": "Y1",
+   "strand": "+",
+   "taxid": "133448"
+  },
+  {
+   "accession": "AB741661.1",
+   "isolate_group": "Citrobacter youngae|AB741661.1",
+   "label": "Citrobacter youngae",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a069ffc528d754fd4b05ac22fc583de2",
+   "strain_parsed": null,
+   "taxid": "133448"
+  },
+  {
+   "accession": "JX390623.1",
+   "isolate_group": "Citrobacter youngae|NEHU.FNSRJ.119",
+   "label": "Citrobacter youngae",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fbd17fb939e01dc1b7fa1a2c23669740",
+   "strain_parsed": "NEHU.FNSRJ.119",
+   "strand": "+",
+   "taxid": "133448"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_133448.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "133448",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

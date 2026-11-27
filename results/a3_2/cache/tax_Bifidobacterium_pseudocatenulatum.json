@@ -1,0 +1,111 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.330227
+  ],
+  [
+   "infant_gut",
+   0.250998
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Bifidobacterium pseudocatenulatum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "28026"
+   ],
+   "term": "Bifidobacterium pseudocatenulatum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Bifidobacteriales; Bifidobacteriaceae; Bifidobacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Bifidobacteriales",
+    "rank": "order",
+    "taxid": "85004"
+   },
+   {
+    "name": "Bifidobacteriaceae",
+    "rank": "family",
+    "taxid": "31953"
+   },
+   {
+    "name": "Bifidobacterium",
+    "rank": "genus",
+    "taxid": "1678"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Bifidobacterium pseudocatenulatum Scardovi et al. 1979",
+    "Bifidobacterium pseudocatenulatum Scardovi et al. 1979 emend. Nouioui et al. 2018",
+    "AS 1.2277",
+    "AS:1.2277",
+    "ATCC 27919",
+    "ATCC:27919",
+    "BCCM/LMG:10505",
+    "BCRC 15476",
+    "BCRC:15476",
+    "CCRC 15476",
+    "CCRC:15476",
+    "CCUG 34989",
+    "CCUG:34989",
+    "CGMCC:1.2277",
+    "CIP 104168",
+    "CIP:104168",
+    "DSM 20438",
+    "DSM:20438",
+    "HAMBI 562",
+    "HAMBI:562",
+    "JCM 1200",
+    "JCM:1200",
+    "LMG 10505",
+    "LMG:10505",
+    "personal::B1279",
+    "strain B1279"
+   ]
+  },
+  "parent_taxid": "1678",
+  "rank": "species",
+  "scientific_name": "Bifidobacterium pseudocatenulatum",
+  "taxid": "28026"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28026"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

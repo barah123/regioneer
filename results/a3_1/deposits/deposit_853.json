@@ -1,0 +1,1445 @@
+{
+ "habitats": "adult_gut;infant_gut;skin",
+ "label": "Faecalibacterium prausnitzii",
+ "n_declared": 71,
+ "n_failed_batches": 0,
+ "n_fetched": 71,
+ "n_listed": 71,
+ "n_pdb_excluded": 0,
+ "n_seq": 71,
+ "n_seq_passing_6_4_evaluated_dimensions": 61,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 67,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Faecalibacterium prausnitzii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OP782675.1",
+   "isolate_group": "Faecalibacterium prausnitzii|EB-FPDK11",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd9f7b70d472f1d269bc6d1e12e69dd9",
+   "strain_parsed": "EB-FPDK11",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OP782674.1",
+   "isolate_group": "Faecalibacterium prausnitzii|EB-FPDK9",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd9f7b70d472f1d269bc6d1e12e69dd9",
+   "strain_parsed": "EB-FPDK9",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OP782671.1",
+   "isolate_group": "Faecalibacterium prausnitzii|EB-FPDK3",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11804de7a41d8fd5fa0cca6a9949f1f6",
+   "strain_parsed": "EB-FPDK3",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OP782670.1",
+   "isolate_group": "Faecalibacterium prausnitzii|EB-FPYYK1",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a1d3c714af2471f32b7d25b8a16de6c",
+   "strain_parsed": "EB-FPYYK1",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "PQ407745.1",
+   "isolate_group": "Faecalibacterium prausnitzii|RACS_D7.3",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1230,
+   "qc": {
+    "ambiguous_bases": "KMSWY",
+    "chimera_evaluated": false,
+    "length": 1230,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1221e8535c8b5925807f3009f3ef469e",
+   "strain_parsed": "RACS_D7.3",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "PQ236673.1",
+   "isolate_group": "Faecalibacterium prausnitzii|C4-N-0s-27",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f335ee9db473486f7b69c6972c72651",
+   "strain_parsed": "C4-N-0s-27",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MW398078.1",
+   "isolate_group": "Faecalibacterium prausnitzii|PC313",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecd3a34e411fa8e7414e07033b8efa39",
+   "strain_parsed": "PC313",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MW398075.1",
+   "isolate_group": "Faecalibacterium prausnitzii|PC324",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f064b743e2f32b567510c0b10dcd06d3",
+   "strain_parsed": "PC324",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MW398070.1",
+   "isolate_group": "Faecalibacterium prausnitzii|PC390",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "693d4a5470ecd0101e2bc7f3a2c040ca",
+   "strain_parsed": "PC390",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MW398064.1",
+   "isolate_group": "Faecalibacterium prausnitzii|PC323",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64ae0a26bfe8e4c5d49725f0e5f18d37",
+   "strain_parsed": "PC323",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MW398062.1",
+   "isolate_group": "Faecalibacterium prausnitzii|PC314",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99cf78e64e54f53257acda369cbd9084",
+   "strain_parsed": "PC314",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MW398059.1",
+   "isolate_group": "Faecalibacterium prausnitzii|PC297",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b952eaa283ddb16b9c644c9e84e5af62",
+   "strain_parsed": "PC297",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OK510341.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CLA-AA-H222",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e52135d84505d76f8092b1424e97557c",
+   "strain_parsed": "CLA-AA-H222",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587633.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNQL1Y13",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "340d03e26fabe3549220b32bd8457d01",
+   "strain_parsed": "FJNQL1Y13",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587632.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLB1Y49",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f685f805b75f449b49f34fb554dd818d",
+   "strain_parsed": "FJNLB1Y49",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587630.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLB1Y16",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3857b0412ed35b17df2820d0d4189880",
+   "strain_parsed": "FJNLB1Y16",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587629.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLB1Y11",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d15cfaebb019429b0bfe771e37e75eb",
+   "strain_parsed": "FJNLB1Y11",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587628.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLB1Y08",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6506a913eebf02c228830947781d05ce",
+   "strain_parsed": "FJNLB1Y08",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587627.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLA1Y38",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "033c7cc86234f49a3466a382dcae81c3",
+   "strain_parsed": "FJNLA1Y38",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587626.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLA1Y29",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6026ba63ab8d836b9f1dd8fcd84be7f",
+   "strain_parsed": "FJNLA1Y29",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587625.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLA1Y27",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7e89ff97d87afc6cd94ceef9d0c422a",
+   "strain_parsed": "FJNLA1Y27",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587624.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLA1Y11",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1308,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1308,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1edbf9c89516139fdd9be04a3826dad6",
+   "strain_parsed": "FJNLA1Y11",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587623.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLA1Y08",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6026ba63ab8d836b9f1dd8fcd84be7f",
+   "strain_parsed": "FJNLA1Y08",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587622.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNLA1Y02",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6026ba63ab8d836b9f1dd8fcd84be7f",
+   "strain_parsed": "FJNLA1Y02",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587620.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNJZ1Y40",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bea3aed3b1dbaa80311185e7463d892",
+   "strain_parsed": "FJNJZ1Y40",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587619.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNJZ1Y27",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "331c85baeb427fca8b47408c8685d41c",
+   "strain_parsed": "FJNJZ1Y27",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587618.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNJZ1Y25",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d4539c06a045e07c086976164520032",
+   "strain_parsed": "FJNJZ1Y25",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587617.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNJZ1Y10",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "559d0e6b4f79ccc29a261ea128ddd34d",
+   "strain_parsed": "FJNJZ1Y10",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587616.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNSM1Y12",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5eb1d6f1c668c9ac7df3fed3c9c9ed95",
+   "strain_parsed": "FJNSM1Y12",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587615.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNSM1Y10",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5192c045aa07b0a0b3d5c2afb768902d",
+   "strain_parsed": "FJNSM1Y10",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587614.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNZF1Y25",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7504036f82afce7f69576a1f406003e",
+   "strain_parsed": "FJNZF1Y25",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587613.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNZF1Y21",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa7957a2399b536e154f393a0db2c369",
+   "strain_parsed": "FJNZF1Y21",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587612.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNXY1Y35",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1074b434bba320d24974286b993011c",
+   "strain_parsed": "FJNXY1Y35",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587611.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNHW1Y29",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f98a2b56cbeb33a52ca589275725ee0",
+   "strain_parsed": "FJNHW1Y29",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587610.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNHW1Y09",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7b162de921676b117a0754734a7d2d5",
+   "strain_parsed": "FJNHW1Y09",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587609.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNHS1Y51",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5f478c1b88c8a0941961a03ed34bb3b",
+   "strain_parsed": "FJNHS1Y51",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "OL587608.1",
+   "isolate_group": "Faecalibacterium prausnitzii|FJNPY1Y39",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "103cd5e6641d672e213106cf1dcb4d5a",
+   "strain_parsed": "FJNPY1Y39",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MT903144.1",
+   "isolate_group": "Faecalibacterium prausnitzii|ban1-V-X-D5-79",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "712a8b14ca4e7e4518e2a1745f7e469f",
+   "strain_parsed": "ban1-V-X-D5-79",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MK121872.1",
+   "isolate_group": "Faecalibacterium prausnitzii|MT126",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fee93cb989d331c1e577d5b894f54610",
+   "strain_parsed": "MT126",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "NR_028961.1",
+   "isolate_group": "Faecalibacterium prausnitzii|ATCC 27768",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "105ed92d6a780c71bef69a82e7d8baaa",
+   "strain_parsed": "ATCC 27768",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186848.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S13A7",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a5bff57a5f299eca0698b9d522b9ecf",
+   "strain_parsed": "S13A7",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186847.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S13E3",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57b0de969e03b77f34baa48455a042e0",
+   "strain_parsed": "S13E3",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186592.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S9G3",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "291a38a8501149f69b0965ccfa6657f1",
+   "strain_parsed": "S9G3",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186591.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S10H3",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55fb47f2328aba417795593d5136cb44",
+   "strain_parsed": "S10H3",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186232.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S9D8",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aebd6ba3859ff5971b21fcdd54d69e39",
+   "strain_parsed": "S9D8",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186231.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S3G1",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46eedd24c81fbd11daf3b931074ea6a6",
+   "strain_parsed": "S3G1",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186230.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S3C12",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31e31b92b52d75998d440b43ae2d6051",
+   "strain_parsed": "S3C12",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186168.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4644",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70365a8ff5510c0d932bc1a5327f7ab8",
+   "strain_parsed": "CNCM_I_4644",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186167.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4574",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f0646439a27ef24bb46b40db458387e",
+   "strain_parsed": "CNCM_I_4574",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186166.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4575",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9fb568310c6f0c208913ed2578742ac",
+   "strain_parsed": "CNCM_I_4575",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF186164.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4573",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a28b460acccccb4581900693ccda7258",
+   "strain_parsed": "CNCM_I_4573",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF185959.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4546",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38f38744c1df6e8b5b530840a772d6ac",
+   "strain_parsed": "CNCM_I_4546",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF185665.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4544",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63a68b64d411a093557e792990a5d484",
+   "strain_parsed": "CNCM_I_4544",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF185664.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4543",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3dbcc79e191b876b77213e8f97a25242",
+   "strain_parsed": "CNCM_I_4543",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF185662.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4542",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b719f450f57128849fdc9a07fa4826cb",
+   "strain_parsed": "CNCM_I_4542",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "MF185398.1",
+   "isolate_group": "Faecalibacterium prausnitzii|CNCM_I_4540",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8054bf61504bf004c44e6ac51c7b50c",
+   "strain_parsed": "CNCM_I_4540",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "JN037416.1",
+   "isolate_group": "Faecalibacterium prausnitzii|L2-39",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "KMSY",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7404c24ac22737c658832c4e26a9cdd5",
+   "strain_parsed": "L2-39",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "JN037417.1",
+   "isolate_group": "Faecalibacterium prausnitzii|L2-61",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1238,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1238,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b14e08e46624e2c99aa607cf87ce6d31",
+   "strain_parsed": "L2-61",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "JN037415.1",
+   "isolate_group": "Faecalibacterium prausnitzii|L2-15",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "76a9db490b66ff119a5b1d90537582d7",
+   "strain_parsed": "L2-15",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457032.1",
+   "isolate_group": "Faecalibacterium prausnitzii|HTF-60C",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0d176283a26dff8b69cf1a59fcf0a11",
+   "strain_parsed": "HTF-60C",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457031.1",
+   "isolate_group": "Faecalibacterium prausnitzii|HTF-I",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1308,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1308,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a976548a695fa60973a5bd9865a8712",
+   "strain_parsed": "HTF-I",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457029.1",
+   "isolate_group": "Faecalibacterium prausnitzii|HTF-E",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce0da5dcafdc4ea1a564ee3c027214c4",
+   "strain_parsed": "HTF-E",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457028.1",
+   "isolate_group": "Faecalibacterium prausnitzii|HTF-C",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d691ece99ee7a0939337c657d959d508",
+   "strain_parsed": "HTF-C",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457027.1",
+   "isolate_group": "Faecalibacterium prausnitzii|HTF-B",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7db7ecb7a4f06821487af4f66b6942a0",
+   "strain_parsed": "HTF-B",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457026.1",
+   "isolate_group": "Faecalibacterium prausnitzii|HTF-A",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bddfc785840e81e9d31ad5cdb42bb53",
+   "strain_parsed": "HTF-A",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457025.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S4L/4",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "756c0f272315ee5bb6cac392374ecd20",
+   "strain_parsed": "S4L/4",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "HQ457024.1",
+   "isolate_group": "Faecalibacterium prausnitzii|S3L/3",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94897f21e05832162d151ef3120e25f5",
+   "strain_parsed": "S3L/3",
+   "strand": "+",
+   "taxid": "853"
+  },
+  {
+   "accession": "X85022.1",
+   "isolate_group": "Faecalibacterium prausnitzii|X85022.1",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5534b8e20cb082cb07b7c6655adeff85",
+   "strain_parsed": null,
+   "taxid": "853"
+  },
+  {
+   "accession": "AY169430.1",
+   "isolate_group": "Faecalibacterium prausnitzii|AY169430.1",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "33747adc904f993dc66ca54acaf2af43",
+   "strain_parsed": null,
+   "taxid": "853"
+  },
+  {
+   "accession": "AY169429.1",
+   "isolate_group": "Faecalibacterium prausnitzii|AY169429.1",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "68ddbbceb76f9215aa04d0ae54006d5f",
+   "strain_parsed": null,
+   "taxid": "853"
+  },
+  {
+   "accession": "AY169427.1",
+   "isolate_group": "Faecalibacterium prausnitzii|AY169427.1",
+   "label": "Faecalibacterium prausnitzii",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "eeaf60a7988ca4feec3cef86522fc77a",
+   "strain_parsed": null,
+   "taxid": "853"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_853.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "853",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

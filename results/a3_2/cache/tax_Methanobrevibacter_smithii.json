@@ -1,0 +1,99 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.325261
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Methanobrevibacter smithii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "2173"
+   ],
+   "term": "Methanobrevibacter smithii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Archaea; Methanobacteriati; Methanobacteriota; Methanomada group; Methanobacteria; Methanobacteriales; Methanobacteriaceae; Methanobrevibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Archaea",
+    "rank": "domain",
+    "taxid": "2157"
+   },
+   {
+    "name": "Methanobacteriati",
+    "rank": "kingdom",
+    "taxid": "3366610"
+   },
+   {
+    "name": "Methanobacteriota",
+    "rank": "phylum",
+    "taxid": "28890"
+   },
+   {
+    "name": "Methanomada group",
+    "rank": "clade",
+    "taxid": "2283794"
+   },
+   {
+    "name": "Methanobacteria",
+    "rank": "class",
+    "taxid": "183925"
+   },
+   {
+    "name": "Methanobacteriales",
+    "rank": "order",
+    "taxid": "2158"
+   },
+   {
+    "name": "Methanobacteriaceae",
+    "rank": "family",
+    "taxid": "2159"
+   },
+   {
+    "name": "Methanobrevibacter",
+    "rank": "genus",
+    "taxid": "2172"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Methanocatella smithii\" (Balch and Wolfe 1981) Protasov and Brune 2023",
+    "Methanobrevibacter smithii Balch and Wolfe 1981",
+    "ATCC 35061",
+    "ATCC:35061",
+    "DSM 861",
+    "DSM:861",
+    "OCM 144",
+    "OCM:144",
+    "personal::PS",
+    "strain PS"
+   ],
+   "Synonym": [
+    "Methanocatella smithii"
+   ]
+  },
+  "parent_taxid": "2172",
+  "rank": "species",
+  "scientific_name": "Methanobrevibacter smithii",
+  "taxid": "2173"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "2173"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

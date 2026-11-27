@@ -1,0 +1,40 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.135929
+  ],
+  [
+   "oral",
+   0.547258
+  ],
+  [
+   "skin",
+   0.107143
+  ]
+ ],
+ "hit_count": null,
+ "label": "genus:Streptococcus",
+ "matched_form": null,
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "genus:Streptococcus"
+  },
+  {
+   "count": 0,
+   "form": "datasets:exact",
+   "idlist": [],
+   "reason": "The taxonomy name you specified (genus:Streptococcus) is not a recognized NCBI Taxonomy name.",
+   "term": "genus:Streptococcus"
+  }
+ ],
+ "record": null,
+ "resolver": "esearch",
+ "retrieved": "2026-11-24",
+ "taxids": [],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

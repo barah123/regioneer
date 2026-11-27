@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.149234
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Butyrivibrio crossotus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "45851"
+   ],
+   "term": "Butyrivibrio crossotus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Eshraghiella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Eshraghiella",
+    "rank": "genus",
+    "taxid": "3342669"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "s__Butyrivibrio_A crossota"
+   ],
+   "Name": [
+    "Butyrivibrio crossotus Moore et al. 1976 (Approved Lists 1980)",
+    "Eshraghiella crossota (Moore et al. 1976) Fatahi-Bafghi 2024",
+    "ATCC 29175",
+    "ATCC:29175",
+    "DSM 2876",
+    "DSM:2876",
+    "VPI T9-40A"
+   ],
+   "Synonym": [
+    "Butyrivibrio crossotus"
+   ]
+  },
+  "parent_taxid": "3342669",
+  "rank": "species",
+  "scientific_name": "Eshraghiella crossota",
+  "taxid": "45851"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "45851"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

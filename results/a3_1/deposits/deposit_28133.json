@@ -1,0 +1,1883 @@
+{
+ "habitats": "oral;skin",
+ "label": "Prevotella nigrescens",
+ "n_declared": 93,
+ "n_failed_batches": 0,
+ "n_fetched": 93,
+ "n_listed": 93,
+ "n_pdb_excluded": 0,
+ "n_seq": 93,
+ "n_seq_passing_6_4_evaluated_dimensions": 64,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 87,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Prevotella nigrescens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW730622.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 4022 (=ChDC P051Pg1)",
+   "label": "Prevotella nigrescens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dba179e7dec153455b2b7e02b69426ea",
+   "strain_parsed": "KCOM 4022 (=ChDC P051Pg1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW730528.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 4014 (=ChDC P050-SPg1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "900af7aa2da0f64c7c7cbdfbef7fbaf9",
+   "strain_parsed": "KCOM 4014 (=ChDC P050-SPg1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW729474.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 4007 (=ChDC P049Pg1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63555357bab71713a970a8eeb1de5bb4",
+   "strain_parsed": "KCOM 4007 (=ChDC P049Pg1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW729419.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3986 (=ChDC P047-Tf7)",
+   "label": "Prevotella nigrescens",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdf8fc795fb7cd4c46d47c3e351b0072",
+   "strain_parsed": "KCOM 3986 (=ChDC P047-Tf7)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW729395.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3979 (=ChDC P046-Pg6)",
+   "label": "Prevotella nigrescens",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c17dcfc0e84e8b1df7b038141e66eea0",
+   "strain_parsed": "KCOM 3979 (=ChDC P046-Pg6)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW659090.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3839 (=ChDC P035-Pg3)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d710d71ed9e35c5c16d77b2cc6c3d944",
+   "strain_parsed": "KCOM 3839 (=ChDC P035-Pg3)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW652670.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3789 (= JS645)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3694bab2ec4b5c665eb0fb2e35f9e22e",
+   "strain_parsed": "KCOM 3789 (= JS645)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW600430.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3829 (=ChDC P034-Pg1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c304247c22f86ed4861de4835a66ce39",
+   "strain_parsed": "KCOM 3829 (=ChDC P034-Pg1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW581932.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3800 (=ChDC P031-Pg4)",
+   "label": "Prevotella nigrescens",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52bfd4c67e704d25d615c907d301e361",
+   "strain_parsed": "KCOM 3800 (=ChDC P031-Pg4)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW581899.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3735 (= JS599)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d7013b46eb868f56d8da0e5831593db",
+   "strain_parsed": "KCOM 3735 (= JS599)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW570872.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3693 (= JS557)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdb03a7217f9f8892d22b0d76ed51de3",
+   "strain_parsed": "KCOM 3693 (= JS557)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW570828.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3682 (= JS546)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "00d0cef30747e67d0e477d1749ec0b26",
+   "strain_parsed": "KCOM 3682 (= JS546)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW563758.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3651 (=JS529)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e59ffa9bd9582cc58ee90f509e84506",
+   "strain_parsed": "KCOM 3651 (=JS529)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW559547.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3670 (=ChDC P026-Tf5)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75488f56f88efc9b344bff3df1348a19",
+   "strain_parsed": "KCOM 3670 (=ChDC P026-Tf5)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW555234.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3616 (=JS512)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c2fb8753430f68dab8367341141bc47",
+   "strain_parsed": "KCOM 3616 (=JS512)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW541882.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3576 (=JS482)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e52ba03238084a78baa780a6044b50f3",
+   "strain_parsed": "KCOM 3576 (=JS482)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW527372.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3541 (=JS453)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3365286c51601826998afbb100be3239",
+   "strain_parsed": "KCOM 3541 (=JS453)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW527150.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3538 (=JS450)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4769a1529e020c09144bbc107be02b98",
+   "strain_parsed": "KCOM 3538 (=JS450)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW485765.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3518 (=JS430)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "244376d547fb834d55c1716d12f7ccc6",
+   "strain_parsed": "KCOM 3518 (=JS430)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW433662.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3462 (=ChDC P015-1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5928c5680bd7a04b0086222034fd3852",
+   "strain_parsed": "KCOM 3462 (=ChDC P015-1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW418028.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2876 (= JS57)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc8cd5f4948e96dc33e707f25fea6737",
+   "strain_parsed": "KCOM 2876 (= JS57)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW404612.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2756 (= ChDC B842)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bd260c3f0c84b263590d85703ca8274",
+   "strain_parsed": "KCOM 2756 (= ChDC B842)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW404563.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2735 (= ChDC KB89)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "454f5cfdf22a888db4ce1c13ef16c1f4",
+   "strain_parsed": "KCOM 2735 (= ChDC KB89)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW404540.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2733 (= ChDC KB75)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8312a16dabaa295efba5c9bf44b01c9e",
+   "strain_parsed": "KCOM 2733 (= ChDC KB75)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW375579.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2697 (= ChDC KB35)",
+   "label": "Prevotella nigrescens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89f04488f51d1d656d4db26ba915efca",
+   "strain_parsed": "KCOM 2697 (= ChDC KB35)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MW375577.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2701 (= ChDC KB39)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0d9890b7b06c1ed1526b772b68b354e",
+   "strain_parsed": "KCOM 2701 (= ChDC KB39)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807882.1",
+   "isolate_group": "Prevotella nigrescens|128.4T",
+   "label": "Prevotella nigrescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fc8aed17e570f54d2d3ae379b15e4a5",
+   "strain_parsed": "128.4T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807846.1",
+   "isolate_group": "Prevotella nigrescens|114.3T",
+   "label": "Prevotella nigrescens",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c081f7989995802876cc28c7c3cc9286",
+   "strain_parsed": "114.3T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807838.1",
+   "isolate_group": "Prevotella nigrescens|112.7T",
+   "label": "Prevotella nigrescens",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "717ac1a5439756d5f5dcbe144a862ef2",
+   "strain_parsed": "112.7T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807837.1",
+   "isolate_group": "Prevotella nigrescens|112.6T",
+   "label": "Prevotella nigrescens",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "474b0a3871dfc497ea4d90797b6aef86",
+   "strain_parsed": "112.6T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807710.1",
+   "isolate_group": "Prevotella nigrescens|59.2T",
+   "label": "Prevotella nigrescens",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "30845813c02619a5685d377ad0cdbed9",
+   "strain_parsed": "59.2T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807709.1",
+   "isolate_group": "Prevotella nigrescens|59.1T",
+   "label": "Prevotella nigrescens",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7113965cfab45a06aee0744054264dc8",
+   "strain_parsed": "59.1T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807624.1",
+   "isolate_group": "Prevotella nigrescens|25.3T",
+   "label": "Prevotella nigrescens",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "KMRWY",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "befdb57efd63332946e2d694b7d81183",
+   "strain_parsed": "25.3T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807623.1",
+   "isolate_group": "Prevotella nigrescens|25.2T",
+   "label": "Prevotella nigrescens",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f59de8be237f22fd0bffd60b550d709",
+   "strain_parsed": "25.2T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807620.1",
+   "isolate_group": "Prevotella nigrescens|24.3T",
+   "label": "Prevotella nigrescens",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "18623998623895a562a6c67510cedd5d",
+   "strain_parsed": "24.3T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807599.1",
+   "isolate_group": "Prevotella nigrescens|19.2T",
+   "label": "Prevotella nigrescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fc8aed17e570f54d2d3ae379b15e4a5",
+   "strain_parsed": "19.2T",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807532.1",
+   "isolate_group": "Prevotella nigrescens|481.4",
+   "label": "Prevotella nigrescens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "KMNRSWY",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f65a3d9696ee2b08fa5b1b39c18a4cbb",
+   "strain_parsed": "481.4",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807493.1",
+   "isolate_group": "Prevotella nigrescens|M1.4",
+   "label": "Prevotella nigrescens",
+   "length": 1317,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1317,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c919518a946b8c7184a71fa7e0aeafa3",
+   "strain_parsed": "M1.4",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807492.1",
+   "isolate_group": "Prevotella nigrescens|M1.3",
+   "label": "Prevotella nigrescens",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "257094e512ed32d8c2896b010306b1c3",
+   "strain_parsed": "M1.3",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT807462.1",
+   "isolate_group": "Prevotella nigrescens|444.3",
+   "label": "Prevotella nigrescens",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23fbe7cfdf91fd8ca00fde07eec59f80",
+   "strain_parsed": "444.3",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT509858.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3395 (=ChDC P013-1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a3c3c55f8d8e2dc69c8145d975626ac",
+   "strain_parsed": "KCOM 3395 (=ChDC P013-1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT505539.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3365 (=ChDC P010-1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "318491525418acc504369d6c896ff426",
+   "strain_parsed": "KCOM 3365 (=ChDC P010-1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT505505.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3357 (=ChDC P009-1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc734d9682886314992a51fa0f28cc51",
+   "strain_parsed": "KCOM 3357 (=ChDC P009-1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT498620.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3346 (=ChDC P008-2)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f902c1498932ec817e20771082e3d6fc",
+   "strain_parsed": "KCOM 3346 (=ChDC P008-2)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT463496.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3268 (=ChDC P001-Pg1)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69391ec89ef13bb7c37d8714cf1da291",
+   "strain_parsed": "KCOM 3268 (=ChDC P001-Pg1)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT463395.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3250 (=JS356)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57e8f1c3af99d3ac42f97298f4a40220",
+   "strain_parsed": "KCOM 3250 (=JS356)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT459284.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3237 (JS344)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "537703095c11efc8a46ca779d699f1d6",
+   "strain_parsed": "KCOM 3237 (JS344)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT445167.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2051 (= ChDC B489)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c84fe41df0f597a16f0c875523c7dba",
+   "strain_parsed": "KCOM 2051 (= ChDC B489)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT445166.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 2052 (= ChDC B490)",
+   "label": "Prevotella nigrescens",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e4daafb95ba010883a52db28a052069",
+   "strain_parsed": "KCOM 2052 (= ChDC B490)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT322998.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3151 (=JS258)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "833a0328cc23039d8891460e61968eba",
+   "strain_parsed": "KCOM 3151 (=JS258)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT322996.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3150 (=JS257)",
+   "label": "Prevotella nigrescens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59ea2025965fc7d82db67d211649016b",
+   "strain_parsed": "KCOM 3150 (=JS257)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT322930.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1934 (= ChDC B12)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54e3ce6a90d9391d38617c041b913872",
+   "strain_parsed": "KCOM 1934 (= ChDC B12)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT318581.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1919 (= ChDC B734)",
+   "label": "Prevotella nigrescens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a501cc9224828b7e940c08b873bb6c08",
+   "strain_parsed": "KCOM 1919 (= ChDC B734)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT312835.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3126 (=JS233)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ec61c65bf45f28919666bc3ef320a0",
+   "strain_parsed": "KCOM 3126 (=JS233)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT299743.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3113 (=JS220)",
+   "label": "Prevotella nigrescens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abb943850c59b73487ba4b8b322e4809",
+   "strain_parsed": "KCOM 3113 (=JS220)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT299729.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3107 (=JS214)",
+   "label": "Prevotella nigrescens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "387f2c85e9ef4d48d533f1b87eea3279",
+   "strain_parsed": "KCOM 3107 (=JS214)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT271995.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3073 (=JS191)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f56c922322d6ba91a8d440165fd92e3",
+   "strain_parsed": "KCOM 3073 (=JS191)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT269332.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1552 (= ChDC B737)",
+   "label": "Prevotella nigrescens",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0016197658b9a6fb287d8691532fd8de",
+   "strain_parsed": "KCOM 1552 (= ChDC B737)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT269324.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 3037 (=JS179)",
+   "label": "Prevotella nigrescens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0461379d3cde18c721e8372e97bcb7e4",
+   "strain_parsed": "KCOM 3037 (=JS179)",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT233335.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1045",
+   "label": "Prevotella nigrescens",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1e14726d4781109bd6242adb5a8042c",
+   "strain_parsed": "KCOM 1045",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT233334.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1044",
+   "label": "Prevotella nigrescens",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a408746bb1cbebc4f0c637c487812330",
+   "strain_parsed": "KCOM 1044",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT233333.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1040",
+   "label": "Prevotella nigrescens",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b40f3d4b1cfa93e2599794c174b39e2",
+   "strain_parsed": "KCOM 1040",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT233328.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1036",
+   "label": "Prevotella nigrescens",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9ac350f002405f1b59a6bf6222b1038",
+   "strain_parsed": "KCOM 1036",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MT233324.1",
+   "isolate_group": "Prevotella nigrescens|KCOM 1034",
+   "label": "Prevotella nigrescens",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d27c219a34ada602b9421e2cb33bef25",
+   "strain_parsed": "KCOM 1034",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MN988855.1",
+   "isolate_group": "Prevotella nigrescens|SS6B",
+   "label": "Prevotella nigrescens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a7f6cfbac98c19f802fd9da5c57934b",
+   "strain_parsed": "SS6B",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "MN270183.1",
+   "isolate_group": "Prevotella nigrescens|HAP382",
+   "label": "Prevotella nigrescens",
+   "length": 1255,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1255,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9045098e5a918e5f39ae88a998fc9b13",
+   "strain_parsed": "HAP382",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "NR_114640.1",
+   "isolate_group": "Prevotella nigrescens|NR_114640.1",
+   "label": "Prevotella nigrescens",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "KWY",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d1f21710e46deb1fb7060d84aa344b5b",
+   "strain_parsed": null,
+   "taxid": "28133"
+  },
+  {
+   "accession": "NR_113116.1",
+   "isolate_group": "Prevotella nigrescens|JCM 6322",
+   "label": "Prevotella nigrescens",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b6b618fc075ab9c65433b1d3f1cbfc3",
+   "strain_parsed": "JCM 6322",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "NR_113115.1",
+   "isolate_group": "Prevotella nigrescens|JCM 12250",
+   "label": "Prevotella nigrescens",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab6fc091c9dfb1a1e787a7e8270a0e56",
+   "strain_parsed": "JCM 12250",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "NR_044850.1",
+   "isolate_group": "Prevotella nigrescens|NR_044850.1",
+   "label": "Prevotella nigrescens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7f5008e2154f209efa40d268f69d0805",
+   "strain_parsed": null,
+   "taxid": "28133"
+  },
+  {
+   "accession": "KF933776.1",
+   "isolate_group": "Prevotella nigrescens|ChDC B283",
+   "label": "Prevotella nigrescens",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e04c448ff03eb96ddd12316648a2bb3",
+   "strain_parsed": "ChDC B283",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AB547697.1",
+   "isolate_group": "Prevotella nigrescens|AB547697.1",
+   "label": "Prevotella nigrescens",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3b6b618fc075ab9c65433b1d3f1cbfc3",
+   "strain_parsed": null,
+   "taxid": "28133"
+  },
+  {
+   "accession": "AB547696.1",
+   "isolate_group": "Prevotella nigrescens|AB547696.1",
+   "label": "Prevotella nigrescens",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ab6fc091c9dfb1a1e787a7e8270a0e56",
+   "strain_parsed": null,
+   "taxid": "28133"
+  },
+  {
+   "accession": "JN867236.1",
+   "isolate_group": "Prevotella nigrescens|SEQ070",
+   "label": "Prevotella nigrescens",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03b1e036fb9ff17efadb68a93a0d3536",
+   "strain_parsed": "SEQ070",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "GU470890.1",
+   "isolate_group": "Prevotella nigrescens|F0103",
+   "label": "Prevotella nigrescens",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e69c3cdf10a220406ea984626978650e",
+   "strain_parsed": "F0103",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414843.1",
+   "isolate_group": "Prevotella nigrescens|20-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "efc63eb31a69817f75d81749a2a77af0",
+   "strain_parsed": "20-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414842.1",
+   "isolate_group": "Prevotella nigrescens|18-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "DWY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "94d86d57ae4cdd2ee6a02a12defe2a2e",
+   "strain_parsed": "18-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414841.1",
+   "isolate_group": "Prevotella nigrescens|17-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f57f1df71f3e9ce73505356f2cb15df0",
+   "strain_parsed": "17-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414840.1",
+   "isolate_group": "Prevotella nigrescens|13-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "101065b2eeac6bc8c875e8079676a4ba",
+   "strain_parsed": "13-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414839.1",
+   "isolate_group": "Prevotella nigrescens|11-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "KWY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a65d77d4307d58042c66a1ead134c1d",
+   "strain_parsed": "11-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414838.1",
+   "isolate_group": "Prevotella nigrescens|37-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f7118b5e474de17ac7f4195acf183c3",
+   "strain_parsed": "37-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414837.1",
+   "isolate_group": "Prevotella nigrescens|31-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "db94ee5a8997b01ab90f1fd9b7f7f4f8",
+   "strain_parsed": "31-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414836.1",
+   "isolate_group": "Prevotella nigrescens|9-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "KWY",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea9f162c9a9eaee7d6b2d00d42f9ed4a",
+   "strain_parsed": "9-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414835.1",
+   "isolate_group": "Prevotella nigrescens|8-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "KSY",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b166d7f7ecac693aa3139dcf503cb6e2",
+   "strain_parsed": "8-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414834.1",
+   "isolate_group": "Prevotella nigrescens|7-PNIG",
+   "label": "Prevotella nigrescens",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc1f87aed31feef110d6909874629c8a",
+   "strain_parsed": "7-PNIG",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AF414833.1",
+   "isolate_group": "Prevotella nigrescens|ATCC 33563",
+   "label": "Prevotella nigrescens",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "KWY",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1f21710e46deb1fb7060d84aa344b5b",
+   "strain_parsed": "ATCC 33563",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "GU561338.1",
+   "isolate_group": "Prevotella nigrescens|SG15",
+   "label": "Prevotella nigrescens",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdd2a0d6b2edc484da10269440a15967",
+   "strain_parsed": "SG15",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AY689230.1",
+   "isolate_group": "Prevotella nigrescens|ChDC B270",
+   "label": "Prevotella nigrescens",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4e6dfb197630b0704317329f061f4c4",
+   "strain_parsed": "ChDC B270",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AY689229.1",
+   "isolate_group": "Prevotella nigrescens|ChDC KB50",
+   "label": "Prevotella nigrescens",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29ca3a5568bd07fea8f86d090dfcdc71",
+   "strain_parsed": "ChDC KB50",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AY689228.1",
+   "isolate_group": "Prevotella nigrescens|ChDC KB6",
+   "label": "Prevotella nigrescens",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9e77c89f44f150fa7413c94634d845c",
+   "strain_parsed": "ChDC KB6",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "AY689227.1",
+   "isolate_group": "Prevotella nigrescens|ChDC KB5",
+   "label": "Prevotella nigrescens",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70ad89b9051cbea8423440fc14b312aa",
+   "strain_parsed": "ChDC KB5",
+   "strand": "+",
+   "taxid": "28133"
+  },
+  {
+   "accession": "L16479.1",
+   "isolate_group": "Prevotella nigrescens|L16479.1",
+   "label": "Prevotella nigrescens",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bdc6be60ec636f451e066faac02f5a82",
+   "strain_parsed": null,
+   "taxid": "28133"
+  },
+  {
+   "accession": "L16471.1",
+   "isolate_group": "Prevotella nigrescens|L16471.1",
+   "label": "Prevotella nigrescens",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "NW",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "db91f5016d8290b27563a0a6c44430b1",
+   "strain_parsed": null,
+   "taxid": "28133"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28133.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28133",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,114 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.10005
+  ],
+  [
+   "skin",
+   0.210317
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Cutibacterium avidum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "33010"
+   ],
+   "term": "Cutibacterium avidum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Propionibacteriales; Propionibacteriaceae; Cutibacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Propionibacteriales",
+    "rank": "order",
+    "taxid": "85009"
+   },
+   {
+    "name": "Propionibacteriaceae",
+    "rank": "family",
+    "taxid": "31957"
+   },
+   {
+    "name": "Cutibacterium",
+    "rank": "genus",
+    "taxid": "1912216"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "Propionicibacterium avidum"
+   ],
+   "Name": [
+    "\"Bacteroides avidus\" Eggerth 1935",
+    "\"Corynebacterium avidum\" (Eggerth 1935) Prevot 1938",
+    "\"Mycobacterium avidum\" (Eggerth 1935) Krasil'nikov 1949",
+    "Cutibacterium avidum (Eggerth 1935) Scholz and Kilian 2016",
+    "Cutibacterium avidum (Eggerth 1935) Scholz and Kilian 2016 emend. Nouioui et al. 2018",
+    "Propionibacterium avidum (Eggerth 1935) Moore and Holdeman 1969",
+    "ATCC 25577",
+    "ATCC:25577",
+    "CCUG 36754",
+    "CCUG:36754",
+    "CIP 103261",
+    "CIP:103261",
+    "DSM 4901",
+    "DSM:4901",
+    "IFO 15671",
+    "IFO:15671",
+    "NBRC 15671",
+    "NBRC:15671",
+    "NCTC 11864",
+    "NCTC:11864"
+   ],
+   "Synonym": [
+    "Bacteroides avidus",
+    "Corynebacterium avidum",
+    "Mycobacterium avidum",
+    "Propionibacterium avidum"
+   ]
+  },
+  "parent_taxid": "1912216",
+  "rank": "species",
+  "scientific_name": "Cutibacterium avidum",
+  "taxid": "33010"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "33010"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

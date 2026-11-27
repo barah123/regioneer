@@ -1,0 +1,41 @@
+assay: V3-V4_Herlemann2011 | CCTACGGGNGGCWGCAG / GACTACHVGGGTATCTAATCC 
+panels: 265 
+fully-referenced panels need 123 labels; 14834 store rows
+ispcr_cache built per label in 24 min; 14834 observations
+   10/265    0.0 min elapsed
+   20/265    0.0 min elapsed
+   30/265    0.0 min elapsed
+   40/265    0.0 min elapsed
+   50/265    0.0 min elapsed
+   60/265    0.0 min elapsed
+   80/265    0.0 min elapsed
+   90/265    0.0 min elapsed
+  100/265    0.0 min elapsed
+  220/265    0.0 min elapsed
+  240/265    0.0 min elapsed
+  250/265    0.0 min elapsed
+  260/265    0.0 min elapsed
+  265/265    0.0 min elapsed
+
+wrote results/a3_1/five_habitat_run_deposits.tsv incrementally; 265 rows
+
+n_attempted=265  n_resolved=131  n_refused_with_reason=134  n_errored=0
+
+No unexplained errors. Every row is resolved or refused with a stated reason.
+
+                     runnable
+habitat               FALSE TRUE
+  adult_gut              25   51
+  infant_gut              0   17
+  oral                  106   34
+  skin                    3   25
+  vaginal_PROVISIONAL     0    4
+
+verdicts where the tier is applicable:
+                     verdict
+habitat               insufficient_evidence not_resolvable resolvable <NA>
+  adult_gut                              38              2         11   25
+  infant_gut                              4              1         12    0
+  oral                                   27              3          4  106
+  skin                                   12              8          5    3
+  vaginal_PROVISIONAL                     4              0          0    0

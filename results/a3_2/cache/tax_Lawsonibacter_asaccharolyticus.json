@@ -1,0 +1,91 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.651686
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Lawsonibacter asaccharolyticus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "2108523"
+   ],
+   "term": "Lawsonibacter asaccharolyticus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Lawsonibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Lawsonibacter",
+    "rank": "genus",
+    "taxid": "2172004"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Pseudoflavonifractor sp. 3BBH22"
+   ],
+   "Name": [
+    "Lawsonibacter asaccharolyticus Sakamoto et al. 2018",
+    "DSM 106493",
+    "DSM:106493",
+    "JCM 32166",
+    "JCM:32166",
+    "personal::3BBH22",
+    "strain 3BBH22"
+   ]
+  },
+  "parent_taxid": "2172004",
+  "rank": "species",
+  "scientific_name": "Lawsonibacter asaccharolyticus",
+  "taxid": "2108523"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "2108523"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

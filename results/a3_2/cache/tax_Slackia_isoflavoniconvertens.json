@@ -1,0 +1,93 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.405763
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Slackia isoflavoniconvertens",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "572010"
+   ],
+   "term": "Slackia isoflavoniconvertens"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Coriobacteriia; Eggerthellales; Eggerthellaceae; Slackia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Coriobacteriia",
+    "rank": "class",
+    "taxid": "84998"
+   },
+   {
+    "name": "Eggerthellales",
+    "rank": "order",
+    "taxid": "1643822"
+   },
+   {
+    "name": "Eggerthellaceae",
+    "rank": "family",
+    "taxid": "1643826"
+   },
+   {
+    "name": "Slackia",
+    "rank": "genus",
+    "taxid": "84108"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Coriobacteriaceae bacterium HE8"
+   ],
+   "Name": [
+    "Slackia isoflavoniconvertens Matthies et al 2009",
+    "CCUG 57679",
+    "CCUG:57679",
+    "DSM 22006",
+    "DSM:22006",
+    "JCM 16137",
+    "JCM:16137",
+    "personal::HE8",
+    "strain HE8"
+   ]
+  },
+  "parent_taxid": "84108",
+  "rank": "species",
+  "scientific_name": "Slackia isoflavoniconvertens",
+  "taxid": "572010"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "572010"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

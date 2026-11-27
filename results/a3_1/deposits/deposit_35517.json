@@ -1,0 +1,108 @@
+{
+ "habitats": "oral",
+ "label": "[Eubacterium] brachy",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "[Eubacterium] brachy",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT459290.1",
+   "isolate_group": "[Eubacterium] brachy|KCOM 3241 (=JS348)",
+   "label": "[Eubacterium] brachy",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e1d09680a3295f13c0fe822d340796e",
+   "strain_parsed": "KCOM 3241 (=JS348)",
+   "strand": "+",
+   "taxid": "35517"
+  },
+  {
+   "accession": "NR_118779.1",
+   "isolate_group": "[Eubacterium] brachy|ATCC 33089",
+   "label": "[Eubacterium] brachy",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ef8b6ecc3276ea3dcff2ddb396d0d9f",
+   "strain_parsed": "ATCC 33089",
+   "strand": "+",
+   "taxid": "35517"
+  },
+  {
+   "accession": "NR_036993.1",
+   "isolate_group": "[Eubacterium] brachy|BR-179",
+   "label": "[Eubacterium] brachy",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "044cf8c9b22b34dfda4f00398bef02aa",
+   "strain_parsed": "BR-179",
+   "strand": "+",
+   "taxid": "35517"
+  },
+  {
+   "accession": "U13038.1",
+   "isolate_group": "[Eubacterium] brachy|U13038.1",
+   "label": "[Eubacterium] brachy",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3ef8b6ecc3276ea3dcff2ddb396d0d9f",
+   "strain_parsed": null,
+   "taxid": "35517"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_35517.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "35517",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

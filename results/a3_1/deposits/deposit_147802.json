@@ -1,0 +1,127 @@
+{
+ "habitats": "skin;vaginal_PROVISIONAL",
+ "label": "Lactobacillus iners",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Lactobacillus iners",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ555636.1",
+   "isolate_group": "Lactobacillus iners|KUBC-6",
+   "label": "Lactobacillus iners",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bad9ba2ee509221f46dd99ec582814e8",
+   "strain_parsed": "KUBC-6",
+   "strand": "+",
+   "taxid": "147802"
+  },
+  {
+   "accession": "LC483559.1",
+   "isolate_group": "Lactobacillus iners|LC483559.1",
+   "label": "Lactobacillus iners",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4c32be7aeefae267774fbdedd5d39b08",
+   "strain_parsed": null,
+   "taxid": "147802"
+  },
+  {
+   "accession": "MK583686.1",
+   "isolate_group": "Lactobacillus iners|L1",
+   "label": "Lactobacillus iners",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "190a175a114ca53b4790b202825c8e18",
+   "strain_parsed": "L1",
+   "strand": "+",
+   "taxid": "147802"
+  },
+  {
+   "accession": "NR_036982.1",
+   "isolate_group": "Lactobacillus iners|DSM 13335",
+   "label": "Lactobacillus iners",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bad9ba2ee509221f46dd99ec582814e8",
+   "strain_parsed": "DSM 13335",
+   "strand": "+",
+   "taxid": "147802"
+  },
+  {
+   "accession": "AY526083.1",
+   "isolate_group": "Lactobacillus iners|AY526083.1",
+   "label": "Lactobacillus iners",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "be5f8652a3ee126b2e2747f6b83da7c4",
+   "strain_parsed": null,
+   "taxid": "147802"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_147802.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "147802",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

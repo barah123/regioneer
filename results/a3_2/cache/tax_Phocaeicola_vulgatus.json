@@ -1,0 +1,128 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.87198
+  ],
+  [
+   "infant_gut",
+   0.439122
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Phocaeicola vulgatus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "821"
+   ],
+   "term": "Phocaeicola vulgatus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Phocaeicola",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Bacteroidaceae",
+    "rank": "family",
+    "taxid": "815"
+   },
+   {
+    "name": "Phocaeicola",
+    "rank": "genus",
+    "taxid": "909656"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "bacterium NLAE-zl-G202"
+   ],
+   "Name": [
+    "ATCC 8482",
+    "ATCC:8482",
+    "BCCM/LMG:17767",
+    "BCCM/LMG:7956",
+    "BCRC 12903",
+    "BCRC:12903",
+    "CCRC 12903",
+    "CCRC:12903",
+    "CCUG 4940",
+    "CCUG:4940",
+    "CIP 103714",
+    "CIP:103714",
+    "DSM 1447",
+    "DSM:1447",
+    "IFO 14291",
+    "IFO:14291",
+    "JCM 5826",
+    "JCM:5826",
+    "LMG 17767",
+    "LMG 7956",
+    "LMG:17767",
+    "LMG:7956",
+    "NBRC 14291",
+    "NBRC:14291",
+    "NCTC 11154",
+    "NCTC:11154"
+   ],
+   "Synonym": [
+    "Bacteroides vulgatus Eggerth and Gagnon 1933 (Approved Lists 1980)",
+    "Phocaeicola vulgatus (Eggerth and Gagnon 1933) Garcia-Lopez et al. 2020"
+   ]
+  },
+  "parent_taxid": "909656",
+  "rank": "species",
+  "scientific_name": "Phocaeicola vulgatus",
+  "taxid": "821"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "821"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

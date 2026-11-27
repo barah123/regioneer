@@ -1,0 +1,208 @@
+{
+ "habitats": "skin",
+ "label": "Janibacter hoylei",
+ "n_declared": 9,
+ "n_failed_batches": 0,
+ "n_fetched": 9,
+ "n_listed": 9,
+ "n_pdb_excluded": 0,
+ "n_seq": 9,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Janibacter hoylei",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX678589.1",
+   "isolate_group": "Janibacter hoylei|EGI(D)-VK75",
+   "label": "Janibacter hoylei",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "644d6a4bc5ac8979d642e79652e34179",
+   "strain_parsed": "EGI(D)-VK75",
+   "strand": "+",
+   "taxid": "364298"
+  },
+  {
+   "accession": "MW255257.1",
+   "isolate_group": "Janibacter hoylei|AA309",
+   "label": "Janibacter hoylei",
+   "length": 1236,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1236,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7dde0004c2496720dee5cea2c59dfadc",
+   "strain_parsed": "AA309",
+   "strand": "+",
+   "taxid": "364298"
+  },
+  {
+   "accession": "MW255251.1",
+   "isolate_group": "Janibacter hoylei|AA292",
+   "label": "Janibacter hoylei",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b755f009d4b67096615ee3ffabe24fd5",
+   "strain_parsed": "AA292",
+   "strand": "+",
+   "taxid": "364298"
+  },
+  {
+   "accession": "OR710816.1",
+   "isolate_group": "Janibacter hoylei|DS4",
+   "label": "Janibacter hoylei",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "435b32128130a30d7bfee671bf7a9ffb",
+   "strain_parsed": "DS4",
+   "strand": "+",
+   "taxid": "364298"
+  },
+  {
+   "accession": "OL656928.1",
+   "isolate_group": "Janibacter hoylei|SC-MG 1B",
+   "label": "Janibacter hoylei",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "199d4158a336f41d6513d76b33932447",
+   "strain_parsed": "SC-MG 1B",
+   "strand": "+",
+   "taxid": "364298"
+  },
+  {
+   "accession": "MW632049.1",
+   "isolate_group": "Janibacter hoylei|MAIDO-R22b-42",
+   "label": "Janibacter hoylei",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d194951fb65b076f700af08cf576f8a3",
+   "strain_parsed": "MAIDO-R22b-42",
+   "strand": "+",
+   "taxid": "364298"
+  },
+  {
+   "accession": "NR_104794.1",
+   "isolate_group": "Janibacter hoylei|NR_104794.1",
+   "label": "Janibacter hoylei",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "63ee01a9933f9ae9d6360400fa0517ed",
+   "strain_parsed": null,
+   "taxid": "364298"
+  },
+  {
+   "accession": "MG594811.1",
+   "isolate_group": "Janibacter hoylei|O18",
+   "label": "Janibacter hoylei",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "786aff7487b33cfe5bde7d17055d3706",
+   "strain_parsed": "O18",
+   "strand": "+",
+   "taxid": "364298"
+  },
+  {
+   "accession": "KU550177.1",
+   "isolate_group": "Janibacter hoylei|DRLL28",
+   "label": "Janibacter hoylei",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6c784a1fe470d4d31fc0c0900e9e6e4",
+   "strain_parsed": "DRLL28",
+   "strand": "+",
+   "taxid": "364298"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_364298.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "364298",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

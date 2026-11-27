@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.593991
+  ],
+  [
+   "infant_gut",
+   0.140719
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Bilophila wadsworthia",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "35833"
+   ],
+   "term": "Bilophila wadsworthia"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Thermodesulfobacteriota; Desulfovibrionia; Desulfovibrionales; Desulfovibrionaceae; Bilophila",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Thermodesulfobacteriota",
+    "rank": "phylum",
+    "taxid": "200940"
+   },
+   {
+    "name": "Desulfovibrionia",
+    "rank": "class",
+    "taxid": "3031449"
+   },
+   {
+    "name": "Desulfovibrionales",
+    "rank": "order",
+    "taxid": "213115"
+   },
+   {
+    "name": "Desulfovibrionaceae",
+    "rank": "family",
+    "taxid": "194924"
+   },
+   {
+    "name": "Bilophila",
+    "rank": "genus",
+    "taxid": "35832"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Bilophila wadsworthia Baron et al. 1990",
+    "ATCC 49260",
+    "ATCC:49260",
+    "CCUG 32349",
+    "CCUG:32349",
+    "WAL 7959",
+    "WAL:7959",
+    "personal::7959",
+    "strain 7959"
+   ]
+  },
+  "parent_taxid": "35832",
+  "rank": "species",
+  "scientific_name": "Bilophila wadsworthia",
+  "taxid": "35833"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "35833"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

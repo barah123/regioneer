@@ -1,0 +1,44 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_059553655.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5955365v1",
+   "biosample": "SAMN61415190",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_001717505.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM171750v1",
+   "biosample": "SAMN05413926",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "oral",
+ "label": "Dialister pneumosintes",
+ "metadata_file": "meta_39950.json",
+ "n_16s": 10,
+ "n_16s_passing_6_4": 10,
+ "n_assemblies_declared": 2,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 2,
+ "n_assemblies_ok": 2,
+ "ncbi_name": "Dialister pneumosintes",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_39950.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "39950",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

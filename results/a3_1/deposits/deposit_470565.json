@@ -1,0 +1,366 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella histicola",
+ "n_declared": 17,
+ "n_failed_batches": 0,
+ "n_fetched": 17,
+ "n_listed": 17,
+ "n_pdb_excluded": 0,
+ "n_seq": 17,
+ "n_seq_passing_6_4_evaluated_dimensions": 12,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Prevotella histicola",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR294522.1",
+   "isolate_group": "Prevotella histicola|OMI1182-P1",
+   "label": "Prevotella histicola",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d943db530a8bc360f325c3048b22ec5b",
+   "strain_parsed": "OMI1182-P1",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "OR294521.1",
+   "isolate_group": "Prevotella histicola|OMI1263-P7",
+   "label": "Prevotella histicola",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64389d54af1f68f01c25e715ba119d42",
+   "strain_parsed": "OMI1263-P7",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "OR294520.1",
+   "isolate_group": "Prevotella histicola|OMI1254-P9",
+   "label": "Prevotella histicola",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5446a441588d7732d9026240d1770291",
+   "strain_parsed": "OMI1254-P9",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "OR294519.1",
+   "isolate_group": "Prevotella histicola|OMI1296-C2",
+   "label": "Prevotella histicola",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ecd642431bf11962d88702aa48ce6e0",
+   "strain_parsed": "OMI1296-C2",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "OR294518.1",
+   "isolate_group": "Prevotella histicola|OMI1243-P16",
+   "label": "Prevotella histicola",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "445f8bd0b82711e369914ee4a3ace5fb",
+   "strain_parsed": "OMI1243-P16",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "NR_044407.1",
+   "isolate_group": "Prevotella histicola|T05-04",
+   "label": "Prevotella histicola",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bee043d39cb15550811030505a422739",
+   "strain_parsed": "T05-04",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "NR_113105.1",
+   "isolate_group": "Prevotella histicola|JCM 15637",
+   "label": "Prevotella histicola",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8319663debb93f950d99ba7cf8843a20",
+   "strain_parsed": "JCM 15637",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "KF280290.1",
+   "isolate_group": "Prevotella histicola|KF280290.1",
+   "label": "Prevotella histicola",
+   "length": 1203,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1203,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f8b70a86ceb0c79cfc2f0e19a874748d",
+   "strain_parsed": null,
+   "taxid": "470565"
+  },
+  {
+   "accession": "AB547685.1",
+   "isolate_group": "Prevotella histicola|AB547685.1",
+   "label": "Prevotella histicola",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8319663debb93f950d99ba7cf8843a20",
+   "strain_parsed": null,
+   "taxid": "470565"
+  },
+  {
+   "accession": "JN867315.1",
+   "isolate_group": "Prevotella histicola|SEQ242",
+   "label": "Prevotella histicola",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0acb7efa787ba2972ef210e42f519b10",
+   "strain_parsed": "SEQ242",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "JN867304.1",
+   "isolate_group": "Prevotella histicola|SEQ231",
+   "label": "Prevotella histicola",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "efba6e0a6311821ce917896a19f811fe",
+   "strain_parsed": "SEQ231",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "JN867241.1",
+   "isolate_group": "Prevotella histicola|SEQ075",
+   "label": "Prevotella histicola",
+   "length": 1317,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1317,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8557f2177185ff962bdbc2d8bc7f8248",
+   "strain_parsed": "SEQ075",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "AY880055.1",
+   "isolate_group": "Prevotella histicola|AY880055.1",
+   "label": "Prevotella histicola",
+   "length": 1315,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1315,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9e03bbe160a7721e78d2f35b3f67c2fc",
+   "strain_parsed": null,
+   "taxid": "470565"
+  },
+  {
+   "accession": "HM596283.1",
+   "isolate_group": "Prevotella histicola|F0411",
+   "label": "Prevotella histicola",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e662deedfdafc6259cb8e9454b3d51c1",
+   "strain_parsed": "F0411",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "EU126662.1",
+   "isolate_group": "Prevotella histicola|N12-20",
+   "label": "Prevotella histicola",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bee043d39cb15550811030505a422739",
+   "strain_parsed": "N12-20",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "EU126661.1",
+   "isolate_group": "Prevotella histicola|T05-04",
+   "label": "Prevotella histicola",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bee043d39cb15550811030505a422739",
+   "strain_parsed": "T05-04",
+   "strand": "+",
+   "taxid": "470565"
+  },
+  {
+   "accession": "EU130901.1",
+   "isolate_group": "Prevotella histicola|N19-30",
+   "label": "Prevotella histicola",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c51b1e5ba31a5a6e1e25b255fd5c03d3",
+   "strain_parsed": "N19-30",
+   "strand": "+",
+   "taxid": "470565"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_470565.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "470565",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

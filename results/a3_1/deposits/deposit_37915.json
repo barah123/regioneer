@@ -1,0 +1,3487 @@
+{
+ "habitats": "skin",
+ "label": "Dietzia maris",
+ "n_declared": 173,
+ "n_failed_batches": 0,
+ "n_fetched": 173,
+ "n_listed": 173,
+ "n_pdb_excluded": 0,
+ "n_seq": 173,
+ "n_seq_passing_6_4_evaluated_dimensions": 158,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 171,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Dietzia maris",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB131059.1",
+   "isolate_group": "Dietzia maris|MBLB6147",
+   "label": "Dietzia maris",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06e284dc2c3028e2962c275d13637653",
+   "strain_parsed": "MBLB6147",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "QB007620.1",
+   "isolate_group": "Dietzia maris|CM-050",
+   "label": "Dietzia maris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84e142633c5e1371932d6a3c23574344",
+   "strain_parsed": "CM-050",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PZ466863.1",
+   "isolate_group": "Dietzia maris|G-20",
+   "label": "Dietzia maris",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "885a356defd4f35644927ff4a8cdedb3",
+   "strain_parsed": "G-20",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PZ450988.1",
+   "isolate_group": "Dietzia maris|DSM 43672",
+   "label": "Dietzia maris",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19eeb8a6ee9695f239c3b9cdc9fd305a",
+   "strain_parsed": "DSM 43672",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PZ413937.1",
+   "isolate_group": "Dietzia maris|LHF2E11",
+   "label": "Dietzia maris",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c73d6807c9f2ce23b47477b8ad0cc8b",
+   "strain_parsed": "LHF2E11",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PZ413930.1",
+   "isolate_group": "Dietzia maris|LHF2E2",
+   "label": "Dietzia maris",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55625eea84cb8acb898b4235052b51cf",
+   "strain_parsed": "LHF2E2",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PQ523388.1",
+   "isolate_group": "Dietzia maris|E75",
+   "label": "Dietzia maris",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cec7a9a538e4c1d6950971d6aac2e339",
+   "strain_parsed": "E75",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP748379.1",
+   "isolate_group": "Dietzia maris|SFI-C85",
+   "label": "Dietzia maris",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f16d07972179923cc5e53447230ab11b",
+   "strain_parsed": "SFI-C85",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP748370.1",
+   "isolate_group": "Dietzia maris|SFI-C65",
+   "label": "Dietzia maris",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f674ea6a4182d4c78562534c82eedaaf",
+   "strain_parsed": "SFI-C65",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PX486011.1",
+   "isolate_group": "Dietzia maris|DSM 43672",
+   "label": "Dietzia maris",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf9142f982c8495dc592cb9a2ba50ca7",
+   "strain_parsed": "DSM 43672",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PV426752.1",
+   "isolate_group": "Dietzia maris|CEMTC_10781",
+   "label": "Dietzia maris",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15ac6ea8d24d0b0542dd7da22f73a0de",
+   "strain_parsed": "CEMTC_10781",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PQ897132.1",
+   "isolate_group": "Dietzia maris|BC10",
+   "label": "Dietzia maris",
+   "length": 1298,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1298,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38cf48e56cb3e9a44dcfd2be7bd2818f",
+   "strain_parsed": "BC10",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP782169.1",
+   "isolate_group": "Dietzia maris|KA11",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f869c5357bb007262d900839dab9e12",
+   "strain_parsed": "KA11",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP178201.1",
+   "isolate_group": "Dietzia maris|IDSW-110",
+   "label": "Dietzia maris",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2f75c767bfeec1c5a991360340de979",
+   "strain_parsed": "IDSW-110",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP178197.1",
+   "isolate_group": "Dietzia maris|IDSW-92",
+   "label": "Dietzia maris",
+   "length": 1307,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1307,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3700d7b9517fbdde4d8e3bd6f9be677",
+   "strain_parsed": "IDSW-92",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP178191.1",
+   "isolate_group": "Dietzia maris|IDSW-115",
+   "label": "Dietzia maris",
+   "length": 1307,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1307,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e61a35e162dbb52b354b5e9d80254a7d",
+   "strain_parsed": "IDSW-115",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP087966.1",
+   "isolate_group": "Dietzia maris|O1",
+   "label": "Dietzia maris",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "914776eaa7fc93a18c053654636ec522",
+   "strain_parsed": "O1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OR000435.1",
+   "isolate_group": "Dietzia maris|S3",
+   "label": "Dietzia maris",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5563d3dcd51483b17b6bd309bff9e70",
+   "strain_parsed": "S3",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "PP029286.1",
+   "isolate_group": "Dietzia maris|984",
+   "label": "Dietzia maris",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37a991be2b021d77da0acdbb679d4230",
+   "strain_parsed": "984",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OR905707.1",
+   "isolate_group": "Dietzia maris|MX5",
+   "label": "Dietzia maris",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0f5b90576aed69fae5d5219fad1ca0b",
+   "strain_parsed": "MX5",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ860769.1",
+   "isolate_group": "Dietzia maris|OHA9",
+   "label": "Dietzia maris",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cd5787391f76ba28f923a95752d964c",
+   "strain_parsed": "OHA9",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ255188.1",
+   "isolate_group": "Dietzia maris|S5-44",
+   "label": "Dietzia maris",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0ddda597924ef0f9d6adf9538ccc363",
+   "strain_parsed": "S5-44",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ254969.1",
+   "isolate_group": "Dietzia maris|S2-95",
+   "label": "Dietzia maris",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a77f64a289e6c19a7c979455f22a6971",
+   "strain_parsed": "S2-95",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ254956.1",
+   "isolate_group": "Dietzia maris|S2-82",
+   "label": "Dietzia maris",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e9b8ed5c4c621e150470dd42b1f2ff6",
+   "strain_parsed": "S2-82",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ254951.1",
+   "isolate_group": "Dietzia maris|S2-77",
+   "label": "Dietzia maris",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b340bdc100abbcb5d5c5f17aaefe7252",
+   "strain_parsed": "S2-77",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ254948.1",
+   "isolate_group": "Dietzia maris|S2-74",
+   "label": "Dietzia maris",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc0860265f1dffdee7b7f91ef4b522ad",
+   "strain_parsed": "S2-74",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ254941.1",
+   "isolate_group": "Dietzia maris|S2-67",
+   "label": "Dietzia maris",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8c3dced483b2471861505e92397c789",
+   "strain_parsed": "S2-67",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ254936.1",
+   "isolate_group": "Dietzia maris|S2-62",
+   "label": "Dietzia maris",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b3fcd26bc6baae360afa84c1a22cf9d",
+   "strain_parsed": "S2-62",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ254886.1",
+   "isolate_group": "Dietzia maris|S2-12",
+   "label": "Dietzia maris",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c353bd9ee23985795951997ca5c6609",
+   "strain_parsed": "S2-12",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OQ154983.1",
+   "isolate_group": "Dietzia maris|ME 15",
+   "label": "Dietzia maris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9dea43dd843e35e634a69f473b283db",
+   "strain_parsed": "ME 15",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OP448650.1",
+   "isolate_group": "Dietzia maris|CEMTC_3881",
+   "label": "Dietzia maris",
+   "length": 1318,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1318,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2f6bca513c0028f4f7e626a5336e326",
+   "strain_parsed": "CEMTC_3881",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OP344203.1",
+   "isolate_group": "Dietzia maris|W240",
+   "label": "Dietzia maris",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "be8ddb0fab359da44a4b1e6d1fa6e1c2",
+   "strain_parsed": "W240",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OP343070.1",
+   "isolate_group": "Dietzia maris|F254",
+   "label": "Dietzia maris",
+   "length": 1256,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1256,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b19b2907b0451ebf9dcd5878765835b7",
+   "strain_parsed": "F254",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OP218699.1",
+   "isolate_group": "Dietzia maris|HBSal38",
+   "label": "Dietzia maris",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f424336d7aa514cc680815614a2daaaf",
+   "strain_parsed": "HBSal38",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "ON527787.1",
+   "isolate_group": "Dietzia maris|MX2",
+   "label": "Dietzia maris",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7170540a03956c53f35564cd162310aa",
+   "strain_parsed": "MX2",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW599789.1",
+   "isolate_group": "Dietzia maris|W02-3a",
+   "label": "Dietzia maris",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0575a4a270e4746cf14d8e6b9d7c655",
+   "strain_parsed": "W02-3a",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW578396.1",
+   "isolate_group": "Dietzia maris|DSM 43672",
+   "label": "Dietzia maris",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ab97ebad825889b27c803d1a475c981",
+   "strain_parsed": "DSM 43672",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "OK299010.1",
+   "isolate_group": "Dietzia maris|TRM85126",
+   "label": "Dietzia maris",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b96ddd48830f1cd13505427c025960e",
+   "strain_parsed": "TRM85126",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW740004.1",
+   "isolate_group": "Dietzia maris|PMIC_1C5B.1",
+   "label": "Dietzia maris",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96545d510df1d17c2f11c3db62c5c009",
+   "strain_parsed": "PMIC_1C5B.1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MZ497001.1",
+   "isolate_group": "Dietzia maris|YFK1",
+   "label": "Dietzia maris",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "467ff1608953ede77428046957dc39fd",
+   "strain_parsed": "YFK1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MZ292942.1",
+   "isolate_group": "Dietzia maris|M1-LQ-JPL-11",
+   "label": "Dietzia maris",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d321235aee0c726b63af352c63573d31",
+   "strain_parsed": "M1-LQ-JPL-11",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MZ149266.1",
+   "isolate_group": "Dietzia maris|OS33",
+   "label": "Dietzia maris",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cde1959e78074fc9e1d8a5e6c26a452",
+   "strain_parsed": "OS33",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW965720.1",
+   "isolate_group": "Dietzia maris|DK3",
+   "label": "Dietzia maris",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9a62f85761343b828a55ef292d26e28",
+   "strain_parsed": "DK3",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW965700.1",
+   "isolate_group": "Dietzia maris|BC01-2-6",
+   "label": "Dietzia maris",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37f75c83f629062b3f3f81fc0a289b76",
+   "strain_parsed": "BC01-2-6",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW741509.1",
+   "isolate_group": "Dietzia maris|NC748",
+   "label": "Dietzia maris",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfa4c1851545030d6f418cde5c4bda89",
+   "strain_parsed": "NC748",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW624378.1",
+   "isolate_group": "Dietzia maris|W023a",
+   "label": "Dietzia maris",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c1c4caf1b21e17c4419cffafd2dc72b",
+   "strain_parsed": "W023a",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MW527061.1",
+   "isolate_group": "Dietzia maris|VB1",
+   "label": "Dietzia maris",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c55cdfad78a08f1b5731d4960471d50",
+   "strain_parsed": "VB1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MK386790.1",
+   "isolate_group": "Dietzia maris|CCBDa-28",
+   "label": "Dietzia maris",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b803ca2e9dab57c52bd80111da9ff604",
+   "strain_parsed": "CCBDa-28",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT465296.1",
+   "isolate_group": "Dietzia maris|SA19",
+   "label": "Dietzia maris",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1629dbaf8426206dbb012d993aa3d31",
+   "strain_parsed": "SA19",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT465285.1",
+   "isolate_group": "Dietzia maris|SA06A",
+   "label": "Dietzia maris",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee6b34c6848c8d27831b30225d0c7f62",
+   "strain_parsed": "SA06A",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT465283.1",
+   "isolate_group": "Dietzia maris|SA04",
+   "label": "Dietzia maris",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02bd7296bbebbc68b73e5fa0fae82975",
+   "strain_parsed": "SA04",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT644497.1",
+   "isolate_group": "Dietzia maris|55",
+   "label": "Dietzia maris",
+   "length": 1245,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1245,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c26f5a536a43fb45b6c1406a535708e9",
+   "strain_parsed": "55",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT632637.1",
+   "isolate_group": "Dietzia maris|367-2",
+   "label": "Dietzia maris",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a90fe9d0090da8bf1aa5b0319ddb8a7",
+   "strain_parsed": "367-2",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT534560.1",
+   "isolate_group": "Dietzia maris|NB22",
+   "label": "Dietzia maris",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c12675dbe71a0d44e29fd7e53aee56f0",
+   "strain_parsed": "NB22",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT266927.1",
+   "isolate_group": "Dietzia maris|I7",
+   "label": "Dietzia maris",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b561e41833b44a24902064c50c5627f",
+   "strain_parsed": "I7",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MH127563.1",
+   "isolate_group": "Dietzia maris|EB131",
+   "label": "Dietzia maris",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c245db9c082024d8c88493828caa616a",
+   "strain_parsed": "EB131",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT225760.1",
+   "isolate_group": "Dietzia maris|1910ICU52",
+   "label": "Dietzia maris",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a76bd7c2b430fea459044d5dd944f85",
+   "strain_parsed": "1910ICU52",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT225725.1",
+   "isolate_group": "Dietzia maris|190306H233",
+   "label": "Dietzia maris",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb08ddf12364c04a172dd56504b1b007",
+   "strain_parsed": "190306H233",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MT214249.1",
+   "isolate_group": "Dietzia maris|NC1621",
+   "label": "Dietzia maris",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "KW",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2982e9591b98b0eea8dfbb9a815d1a35",
+   "strain_parsed": "NC1621",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MN134494.1",
+   "isolate_group": "Dietzia maris|AURCCBT01",
+   "label": "Dietzia maris",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "488e2a6bc559373efd9b91995edae10e",
+   "strain_parsed": "AURCCBT01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MK254648.1",
+   "isolate_group": "Dietzia maris|SO240BG03",
+   "label": "Dietzia maris",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "278609e6e3fd19a8cf4b0670884506e2",
+   "strain_parsed": "SO240BG03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MK254647.1",
+   "isolate_group": "Dietzia maris|SO240BG02",
+   "label": "Dietzia maris",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "497706520d7d118186a55722ef8e34c0",
+   "strain_parsed": "SO240BG02",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF980889.1",
+   "isolate_group": "Dietzia maris|IMB16-070",
+   "label": "Dietzia maris",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bde96e5861f4e3c7dc61307a2b188305",
+   "strain_parsed": "IMB16-070",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG190703.1",
+   "isolate_group": "Dietzia maris|IMB16-077",
+   "label": "Dietzia maris",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6d57daeb82c6ec1b19b1d776b14d036",
+   "strain_parsed": "IMB16-077",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG190676.1",
+   "isolate_group": "Dietzia maris|IMB16-200",
+   "label": "Dietzia maris",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfd93e27437bbe69d29475caccac5b8f",
+   "strain_parsed": "IMB16-200",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MN027921.1",
+   "isolate_group": "Dietzia maris|21B",
+   "label": "Dietzia maris",
+   "length": 1230,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1230,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db3c991f2fb0c6610437e7d041e010df",
+   "strain_parsed": "21B",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MK415043.1",
+   "isolate_group": "Dietzia maris|IAE93",
+   "label": "Dietzia maris",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e00d2a4ddae6c42794dd284a9bd253cb",
+   "strain_parsed": "IAE93",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "NR_119120.1",
+   "isolate_group": "Dietzia maris|ATCC 35013",
+   "label": "Dietzia maris",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "649cd91725b69d9162e22b3c11c782c7",
+   "strain_parsed": "ATCC 35013",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "NR_118596.1",
+   "isolate_group": "Dietzia maris|DSM 43672",
+   "label": "Dietzia maris",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d439227e9ab41abfc972d1a96e026f9",
+   "strain_parsed": "DSM 43672",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "NR_116686.1",
+   "isolate_group": "Dietzia maris|DSM 44904",
+   "label": "Dietzia maris",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb53f4709a1b25a1439f0dec45026217",
+   "strain_parsed": "DSM 44904",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "NR_116685.1",
+   "isolate_group": "Dietzia maris|DSM 43672",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "DSM 43672",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "NR_042390.1",
+   "isolate_group": "Dietzia maris|IMMIB RIV-399",
+   "label": "Dietzia maris",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92bb39538fdf7682684869a6aac1fe3e",
+   "strain_parsed": "IMMIB RIV-399",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "NR_037025.1",
+   "isolate_group": "Dietzia maris|AUCM A-593",
+   "label": "Dietzia maris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9dea43dd843e35e634a69f473b283db",
+   "strain_parsed": "AUCM A-593",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG547917.1",
+   "isolate_group": "Dietzia maris|AI6",
+   "label": "Dietzia maris",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86e75cd45fd11a404721472ef26ede5a",
+   "strain_parsed": "AI6",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MK318606.1",
+   "isolate_group": "Dietzia maris|P2-B10",
+   "label": "Dietzia maris",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69dc3b2d7ec9cc908de41f7d7035e570",
+   "strain_parsed": "P2-B10",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG594810.1",
+   "isolate_group": "Dietzia maris|O13",
+   "label": "Dietzia maris",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a561a57640dcbb6693393fcd439fc78",
+   "strain_parsed": "O13",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG195153.1",
+   "isolate_group": "Dietzia maris|MG195153.1",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ae0a7eaa3406f72b8cb121a874396835",
+   "strain_parsed": null,
+   "taxid": "37915"
+  },
+  {
+   "accession": "MH178355.1",
+   "isolate_group": "Dietzia maris|PP151",
+   "label": "Dietzia maris",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfb7c23920b603d74c34884a2861d799",
+   "strain_parsed": "PP151",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG912576.1",
+   "isolate_group": "Dietzia maris|IEGM 465",
+   "label": "Dietzia maris",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "KMRS",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1aa59e90b8dddc537dcca208533220a2",
+   "strain_parsed": "IEGM 465",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG912575.1",
+   "isolate_group": "Dietzia maris|IEGM 463",
+   "label": "Dietzia maris",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c760423cdda0806b4165fe712b02a07b",
+   "strain_parsed": "IEGM 463",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MG280599.1",
+   "isolate_group": "Dietzia maris|H1",
+   "label": "Dietzia maris",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "511b5c38c9f4b90edece92495f27017c",
+   "strain_parsed": "H1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KX833989.1",
+   "isolate_group": "Dietzia maris|NI-1",
+   "label": "Dietzia maris",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0de4231111f307266d4b8bdf0401e1a",
+   "strain_parsed": "NI-1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928315.1",
+   "isolate_group": "Dietzia maris|AT04",
+   "label": "Dietzia maris",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5263f07d2d411398e7ac44247711274",
+   "strain_parsed": "AT04",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928314.1",
+   "isolate_group": "Dietzia maris|AT01",
+   "label": "Dietzia maris",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1cac85749644c1f969b6a8df83e349f8",
+   "strain_parsed": "AT01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928311.1",
+   "isolate_group": "Dietzia maris|AR12",
+   "label": "Dietzia maris",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a40de5a82ec99b14cf9b2bc36dc382c",
+   "strain_parsed": "AR12",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928309.1",
+   "isolate_group": "Dietzia maris|CR01",
+   "label": "Dietzia maris",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d7bcb4e70643a9a61894cb46b6fb05e",
+   "strain_parsed": "CR01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928308.1",
+   "isolate_group": "Dietzia maris|DR09",
+   "label": "Dietzia maris",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6437a3fd54d0d08f15005472c66f1a70",
+   "strain_parsed": "DR09",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928294.1",
+   "isolate_group": "Dietzia maris|DR08",
+   "label": "Dietzia maris",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51d02854ad3699e9a77f621ff79a1db7",
+   "strain_parsed": "DR08",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928258.1",
+   "isolate_group": "Dietzia maris|CT01",
+   "label": "Dietzia maris",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85416d047692fe27a6b99ee967833508",
+   "strain_parsed": "CT01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928257.1",
+   "isolate_group": "Dietzia maris|CW02",
+   "label": "Dietzia maris",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebff695ca15b93a7b676f987cd4731fe",
+   "strain_parsed": "CW02",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928255.1",
+   "isolate_group": "Dietzia maris|AH05",
+   "label": "Dietzia maris",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba745191307edbd2333782c8d9afb120",
+   "strain_parsed": "AH05",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928253.1",
+   "isolate_group": "Dietzia maris|AM03",
+   "label": "Dietzia maris",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85416d047692fe27a6b99ee967833508",
+   "strain_parsed": "AM03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928248.1",
+   "isolate_group": "Dietzia maris|DR03",
+   "label": "Dietzia maris",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85416d047692fe27a6b99ee967833508",
+   "strain_parsed": "DR03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928247.1",
+   "isolate_group": "Dietzia maris|DR01",
+   "label": "Dietzia maris",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "632a68fa64be2239472f9cb02c8ef240",
+   "strain_parsed": "DR01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928242.1",
+   "isolate_group": "Dietzia maris|AR10",
+   "label": "Dietzia maris",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c4c4f126c4d6fb07f1b8ee02e48fa77",
+   "strain_parsed": "AR10",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928235.1",
+   "isolate_group": "Dietzia maris|CQ01",
+   "label": "Dietzia maris",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2830c1208b1ed2191c629993b3bc4e15",
+   "strain_parsed": "CQ01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928234.1",
+   "isolate_group": "Dietzia maris|CH01",
+   "label": "Dietzia maris",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e079dde9ed825752298fa574de629244",
+   "strain_parsed": "CH01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928228.1",
+   "isolate_group": "Dietzia maris|CW03",
+   "label": "Dietzia maris",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85416d047692fe27a6b99ee967833508",
+   "strain_parsed": "CW03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928217.1",
+   "isolate_group": "Dietzia maris|CT06",
+   "label": "Dietzia maris",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85416d047692fe27a6b99ee967833508",
+   "strain_parsed": "CT06",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928216.1",
+   "isolate_group": "Dietzia maris|CT05",
+   "label": "Dietzia maris",
+   "length": 1314,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1314,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9200fd67bba1a4ca991b948d3d054a11",
+   "strain_parsed": "CT05",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928214.1",
+   "isolate_group": "Dietzia maris|CT02",
+   "label": "Dietzia maris",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2fa8061b68ace5de184f442610d5d0b",
+   "strain_parsed": "CT02",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928209.1",
+   "isolate_group": "Dietzia maris|DR06",
+   "label": "Dietzia maris",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95b4ab269af65bc02464b04b63d14bd2",
+   "strain_parsed": "DR06",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928208.1",
+   "isolate_group": "Dietzia maris|DR05",
+   "label": "Dietzia maris",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23a67f251ffc81890742ac3ede4bf314",
+   "strain_parsed": "DR05",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928188.1",
+   "isolate_group": "Dietzia maris|CL03",
+   "label": "Dietzia maris",
+   "length": 1289,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1289,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e13bc02157fc9da5e717226621f6f755",
+   "strain_parsed": "CL03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928187.1",
+   "isolate_group": "Dietzia maris|AM02",
+   "label": "Dietzia maris",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51d02854ad3699e9a77f621ff79a1db7",
+   "strain_parsed": "AM02",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928180.1",
+   "isolate_group": "Dietzia maris|BH05",
+   "label": "Dietzia maris",
+   "length": 1312,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1312,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2135a85328be0f451de90652baad124",
+   "strain_parsed": "BH05",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928179.1",
+   "isolate_group": "Dietzia maris|BH02",
+   "label": "Dietzia maris",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "698ce573b558dbffebe7d87ca9dbfd4e",
+   "strain_parsed": "BH02",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928178.1",
+   "isolate_group": "Dietzia maris|AN04",
+   "label": "Dietzia maris",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78a8faead9238645f5de4f317b01ec28",
+   "strain_parsed": "AN04",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928177.1",
+   "isolate_group": "Dietzia maris|BP04",
+   "label": "Dietzia maris",
+   "length": 1312,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1312,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2135a85328be0f451de90652baad124",
+   "strain_parsed": "BP04",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928176.1",
+   "isolate_group": "Dietzia maris|BP03",
+   "label": "Dietzia maris",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51d02854ad3699e9a77f621ff79a1db7",
+   "strain_parsed": "BP03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928168.1",
+   "isolate_group": "Dietzia maris|CN04",
+   "label": "Dietzia maris",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1a4500590fee916ca52f9067c274681",
+   "strain_parsed": "CN04",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928158.1",
+   "isolate_group": "Dietzia maris|BW03",
+   "label": "Dietzia maris",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afc5f028d9c94ecd4a74c4b7b6d89348",
+   "strain_parsed": "BW03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928157.1",
+   "isolate_group": "Dietzia maris|BW01",
+   "label": "Dietzia maris",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d356f8b741140304c787a3bd11a1d83",
+   "strain_parsed": "BW01",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928156.1",
+   "isolate_group": "Dietzia maris|AP08",
+   "label": "Dietzia maris",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5279d93f3079f775755b67e58e03ac47",
+   "strain_parsed": "AP08",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928138.1",
+   "isolate_group": "Dietzia maris|AP12",
+   "label": "Dietzia maris",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ecd52171a847324096323cec0af86b6",
+   "strain_parsed": "AP12",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928130.1",
+   "isolate_group": "Dietzia maris|AP09",
+   "label": "Dietzia maris",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f226bc6d96ff37f361ba665ee1fa229b",
+   "strain_parsed": "AP09",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928102.1",
+   "isolate_group": "Dietzia maris|AT09",
+   "label": "Dietzia maris",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51d02854ad3699e9a77f621ff79a1db7",
+   "strain_parsed": "AT09",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF928101.1",
+   "isolate_group": "Dietzia maris|AT07",
+   "label": "Dietzia maris",
+   "length": 1303,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1303,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43cb6cc784553a4353717cd20ac6c598",
+   "strain_parsed": "AT07",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "MF620078.1",
+   "isolate_group": "Dietzia maris|TSS20",
+   "label": "Dietzia maris",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24a574bde9b2ecfa524dbdc86bfc9f41",
+   "strain_parsed": "TSS20",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KC429630.1",
+   "isolate_group": "Dietzia maris|XFB-AH",
+   "label": "Dietzia maris",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09133c30d0a2838478ec98a7dd49ce55",
+   "strain_parsed": "XFB-AH",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KC429622.1",
+   "isolate_group": "Dietzia maris|XFB-N",
+   "label": "Dietzia maris",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47f52e7cb88eb2d72f37e397b4ccd92d",
+   "strain_parsed": "XFB-N",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KX692279.1",
+   "isolate_group": "Dietzia maris|DKKC-1",
+   "label": "Dietzia maris",
+   "length": 1210,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1210,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0aeb8f4d957cb6c40b6473a7c23312e",
+   "strain_parsed": "DKKC-1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KU601230.1",
+   "isolate_group": "Dietzia maris|Y35",
+   "label": "Dietzia maris",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "185b4b6c0bee57680e3a596c83e2e8b8",
+   "strain_parsed": "Y35",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KU601225.1",
+   "isolate_group": "Dietzia maris|Y1",
+   "label": "Dietzia maris",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "565f78006c5bfab8bf5c18948fcbc76f",
+   "strain_parsed": "Y1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KU597073.1",
+   "isolate_group": "Dietzia maris|P26",
+   "label": "Dietzia maris",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf1d98a260c1941a853a638c9cd0bd8e",
+   "strain_parsed": "P26",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KT380950.1",
+   "isolate_group": "Dietzia maris|Bab3-8",
+   "label": "Dietzia maris",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b996a1566bdf28c50f47cb271e5b6c1",
+   "strain_parsed": "Bab3-8",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KT923327.1",
+   "isolate_group": "Dietzia maris|IN118",
+   "label": "Dietzia maris",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5c3e3596cee97bfdabe72feeebf9ded",
+   "strain_parsed": "IN118",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KR232837.1",
+   "isolate_group": "Dietzia maris|AP",
+   "label": "Dietzia maris",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "202b7dff74c7058df5263700fb08feba",
+   "strain_parsed": "AP",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KR085794.1",
+   "isolate_group": "Dietzia maris|IHBB 9296",
+   "label": "Dietzia maris",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c2b3ad078284255c44dbe8839a3ad4c",
+   "strain_parsed": "IHBB 9296",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KP345927.1",
+   "isolate_group": "Dietzia maris|3328",
+   "label": "Dietzia maris",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8719e6cf0876ce9a072a921fe1963d2f",
+   "strain_parsed": "3328",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ588199.1",
+   "isolate_group": "Dietzia maris|W5047",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "W5047",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ588198.1",
+   "isolate_group": "Dietzia maris|C6115",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "C6115",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ588197.1",
+   "isolate_group": "Dietzia maris|W5034",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "904112884511a6775483676292772050",
+   "strain_parsed": "W5034",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ588196.1",
+   "isolate_group": "Dietzia maris|W5001",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "W5001",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ588195.1",
+   "isolate_group": "Dietzia maris|W5000",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "W5000",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KP860613.1",
+   "isolate_group": "Dietzia maris|DAS4C32",
+   "label": "Dietzia maris",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ea008b46dfb681cf0469fe5c0b61e39",
+   "strain_parsed": "DAS4C32",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KP141746.1",
+   "isolate_group": "Dietzia maris|KA1",
+   "label": "Dietzia maris",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3b4a00afe17ffa5561a064b7fe54aec",
+   "strain_parsed": "KA1",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KP140843.1",
+   "isolate_group": "Dietzia maris|HRJ5",
+   "label": "Dietzia maris",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a44a12a39f6fb793dac6481aa4d1115",
+   "strain_parsed": "HRJ5",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KJ939458.1",
+   "isolate_group": "Dietzia maris|RB 30",
+   "label": "Dietzia maris",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8033420b69168a0e40110d7701fcfeb8",
+   "strain_parsed": "RB 30",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KJ812398.1",
+   "isolate_group": "Dietzia maris|OAct555",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c6d94786d2de48428d61c04b516b7f4",
+   "strain_parsed": "OAct555",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KJ676966.1",
+   "isolate_group": "Dietzia maris|W13107",
+   "label": "Dietzia maris",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "KMS",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3459289079803139258773ccf2ae4d38",
+   "strain_parsed": "W13107",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KJ652970.1",
+   "isolate_group": "Dietzia maris|NITD_PL2",
+   "label": "Dietzia maris",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8bddcf7fa9480fec04821be195b3786d",
+   "strain_parsed": "NITD_PL2",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KF923451.1",
+   "isolate_group": "Dietzia maris|41",
+   "label": "Dietzia maris",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f991e8a5b6ce56d97e3a5702bcddfb0b",
+   "strain_parsed": "41",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KF740541.1",
+   "isolate_group": "Dietzia maris|KMGL1309-AS3",
+   "label": "Dietzia maris",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5df10177f7efc091032d3818c17f51fd",
+   "strain_parsed": "KMGL1309-AS3",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KF410336.1",
+   "isolate_group": "Dietzia maris|DSM 43672",
+   "label": "Dietzia maris",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d439227e9ab41abfc972d1a96e026f9",
+   "strain_parsed": "DSM 43672",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KC747472.1",
+   "isolate_group": "Dietzia maris|SCSIOZ-SH03",
+   "label": "Dietzia maris",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7d9cd3cae43d6a249c84b49ad6c524a",
+   "strain_parsed": "SCSIOZ-SH03",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KC747471.1",
+   "isolate_group": "Dietzia maris|SCSIOZ-SH02",
+   "label": "Dietzia maris",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a68ae02dd09c1de8473a3afdde4ff0f",
+   "strain_parsed": "SCSIOZ-SH02",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "EU977750.1",
+   "isolate_group": "Dietzia maris|1P07PC",
+   "label": "Dietzia maris",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9536ecfd1d8c5c47e2019cda768214f1",
+   "strain_parsed": "1P07PC",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "EU977749.1",
+   "isolate_group": "Dietzia maris|1P07PB",
+   "label": "Dietzia maris",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f070ff220173e818add3060396090ef",
+   "strain_parsed": "1P07PB",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "EU977748.1",
+   "isolate_group": "Dietzia maris|1P07PA",
+   "label": "Dietzia maris",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17f24d53090aa93eee29d75eb2366075",
+   "strain_parsed": "1P07PA",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "EU977600.1",
+   "isolate_group": "Dietzia maris|1P07MB",
+   "label": "Dietzia maris",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca3121c4003f484dd68f2995e64448b0",
+   "strain_parsed": "1P07MB",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "KF052080.1",
+   "isolate_group": "Dietzia maris|BC07",
+   "label": "Dietzia maris",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "097e8092429511d7c972e9339fa776bb",
+   "strain_parsed": "BC07",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "JN627164.1",
+   "isolate_group": "Dietzia maris|A1-8",
+   "label": "Dietzia maris",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23fc0412640e5dd4bf70f0dc5739ed12",
+   "strain_parsed": "A1-8",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "HM151403.1",
+   "isolate_group": "Dietzia maris|NIT:D",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ac793b5fb6a0381669f2fb6fcc1aecd",
+   "strain_parsed": "NIT:D",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "JF505944.1",
+   "isolate_group": "Dietzia maris|KNUC9010",
+   "label": "Dietzia maris",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e7cd0bb1316f15de77d825665fa9e9d",
+   "strain_parsed": "KNUC9010",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "JF798365.1",
+   "isolate_group": "Dietzia maris|L10-3",
+   "label": "Dietzia maris",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfb60b6202f92d5223e1c30e60112401",
+   "strain_parsed": "L10-3",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "JF727664.1",
+   "isolate_group": "Dietzia maris|H20",
+   "label": "Dietzia maris",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0daa40649586c8a1cb20f2e9f7c94d56",
+   "strain_parsed": "H20",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "HM355703.1",
+   "isolate_group": "Dietzia maris|BAC3114",
+   "label": "Dietzia maris",
+   "length": 1241,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1241,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e8a93c7302f19dbce69c9bd4d5458db",
+   "strain_parsed": "BAC3114",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ468339.3",
+   "isolate_group": "Dietzia maris|DSM 44904",
+   "label": "Dietzia maris",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb53f4709a1b25a1439f0dec45026217",
+   "strain_parsed": "DSM 44904",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ468336.1",
+   "isolate_group": "Dietzia maris|W4994",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "W4994",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ468334.1",
+   "isolate_group": "Dietzia maris|W5047",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "W5047",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ468333.1",
+   "isolate_group": "Dietzia maris|DSM 43672",
+   "label": "Dietzia maris",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86ed9b26af24d14ce56d64cc50c4dfb2",
+   "strain_parsed": "DSM 43672",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "FJ876398.1",
+   "isolate_group": "Dietzia maris|3536BRRJ",
+   "label": "Dietzia maris",
+   "length": 1297,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1297,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60cba49f4a4b716dbe565b8a562a4138",
+   "strain_parsed": "3536BRRJ",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "GQ870428.1",
+   "isolate_group": "Dietzia maris|CA167",
+   "label": "Dietzia maris",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c038de338f54e6a7481b67c466f0463",
+   "strain_parsed": "CA167",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "GQ870425.1",
+   "isolate_group": "Dietzia maris|CA160",
+   "label": "Dietzia maris",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9df24c30d2b9ec1eb924143403f772e",
+   "strain_parsed": "CA160",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "GQ870423.1",
+   "isolate_group": "Dietzia maris|CA150",
+   "label": "Dietzia maris",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcc8f922ee8bba14b9a4e0e51c87cacc",
+   "strain_parsed": "CA150",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "GU247959.1",
+   "isolate_group": "Dietzia maris|CA 138",
+   "label": "Dietzia maris",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c6d5292767357095205c291688e69b1",
+   "strain_parsed": "CA 138",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "AY167849.1",
+   "isolate_group": "Dietzia maris|SAFR-019",
+   "label": "Dietzia maris",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c0238f845d00a99efe32fa58872cfa8",
+   "strain_parsed": "SAFR-019",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "AY167848.1",
+   "isolate_group": "Dietzia maris|SAFR-020",
+   "label": "Dietzia maris",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c34b7e084bf1d30ec70534d360623e6a",
+   "strain_parsed": "SAFR-020",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "AY360062.1",
+   "isolate_group": "Dietzia maris|32D",
+   "label": "Dietzia maris",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b501ccc7d382006d5b4ac038ffdecc63",
+   "strain_parsed": "32D",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "DQ386308.1",
+   "isolate_group": "Dietzia maris|CNM 420/04",
+   "label": "Dietzia maris",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4012e8e2a7931675aee50eadba727bbb",
+   "strain_parsed": "CNM 420/04",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "AF537361.1",
+   "isolate_group": "Dietzia maris|RE20",
+   "label": "Dietzia maris",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38bab223dd1db5080adda1035e72687c",
+   "strain_parsed": "RE20",
+   "strand": "+",
+   "taxid": "37915"
+  },
+  {
+   "accession": "Y18883.1",
+   "isolate_group": "Dietzia maris|Y18883.1",
+   "label": "Dietzia maris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6531c9838fc41040164ef112de828619",
+   "strain_parsed": null,
+   "taxid": "37915"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_37915.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "37915",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

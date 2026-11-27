@@ -1,0 +1,88 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_016726485.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1672648v1",
+   "biosample": "SAMN16357305",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_056817255.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5681725v1",
+   "biosample": "SAMN27745303",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_056817685.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5681768v1",
+   "biosample": "SAMN27745302",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_056817855.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5681785v1",
+   "biosample": "SAMN27745301",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_057458065.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5745806v1",
+   "biosample": "SAMN47813019",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_900638565.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "57800_G01",
+   "biosample": "SAMEA104224812",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "skin",
+ "label": "Peptoniphilus harei",
+ "metadata_file": "meta_54005.json",
+ "n_16s": 18,
+ "n_16s_passing_6_4": 18,
+ "n_assemblies_declared": 6,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 6,
+ "n_assemblies_ok": 6,
+ "ncbi_name": "Peptoniphilus harei",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_54005.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "54005",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,678 @@
+{
+ "habitats": "adult_gut",
+ "label": "Alistipes onderdonkii",
+ "n_declared": 33,
+ "n_failed_batches": 0,
+ "n_fetched": 33,
+ "n_listed": 33,
+ "n_pdb_excluded": 0,
+ "n_seq": 33,
+ "n_seq_passing_6_4_evaluated_dimensions": 29,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 22,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 11,
+ "ncbi_name": "Alistipes onderdonkii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ326269.1",
+   "isolate_group": "Alistipes onderdonkii|Ao2",
+   "label": "Alistipes onderdonkii",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fcd5f667c3f2add70d8a50f7a5346ca",
+   "strain_parsed": "Ao2",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PP978017.1",
+   "isolate_group": "Alistipes onderdonkii|CLA-JM-H20",
+   "label": "Alistipes onderdonkii",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34dec408dd2f06502ca5a5196f90ecdc",
+   "strain_parsed": "CLA-JM-H20",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PP977809.1",
+   "isolate_group": "Alistipes onderdonkii|CLA-AA-H13",
+   "label": "Alistipes onderdonkii",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34dec408dd2f06502ca5a5196f90ecdc",
+   "strain_parsed": "CLA-AA-H13",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ236688.1",
+   "isolate_group": "Alistipes onderdonkii|C4-N-5s-31",
+   "label": "Alistipes onderdonkii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05c3b93ebfc7099c4a61c592e2490da8",
+   "strain_parsed": "C4-N-5s-31",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ223361.1",
+   "isolate_group": "Alistipes onderdonkii|D15-N-30-60",
+   "label": "Alistipes onderdonkii",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67a32c442137f78996410b8660545952",
+   "strain_parsed": "D15-N-30-60",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ223355.1",
+   "isolate_group": "Alistipes onderdonkii|D15-N-21-57",
+   "label": "Alistipes onderdonkii",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63bc0fa9fb1a5cbc3393e2c928056754",
+   "strain_parsed": "D15-N-21-57",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ223350.1",
+   "isolate_group": "Alistipes onderdonkii|D15-N-21-52",
+   "label": "Alistipes onderdonkii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcf4cb7f2fd6a2b8272bb5cfde408a9c",
+   "strain_parsed": "D15-N-21-52",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ223342.1",
+   "isolate_group": "Alistipes onderdonkii|D15-N-8-23",
+   "label": "Alistipes onderdonkii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dad9bd8427765e7a17b7345f3d128cfb",
+   "strain_parsed": "D15-N-8-23",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ223341.1",
+   "isolate_group": "Alistipes onderdonkii|D15-N-30-51",
+   "label": "Alistipes onderdonkii",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c38f4a29e8b5eb76e7e3a0c2a890fc5",
+   "strain_parsed": "D15-N-30-51",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ223330.1",
+   "isolate_group": "Alistipes onderdonkii|D15-N-30-26",
+   "label": "Alistipes onderdonkii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bca8ef20f64ea5ddd595026398e22a84",
+   "strain_parsed": "D15-N-30-26",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ223328.1",
+   "isolate_group": "Alistipes onderdonkii|D15-N-16-35",
+   "label": "Alistipes onderdonkii",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63bc0fa9fb1a5cbc3393e2c928056754",
+   "strain_parsed": "D15-N-16-35",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ222953.1",
+   "isolate_group": "Alistipes onderdonkii|D2-N-10-79",
+   "label": "Alistipes onderdonkii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be5506f7c83ca211c70f4773ffc3acf5",
+   "strain_parsed": "D2-N-10-79",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ222949.1",
+   "isolate_group": "Alistipes onderdonkii|D2-N-10-47",
+   "label": "Alistipes onderdonkii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "274a546036e23d92e09e0f8ec5a44489",
+   "strain_parsed": "D2-N-10-47",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "PQ222548.1",
+   "isolate_group": "Alistipes onderdonkii|D14-N-7-31",
+   "label": "Alistipes onderdonkii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a56210b89dcc3868292168f2a1e3c552",
+   "strain_parsed": "D14-N-7-31",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "OR945844.1",
+   "isolate_group": "Alistipes onderdonkii|V4738",
+   "label": "Alistipes onderdonkii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e5a9f70c8496dce0f30280452ddb6ac",
+   "strain_parsed": "V4738",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "MT903000.1",
+   "isolate_group": "Alistipes onderdonkii|CP-GAM-D15-48",
+   "label": "Alistipes onderdonkii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "460996d2aeca3cddd87ccbac37a9cb4f",
+   "strain_parsed": "CP-GAM-D15-48",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "MT810114.1",
+   "isolate_group": "Alistipes onderdonkii|Granada",
+   "label": "Alistipes onderdonkii",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfe6afcc09a00eb764f3b2832159381f",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "MN055953.1",
+   "isolate_group": "Alistipes onderdonkii|ClaCZ125",
+   "label": "Alistipes onderdonkii",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "174782cfdd1fe13d7d6a3daa9e887fc6",
+   "strain_parsed": "ClaCZ125",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468798.1",
+   "isolate_group": "Alistipes onderdonkii|LC468798.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9d6456d78aec8eb1a7c205a121cd1a6a",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468797.1",
+   "isolate_group": "Alistipes onderdonkii|LC468797.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8dc7a124b05b0201e44091bb68fce77d",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468796.1",
+   "isolate_group": "Alistipes onderdonkii|LC468796.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "473cbd8c22f37ec7227d0d07505b63d7",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468795.1",
+   "isolate_group": "Alistipes onderdonkii|LC468795.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "473cbd8c22f37ec7227d0d07505b63d7",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468794.1",
+   "isolate_group": "Alistipes onderdonkii|LC468794.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "78d4ea1174850d9be93b6dd410276071",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468793.1",
+   "isolate_group": "Alistipes onderdonkii|LC468793.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e5969b6344efec7f95e770d47f6da7a6",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468792.1",
+   "isolate_group": "Alistipes onderdonkii|LC468792.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "aa510881e74ea93d699a0780aa00c12b",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468791.1",
+   "isolate_group": "Alistipes onderdonkii|LC468791.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d47dd44b51ca259524fb019f8fa19ff6",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468790.1",
+   "isolate_group": "Alistipes onderdonkii|LC468790.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2aa8e676e2a3077a68469cd428e6dca6",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "LC468789.1",
+   "isolate_group": "Alistipes onderdonkii|LC468789.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b190b920a4973bcfb6abec2de09eafed",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "NR_113151.1",
+   "isolate_group": "Alistipes onderdonkii|JCM 16771",
+   "label": "Alistipes onderdonkii",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5801c1a38a12864318b72fba31c79f1a",
+   "strain_parsed": "JCM 16771",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "NR_043318.1",
+   "isolate_group": "Alistipes onderdonkii|WAL 8169",
+   "label": "Alistipes onderdonkii",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9766978b68d1dc8603ad6b2a275da5fa",
+   "strain_parsed": "WAL 8169",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "MK287773.1",
+   "isolate_group": "Alistipes onderdonkii|D10-10",
+   "label": "Alistipes onderdonkii",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6083d65ec6d8f4fff5f8a1e38e1e6ca0",
+   "strain_parsed": "D10-10",
+   "strand": "+",
+   "taxid": "328813"
+  },
+  {
+   "accession": "AB554231.1",
+   "isolate_group": "Alistipes onderdonkii|AB554231.1",
+   "label": "Alistipes onderdonkii",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5801c1a38a12864318b72fba31c79f1a",
+   "strain_parsed": null,
+   "taxid": "328813"
+  },
+  {
+   "accession": "AY974071.1",
+   "isolate_group": "Alistipes onderdonkii|WAL 8169",
+   "label": "Alistipes onderdonkii",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9766978b68d1dc8603ad6b2a275da5fa",
+   "strain_parsed": "WAL 8169",
+   "strand": "+",
+   "taxid": "328813"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_328813.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "328813",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

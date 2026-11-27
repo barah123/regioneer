@@ -1,0 +1,387 @@
+{
+ "habitats": "oral",
+ "label": "Mogibacterium timidum",
+ "n_declared": 18,
+ "n_failed_batches": 0,
+ "n_fetched": 18,
+ "n_listed": 18,
+ "n_pdb_excluded": 0,
+ "n_seq": 18,
+ "n_seq_passing_6_4_evaluated_dimensions": 18,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 16,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Mogibacterium timidum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW725233.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3964 (=ChDC P043-Pg3)",
+   "label": "Mogibacterium timidum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "033ad71f41ceedaa394f40c4995c1711",
+   "strain_parsed": "KCOM 3964 (=ChDC P043-Pg3)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MW686924.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3930 (=ChDC P037-Pg8)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a5c6d7370ad09ae7426df5148a6edd3",
+   "strain_parsed": "KCOM 3930 (=ChDC P037-Pg8)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MW663487.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3841 (=ChDC P035-Pg5)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c11d2ba20d37d206cbceefd2bd3df283",
+   "strain_parsed": "KCOM 3841 (=ChDC P035-Pg5)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MW652556.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3767 (= JS623)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c0704e252261cfeb98a9054a4eb097b",
+   "strain_parsed": "KCOM 3767 (= JS623)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MW617287.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3666 (=ChDC P026-Pg3)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "699d76c01d6cb972e2ef6f4ced53f85e",
+   "strain_parsed": "KCOM 3666 (=ChDC P026-Pg3)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MW555230.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 2922 (= JS99)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa5fe60bdfa2504f187ddbdca2abe599",
+   "strain_parsed": "KCOM 2922 (= JS99)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MW548698.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3609 (=JS505)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4088e6f0f8acfd32ec6655a337c03c02",
+   "strain_parsed": "KCOM 3609 (=JS505)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MW474826.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3499 (=ChDC P019-3)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57c79ea8c7a4c0b58aca0207de061d1b",
+   "strain_parsed": "KCOM 3499 (=ChDC P019-3)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MT534039.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3432 (=JS400)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2b6ceb192508a531d23affc5fb9fdd4",
+   "strain_parsed": "KCOM 3432 (=JS400)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MT534035.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3428 (=JS396)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb988d3ea4b0a4c7439fb0e43c0dc4c4",
+   "strain_parsed": "KCOM 3428 (=JS396)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MT489350.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3332",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c37407b8cfff3b11407e37a3853e1692",
+   "strain_parsed": "KCOM 3332",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MT477691.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3312 (=JS375)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9af97854fb54f87a1789c99b379d6fca",
+   "strain_parsed": "KCOM 3312 (=JS375)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MT433924.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 3193 (=JS300)",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b4f9a9fd6d426a00b62fe29fd700979",
+   "strain_parsed": "KCOM 3193 (=JS300)",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "MT242492.1",
+   "isolate_group": "Mogibacterium timidum|KCOM 2964",
+   "label": "Mogibacterium timidum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c37407b8cfff3b11407e37a3853e1692",
+   "strain_parsed": "KCOM 2964",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "NR_118782.1",
+   "isolate_group": "Mogibacterium timidum|ATCC 33093",
+   "label": "Mogibacterium timidum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f20ca3648051a9fb3111253fe3372b8f",
+   "strain_parsed": "ATCC 33093",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "NR_036995.1",
+   "isolate_group": "Mogibacterium timidum|93-3",
+   "label": "Mogibacterium timidum",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74641487b215db43140516fff9895a77",
+   "strain_parsed": "93-3",
+   "strand": "+",
+   "taxid": "35519"
+  },
+  {
+   "accession": "JN713280.1",
+   "isolate_group": "Mogibacterium timidum|JN713280.1",
+   "label": "Mogibacterium timidum",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f5f17bbc36573dc6849055380f649534",
+   "strain_parsed": null,
+   "taxid": "35519"
+  },
+  {
+   "accession": "U13042.1",
+   "isolate_group": "Mogibacterium timidum|U13042.1",
+   "label": "Mogibacterium timidum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f20ca3648051a9fb3111253fe3372b8f",
+   "strain_parsed": null,
+   "taxid": "35519"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_35519.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "35519",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,305 @@
+{
+ "habitats": "oral",
+ "label": "Tannerella forsythia",
+ "n_declared": 14,
+ "n_failed_batches": 0,
+ "n_fetched": 14,
+ "n_listed": 14,
+ "n_pdb_excluded": 0,
+ "n_seq": 14,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Tannerella forsythia",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "ON222751.1",
+   "isolate_group": "Tannerella forsythia|J14",
+   "label": "Tannerella forsythia",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49fc111c92265dfc11b4d0594cb141d1",
+   "strain_parsed": "J14",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "NR_113125.1",
+   "isolate_group": "Tannerella forsythia|JCM 10827",
+   "label": "Tannerella forsythia",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba0eaeb7459fd1aaeed58c42d4cc67a8",
+   "strain_parsed": "JCM 10827",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "NR_074140.1",
+   "isolate_group": "Tannerella forsythia|ATCC 43037",
+   "label": "Tannerella forsythia",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64ae2ccd07a5c5af804ab389a559780e",
+   "strain_parsed": "ATCC 43037",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "NR_040839.1",
+   "isolate_group": "Tannerella forsythia|ATCC 43037",
+   "label": "Tannerella forsythia",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "31604e2e5384e38c92f4ea8094719854",
+   "strain_parsed": "ATCC 43037",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "KM462161.1",
+   "isolate_group": "Tannerella forsythia|KM462161.1",
+   "label": "Tannerella forsythia",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a1a7a5fc6e91865a603cdb0319861472",
+   "strain_parsed": null,
+   "taxid": "28112"
+  },
+  {
+   "accession": "AB547708.1",
+   "isolate_group": "Tannerella forsythia|AB547708.1",
+   "label": "Tannerella forsythia",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ba0eaeb7459fd1aaeed58c42d4cc67a8",
+   "strain_parsed": null,
+   "taxid": "28112"
+  },
+  {
+   "accession": "JN713185.1",
+   "isolate_group": "Tannerella forsythia|JN713185.1",
+   "label": "Tannerella forsythia",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "920581672d376b6eff3a2edb21728135",
+   "strain_parsed": null,
+   "taxid": "28112"
+  },
+  {
+   "accession": "L16495.1",
+   "isolate_group": "Tannerella forsythia|L16495.1",
+   "label": "Tannerella forsythia",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3d83b6661a8c645d3cc842f8681e9d45",
+   "strain_parsed": null,
+   "taxid": "28112"
+  },
+  {
+   "accession": "DQ344918.1",
+   "isolate_group": "Tannerella forsythia|RMA 8562",
+   "label": "Tannerella forsythia",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "124280f46e81fb4fa7058ce8a5d483de",
+   "strain_parsed": "RMA 8562",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "DQ344917.1",
+   "isolate_group": "Tannerella forsythia|RMA 8464",
+   "label": "Tannerella forsythia",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a08cd0889027486b697172285c15850",
+   "strain_parsed": "RMA 8464",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "DQ344916.1",
+   "isolate_group": "Tannerella forsythia|RMA 8360",
+   "label": "Tannerella forsythia",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "46ec897f0cbac53558152ab0fe681ae3",
+   "strain_parsed": "RMA 8360",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "DQ344915.1",
+   "isolate_group": "Tannerella forsythia|RMA 8286",
+   "label": "Tannerella forsythia",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac527e7ae7a60911727e79cf254ef173",
+   "strain_parsed": "RMA 8286",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "DQ344914.1",
+   "isolate_group": "Tannerella forsythia|RMA 7251",
+   "label": "Tannerella forsythia",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fdd71bdc2048fc01a6a7357bc216968",
+   "strain_parsed": "RMA 7251",
+   "strand": "+",
+   "taxid": "28112"
+  },
+  {
+   "accession": "DQ341410.1",
+   "isolate_group": "Tannerella forsythia|RMA 8563",
+   "label": "Tannerella forsythia",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "124280f46e81fb4fa7058ce8a5d483de",
+   "strain_parsed": "RMA 8563",
+   "strand": "+",
+   "taxid": "28112"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28112.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28112",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

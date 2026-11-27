@@ -1,0 +1,34 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "class": "Actinomycetes",
+   "division": "Bacteria",
+   "phylum": "Actinomycetota",
+   "rank": "order",
+   "scientific_name": "Mycobacteriales",
+   "taxid": "85007"
+  }
+ ],
+ "family": null,
+ "genus": "Corynebacteriales",
+ "n_prokaryotic_candidates": 1,
+ "note": "resolved to rank order, not genus - no genus standing",
+ "order": null,
+ "phylum": null,
+ "rank": "order",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Mycobacteriales",
+ "superseded": {
+  "family": null,
+  "note": "resolved to rank order, not genus",
+  "phylum": "Actinomycetota",
+  "rank": "order",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "85007"
+ },
+ "taxid": "85007"
+}

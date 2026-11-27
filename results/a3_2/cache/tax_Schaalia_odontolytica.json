@@ -1,0 +1,117 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.22477
+  ],
+  [
+   "infant_gut",
+   0.122255
+  ],
+  [
+   "oral",
+   0.78063
+  ],
+  [
+   "skin",
+   0.202381
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Schaalia odontolytica",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1660"
+   ],
+   "term": "Schaalia odontolytica"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Actinomycetales; Actinomycetaceae; Schaalia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Actinomycetales",
+    "rank": "order",
+    "taxid": "2037"
+   },
+   {
+    "name": "Actinomycetaceae",
+    "rank": "family",
+    "taxid": "2049"
+   },
+   {
+    "name": "Schaalia",
+    "rank": "genus",
+    "taxid": "2529408"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Actinomyces odontolyticus Batty 1958 (Approved Lists 1980)",
+    "Schaalia odontolytica (Batty 1958) Nouioui et al. 2018",
+    "ATCC 17929",
+    "ATCC:17929",
+    "BCCM/LMG:18080",
+    "CCUG 20536",
+    "CCUG:20536",
+    "CIP 101124",
+    "CIP:101124",
+    "DSM 19120",
+    "DSM 43760",
+    "DSM:19120",
+    "DSM:43760",
+    "JCM 14871",
+    "JCM:14871",
+    "LMG 18080",
+    "LMG:18080",
+    "LMG:18080",
+    "NCTC 9935",
+    "NCTC:9935",
+    "Pauljensenia odontolytica"
+   ],
+   "Synonym": [
+    "Actinomyces odontolyticus"
+   ]
+  },
+  "parent_taxid": "2529408",
+  "rank": "species",
+  "scientific_name": "Schaalia odontolytica",
+  "taxid": "1660"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1660"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

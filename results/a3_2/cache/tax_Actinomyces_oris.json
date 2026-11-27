@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.111343
+  ],
+  [
+   "oral",
+   0.810968
+  ],
+  [
+   "skin",
+   0.420635
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Actinomyces oris",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "544580"
+   ],
+   "term": "Actinomyces oris"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Actinomycetales; Actinomycetaceae; Actinomyces",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Actinomycetales",
+    "rank": "order",
+    "taxid": "2037"
+   },
+   {
+    "name": "Actinomycetaceae",
+    "rank": "family",
+    "taxid": "2049"
+   },
+   {
+    "name": "Actinomyces",
+    "rank": "genus",
+    "taxid": "1654"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Actinomyces oris Henssge et al. 2009",
+    "ATCC 27044",
+    "ATCC:27044",
+    "CCUG 34288",
+    "CCUG:34288",
+    "DSM 23056",
+    "DSM:23056",
+    "JCM 16131",
+    "JCM:16131"
+   ],
+   "Synonym": [
+    "Actinomyces naeslundii genospecies 2"
+   ]
+  },
+  "parent_taxid": "1654",
+  "rank": "species",
+  "scientific_name": "Actinomyces oris",
+  "taxid": "544580"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "544580"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

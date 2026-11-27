@@ -1,0 +1,44 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_900187105.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "50618_F01",
+   "biosample": "SAMEA4412678",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_019930845.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1993084v1",
+   "biosample": "SAMN20888891",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "oral",
+ "label": "Eikenella corrodens",
+ "metadata_file": "meta_539.json",
+ "n_16s": 8,
+ "n_16s_passing_6_4": 8,
+ "n_assemblies_declared": 2,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 2,
+ "n_assemblies_ok": 2,
+ "ncbi_name": "Eikenella corrodens",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_539.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "539",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

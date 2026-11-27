@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.602269
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Oscillibacter sp. CAG:241",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Oscillibacter sp. CAG:241"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262911"
+   ],
+   "reason": "",
+   "term": "Oscillibacter sp. CAG:241"
+  }
+ ],
+ "record": {
+  "division": "Environmental samples",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Oscillibacter; environmental samples",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Oscillibacter",
+    "rank": "genus",
+    "taxid": "459786"
+   },
+   {
+    "name": "environmental samples",
+    "rank": "no rank",
+    "taxid": "876090"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Oscillibacter sp. MGS:241"
+   ]
+  },
+  "parent_taxid": "876090",
+  "rank": "species",
+  "scientific_name": "Oscillibacter sp. CAG:241",
+  "taxid": "1262911"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262911"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

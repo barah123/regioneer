@@ -1,0 +1,424 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Prevotella copri",
+ "n_declared": 20,
+ "n_failed_batches": 0,
+ "n_fetched": 20,
+ "n_listed": 20,
+ "n_pdb_excluded": 0,
+ "n_seq": 20,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 15,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Segatella copri",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV954027.1",
+   "isolate_group": "Prevotella copri|27422",
+   "label": "Prevotella copri",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "866664570a76c6078eadadf7b875d28a",
+   "strain_parsed": "27422",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "PV274057.1",
+   "isolate_group": "Prevotella copri|26707",
+   "label": "Prevotella copri",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df1edcda41e8fd3bc9b65308274631b8",
+   "strain_parsed": "26707",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "OM004003.1",
+   "isolate_group": "Prevotella copri|HF2110",
+   "label": "Prevotella copri",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77ba5ceb04509eb8bb999ffbbb42c1e1",
+   "strain_parsed": "HF2110",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MN658566.1",
+   "isolate_group": "Prevotella copri|YF2",
+   "label": "Prevotella copri",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55a3d484de18d3b77c3b64c923969d46",
+   "strain_parsed": "YF2",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MN658565.1",
+   "isolate_group": "Prevotella copri|YG5",
+   "label": "Prevotella copri",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ca774bf1399b835486e7d05667e94d5",
+   "strain_parsed": "YG5",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MN658564.1",
+   "isolate_group": "Prevotella copri|Y7XP",
+   "label": "Prevotella copri",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d29e953e6f663aeab7c1ea4d8f81ca65",
+   "strain_parsed": "Y7XP",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MN658563.1",
+   "isolate_group": "Prevotella copri|Y7FG",
+   "label": "Prevotella copri",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1f9b68929563c7a2542d3683b9d0b91",
+   "strain_parsed": "Y7FG",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MN658562.1",
+   "isolate_group": "Prevotella copri|Y8CS",
+   "label": "Prevotella copri",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13d706f590a2917925ff510587687d20",
+   "strain_parsed": "Y8CS",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MT902996.1",
+   "isolate_group": "Prevotella copri|ban1-V-X-D5-73",
+   "label": "Prevotella copri",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9df7c558fea925ca396dd15a080cbcb3",
+   "strain_parsed": "ban1-V-X-D5-73",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MT152634.1",
+   "isolate_group": "Prevotella copri|Pc",
+   "label": "Prevotella copri",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4e0a84f68f1c2cc8f6f7a307d9052b9",
+   "strain_parsed": "Pc",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MN537545.1",
+   "isolate_group": "Prevotella copri|DSM 108494",
+   "label": "Prevotella copri",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70e900b4b00455f0f874b9515524742f",
+   "strain_parsed": "DSM 108494",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "NR_113411.1",
+   "isolate_group": "Prevotella copri|JCM 13464",
+   "label": "Prevotella copri",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "90dfc0cf846d1415fd51926e8e9db35e",
+   "strain_parsed": "JCM 13464",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "NR_040877.1",
+   "isolate_group": "Prevotella copri|CB7",
+   "label": "Prevotella copri",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cfd158cec1269101d26eb55b04840cb",
+   "strain_parsed": "CB7",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MG592702.1",
+   "isolate_group": "Prevotella copri|ASD2255",
+   "label": "Prevotella copri",
+   "length": 1220,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1220,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "446391a78861e92c98ac3db5d1fa581e",
+   "strain_parsed": "ASD2255",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "MG592701.1",
+   "isolate_group": "Prevotella copri|ASD606",
+   "label": "Prevotella copri",
+   "length": 1238,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1238,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fab0ff4a384b97d097e5156078295344",
+   "strain_parsed": "ASD606",
+   "strand": "+",
+   "taxid": "165179"
+  },
+  {
+   "accession": "AB649279.1",
+   "isolate_group": "Prevotella copri|AB649279.1",
+   "label": "Prevotella copri",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "90dfc0cf846d1415fd51926e8e9db35e",
+   "strain_parsed": null,
+   "taxid": "165179"
+  },
+  {
+   "accession": "AB244773.1",
+   "isolate_group": "Prevotella copri|AB244773.1",
+   "label": "Prevotella copri",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "RSWY",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "15f18eb98a525a8243523e93107ca89e",
+   "strain_parsed": null,
+   "taxid": "165179"
+  },
+  {
+   "accession": "AB244772.1",
+   "isolate_group": "Prevotella copri|AB244772.1",
+   "label": "Prevotella copri",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "RSWY",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "93e697e176420ab97122af6a6518d08f",
+   "strain_parsed": null,
+   "taxid": "165179"
+  },
+  {
+   "accession": "AB244771.1",
+   "isolate_group": "Prevotella copri|AB244771.1",
+   "label": "Prevotella copri",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "NRSWY",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e5bccbb81542482e19294d6c8917db41",
+   "strain_parsed": null,
+   "taxid": "165179"
+  },
+  {
+   "accession": "AB244770.1",
+   "isolate_group": "Prevotella copri|AB244770.1",
+   "label": "Prevotella copri",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "RSWY",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c8fb6ef5ef6c4856ebf4fb52c335349e",
+   "strain_parsed": null,
+   "taxid": "165179"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_165179.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "165179",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

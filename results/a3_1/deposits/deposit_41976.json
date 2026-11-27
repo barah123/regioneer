@@ -1,0 +1,126 @@
+{
+ "habitats": "oral",
+ "label": "Porphyromonas catoniae",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Porphyromonas catoniae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ763941.1",
+   "isolate_group": "Porphyromonas catoniae|PQ763941.1",
+   "label": "Porphyromonas catoniae",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3785e22d7ae936203664e49e4e628628",
+   "strain_parsed": null,
+   "taxid": "41976"
+  },
+  {
+   "accession": "MT323093.1",
+   "isolate_group": "Porphyromonas catoniae|KCOM 3169 (=JS276)",
+   "label": "Porphyromonas catoniae",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c839651897e03b9f3ff2af99d3d7d9d",
+   "strain_parsed": "KCOM 3169 (=JS276)",
+   "strand": "+",
+   "taxid": "41976"
+  },
+  {
+   "accession": "NR_113082.1",
+   "isolate_group": "Porphyromonas catoniae|JCM 13863",
+   "label": "Porphyromonas catoniae",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "847d8cd7f66f0a24da37f4fe1bd50a8f",
+   "strain_parsed": "JCM 13863",
+   "strand": "+",
+   "taxid": "41976"
+  },
+  {
+   "accession": "NR_026230.1",
+   "isolate_group": "Porphyromonas catoniae|NR_026230.1",
+   "label": "Porphyromonas catoniae",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3785e22d7ae936203664e49e4e628628",
+   "strain_parsed": null,
+   "taxid": "41976"
+  },
+  {
+   "accession": "AB547656.1",
+   "isolate_group": "Porphyromonas catoniae|AB547656.1",
+   "label": "Porphyromonas catoniae",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "847d8cd7f66f0a24da37f4fe1bd50a8f",
+   "strain_parsed": null,
+   "taxid": "41976"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_41976.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "41976",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

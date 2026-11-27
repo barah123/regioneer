@@ -1,0 +1,113 @@
+synonym-class prior-genus claims: 83 retained, 209 excluded, 292 total
+reasons for exclusion:
+   different family                                     161
+   no prokaryotic genus record under this name          36
+   prior name has no genus standing (rank species)      10
+   more than one prokaryotic genus under this name      1
+   species has no NCBI family                           1
+
+-- RETAINED by the family bound (distinct prior -> current genus pairs) --
+   Actinomyces            -> Pauljensenia           Actinomycetaceae       [post_1980]
+   Actinomyces            -> Schaalia               Actinomycetaceae       [post_1980]  <- hand-named in D46
+   Alcaligenes            -> Achromobacter          Alcaligenaceae         [post_1980]
+   Atopobium              -> Fannyhessea            Atopobiaceae           [post_1980]
+   Atopobium              -> Lancefieldella         Atopobiaceae           [post_1980]
+   Atopobium              -> Olsenella              Atopobiaceae           [unknown]
+   Olsenella              -> Tractidigestivibacter  Atopobiaceae           [post_1980]
+   Bacteroides            -> Phocaeicola            Bacteroidaceae         [post_1980]  <- hand-named in D46
+   Ristella               -> Bacteroides            Bacteroidaceae         [no_standing]
+   Bifidibacterium        -> Bifidobacterium        Bifidobacteriaceae     [no_standing]
+   Bifidobacterium        -> Aeriscardovia          Bifidobacteriaceae     [no_standing]
+   Tissieria              -> Bifidobacterium        Bifidobacteriaceae     [no_standing]
+   Erysipelatoclostridium -> Thomasclavelia         Coprobacillaceae       [post_1980]
+   Dermatococcus          -> Dermacoccus            Dermacoccaceae         [unknown]
+   Desulfomonas           -> Desulfovibrio          Desulfovibrionaceae    [approved_lists]
+   Enterorhabdus          -> Adlercreutzia          Eggerthellaceae        [post_1980]
+   Escherichia            -> Citrobacter            Enterobacteriaceae     [no_standing]
+   Hyalococcus            -> Klebsiella             Enterobacteriaceae     [no_standing]
+   Salmonella             -> Citrobacter            Enterobacteriaceae     [no_standing]
+   Fusibacterium          -> Fusobacterium          Fusobacteriaceae       [unknown]
+   Agathobacter           -> Roseburia              Lachnospiraceae        [unknown]
+   Butyrivibrio           -> Eshraghiella           Lachnospiraceae        [approved_lists]
+   Coprococcus            -> Pseudocoprococcus      Lachnospiraceae        [approved_lists]
+   Coprococcus            -> Allocoprococcus        Lachnospiraceae        [approved_lists]
+   Lactobacillus          -> Lacticaseibacillus     Lactobacillaceae       [approved_lists]
+   Lactobacillus          -> Ligilactobacillus      Lactobacillaceae       [no_standing]
+   Lactobacillus          -> Limosilactobacillus    Lactobacillaceae       [post_1980]
+   Leptotrichia           -> Pseudoleptotrichia     Leptotrichiaceae       [post_1980]
+   Methanocatella         -> Methanobrevibacter     Methanobacteriaceae    [post_1980]
+   Micrococcus            -> Rothia                 Micrococcaceae         [no_standing]
+   Stomatococcus          -> Rothia                 Micrococcaceae         [post_1980]
+   Moraxella              -> Faucicola              Moraxellaceae          [approved_lists]
+   Ruminiclostridium      -> [Eubacterium]          Oscillospiraceae       [post_1980]
+   Actinobacillus         -> Aggregatibacter        Pasteurellaceae        [approved_lists]
+   Haemophilus            -> Aggregatibacter        Pasteurellaceae        [post_1980]
+   Haemophilus            -> Pseudohaemophilus      Pasteurellaceae        [approved_lists]
+   Haemophilus            -> Parahaemophilus        Pasteurellaceae        [approved_lists]
+   Micromonas             -> Parvimonas             Peptoniphilaceae       [post_1980]
+   Schleiferella          -> Peptoniphilus          Peptoniphilaceae       [post_1980]
+   Oribaculum             -> Porphyromonas          Porphyromonadaceae     [post_1980]
+   Prevotella             -> Alloprevotella         Prevotellaceae         [post_1980]
+   Prevotella             -> Segatella              Prevotellaceae         [post_1980]
+   Prevotella             -> Hoylesella             Prevotellaceae         [post_1980]
+   Prevotella             -> Leyella                Prevotellaceae         [post_1980]
+   Propionibacterium      -> Arachnia               Propionibacteriaceae   [post_1980]
+   Propionibacterium      -> Cutibacterium          Propionibacteriaceae   [approved_lists]
+   Propionicibacterium    -> Cutibacterium          Propionibacteriaceae   [unknown]
+   Pseudopropionibacterium -> Arachnia               Propionibacteriaceae   [post_1980]
+   Selenomonas            -> Centipeda              Selenomonadaceae       [post_1980]
+   Streptococcus          -> Lactococcus            Streptococcaceae       [approved_lists]
+   Allisonella            -> Dialister              Veillonellaceae        [post_1980]
+   Anaeroglobus           -> Megasphaera            Veillonellaceae        [post_1980]
+
+-- EXCLUDED: the prior genera making the most claims --
+   Bacteroides          32 claims across 16 families | prior family: Bacteroidaceae         | Bifidobacteriaceae, Campylobacteraceae, Coriob
+   Eubacterium          20 claims across 8 families | prior family: Eubacteriaceae         | Anaerovoracaceae, Coriobacteriaceae, Eggerthel
+   Clostridium          17 claims across 6 families | prior family: Clostridiaceae         | (none), Anaerotignaceae, Coprobacillaceae, Lac
+   Bacillus             12 claims across 9 families | prior family: Bacillaceae            | Bacteroidaceae, Bifidobacteriaceae, Clostridia
+   Pseudobacterium      11 claims across 8 families | prior family: NONE                   | Bacteroidaceae, Coriobacteriaceae, Eggerthella
+   Bacterium             9 claims across 6 families | prior family: NONE                   | Bifidobacteriaceae, Clostridiaceae, Enterobact
+   Micrococcus           8 claims across 6 families | prior family: Micrococcaceae         | Dermacoccaceae, Enterococcaceae, Neisseriaceae
+   Ristella              8 claims across 7 families | prior family: Bacteroidaceae         | Erysipelotrichaceae, Flavobacteriaceae, Lachno
+   Peptostreptococcus    6 claims across 3 families | prior family: Peptostreptococcaceae  | Atopobiaceae, Gemellaceae, Peptoniphilaceae
+   Streptococcus         6 claims across 6 families | prior family: Streptococcaceae       | Aerococcaceae, Atopobiaceae, Carnobacteriaceae
+   Corynebacterium       5 claims across 3 families | prior family: Corynebacteriaceae     | Bifidobacteriaceae, Fusobacteriaceae, Propioni
+   Lactobacillus         5 claims across 4 families | prior family: Lactobacillaceae       | Atopobiaceae, Bifidobacteriaceae, Lachnospirac
+
+-- check: the pairs the project lead named --
+   expected RETAINED (same family), including the two D46 named by hand:
+   Bacteroides    Bacteroidaceae         | Phocaeicola    Bacteroidaceae         | same family: YES
+   Prevotella     Prevotellaceae         | Segatella      Prevotellaceae         | same family: YES
+   Actinomyces    Actinomycetaceae       | Schaalia       Actinomycetaceae       | same family: YES
+   expected EXCLUDED (not same family):
+   Micrococcus    Micrococcaceae         | Veillonella    Veillonellaceae        | same family: NO
+   Bacillus       Bacillaceae            | Escherichia    Enterobacteriaceae     | same family: NO
+   Bacterium      NONE                   | Cutibacterium  Propionibacteriaceae   | same family: NO
+
+-- check: family-level movement (Lactobacillaceae / Leuconostocaceae, 2020) --
+   former Leuconostocaceae genera anywhere in the crosswalk: none
+   Aerococcus viridans                Pediococcus      (Lactobacillaceae  ) -> Aerococcus           (Aerococcaceae     ) retained=no
+   Bifidobacterium bifidum            Lactobacillus    (Lactobacillaceae  ) -> Bifidobacterium      (Bifidobacteriaceae) retained=no
+   Lacticaseibacillus rhamnosus       Lactobacillus    (Lactobacillaceae  ) -> Lacticaseibacillus   (Lactobacillaceae  ) retained=yes
+   Lactobacillus crispatus            Eubacterium      (Eubacteriaceae    ) -> Lactobacillus        (Lactobacillaceae  ) retained=no
+   Lactobacillus rogosae              Lactobacillus    (Lactobacillaceae  ) -> Lachnospira          (Lachnospiraceae   ) retained=no
+   Lactococcus lactis                 Lactobacillus    (Lactobacillaceae  ) -> Lactococcus          (Streptococcaceae  ) retained=no
+   Lancefieldella rimae               Lactobacillus    (Lactobacillaceae  ) -> Lancefieldella       (Atopobiaceae      ) retained=no
+   Ligilactobacillus ruminis          Lactobacillus    (Lactobacillaceae  ) -> Ligilactobacillus    (Lactobacillaceae  ) retained=yes
+   Limosilactobacillus vaginalis      Lactobacillus    (Lactobacillaceae  ) -> Limosilactobacillus  (Lactobacillaceae  ) retained=yes
+   Olsenella uli                      Lactobacillus    (Lactobacillaceae  ) -> Olsenella            (Atopobiaceae      ) retained=no
+
+-- targets with a panel, per habitat; cut 0.25; Q20 rows excluded --
+   scope                       adult_gut  infant_gut        oral        skin vaginal_PRO
+   current_naming                     74          17         137          28           4
+   d46_as_measured                    76          17         138          28           4
+   bound_synonym                      76          17         140          28           4
+   bound_syn_name                     76          17         140          28           4
+   bound_all_classes                  76          17         140          28           4
+   bound_all_plus_ehomd               76          17         140          28           4
+   standing_1980_only                 84          26         145          28           4
+   unbounded_synonym                  87          30         146          31           4
+   species at the cut                113          35         157          37           6
+
+-- what the bound adds over D46 as measured --
+   oral         gains: Arachnia propionica, Cutibacterium acnes

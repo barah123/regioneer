@@ -1,0 +1,359 @@
+{
+ "habitats": "oral",
+ "label": "Selenomonas sputigena",
+ "n_declared": 17,
+ "n_failed_batches": 0,
+ "n_fetched": 17,
+ "n_listed": 17,
+ "n_pdb_excluded": 0,
+ "n_seq": 17,
+ "n_seq_passing_6_4_evaluated_dimensions": 14,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Selenomonas sputigena",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "ON799263.1",
+   "isolate_group": "Selenomonas sputigena|KCOM 2046 (= ChDC B130)",
+   "label": "Selenomonas sputigena",
+   "length": 1555,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1555,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52e4b5bf272c0c698d0e92dfeff308c5",
+   "strain_parsed": "KCOM 2046 (= ChDC B130)",
+   "strand": "+",
+   "taxid": "69823"
+  },
+  {
+   "accession": "MW647696.1",
+   "isolate_group": "Selenomonas sputigena|KCOM 3752 (= JS608)",
+   "label": "Selenomonas sputigena",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4315fe461888743fc919fae13b34f31d",
+   "strain_parsed": "KCOM 3752 (= JS608)",
+   "strand": "+",
+   "taxid": "69823"
+  },
+  {
+   "accession": "MW433743.1",
+   "isolate_group": "Selenomonas sputigena|KCOM 3464 (=ChDC P015-4)",
+   "label": "Selenomonas sputigena",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46a63cd0893ae638dc9e0583a9bc2deb",
+   "strain_parsed": "KCOM 3464 (=ChDC P015-4)",
+   "strand": "+",
+   "taxid": "69823"
+  },
+  {
+   "accession": "MT658562.1",
+   "isolate_group": "Selenomonas sputigena|KCOM 2374 (= ChDC PV-F92)",
+   "label": "Selenomonas sputigena",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f20c94577376356136108e9ad0d1698",
+   "strain_parsed": "KCOM 2374 (= ChDC PV-F92)",
+   "strand": "+",
+   "taxid": "69823"
+  },
+  {
+   "accession": "MT299692.1",
+   "isolate_group": "Selenomonas sputigena|KCOM 1787 (= ChDC B468)",
+   "label": "Selenomonas sputigena",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99d7b2281b6ee99fe757ab4165f83ea3",
+   "strain_parsed": "KCOM 1787 (= ChDC B468)",
+   "strand": "+",
+   "taxid": "69823"
+  },
+  {
+   "accession": "MT280316.1",
+   "isolate_group": "Selenomonas sputigena|KCOM 1778 (= ChDC B459)",
+   "label": "Selenomonas sputigena",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f877d0a2c0f98b874eda8ce9b15093ed",
+   "strain_parsed": "KCOM 1778 (= ChDC B459)",
+   "strand": "+",
+   "taxid": "69823"
+  },
+  {
+   "accession": "NR_114616.1",
+   "isolate_group": "Selenomonas sputigena|NR_114616.1",
+   "label": "Selenomonas sputigena",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8caf3d927bd635e63eef30329eea5af4",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "NR_074905.1",
+   "isolate_group": "Selenomonas sputigena|NR_074905.1",
+   "label": "Selenomonas sputigena",
+   "length": 1543,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1543,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8166d961eead73a016834e77aec4fcab",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "NR_025115.1",
+   "isolate_group": "Selenomonas sputigena|NR_025115.1",
+   "label": "Selenomonas sputigena",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0bed9e298e0da32a16f5b264afd693c2",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "AB643463.1",
+   "isolate_group": "Selenomonas sputigena|AB643463.1",
+   "label": "Selenomonas sputigena",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4126d6808b62b7e13c8cc952c14df6e6",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "JN713511.1",
+   "isolate_group": "Selenomonas sputigena|JN713511.1",
+   "label": "Selenomonas sputigena",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "49f0b5da0102ad3c5f96e34dd84d7e7b",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "GU403447.1",
+   "isolate_group": "Selenomonas sputigena|GU403447.1",
+   "label": "Selenomonas sputigena",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bf2e4d7bf1e8dcc966c505c1071b2e78",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "GU403326.1",
+   "isolate_group": "Selenomonas sputigena|GU403326.1",
+   "label": "Selenomonas sputigena",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7a199a8702a5c25ff2231f585675d1f7",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "AF373023.1",
+   "isolate_group": "Selenomonas sputigena|ATCC35185",
+   "label": "Selenomonas sputigena",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8caf3d927bd635e63eef30329eea5af4",
+   "strain_parsed": "ATCC35185",
+   "strand": "+",
+   "taxid": "69823"
+  },
+  {
+   "accession": "AF287793.1",
+   "isolate_group": "Selenomonas sputigena|AF287793.1",
+   "label": "Selenomonas sputigena",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0bed9e298e0da32a16f5b264afd693c2",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "GQ422723.1",
+   "isolate_group": "Selenomonas sputigena|GQ422723.1",
+   "label": "Selenomonas sputigena",
+   "length": 1531,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1531,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1c4edc356b857351aaa7f6b12e7591d9",
+   "strain_parsed": null,
+   "taxid": "69823"
+  },
+  {
+   "accession": "GQ422722.1",
+   "isolate_group": "Selenomonas sputigena|GQ422722.1",
+   "label": "Selenomonas sputigena",
+   "length": 1531,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1531,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a2bceb7f150b10db000d4f7b3a18e74c",
+   "strain_parsed": null,
+   "taxid": "69823"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_69823.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "69823",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

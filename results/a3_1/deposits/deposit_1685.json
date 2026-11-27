@@ -1,0 +1,2842 @@
+{
+ "habitats": "infant_gut",
+ "label": "Bifidobacterium breve",
+ "n_declared": 141,
+ "n_failed_batches": 0,
+ "n_fetched": 141,
+ "n_listed": 141,
+ "n_pdb_excluded": 0,
+ "n_seq": 141,
+ "n_seq_passing_6_4_evaluated_dimensions": 134,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 134,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Bifidobacterium breve",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB181419.1",
+   "isolate_group": "Bifidobacterium breve|FLB056",
+   "label": "Bifidobacterium breve",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba984fd42b26f6b48ce75dfe62e2f92b",
+   "strain_parsed": "FLB056",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "QB132178.1",
+   "isolate_group": "Bifidobacterium breve|LAB-S5",
+   "label": "Bifidobacterium breve",
+   "length": 1219,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1219,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "841be307cc851ed31eb5bf0559928e55",
+   "strain_parsed": "LAB-S5",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PZ364498.1",
+   "isolate_group": "Bifidobacterium breve|M17",
+   "label": "Bifidobacterium breve",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "894c1a24792533360ef54a0e8450e8ad",
+   "strain_parsed": "M17",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PZ267071.1",
+   "isolate_group": "Bifidobacterium breve|20SY/TP3",
+   "label": "Bifidobacterium breve",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61185955b33516c8f390ffcab0fbab1c",
+   "strain_parsed": "20SY/TP3",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PV426328.1",
+   "isolate_group": "Bifidobacterium breve|PV426328.1",
+   "label": "Bifidobacterium breve",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "47e14db031522a9cf9652b6ad4b722a8",
+   "strain_parsed": null,
+   "taxid": "1685"
+  },
+  {
+   "accession": "PX806231.1",
+   "isolate_group": "Bifidobacterium breve|BB-G95",
+   "label": "Bifidobacterium breve",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af6f24045f5409f2b5c50a807762a658",
+   "strain_parsed": "BB-G95",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OP132527.1",
+   "isolate_group": "Bifidobacterium breve|B11MF",
+   "label": "Bifidobacterium breve",
+   "length": 1527,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1527,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63f63718f18371fd1323b9d597c54871",
+   "strain_parsed": "B11MF",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PV549557.1",
+   "isolate_group": "Bifidobacterium breve|HDB7049",
+   "label": "Bifidobacterium breve",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4993b0d9e12dd615ca436500e969744c",
+   "strain_parsed": "HDB7049",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PQ789987.1",
+   "isolate_group": "Bifidobacterium breve|PQ789987.1",
+   "label": "Bifidobacterium breve",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "23bbc108394ad0d8492914e0b9840c0b",
+   "strain_parsed": null,
+   "taxid": "1685"
+  },
+  {
+   "accession": "PQ223183.1",
+   "isolate_group": "Bifidobacterium breve|D8-N-7-3",
+   "label": "Bifidobacterium breve",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ddb9b39a06da33d9a255c7fd817854b",
+   "strain_parsed": "D8-N-7-3",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PP859052.1",
+   "isolate_group": "Bifidobacterium breve|BF-P-165",
+   "label": "Bifidobacterium breve",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c025d0779a2fdf0a00212ea09a715274",
+   "strain_parsed": "BF-P-165",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PP429726.1",
+   "isolate_group": "Bifidobacterium breve|O-147",
+   "label": "Bifidobacterium breve",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac03d2577583d292975344be086f4e58",
+   "strain_parsed": "O-147",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "PP429725.1",
+   "isolate_group": "Bifidobacterium breve|N-90",
+   "label": "Bifidobacterium breve",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7fa930b23b948bf9afdd2edd791e3cd",
+   "strain_parsed": "N-90",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "LC796739.1",
+   "isolate_group": "Bifidobacterium breve|LC796739.1",
+   "label": "Bifidobacterium breve",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6f5a56b68e27638dbe254c57aff37841",
+   "strain_parsed": null,
+   "taxid": "1685"
+  },
+  {
+   "accession": "OR708513.1",
+   "isolate_group": "Bifidobacterium breve|HKMR03",
+   "label": "Bifidobacterium breve",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5a85fc613d409346f761fc1df3467ef",
+   "strain_parsed": "HKMR03",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OR363178.1",
+   "isolate_group": "Bifidobacterium breve|LMX1",
+   "label": "Bifidobacterium breve",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9422f1232ff5173040f7226a283987b5",
+   "strain_parsed": "LMX1",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OR244275.1",
+   "isolate_group": "Bifidobacterium breve|MMB 110",
+   "label": "Bifidobacterium breve",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3631f2b60559a38d224f5f0a65099c98",
+   "strain_parsed": "MMB 110",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OQ737779.1",
+   "isolate_group": "Bifidobacterium breve|Iraq-Basrah 2",
+   "label": "Bifidobacterium breve",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e7369168686e4b326bb0aca28e376df",
+   "strain_parsed": "Iraq-Basrah 2",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OM980088.1",
+   "isolate_group": "Bifidobacterium breve|103",
+   "label": "Bifidobacterium breve",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a87ee0b4232988973b896dc8ab01bcee",
+   "strain_parsed": "103",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OL677376.1",
+   "isolate_group": "Bifidobacterium breve|B54",
+   "label": "Bifidobacterium breve",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b3a2724e7f9feb17f7c145ca62d3e6f",
+   "strain_parsed": "B54",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OL677375.1",
+   "isolate_group": "Bifidobacterium breve|B51",
+   "label": "Bifidobacterium breve",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a43301702544a35389d44997ad3c2d43",
+   "strain_parsed": "B51",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OK559574.1",
+   "isolate_group": "Bifidobacterium breve|B280",
+   "label": "Bifidobacterium breve",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab9716a03f04cc5c4bd6a65434bec9c8",
+   "strain_parsed": "B280",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OK559572.1",
+   "isolate_group": "Bifidobacterium breve|B261",
+   "label": "Bifidobacterium breve",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da9538433ae8b8720d7172f39f161a80",
+   "strain_parsed": "B261",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OK559570.1",
+   "isolate_group": "Bifidobacterium breve|B56",
+   "label": "Bifidobacterium breve",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7c1ff4c33d71dd21f5fdb6c886b0d27",
+   "strain_parsed": "B56",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OK559569.1",
+   "isolate_group": "Bifidobacterium breve|B55",
+   "label": "Bifidobacterium breve",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a43301702544a35389d44997ad3c2d43",
+   "strain_parsed": "B55",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "OK559568.1",
+   "isolate_group": "Bifidobacterium breve|B54",
+   "label": "Bifidobacterium breve",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b3a2724e7f9feb17f7c145ca62d3e6f",
+   "strain_parsed": "B54",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT328637.1",
+   "isolate_group": "Bifidobacterium breve|HDB7046",
+   "label": "Bifidobacterium breve",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "676252748a09d1b034c73ffec12934a2",
+   "strain_parsed": "HDB7046",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT102915.1",
+   "isolate_group": "Bifidobacterium breve|HDB7041",
+   "label": "Bifidobacterium breve",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "706bc870c46a90b25735b45c47b7e7d6",
+   "strain_parsed": "HDB7041",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MW450558.1",
+   "isolate_group": "Bifidobacterium breve|14159",
+   "label": "Bifidobacterium breve",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc877a8e31406f2559112b52200b7507",
+   "strain_parsed": "14159",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MW450487.1",
+   "isolate_group": "Bifidobacterium breve|13674",
+   "label": "Bifidobacterium breve",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c69da096f21473e09bfa01471efbee2",
+   "strain_parsed": "13674",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MW450486.1",
+   "isolate_group": "Bifidobacterium breve|13673",
+   "label": "Bifidobacterium breve",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9a765d712a9a4ed9eaefe702cfc722e",
+   "strain_parsed": "13673",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MW450485.1",
+   "isolate_group": "Bifidobacterium breve|13672",
+   "label": "Bifidobacterium breve",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d82c68be8674d732506e3c30358c5aa",
+   "strain_parsed": "13672",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT613436.1",
+   "isolate_group": "Bifidobacterium breve|3018",
+   "label": "Bifidobacterium breve",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b220301c57150dbfa5999dee167e4e0e",
+   "strain_parsed": "3018",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT613435.1",
+   "isolate_group": "Bifidobacterium breve|3017",
+   "label": "Bifidobacterium breve",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "935caf5f00468351911b6399926ec13b",
+   "strain_parsed": "3017",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT613434.1",
+   "isolate_group": "Bifidobacterium breve|3013",
+   "label": "Bifidobacterium breve",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cca3e5b239d9d15c41521f0411171e1",
+   "strain_parsed": "3013",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611886.1",
+   "isolate_group": "Bifidobacterium breve|2944",
+   "label": "Bifidobacterium breve",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4493ef9697675942fe1bb56cf523481",
+   "strain_parsed": "2944",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611885.1",
+   "isolate_group": "Bifidobacterium breve|2943",
+   "label": "Bifidobacterium breve",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b94262a1a1f87e32f345e77569626d65",
+   "strain_parsed": "2943",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611884.1",
+   "isolate_group": "Bifidobacterium breve|2942",
+   "label": "Bifidobacterium breve",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53c36d6004bfd85e192bb94ef52b214c",
+   "strain_parsed": "2942",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611882.1",
+   "isolate_group": "Bifidobacterium breve|2939",
+   "label": "Bifidobacterium breve",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dc7997c0bff8eeef5e00e807ea9837b",
+   "strain_parsed": "2939",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611881.1",
+   "isolate_group": "Bifidobacterium breve|2938",
+   "label": "Bifidobacterium breve",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "081f1834ad6bd3aeec530ab2594e03fa",
+   "strain_parsed": "2938",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611880.1",
+   "isolate_group": "Bifidobacterium breve|2929",
+   "label": "Bifidobacterium breve",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8291e50bfcfdd64559902d1cb5a6ff5",
+   "strain_parsed": "2929",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611879.1",
+   "isolate_group": "Bifidobacterium breve|2928",
+   "label": "Bifidobacterium breve",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffbe6a98943de7faba13e7db9140cb6d",
+   "strain_parsed": "2928",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611877.1",
+   "isolate_group": "Bifidobacterium breve|2923",
+   "label": "Bifidobacterium breve",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7ad4acaf9612a60f1ba68d9956586af",
+   "strain_parsed": "2923",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611860.1",
+   "isolate_group": "Bifidobacterium breve|2900",
+   "label": "Bifidobacterium breve",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "047393139992505c6c792288a9ebe014",
+   "strain_parsed": "2900",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611859.1",
+   "isolate_group": "Bifidobacterium breve|2898",
+   "label": "Bifidobacterium breve",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fed3fb24bc0b7798c5d0c9b8f3641bc8",
+   "strain_parsed": "2898",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611798.1",
+   "isolate_group": "Bifidobacterium breve|2801",
+   "label": "Bifidobacterium breve",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76def5f6316e16881ae10ac010a6b285",
+   "strain_parsed": "2801",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611796.1",
+   "isolate_group": "Bifidobacterium breve|2797",
+   "label": "Bifidobacterium breve",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2213e66858e203fe67ef9ab5ce523831",
+   "strain_parsed": "2797",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611562.1",
+   "isolate_group": "Bifidobacterium breve|2530",
+   "label": "Bifidobacterium breve",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2e2d7b8a3daf0654de770411c81c3c3",
+   "strain_parsed": "2530",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611552.1",
+   "isolate_group": "Bifidobacterium breve|2519",
+   "label": "Bifidobacterium breve",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fc1d50bbd8131461aa4f7ae2c130636",
+   "strain_parsed": "2519",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611551.1",
+   "isolate_group": "Bifidobacterium breve|2518",
+   "label": "Bifidobacterium breve",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6c34e6aa6614396a407c108756756c0",
+   "strain_parsed": "2518",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT611550.1",
+   "isolate_group": "Bifidobacterium breve|2517",
+   "label": "Bifidobacterium breve",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fd03c402ed969e309f14dd2d8f2ed63",
+   "strain_parsed": "2517",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604882.1",
+   "isolate_group": "Bifidobacterium breve|2465",
+   "label": "Bifidobacterium breve",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a27d07534bf7f9cf4447798bda51b31c",
+   "strain_parsed": "2465",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604881.1",
+   "isolate_group": "Bifidobacterium breve|2462",
+   "label": "Bifidobacterium breve",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2b97ef28a653e21bf3a6f06cb35887a",
+   "strain_parsed": "2462",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604822.1",
+   "isolate_group": "Bifidobacterium breve|2373",
+   "label": "Bifidobacterium breve",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d985d9149e983dc63f7e2313ba8c8c27",
+   "strain_parsed": "2373",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604821.1",
+   "isolate_group": "Bifidobacterium breve|2369",
+   "label": "Bifidobacterium breve",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37729e21054a4fd99f67c6dbc4cbf0a9",
+   "strain_parsed": "2369",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604799.1",
+   "isolate_group": "Bifidobacterium breve|2342",
+   "label": "Bifidobacterium breve",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eba6b9a96edc7a95d268628dcecfd4f1",
+   "strain_parsed": "2342",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604798.1",
+   "isolate_group": "Bifidobacterium breve|2341",
+   "label": "Bifidobacterium breve",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2823fb15dd86bbe4753e9c7233a43684",
+   "strain_parsed": "2341",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604797.1",
+   "isolate_group": "Bifidobacterium breve|2340",
+   "label": "Bifidobacterium breve",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89ca9f43370de0dba76e3350bf9969fc",
+   "strain_parsed": "2340",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604775.1",
+   "isolate_group": "Bifidobacterium breve|2316",
+   "label": "Bifidobacterium breve",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e00cd35ff3dc468fef6e8d5844d95eed",
+   "strain_parsed": "2316",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604774.1",
+   "isolate_group": "Bifidobacterium breve|2315",
+   "label": "Bifidobacterium breve",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0bf7bb48ec0e50c1a21bc1339c6fa7f",
+   "strain_parsed": "2315",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604764.1",
+   "isolate_group": "Bifidobacterium breve|2295",
+   "label": "Bifidobacterium breve",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "111bca5ab02c6f2ba2e809c65bbca258",
+   "strain_parsed": "2295",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604762.1",
+   "isolate_group": "Bifidobacterium breve|2288",
+   "label": "Bifidobacterium breve",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0e2c43ead3920a27e6e721630905e91",
+   "strain_parsed": "2288",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604729.1",
+   "isolate_group": "Bifidobacterium breve|2244",
+   "label": "Bifidobacterium breve",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76c6e4778448adaa4f9e06ca68e1c358",
+   "strain_parsed": "2244",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604728.1",
+   "isolate_group": "Bifidobacterium breve|2243",
+   "label": "Bifidobacterium breve",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7957c2cb07fb2d71e354267b1a0466aa",
+   "strain_parsed": "2243",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604727.1",
+   "isolate_group": "Bifidobacterium breve|2241",
+   "label": "Bifidobacterium breve",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41982122a6fc9267513606046aff9e50",
+   "strain_parsed": "2241",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604726.1",
+   "isolate_group": "Bifidobacterium breve|2240",
+   "label": "Bifidobacterium breve",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae192b10c9a4055577384ec626ce3280",
+   "strain_parsed": "2240",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604725.1",
+   "isolate_group": "Bifidobacterium breve|2239",
+   "label": "Bifidobacterium breve",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0982a56463810f608fa10ba398bd7451",
+   "strain_parsed": "2239",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604723.1",
+   "isolate_group": "Bifidobacterium breve|2235",
+   "label": "Bifidobacterium breve",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05ff3927f99f4790ea70a2b2c0e7a007",
+   "strain_parsed": "2235",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT604721.1",
+   "isolate_group": "Bifidobacterium breve|2226",
+   "label": "Bifidobacterium breve",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df9cb4296a226231202579c334c2c62b",
+   "strain_parsed": "2226",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT585541.1",
+   "isolate_group": "Bifidobacterium breve|852",
+   "label": "Bifidobacterium breve",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01c68ad0af9dc9e1f4dc9959f12f9bc5",
+   "strain_parsed": "852",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT585540.1",
+   "isolate_group": "Bifidobacterium breve|851",
+   "label": "Bifidobacterium breve",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1b1ccbe4256c0deb65ff4b3fae66167",
+   "strain_parsed": "851",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573812.1",
+   "isolate_group": "Bifidobacterium breve|1397",
+   "label": "Bifidobacterium breve",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4768709a66bac4514c2b789976b9f6d",
+   "strain_parsed": "1397",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573811.1",
+   "isolate_group": "Bifidobacterium breve|1396",
+   "label": "Bifidobacterium breve",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a2dcef2897ea01931c908ba613d1f1f",
+   "strain_parsed": "1396",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573726.1",
+   "isolate_group": "Bifidobacterium breve|1291",
+   "label": "Bifidobacterium breve",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed2419d040e8c59a7505324c7060ede7",
+   "strain_parsed": "1291",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573695.1",
+   "isolate_group": "Bifidobacterium breve|1250",
+   "label": "Bifidobacterium breve",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76f435aa9f4efdbce7eb2408d4342203",
+   "strain_parsed": "1250",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573693.1",
+   "isolate_group": "Bifidobacterium breve|1248",
+   "label": "Bifidobacterium breve",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c8f7d9953506d92b574fd1d1e28ab85",
+   "strain_parsed": "1248",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573690.1",
+   "isolate_group": "Bifidobacterium breve|1245",
+   "label": "Bifidobacterium breve",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3449ee0d233c5b2e8207698510f3428",
+   "strain_parsed": "1245",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573688.1",
+   "isolate_group": "Bifidobacterium breve|1243",
+   "label": "Bifidobacterium breve",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef478410a1796dead652300707517f78",
+   "strain_parsed": "1243",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573684.1",
+   "isolate_group": "Bifidobacterium breve|1236",
+   "label": "Bifidobacterium breve",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21410fa4bbd4621602298c4dc5d3c603",
+   "strain_parsed": "1236",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573678.1",
+   "isolate_group": "Bifidobacterium breve|1225",
+   "label": "Bifidobacterium breve",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fed56b111e7fc6e2f071c60b930f442",
+   "strain_parsed": "1225",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573666.1",
+   "isolate_group": "Bifidobacterium breve|1206",
+   "label": "Bifidobacterium breve",
+   "length": 1295,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1295,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f966cb82428f1eec911efe4387e0088",
+   "strain_parsed": "1206",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573641.1",
+   "isolate_group": "Bifidobacterium breve|1176",
+   "label": "Bifidobacterium breve",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ad668fa4277ac0004d0b74fbc65f1da",
+   "strain_parsed": "1176",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573640.1",
+   "isolate_group": "Bifidobacterium breve|1175",
+   "label": "Bifidobacterium breve",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09dd9f2e5254c236ed15dda7b8d7d1fe",
+   "strain_parsed": "1175",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573639.1",
+   "isolate_group": "Bifidobacterium breve|1174",
+   "label": "Bifidobacterium breve",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "44214aacc4cd7f00822f1befecb9df46",
+   "strain_parsed": "1174",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573623.1",
+   "isolate_group": "Bifidobacterium breve|1142",
+   "label": "Bifidobacterium breve",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "225a1179f7c8ad4a512709364863c8aa",
+   "strain_parsed": "1142",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573619.1",
+   "isolate_group": "Bifidobacterium breve|1131",
+   "label": "Bifidobacterium breve",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a4ede3fe343ca37a6b1cea2041dbb8e",
+   "strain_parsed": "1131",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573618.1",
+   "isolate_group": "Bifidobacterium breve|1130",
+   "label": "Bifidobacterium breve",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "981c7a0bdf02d9b05d3a2348aa6fdff9",
+   "strain_parsed": "1130",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573617.1",
+   "isolate_group": "Bifidobacterium breve|1129",
+   "label": "Bifidobacterium breve",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ddc645195b927c801f6c631a7ac9084",
+   "strain_parsed": "1129",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573616.1",
+   "isolate_group": "Bifidobacterium breve|1128",
+   "label": "Bifidobacterium breve",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee58a76eb12d94dbeef77238177243c9",
+   "strain_parsed": "1128",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT573611.1",
+   "isolate_group": "Bifidobacterium breve|1115",
+   "label": "Bifidobacterium breve",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48d032ff8f90cb68623cc975aac9c695",
+   "strain_parsed": "1115",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT539097.1",
+   "isolate_group": "Bifidobacterium breve|B1GF1",
+   "label": "Bifidobacterium breve",
+   "length": 1312,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1312,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d6c3bd5167b2a4ba5eca2f7dd15eb4e",
+   "strain_parsed": "B1GF1",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT464138.1",
+   "isolate_group": "Bifidobacterium breve|7577",
+   "label": "Bifidobacterium breve",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "638800c0db60f1be8240ff4ec4aa3574",
+   "strain_parsed": "7577",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT459383.1",
+   "isolate_group": "Bifidobacterium breve|5062",
+   "label": "Bifidobacterium breve",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a28ecf50b37663865106a611ac2bae17",
+   "strain_parsed": "5062",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT459382.1",
+   "isolate_group": "Bifidobacterium breve|5061",
+   "label": "Bifidobacterium breve",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c77fc2d72b4b563ae6ccda82565ed872",
+   "strain_parsed": "5061",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT459381.1",
+   "isolate_group": "Bifidobacterium breve|5060",
+   "label": "Bifidobacterium breve",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "411aac60e6cf994f21e8f0e8c61eb5d4",
+   "strain_parsed": "5060",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT459380.1",
+   "isolate_group": "Bifidobacterium breve|5058",
+   "label": "Bifidobacterium breve",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1dfee485f7a72b809200c5f8e485310b",
+   "strain_parsed": "5058",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MT459379.1",
+   "isolate_group": "Bifidobacterium breve|5057",
+   "label": "Bifidobacterium breve",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26cbe1ffe140451936d265fd07f63499",
+   "strain_parsed": "5057",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MK850113.1",
+   "isolate_group": "Bifidobacterium breve|Bif40",
+   "label": "Bifidobacterium breve",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "684cabb1346ea1f2eab0f0e1f56f2682",
+   "strain_parsed": "Bif40",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MK850097.1",
+   "isolate_group": "Bifidobacterium breve|Bif11",
+   "label": "Bifidobacterium breve",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6093aa78e333a35c48fa252c790d4f7c",
+   "strain_parsed": "Bif11",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MK850092.1",
+   "isolate_group": "Bifidobacterium breve|Bif1",
+   "label": "Bifidobacterium breve",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72cfbc3c6552d972651ec8b5c56d0684",
+   "strain_parsed": "Bif1",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MK843269.1",
+   "isolate_group": "Bifidobacterium breve|Bif 2",
+   "label": "Bifidobacterium breve",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9283273c7ec9139f2d683a5e31ebb6c7",
+   "strain_parsed": "Bif 2",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MN055697.1",
+   "isolate_group": "Bifidobacterium breve|MG729",
+   "label": "Bifidobacterium breve",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d49281a09515228435c0b8febc15e112",
+   "strain_parsed": "MG729",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "NR_040783.1",
+   "isolate_group": "Bifidobacterium breve|NR_040783.1",
+   "label": "Bifidobacterium breve",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "23bbc108394ad0d8492914e0b9840c0b",
+   "strain_parsed": null,
+   "taxid": "1685"
+  },
+  {
+   "accession": "MK561781.1",
+   "isolate_group": "Bifidobacterium breve|R32.2",
+   "label": "Bifidobacterium breve",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f6b4096613d14196e42319fa112995d",
+   "strain_parsed": "R32.2",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MH719067.1",
+   "isolate_group": "Bifidobacterium breve|HBUAS55108",
+   "label": "Bifidobacterium breve",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad3aa4b16a6a90a5a8fec45a14b63edf",
+   "strain_parsed": "HBUAS55108",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "MH113151.1",
+   "isolate_group": "Bifidobacterium breve|MRS4",
+   "label": "Bifidobacterium breve",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3b777d9652e92a3b3e25b533697332b",
+   "strain_parsed": "MRS4",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KY705019.1",
+   "isolate_group": "Bifidobacterium breve|VB-TA1",
+   "label": "Bifidobacterium breve",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5cdf953ea27b39fae66846f4d9ae566",
+   "strain_parsed": "VB-TA1",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KU297198.1",
+   "isolate_group": "Bifidobacterium breve|142",
+   "label": "Bifidobacterium breve",
+   "length": 1255,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1255,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ce7fd483dc2aca8e19f122594cdc723",
+   "strain_parsed": "142",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "LC071793.1",
+   "isolate_group": "Bifidobacterium breve|LC071793.1",
+   "label": "Bifidobacterium breve",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "344735f4e33db9de76bf009d42743058",
+   "strain_parsed": null,
+   "taxid": "1685"
+  },
+  {
+   "accession": "KT189198.1",
+   "isolate_group": "Bifidobacterium breve|CMP4",
+   "label": "Bifidobacterium breve",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e2172c95c1d0764bbd7dc62ccd95daa",
+   "strain_parsed": "CMP4",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KT189197.1",
+   "isolate_group": "Bifidobacterium breve|CMP3",
+   "label": "Bifidobacterium breve",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73825d3551c43cb70e2f3ed1e28ffd1e",
+   "strain_parsed": "CMP3",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KT189196.1",
+   "isolate_group": "Bifidobacterium breve|CMP2",
+   "label": "Bifidobacterium breve",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b34ee19f499ea5719730b96773edea89",
+   "strain_parsed": "CMP2",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KT189195.1",
+   "isolate_group": "Bifidobacterium breve|CMP1",
+   "label": "Bifidobacterium breve",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39354845de93dd77ec3d1138f1dc8e98",
+   "strain_parsed": "CMP1",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "LC054172.1",
+   "isolate_group": "Bifidobacterium breve|LC054172.1",
+   "label": "Bifidobacterium breve",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d6f60bd3f8d6ae2252ebf9a088cf57fd",
+   "strain_parsed": null,
+   "taxid": "1685"
+  },
+  {
+   "accession": "KP325411.1",
+   "isolate_group": "Bifidobacterium breve|IDCC 4401",
+   "label": "Bifidobacterium breve",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "554abaa9dd39166f69d40e8561fc74b4",
+   "strain_parsed": "IDCC 4401",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KJ412984.1",
+   "isolate_group": "Bifidobacterium breve|TPY2-1",
+   "label": "Bifidobacterium breve",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "256954f3d126b22da7a7d6e75c4e3b70",
+   "strain_parsed": "TPY2-1",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KJ412983.1",
+   "isolate_group": "Bifidobacterium breve|TPY2-3",
+   "label": "Bifidobacterium breve",
+   "length": 1290,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1290,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2067738aabc3af25afc706586a07015",
+   "strain_parsed": "TPY2-3",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KJ833597.1",
+   "isolate_group": "Bifidobacterium breve|CICC6079",
+   "label": "Bifidobacterium breve",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bace309d7b959eb5630d6b7c5832486",
+   "strain_parsed": "CICC6079",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KC160496.1",
+   "isolate_group": "Bifidobacterium breve|C115",
+   "label": "Bifidobacterium breve",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b29e8ac2c0c775b4fb6e9a220a4c8da4",
+   "strain_parsed": "C115",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "KC160493.1",
+   "isolate_group": "Bifidobacterium breve|F1",
+   "label": "Bifidobacterium breve",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "464040a3a78d5e7b940c17f586d9df67",
+   "strain_parsed": "F1",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "JX860323.1",
+   "isolate_group": "Bifidobacterium breve|JCP7499",
+   "label": "Bifidobacterium breve",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8bb6a4e645e9cfc61f9ab97ea0baf468",
+   "strain_parsed": "JCP7499",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "JN656706.1",
+   "isolate_group": "Bifidobacterium breve|BBRDSC2011",
+   "label": "Bifidobacterium breve",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "400a3078eaf8a27a8d98171efb0b7b02",
+   "strain_parsed": "BBRDSC2011",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "HQ259740.1",
+   "isolate_group": "Bifidobacterium breve|LCR5",
+   "label": "Bifidobacterium breve",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "908aa0e4565f1e4b0515441fd8d17bbd",
+   "strain_parsed": "LCR5",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "HQ259719.1",
+   "isolate_group": "Bifidobacterium breve|LCR10",
+   "label": "Bifidobacterium breve",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c0dbe28538d10bb3205a1be6782846e",
+   "strain_parsed": "LCR10",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AF491833.1",
+   "isolate_group": "Bifidobacterium breve|JCM 7020",
+   "label": "Bifidobacterium breve",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6837536e0681811f698dabdd9d08e2d",
+   "strain_parsed": "JCM 7020",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AF491832.1",
+   "isolate_group": "Bifidobacterium breve|JCM 1273",
+   "label": "Bifidobacterium breve",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0652dfb46dc8f2f4eece2b9936beab0b",
+   "strain_parsed": "JCM 1273",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "GU361815.1",
+   "isolate_group": "Bifidobacterium breve|KCTC 3220",
+   "label": "Bifidobacterium breve",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37844e547a8279d90d66846e9d41b523",
+   "strain_parsed": "KCTC 3220",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "FJ861666.1",
+   "isolate_group": "Bifidobacterium breve|875",
+   "label": "Bifidobacterium breve",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "821fbf44569db6a2ad5e8514bf0e52dd",
+   "strain_parsed": "875",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "FJ861664.1",
+   "isolate_group": "Bifidobacterium breve|883",
+   "label": "Bifidobacterium breve",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "21e9088e338ac96731a506162b478c48",
+   "strain_parsed": "883",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY850360.1",
+   "isolate_group": "Bifidobacterium breve|BGM6",
+   "label": "Bifidobacterium breve",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "894c1a24792533360ef54a0e8450e8ad",
+   "strain_parsed": "BGM6",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY735402.1",
+   "isolate_group": "Bifidobacterium breve|BR2",
+   "label": "Bifidobacterium breve",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ea7ef9793cb313d3c8834bb45c90091",
+   "strain_parsed": "BR2",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY513713.1",
+   "isolate_group": "Bifidobacterium breve|KB 94",
+   "label": "Bifidobacterium breve",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e37415d0086e20a3ad3bc87f14522d55",
+   "strain_parsed": "KB 94",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY513712.1",
+   "isolate_group": "Bifidobacterium breve|KB 92",
+   "label": "Bifidobacterium breve",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a23a37ec5b4434685c4c654da823f3b",
+   "strain_parsed": "KB 92",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY513711.1",
+   "isolate_group": "Bifidobacterium breve|KB 90",
+   "label": "Bifidobacterium breve",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0067144ed8480a4516011e476b6ff6ae",
+   "strain_parsed": "KB 90",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY267190.1",
+   "isolate_group": "Bifidobacterium breve|KB76",
+   "label": "Bifidobacterium breve",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d0262c024789aa7e061d75e49248caf",
+   "strain_parsed": "KB76",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY172657.1",
+   "isolate_group": "Bifidobacterium breve|KB 72",
+   "label": "Bifidobacterium breve",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b52591fe7ce523c4afe40d7e5a3246e5",
+   "strain_parsed": "KB 72",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AY172656.1",
+   "isolate_group": "Bifidobacterium breve|KB 69",
+   "label": "Bifidobacterium breve",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ae16ab0bd4b6fc36d2f0e10cf2d0be2",
+   "strain_parsed": "KB 69",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AF491836.1",
+   "isolate_group": "Bifidobacterium breve|JCM 7019",
+   "label": "Bifidobacterium breve",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a16821cd0cdba6f83124afbbeb18df6",
+   "strain_parsed": "JCM 7019",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AF491835.1",
+   "isolate_group": "Bifidobacterium breve|JCM 7017",
+   "label": "Bifidobacterium breve",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bc96d425274ef226a7e69be52e3a91f",
+   "strain_parsed": "JCM 7017",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "AF491834.1",
+   "isolate_group": "Bifidobacterium breve|JCM 7016",
+   "label": "Bifidobacterium breve",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bc96d425274ef226a7e69be52e3a91f",
+   "strain_parsed": "JCM 7016",
+   "strand": "+",
+   "taxid": "1685"
+  },
+  {
+   "accession": "M58731.1",
+   "isolate_group": "Bifidobacterium breve|M58731.1",
+   "label": "Bifidobacterium breve",
+   "length": 1536,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1536,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b7d3fe62e02f46fe0cb4986cb3a6ccec",
+   "strain_parsed": null,
+   "taxid": "1685"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1685.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1685",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

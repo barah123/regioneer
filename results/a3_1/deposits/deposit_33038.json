@@ -1,0 +1,600 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "[Ruminococcus] gnavus",
+ "n_declared": 29,
+ "n_failed_batches": 0,
+ "n_fetched": 29,
+ "n_listed": 29,
+ "n_pdb_excluded": 0,
+ "n_seq": 29,
+ "n_seq_passing_6_4_evaluated_dimensions": 24,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 20,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 9,
+ "ncbi_name": "Mediterraneibacter gnavus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV274058.1",
+   "isolate_group": "[Ruminococcus] gnavus|26708",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0b89bdfd4185efbdd89bb353d769783",
+   "strain_parsed": "26708",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PP978054.1",
+   "isolate_group": "[Ruminococcus] gnavus|CLA-JM-H50",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1304,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1304,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0363c29df1bf0d132e17009011b885fb",
+   "strain_parsed": "CLA-JM-H50",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ225842.1",
+   "isolate_group": "[Ruminococcus] gnavus|C2-GN-1-1-25",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e4f6fd2668870c5c85ea2e5206fd2ad",
+   "strain_parsed": "C2-GN-1-1-25",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ223325.1",
+   "isolate_group": "[Ruminococcus] gnavus|D13-N-0-82",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fca7e35df7150207ad95be5c3441ed7",
+   "strain_parsed": "D13-N-0-82",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ223271.1",
+   "isolate_group": "[Ruminococcus] gnavus|D11-N-0-39",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2b0864280f76f897b1c2ec7194ef7ea",
+   "strain_parsed": "D11-N-0-39",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ222961.1",
+   "isolate_group": "[Ruminococcus] gnavus|D4-N-3-62",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0028c79fcc5d3b0af09674ee1c887a65",
+   "strain_parsed": "D4-N-3-62",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ222796.1",
+   "isolate_group": "[Ruminococcus] gnavus|D17-N-0-77",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88fafd18667c66ebbf4a67ad2cbed891",
+   "strain_parsed": "D17-N-0-77",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ222795.1",
+   "isolate_group": "[Ruminococcus] gnavus|D17-N-0-36",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20df0a0a20512939738e4afef6ad73e0",
+   "strain_parsed": "D17-N-0-36",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ222794.1",
+   "isolate_group": "[Ruminococcus] gnavus|D17-N-0-21",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47a5a82f185529cfa5f6a7a6d1064b68",
+   "strain_parsed": "D17-N-0-21",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ222567.1",
+   "isolate_group": "[Ruminococcus] gnavus|D14-N-0-33",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7739a844c6622cd858f8e47ad67cbed1",
+   "strain_parsed": "D14-N-0-33",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "PQ222566.1",
+   "isolate_group": "[Ruminococcus] gnavus|D14-N-0-29",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e4f6fd2668870c5c85ea2e5206fd2ad",
+   "strain_parsed": "D14-N-0-29",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "OP727750.1",
+   "isolate_group": "[Ruminococcus] gnavus|CPBR43",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60c875db38908dbccfb8bac9fee18129",
+   "strain_parsed": "CPBR43",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "OP727749.1",
+   "isolate_group": "[Ruminococcus] gnavus|CPBR42",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c0bd0a9af7c2dfa1ead5d67e0e7899c",
+   "strain_parsed": "CPBR42",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "MT998949.1",
+   "isolate_group": "[Ruminococcus] gnavus|hainan",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23a0731daa78bfe0f166d76bb8263942",
+   "strain_parsed": "hainan",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "MT903148.1",
+   "isolate_group": "[Ruminococcus] gnavus|GNAT_D16_87",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca919971037a8b507b33cd4b44bfac3e",
+   "strain_parsed": "GNAT_D16_87",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "MT464185.1",
+   "isolate_group": "[Ruminococcus] gnavus|7909",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e885982252e3beab09bcf74de714de16",
+   "strain_parsed": "7909",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "MT463734.1",
+   "isolate_group": "[Ruminococcus] gnavus|5897",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38837d54f289e33d490e930acf2759f6",
+   "strain_parsed": "5897",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "MT356192.1",
+   "isolate_group": "[Ruminococcus] gnavus|SM37",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b709452f242fbafa1800a35330f9fb1",
+   "strain_parsed": "SM37",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "LC515563.1",
+   "isolate_group": "[Ruminococcus] gnavus|LC515563.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2fed8ade673b3427393ec4f9b95efc79",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "NR_118690.1",
+   "isolate_group": "[Ruminococcus] gnavus|NR_118690.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "MNSV",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "27d3a8f9fa2abe3a7356b0148dac96e5",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "NR_036800.1",
+   "isolate_group": "[Ruminococcus] gnavus|NR_036800.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "074495b2795242d8090626c07567387b",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "MH282447.1",
+   "isolate_group": "[Ruminococcus] gnavus|30Y18",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76df834d7934f0358208d059527b7441",
+   "strain_parsed": "30Y18",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "KY497952.1",
+   "isolate_group": "[Ruminococcus] gnavus|KY497952.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ff4c6b703f07ee2c77279b1750e58b33",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "KF999879.1",
+   "isolate_group": "[Ruminococcus] gnavus|KF999879.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9f79f5015ac2cb7650f76217dd0d43aa",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "AB910745.1",
+   "isolate_group": "[Ruminococcus] gnavus|AB910745.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "15ab620f43a4fdd22a3ba0d5fb4345f5",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "JN713312.1",
+   "isolate_group": "[Ruminococcus] gnavus|JN713312.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "552ecdf6e73abbfc127001a8ae710fa3",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "EU139255.1",
+   "isolate_group": "[Ruminococcus] gnavus|A2",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3eece0bf822354bb1aae82fd841c540",
+   "strain_parsed": "A2",
+   "strand": "+",
+   "taxid": "33038"
+  },
+  {
+   "accession": "D14136.1",
+   "isolate_group": "[Ruminococcus] gnavus|D14136.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d6e58af6409d3ebb3b8dd2fec397f3c2",
+   "strain_parsed": null,
+   "taxid": "33038"
+  },
+  {
+   "accession": "X94967.1",
+   "isolate_group": "[Ruminococcus] gnavus|X94967.1",
+   "label": "[Ruminococcus] gnavus",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "074495b2795242d8090626c07567387b",
+   "strain_parsed": null,
+   "taxid": "33038"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33038.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33038",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

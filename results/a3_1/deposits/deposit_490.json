@@ -1,0 +1,328 @@
+{
+ "habitats": "oral;skin",
+ "label": "Neisseria sicca",
+ "n_declared": 15,
+ "n_failed_batches": 0,
+ "n_fetched": 15,
+ "n_listed": 15,
+ "n_pdb_excluded": 0,
+ "n_seq": 15,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Neisseria sicca",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ008379.1",
+   "isolate_group": "Neisseria sicca|CMAR12",
+   "label": "Neisseria sicca",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7234468df91add0038d88838a10e6eba",
+   "strain_parsed": "CMAR12",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "PX712105.1",
+   "isolate_group": "Neisseria sicca|RMACMST20204",
+   "label": "Neisseria sicca",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b36c407dcb14582209d53ddcc20f0484",
+   "strain_parsed": "RMACMST20204",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "PP658549.1",
+   "isolate_group": "Neisseria sicca|CEMTC_4189/4190",
+   "label": "Neisseria sicca",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "066f2bdac2d7b6f88cffc615321934da",
+   "strain_parsed": "CEMTC_4189/4190",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "OQ947786.1",
+   "isolate_group": "Neisseria sicca|Sdc_ortho15",
+   "label": "Neisseria sicca",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a290d547e4f15f64f453c3bb8535420",
+   "strain_parsed": "Sdc_ortho15",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "MF480388.1",
+   "isolate_group": "Neisseria sicca|855_06",
+   "label": "Neisseria sicca",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c132da4c3127fdb4408d18a0aa9007c",
+   "strain_parsed": "855_06",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "MF480368.1",
+   "isolate_group": "Neisseria sicca|115_14",
+   "label": "Neisseria sicca",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e10692722b6d496d2be721d3586e4f0",
+   "strain_parsed": "115_14",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "NR_121688.1",
+   "isolate_group": "Neisseria sicca|NR_121688.1",
+   "label": "Neisseria sicca",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "928203f9b1bde9e63a5355b7ff21dec3",
+   "strain_parsed": null,
+   "taxid": "490"
+  },
+  {
+   "accession": "MH999433.1",
+   "isolate_group": "Neisseria sicca|13",
+   "label": "Neisseria sicca",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc3e574077e5099f4e530514eeee7eec",
+   "strain_parsed": "13",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "MH999432.1",
+   "isolate_group": "Neisseria sicca|12",
+   "label": "Neisseria sicca",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e1fca7ac64c4a650733816c56438b9c",
+   "strain_parsed": "12",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "MF578773.1",
+   "isolate_group": "Neisseria sicca|K8",
+   "label": "Neisseria sicca",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7b9f4e50a8d66d2a9378a0bc464e7b9",
+   "strain_parsed": "K8",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "MF578771.1",
+   "isolate_group": "Neisseria sicca|K6",
+   "label": "Neisseria sicca",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d0fb9f14a5fba91fe15499b0ab809bf",
+   "strain_parsed": "K6",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "MF578769.1",
+   "isolate_group": "Neisseria sicca|K4",
+   "label": "Neisseria sicca",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f58dcf6cd9f297753ffd8b67f3dd7ab1",
+   "strain_parsed": "K4",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "KR020048.1",
+   "isolate_group": "Neisseria sicca|so153",
+   "label": "Neisseria sicca",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37b45631f6ccbde30695c0202e3b29b5",
+   "strain_parsed": "so153",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "KC178524.1",
+   "isolate_group": "Neisseria sicca|1458b",
+   "label": "Neisseria sicca",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a6877e32ebfaaa73ccd9d4aab72568b",
+   "strain_parsed": "1458b",
+   "strand": "+",
+   "taxid": "490"
+  },
+  {
+   "accession": "KC178523.1",
+   "isolate_group": "Neisseria sicca|2763",
+   "label": "Neisseria sicca",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "595d9221ed2025800cf71f1e6e07dceb",
+   "strain_parsed": "2763",
+   "strand": "+",
+   "taxid": "490"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_490.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "490",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,84 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.377069
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Coprococcus eutactus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "33043"
+   ],
+   "term": "Coprococcus eutactus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Coprococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Coprococcus",
+    "rank": "genus",
+    "taxid": "33042"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Coprococcus eutactus Holdeman and Moore 1974 (Approved Lists 1980)",
+    "ATCC 27759",
+    "ATCC:27759"
+   ]
+  },
+  "parent_taxid": "33042",
+  "rank": "species",
+  "scientific_name": "Coprococcus eutactus",
+  "taxid": "33043"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "33043"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

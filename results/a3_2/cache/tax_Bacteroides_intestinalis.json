@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.25046
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Bacteroides intestinalis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "329854"
+   ],
+   "term": "Bacteroides intestinalis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Bacteroides",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Bacteroidaceae",
+    "rank": "family",
+    "taxid": "815"
+   },
+   {
+    "name": "Bacteroides",
+    "rank": "genus",
+    "taxid": "816"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Bacteroides intestinalis Bakir et al. 2006 emend. Hahnke et al. 2016",
+    "DSM 17393",
+    "DSM:17393",
+    "JCM 13265",
+    "JCM:13265",
+    "personal::341",
+    "strain 341"
+   ]
+  },
+  "parent_taxid": "816",
+  "rank": "species",
+  "scientific_name": "Bacteroides intestinalis",
+  "taxid": "329854"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "329854"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

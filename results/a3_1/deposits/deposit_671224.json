@@ -1,0 +1,288 @@
+{
+ "habitats": "oral",
+ "label": "Selenomonas artemidis",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 12,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Centipeda artemidis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW652687.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 3790 (= JS646)",
+   "label": "Selenomonas artemidis",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3db5e19a58b66dc8e78aa4dad341fa20",
+   "strain_parsed": "KCOM 3790 (= JS646)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MW647717.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 3761 (= JS617)",
+   "label": "Selenomonas artemidis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51b398dd4003fca5f3265252e6206859",
+   "strain_parsed": "KCOM 3761 (= JS617)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MW570810.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 3680 (= JS544)",
+   "label": "Selenomonas artemidis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f5338677da1a89f1fe61d3251d5c7b0",
+   "strain_parsed": "KCOM 3680 (= JS544)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MT549306.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 3442 (=JS410)",
+   "label": "Selenomonas artemidis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "785e756c7e4d7914b65af5488a138b20",
+   "strain_parsed": "KCOM 3442 (=JS410)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MT534032.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 3425 (=JS393)",
+   "label": "Selenomonas artemidis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec3460044be93a52881e66ff4d9af661",
+   "strain_parsed": "KCOM 3425 (=JS393)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MT510340.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 3406 (=ChDC P014-Td3)",
+   "label": "Selenomonas artemidis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d210992f06f305bfdd16b0c010ce55b",
+   "strain_parsed": "KCOM 3406 (=ChDC P014-Td3)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MT477166.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 2255 (= ChDC F13)",
+   "label": "Selenomonas artemidis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee63dc65207d8cebd60eb9f60881376a",
+   "strain_parsed": "KCOM 2255 (= ChDC F13)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MT477165.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 2254 (= ChDC F12)",
+   "label": "Selenomonas artemidis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e79c006bf3bd2dafeae64619565488b",
+   "strain_parsed": "KCOM 2254 (= ChDC F12)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "MT328652.1",
+   "isolate_group": "Selenomonas artemidis|KCOM 3171 (=JS278)",
+   "label": "Selenomonas artemidis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b54bfa2b78334f37ba5ede807aba366a",
+   "strain_parsed": "KCOM 3171 (=JS278)",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "NR_117364.1",
+   "isolate_group": "Selenomonas artemidis|ATCC 43528",
+   "label": "Selenomonas artemidis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdb7999b9bef2282bd89fdacec5a056c",
+   "strain_parsed": "ATCC 43528",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "LC037219.1",
+   "isolate_group": "Selenomonas artemidis|LC037219.1",
+   "label": "Selenomonas artemidis",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bd29f12b22afda8fdd55dfab91431336",
+   "strain_parsed": null,
+   "taxid": "671224"
+  },
+  {
+   "accession": "HM596274.1",
+   "isolate_group": "Selenomonas artemidis|F0399",
+   "label": "Selenomonas artemidis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc797af0ef199983442002d7b5ede0aa",
+   "strain_parsed": "F0399",
+   "strand": "+",
+   "taxid": "671224"
+  },
+  {
+   "accession": "GQ422716.1",
+   "isolate_group": "Selenomonas artemidis|ATCC 43528",
+   "label": "Selenomonas artemidis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdb7999b9bef2282bd89fdacec5a056c",
+   "strain_parsed": "ATCC 43528",
+   "strand": "+",
+   "taxid": "671224"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_671224.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "671224",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

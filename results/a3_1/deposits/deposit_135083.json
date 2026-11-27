@@ -1,0 +1,486 @@
+{
+ "habitats": "oral",
+ "label": "Selenomonas noxia",
+ "n_declared": 23,
+ "n_failed_batches": 0,
+ "n_fetched": 23,
+ "n_listed": 23,
+ "n_pdb_excluded": 0,
+ "n_seq": 23,
+ "n_seq_passing_6_4_evaluated_dimensions": 19,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 20,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Centipeda noxia",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW714918.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3949 (=ChDC P040-Tf4)",
+   "label": "Selenomonas noxia",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89dfd0341c41740281ab3bf839b59278",
+   "strain_parsed": "KCOM 3949 (=ChDC P040-Tf4)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW563947.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3657 (=JS535)",
+   "label": "Selenomonas noxia",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "102337db64f2ba4b516eb6747ad66c5a",
+   "strain_parsed": "KCOM 3657 (=JS535)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW555333.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3629 (=ChDC P024-Pg1)",
+   "label": "Selenomonas noxia",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "526e9579c13ee3eea9e27c2075e86d14",
+   "strain_parsed": "KCOM 3629 (=ChDC P024-Pg1)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW555310.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3627 (=ChDC P023-Td2)",
+   "label": "Selenomonas noxia",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71282e7d999d3dd15acc1036a86e40b3",
+   "strain_parsed": "KCOM 3627 (=ChDC P023-Td2)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW555279.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3625 (=ChDC P023-Pg2)",
+   "label": "Selenomonas noxia",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "124a92b2773c0641e647a4c4dd97ec4f",
+   "strain_parsed": "KCOM 3625 (=ChDC P023-Pg2)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW485773.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3520 (=JS432)",
+   "label": "Selenomonas noxia",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "82da4f89c8c0a6dc00895f37a4b85d16",
+   "strain_parsed": "KCOM 3520 (=JS432)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW444895.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3494 (=ChDC P018-Td1)",
+   "label": "Selenomonas noxia",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa4a485fc422a95d904e66cee81d0b4f",
+   "strain_parsed": "KCOM 3494 (=ChDC P018-Td1)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW444862.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3488 (=ChDC P017-Td4)",
+   "label": "Selenomonas noxia",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad1abc3b44602812ef909303669cccd4",
+   "strain_parsed": "KCOM 3488 (=ChDC P017-Td4)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW440526.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3479 (=ChDC P017-3)",
+   "label": "Selenomonas noxia",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ac44fdb010c00d9bdda658aa803ec79",
+   "strain_parsed": "KCOM 3479 (=ChDC P017-3)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MW440523.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3476 (=ChDC P016-Td4)",
+   "label": "Selenomonas noxia",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f66e95d90a6505bbbc1f7d25998201c1",
+   "strain_parsed": "KCOM 3476 (=ChDC P016-Td4)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MT757903.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3451 (=JS419)",
+   "label": "Selenomonas noxia",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef0d859606fc3d54ab8cb214585f4190",
+   "strain_parsed": "KCOM 3451 (=JS419)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MT498457.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3338 (=ChDC P007-2)",
+   "label": "Selenomonas noxia",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a43135cd770e572dc2eb13478450d20",
+   "strain_parsed": "KCOM 3338 (=ChDC P007-2)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MT472010.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3299 (=JS362)",
+   "label": "Selenomonas noxia",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb57b673289f826f7e2c4127b51efc07",
+   "strain_parsed": "KCOM 3299 (=JS362)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MT459296.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3245 (=JS351)",
+   "label": "Selenomonas noxia",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e43afb2e1e09f752a014e1920a9fb8c1",
+   "strain_parsed": "KCOM 3245 (=JS351)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MT328677.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3178 (=JS285)",
+   "label": "Selenomonas noxia",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "260bc0f3446ed397180295a8f59a08ad",
+   "strain_parsed": "KCOM 3178 (=JS285)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "MT280307.1",
+   "isolate_group": "Selenomonas noxia|KCOM 3098 (=JS205)",
+   "label": "Selenomonas noxia",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91fd8b44633467ba32d4a9c779d2f337",
+   "strain_parsed": "KCOM 3098 (=JS205)",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "NR_028796.1",
+   "isolate_group": "Selenomonas noxia|ATCC 43541",
+   "label": "Selenomonas noxia",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fbb0cf240c542ecfa84dd90ec4d15b29",
+   "strain_parsed": "ATCC 43541",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "LC037221.1",
+   "isolate_group": "Selenomonas noxia|LC037221.1",
+   "label": "Selenomonas noxia",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d30224a1bb2fd0db03508a06a3a5330e",
+   "strain_parsed": null,
+   "taxid": "135083"
+  },
+  {
+   "accession": "JN713289.1",
+   "isolate_group": "Selenomonas noxia|JN713289.1",
+   "label": "Selenomonas noxia",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "83c1ef7aecf2f006b0aea448f548a1f5",
+   "strain_parsed": null,
+   "taxid": "135083"
+  },
+  {
+   "accession": "GU470909.1",
+   "isolate_group": "Selenomonas noxia|F0398",
+   "label": "Selenomonas noxia",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f93d6a56ee4c84da23b103b6656e94c7",
+   "strain_parsed": "F0398",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "AF287799.1",
+   "isolate_group": "Selenomonas noxia|AF287799.1",
+   "label": "Selenomonas noxia",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fbb0cf240c542ecfa84dd90ec4d15b29",
+   "strain_parsed": null,
+   "taxid": "135083"
+  },
+  {
+   "accession": "AY878646.1",
+   "isolate_group": "Selenomonas noxia|AIP 45-92",
+   "label": "Selenomonas noxia",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a14215b8296dcb0f027336ca9a4d6b8",
+   "strain_parsed": "AIP 45-92",
+   "strand": "+",
+   "taxid": "135083"
+  },
+  {
+   "accession": "AY878645.1",
+   "isolate_group": "Selenomonas noxia|AIP 518-78",
+   "label": "Selenomonas noxia",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e9032c2b9c780fd2c86710b88af691c",
+   "strain_parsed": "AIP 518-78",
+   "strand": "+",
+   "taxid": "135083"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_135083.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "135083",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

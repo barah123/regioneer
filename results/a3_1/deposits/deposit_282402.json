@@ -1,0 +1,89 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella multiformis",
+ "n_declared": 3,
+ "n_failed_batches": 0,
+ "n_fetched": 3,
+ "n_listed": 3,
+ "n_pdb_excluded": 0,
+ "n_seq": 3,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Prevotella multiformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT472020.1",
+   "isolate_group": "Prevotella multiformis|KCOM 3304 (=JS367)",
+   "label": "Prevotella multiformis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68ecdb01460cfc8d5580f310f3147fb2",
+   "strain_parsed": "KCOM 3304 (=JS367)",
+   "strand": "+",
+   "taxid": "282402"
+  },
+  {
+   "accession": "MT472017.1",
+   "isolate_group": "Prevotella multiformis|KCOM 3302 (=JS365)",
+   "label": "Prevotella multiformis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78386ec69a07e83e70da084b2d40ef5e",
+   "strain_parsed": "KCOM 3302 (=JS365)",
+   "strand": "+",
+   "taxid": "282402"
+  },
+  {
+   "accession": "NR_041056.1",
+   "isolate_group": "Prevotella multiformis|PPPA21",
+   "label": "Prevotella multiformis",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08fd10fb5b32a9d12c3510fddbbffd35",
+   "strain_parsed": "PPPA21",
+   "strand": "+",
+   "taxid": "282402"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_282402.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "282402",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,35 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "class": "Actinomycetes",
+   "division": "Bacteria",
+   "order": "Micrococcales",
+   "phylum": "Actinomycetota",
+   "rank": "family",
+   "scientific_name": "Micrococcaceae",
+   "taxid": "1268"
+  }
+ ],
+ "family": null,
+ "genus": "Micrococcaceae",
+ "n_prokaryotic_candidates": 1,
+ "note": "resolved to rank family, not genus - no genus standing",
+ "order": null,
+ "phylum": null,
+ "rank": "family",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Micrococcaceae",
+ "superseded": {
+  "family": null,
+  "note": "resolved to rank family, not genus",
+  "phylum": "Actinomycetota",
+  "rank": "family",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "1268"
+ },
+ "taxid": "1268"
+}

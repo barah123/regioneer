@@ -1,0 +1,72 @@
+dispersion model check - predicted sigma vs observed SD, percentage points
+  depth 2   predicted 4.105   observed 4.139
+  depth 3   predicted 3.770   observed 3.743
+  depth 5   predicted 2.999   observed 3.026
+  depth 10  predicted 2.076   observed 2.120
+  depth 20  predicted 1.506   observed 1.557
+
+per-fold out-of-sample coverage (held-out block never in the fit)
+             held_out_block     n cov_two_sided cov_one_sided_lower
+                     <char> <int>         <num>               <num>
+ 1:   brucella_ochrobactrum   400        0.3750              0.5725
+ 2:             francisella   400        0.6775              0.7175
+ 3:            streptomyces   400        0.8300              0.8800
+ 4:             veillonella   400        0.8300              0.8775
+ 5:        acetobacteraceae   400        0.9500              0.9600
+ 6:        methylobacterium   400        0.9525              0.9675
+ 7:            sphingomonas   400        0.9525              0.9525
+ 8: rhizobium_agrobacterium   400        0.9725              0.9325
+ 9:        stenotrophomonas   400        0.9875              0.9825
+10:  proteus_morganellaceae   400        0.9950              0.9950
+11:          comamonadaceae   400        1.0000              1.0000
+12:           cutibacterium   400        1.0000              1.0000
+13:       flavobacteriaceae   400        1.0000              1.0000
+14:           fusobacterium   400        1.0000              1.0000
+15:          granulicatella   400        1.0000              1.0000
+16:             leuconostoc   400        1.0000              1.0000
+17:                nocardia   400        1.0000              1.0000
+18:           paenibacillus   400        1.0000              1.0000
+19:           porphyromonas   400        1.0000              1.0000
+20:   rothia_micrococcaceae   400        1.0000              1.0000
+             held_out_block     n cov_two_sided cov_one_sided_lower
+                     <char> <int>         <num>               <num>
+    median_width       tau
+           <num>     <num>
+ 1:     9.319776 0.2179611
+ 2:    11.031207 0.3444769
+ 3:    11.368766 0.3607546
+ 4:    11.515970 0.3801282
+ 5:    11.827837 0.3736271
+ 6:    11.944104 0.3792523
+ 7:    11.942202 0.3848022
+ 8:    11.932144 0.3848718
+ 9:    12.119766 0.3835895
+10:    12.043023 0.3692164
+11:    12.154241 0.3842570
+12:    12.154241 0.3842570
+13:    12.154241 0.3842570
+14:    12.154241 0.3842570
+15:    12.154241 0.3842570
+16:    12.154241 0.3842570
+17:    12.154241 0.3842570
+18:    12.154241 0.3842570
+19:    12.154241 0.3842570
+20:    12.141790 0.3834013
+    median_width       tau
+           <num>     <num>
+
+FOLDS: 20
+two-sided 95% coverage : median 0.9975  quartiles 0.9519 / 1.0000  min 0.3750  mean 0.9261
+one-sided 95% lower    : median 0.9975  quartiles 0.9475 / 1.0000  min 0.5725  mean 0.9419
+pooled over all 8000 held-out rows: two-sided 0.9261   one-sided lower 0.9419
+median two-sided interval width: 12.081 pp   (range 3.743 to 16.578)
+tau (between-block intercept SD) across folds: 0.2180 to 0.3849 pp
+
+by depth, pooled across folds
+   depth     n two_sided one_sided  width sigma   tau
+   <int> <int>     <num>     <num>  <num> <num> <num>
+1:     2  1600    0.9087    0.9281 16.566 4.209 0.384
+2:     3  1600    0.9225    0.9475 15.235 3.868 0.384
+3:     5  1600    0.9288    0.9338 12.131 3.071 0.384
+4:    10  1600    0.9231    0.9419  8.443 2.121 0.384
+5:    20  1600    0.9475    0.9581  6.217 1.539 0.384

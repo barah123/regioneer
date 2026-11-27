@@ -1,0 +1,684 @@
+{
+ "habitats": "adult_gut;infant_gut;oral;skin",
+ "label": "Veillonella dispar",
+ "n_declared": 33,
+ "n_failed_batches": 0,
+ "n_fetched": 33,
+ "n_listed": 33,
+ "n_pdb_excluded": 0,
+ "n_seq": 33,
+ "n_seq_passing_6_4_evaluated_dimensions": 26,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 28,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Veillonella dispar",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ242675.1",
+   "isolate_group": "Veillonella dispar|C7-BN-2-1-14",
+   "label": "Veillonella dispar",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2939e4d3c2dc264d07120340e043b3b",
+   "strain_parsed": "C7-BN-2-1-14",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294499.1",
+   "isolate_group": "Veillonella dispar|OMI1346-C4",
+   "label": "Veillonella dispar",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d9adeb458f6af693456c41ae71244aa",
+   "strain_parsed": "OMI1346-C4",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294494.1",
+   "isolate_group": "Veillonella dispar|OMI1208-P1",
+   "label": "Veillonella dispar",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d390ea3626ae1d4dfc23cd807bbbf932",
+   "strain_parsed": "OMI1208-P1",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294493.1",
+   "isolate_group": "Veillonella dispar|OMI1241-P4",
+   "label": "Veillonella dispar",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a09f7250fca328d545a795f4a8fa9cf",
+   "strain_parsed": "OMI1241-P4",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294492.1",
+   "isolate_group": "Veillonella dispar|OMI1237-P7",
+   "label": "Veillonella dispar",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04fd5590d33cb7de3d427dbe026979f8",
+   "strain_parsed": "OMI1237-P7",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294491.1",
+   "isolate_group": "Veillonella dispar|OMI1286-P9",
+   "label": "Veillonella dispar",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec66a9f5ff000eec155943a56ef18d45",
+   "strain_parsed": "OMI1286-P9",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294490.1",
+   "isolate_group": "Veillonella dispar|OMI1239-P12",
+   "label": "Veillonella dispar",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d812ccea1d72123100d426432e32660",
+   "strain_parsed": "OMI1239-P12",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294488.1",
+   "isolate_group": "Veillonella dispar|OMI1265-P16",
+   "label": "Veillonella dispar",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37467be2245a6341d65ec144fdf01e52",
+   "strain_parsed": "OMI1265-P16",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294487.1",
+   "isolate_group": "Veillonella dispar|OMI1219-C1",
+   "label": "Veillonella dispar",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52a11c452b9aaca042cb1f2fa2553266",
+   "strain_parsed": "OMI1219-C1",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294486.1",
+   "isolate_group": "Veillonella dispar|OMI1275-C2",
+   "label": "Veillonella dispar",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d38f10ab864a897341f690c81450a7eb",
+   "strain_parsed": "OMI1275-C2",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294485.1",
+   "isolate_group": "Veillonella dispar|OMI1334-C5",
+   "label": "Veillonella dispar",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae73129a1a8b158fef3e00d7a04a914a",
+   "strain_parsed": "OMI1334-C5",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294484.1",
+   "isolate_group": "Veillonella dispar|OMI1339-C6",
+   "label": "Veillonella dispar",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1856159e434ea9dbadb88654bab8027f",
+   "strain_parsed": "OMI1339-C6",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294483.1",
+   "isolate_group": "Veillonella dispar|OMI1329-C10",
+   "label": "Veillonella dispar",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24247f46eda3e6e6db3143ca2e653e28",
+   "strain_parsed": "OMI1329-C10",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294482.1",
+   "isolate_group": "Veillonella dispar|OMI1345-C9",
+   "label": "Veillonella dispar",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e323aef4d55e26c8421af1fb7b377b99",
+   "strain_parsed": "OMI1345-C9",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294481.1",
+   "isolate_group": "Veillonella dispar|OMI1259-P5",
+   "label": "Veillonella dispar",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "190dd1bb71c44c6e6908398bc7c5b06c",
+   "strain_parsed": "OMI1259-P5",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294480.1",
+   "isolate_group": "Veillonella dispar|OMI1294-C3",
+   "label": "Veillonella dispar",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "217ad522c10232de3a99445fd3dd0927",
+   "strain_parsed": "OMI1294-C3",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "OR294479.1",
+   "isolate_group": "Veillonella dispar|OMI1377-P1",
+   "label": "Veillonella dispar",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5610860c2a49e7ac6e8ace54d8a00116",
+   "strain_parsed": "OMI1377-P1",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "MT903183.1",
+   "isolate_group": "Veillonella dispar|ban3-YM-bu-D12-86",
+   "label": "Veillonella dispar",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32f143fafcda7a7b53006eaf6fe1ea33",
+   "strain_parsed": "ban3-YM-bu-D12-86",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "MT807835.1",
+   "isolate_group": "Veillonella dispar|112.3T",
+   "label": "Veillonella dispar",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e53b18c6f6b17e01ecd19818fa9f2c4c",
+   "strain_parsed": "112.3T",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "MT807434.1",
+   "isolate_group": "Veillonella dispar|426.3",
+   "label": "Veillonella dispar",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c099cacb1d784369e45189e230056701",
+   "strain_parsed": "426.3",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "MT586631.1",
+   "isolate_group": "Veillonella dispar|Granada",
+   "label": "Veillonella dispar",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91eed4375939c8651b928e2af5411ffd",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "NR_119169.1",
+   "isolate_group": "Veillonella dispar|DSM 20735",
+   "label": "Veillonella dispar",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "21d2ad2004f4fea2baa279250543a976",
+   "strain_parsed": "DSM 20735",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "NR_115355.1",
+   "isolate_group": "Veillonella dispar|ATCC 17748",
+   "label": "Veillonella dispar",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ba898a1ac12f7bd7b1ef7f7fb963b79",
+   "strain_parsed": "ATCC 17748",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "NR_041879.1",
+   "isolate_group": "Veillonella dispar|ATCC 17748",
+   "label": "Veillonella dispar",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fedae2e3364e171de2a0a1f83e144cc9",
+   "strain_parsed": "ATCC 17748",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "KX096327.1",
+   "isolate_group": "Veillonella dispar|KX096327.1",
+   "label": "Veillonella dispar",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8ee4f4b8cc0974a79da30f04359b162a",
+   "strain_parsed": null,
+   "taxid": "39778"
+  },
+  {
+   "accession": "KX096311.1",
+   "isolate_group": "Veillonella dispar|KX096311.1",
+   "label": "Veillonella dispar",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "eb0375eb88239de6a669f00f09d89b28",
+   "strain_parsed": null,
+   "taxid": "39778"
+  },
+  {
+   "accession": "KJ082047.1",
+   "isolate_group": "Veillonella dispar|DNF00926",
+   "label": "Veillonella dispar",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5db081fb8d6e16ba83146a51f46cc55",
+   "strain_parsed": "DNF00926",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "KC632238.1",
+   "isolate_group": "Veillonella dispar|OTG 24.6",
+   "label": "Veillonella dispar",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6106d550725168cdf2e40074ec7795b6",
+   "strain_parsed": "OTG 24.6",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "GU403785.1",
+   "isolate_group": "Veillonella dispar|GU403785.1",
+   "label": "Veillonella dispar",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2a9bce2e4ced38c6b163c99c7a9e1d64",
+   "strain_parsed": null,
+   "taxid": "39778"
+  },
+  {
+   "accession": "AY995770.1",
+   "isolate_group": "Veillonella dispar|ATCC 17748",
+   "label": "Veillonella dispar",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ba898a1ac12f7bd7b1ef7f7fb963b79",
+   "strain_parsed": "ATCC 17748",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "AF439639.1",
+   "isolate_group": "Veillonella dispar|AF439639.1",
+   "label": "Veillonella dispar",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fedae2e3364e171de2a0a1f83e144cc9",
+   "strain_parsed": null,
+   "taxid": "39778"
+  },
+  {
+   "accession": "GU561411.1",
+   "isolate_group": "Veillonella dispar|MTO11",
+   "label": "Veillonella dispar",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7072d4cd2b71e27b8c237bf8a741239",
+   "strain_parsed": "MTO11",
+   "strand": "+",
+   "taxid": "39778"
+  },
+  {
+   "accession": "GQ422726.1",
+   "isolate_group": "Veillonella dispar|GQ422726.1",
+   "label": "Veillonella dispar",
+   "length": 1540,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1540,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "268a7e6bd45476fd2ef86d8654aa1dd2",
+   "strain_parsed": null,
+   "taxid": "39778"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_39778.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "39778",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

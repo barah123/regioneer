@@ -1,0 +1,104 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.453832
+  ],
+  [
+   "infant_gut",
+   0.16018
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Collinsella intestinalis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "147207"
+   ],
+   "term": "Collinsella intestinalis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Coriobacteriia; Coriobacteriales; Coriobacteriaceae; Collinsella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Coriobacteriia",
+    "rank": "class",
+    "taxid": "84998"
+   },
+   {
+    "name": "Coriobacteriales",
+    "rank": "order",
+    "taxid": "84999"
+   },
+   {
+    "name": "Coriobacteriaceae",
+    "rank": "family",
+    "taxid": "84107"
+   },
+   {
+    "name": "Collinsella",
+    "rank": "genus",
+    "taxid": "102106"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Collinsella sp. RCA56-68",
+    "Collinsella sp. RCA56-80"
+   ],
+   "Name": [
+    "Collinsella intestinalis Kageyama and Benno 2000",
+    "Collinsella intestinalis Kageyama and Benno 2000 emend. Nouioui et al. 2018",
+    "CCUG 45296",
+    "CCUG:45296",
+    "CIP 106914",
+    "CIP:106914",
+    "DSM 13280",
+    "DSM:13280",
+    "JCM 10643",
+    "JCM:10643",
+    "personal::RCA56-68",
+    "strain RCA56-68"
+   ],
+   "Synonym": [
+    "Collinsella group 2"
+   ]
+  },
+  "parent_taxid": "102106",
+  "rank": "species",
+  "scientific_name": "Collinsella intestinalis",
+  "taxid": "147207"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "147207"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,507 @@
+{
+ "habitats": "skin",
+ "label": "Enhydrobacter aerosaccus",
+ "n_declared": 24,
+ "n_failed_batches": 0,
+ "n_fetched": 24,
+ "n_listed": 24,
+ "n_pdb_excluded": 0,
+ "n_seq": 24,
+ "n_seq_passing_6_4_evaluated_dimensions": 23,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 22,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Enhydrobacter aerosaccus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MG996857.1",
+   "isolate_group": "Enhydrobacter aerosaccus|BMC2N4_2",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fb78e8e54acbe1536e59c2095a8d390",
+   "strain_parsed": "BMC2N4_2",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MH972189.1",
+   "isolate_group": "Enhydrobacter aerosaccus|DP2R2A57",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f58fdeee5527a932ae1a0e7555332c6",
+   "strain_parsed": "DP2R2A57",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MH050423.1",
+   "isolate_group": "Enhydrobacter aerosaccus|BMLN5_1",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6858e0227a879e01b8d23c3b49efd333",
+   "strain_parsed": "BMLN5_1",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "NR_113385.1",
+   "isolate_group": "Enhydrobacter aerosaccus|PAGU 1624",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f30ff9da42d7afa8e650f1e44985abf2",
+   "strain_parsed": "PAGU 1624",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MK248085.1",
+   "isolate_group": "Enhydrobacter aerosaccus|TGC-1",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fca213aa14fe85d2b53c6522202e68b4",
+   "strain_parsed": "TGC-1",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MH715221.1",
+   "isolate_group": "Enhydrobacter aerosaccus|RW9",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05b8119fee0d2f2ae24b4fefd55c734c",
+   "strain_parsed": "RW9",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MH715215.1",
+   "isolate_group": "Enhydrobacter aerosaccus|RW3",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9c0f3c532ddbdaa7234943883acc881",
+   "strain_parsed": "RW3",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MH715214.1",
+   "isolate_group": "Enhydrobacter aerosaccus|RW2",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5cadb8dd181bbcbb9ea6a58900e23e9",
+   "strain_parsed": "RW2",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MF662230.1",
+   "isolate_group": "Enhydrobacter aerosaccus|HBUM06958",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c523abbe15c21250b1b690850e16792d",
+   "strain_parsed": "HBUM06958",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "MH045948.1",
+   "isolate_group": "Enhydrobacter aerosaccus|TRE2",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b441e6dd54727fbd01106759667035eb",
+   "strain_parsed": "TRE2",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "KF732812.1",
+   "isolate_group": "Enhydrobacter aerosaccus|ADIP4",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b611b4fcec1e14329a2367ff4ab37368",
+   "strain_parsed": "ADIP4",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "JX042472.1",
+   "isolate_group": "Enhydrobacter aerosaccus|ACCA2",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fc2c60c338a8363ff929f44eee510bf",
+   "strain_parsed": "ACCA2",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "KP279981.1",
+   "isolate_group": "Enhydrobacter aerosaccus|NS4",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e42f7f1fb5d399062908bbd6b5fc36d",
+   "strain_parsed": "NS4",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "KJ734876.1",
+   "isolate_group": "Enhydrobacter aerosaccus|ZBGKL7",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b12621e647fca492ede1cbcd4208369a",
+   "strain_parsed": "ZBGKL7",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "AB931121.1",
+   "isolate_group": "Enhydrobacter aerosaccus|AB931121.1",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1303,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1303,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "587931030613f4cd7644f3f51606efdc",
+   "strain_parsed": null,
+   "taxid": "225324"
+  },
+  {
+   "accession": "KF806873.1",
+   "isolate_group": "Enhydrobacter aerosaccus|MR-4",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f32062947cad28a1cc5ca391a603f9f2",
+   "strain_parsed": "MR-4",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "KF848483.1",
+   "isolate_group": "Enhydrobacter aerosaccus|MR-5",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c2981c70a8bb9e04479d5269ae340c4",
+   "strain_parsed": "MR-5",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "KC494325.1",
+   "isolate_group": "Enhydrobacter aerosaccus|G3-8-20",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c22f5a19ff7f3048bb020a625cb5e920",
+   "strain_parsed": "G3-8-20",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "JX845725.1",
+   "isolate_group": "Enhydrobacter aerosaccus|JX845725.1",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cfe94049e0bfbe1eaed5c6a4c6eec4ed",
+   "strain_parsed": null,
+   "taxid": "225324"
+  },
+  {
+   "accession": "JX898000.1",
+   "isolate_group": "Enhydrobacter aerosaccus|FBst01",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b0f6e7ea77dc0398e879fbda9b69f2b",
+   "strain_parsed": "FBst01",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "JX897946.1",
+   "isolate_group": "Enhydrobacter aerosaccus|FBl12",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b0f6e7ea77dc0398e879fbda9b69f2b",
+   "strain_parsed": "FBl12",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "JQ342865.1",
+   "isolate_group": "Enhydrobacter aerosaccus|DSR16",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d730416bf4f67c0bc4342ff65d664cd",
+   "strain_parsed": "DSR16",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "HQ831426.1",
+   "isolate_group": "Enhydrobacter aerosaccus|Nt9-18",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b0f6e7ea77dc0398e879fbda9b69f2b",
+   "strain_parsed": "Nt9-18",
+   "strand": "+",
+   "taxid": "225324"
+  },
+  {
+   "accession": "JF496553.1",
+   "isolate_group": "Enhydrobacter aerosaccus|JXZ-4",
+   "label": "Enhydrobacter aerosaccus",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fe94fd30afc2c5893bc36e2c3b5d8ed",
+   "strain_parsed": "JXZ-4",
+   "strand": "+",
+   "taxid": "225324"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_225324.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "225324",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

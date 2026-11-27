@@ -1,0 +1,2443 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella intermedia",
+ "n_declared": 121,
+ "n_failed_batches": 0,
+ "n_fetched": 121,
+ "n_listed": 121,
+ "n_pdb_excluded": 0,
+ "n_seq": 121,
+ "n_seq_passing_6_4_evaluated_dimensions": 86,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 115,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Prevotella intermedia",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW686920.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3925 (=ChDC P037-Pg1)",
+   "label": "Prevotella intermedia",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "371c0004b128394a88c33b13ed308830",
+   "strain_parsed": "KCOM 3925 (=ChDC P037-Pg1)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW652624.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3780 (= JS636)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fe74a633767996c95a34db8459d2798",
+   "strain_parsed": "KCOM 3780 (= JS636)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW647709.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3755 (= JS611)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9e249e8dc816b7b5b081bea8734668f",
+   "strain_parsed": "KCOM 3755 (= JS611)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW578710.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3705 (= JS569)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e26e5a05cca9357fca2f17a9e0d7a96",
+   "strain_parsed": "KCOM 3705 (= JS569)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW570812.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3678 (= JS542)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a09891fac37a514bbe5d70b6ce326df9",
+   "strain_parsed": "KCOM 3678 (= JS542)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW565921.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3675 (= JS539)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "622814140bd0d6c66c9c6cd15ab9734c",
+   "strain_parsed": "KCOM 3675 (= JS539)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW555570.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3641 (=JS519)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "202dced677dec04e792fb7dcb6d6c580",
+   "strain_parsed": "KCOM 3641 (=JS519)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW548731.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2906 (= JS87)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6355d181d6f88301b009d67054e3abe0",
+   "strain_parsed": "KCOM 2906 (= JS87)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW548730.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2908 (= JS89)",
+   "label": "Prevotella intermedia",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "981138aab59eace0822283148f8018c2",
+   "strain_parsed": "KCOM 2908 (= JS89)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW548693.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3605 (=JS501)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd70622cd34abc33465ff5a7985b2502",
+   "strain_parsed": "KCOM 3605 (=JS501)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW548433.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3588 (=JS494)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ccd79adf3dfc2c01ba6f3b205ee740b",
+   "strain_parsed": "KCOM 3588 (=JS494)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW541830.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3569 (=JS475)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cf9a40b45cbd9fa650d562406ad24a0",
+   "strain_parsed": "KCOM 3569 (=JS475)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW534711.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3564 (=JS470)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5201315108397a492ca9c5442fe01eef",
+   "strain_parsed": "KCOM 3564 (=JS470)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW534698.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3562 (=JS468)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fe2e7d72e7e092d14fe5d02b6191ec5",
+   "strain_parsed": "KCOM 3562 (=JS468)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW534693.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3559 (=JS465)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "199891f16532b07e647262eed3b4eb10",
+   "strain_parsed": "KCOM 3559 (=JS465)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW474825.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3498 (=ChDC P019-1)",
+   "label": "Prevotella intermedia",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a0a80395b49bde085dd103de7de0453",
+   "strain_parsed": "KCOM 3498 (=ChDC P019-1)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW465119.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2887 (= JS68)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfa4a40705f20456d874e31cb1844f28",
+   "strain_parsed": "KCOM 2887 (= JS68)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW449602.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2889 (= JS70)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1d65f48afe93c1311d7b4735b414522",
+   "strain_parsed": "KCOM 2889 (= JS70)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW449599.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2888 (= JS69)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b825854611594183b0c09c5293f4ea59",
+   "strain_parsed": "KCOM 2888 (= JS69)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW449598.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2886 (= JS67)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f0d505d2d98ee72493f6e117cd8609d",
+   "strain_parsed": "KCOM 2886 (= JS67)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW420920.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2851 (= JS32)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66df50d9f037c7e13b8e0db26e9caef1",
+   "strain_parsed": "KCOM 2851 (= JS32)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW412498.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2849 (= JS30)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66df50d9f037c7e13b8e0db26e9caef1",
+   "strain_parsed": "KCOM 2849 (= JS30)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW407055.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2843 (= JS24)",
+   "label": "Prevotella intermedia",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f9c5c5f66b600ad1deebb036ba232bc",
+   "strain_parsed": "KCOM 2843 (= JS24)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW404562.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2734 (= ChDC KB76)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "95996a31ac9c68bd9a59a7536743d1ef",
+   "strain_parsed": "KCOM 2734 (= ChDC KB76)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MW375576.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2698 (= ChDC KB36)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dab73524656f7883a37fae104a56b40e",
+   "strain_parsed": "KCOM 2698 (= ChDC KB36)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807845.1",
+   "isolate_group": "Prevotella intermedia|114.2T",
+   "label": "Prevotella intermedia",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f1ece8496aa1643bd153f94f72c797b",
+   "strain_parsed": "114.2T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807844.1",
+   "isolate_group": "Prevotella intermedia|114.1T",
+   "label": "Prevotella intermedia",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "df7e90c4f1f72045d422db0f56183a31",
+   "strain_parsed": "114.1T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807843.1",
+   "isolate_group": "Prevotella intermedia|113.4T",
+   "label": "Prevotella intermedia",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c82710a63430f9d766325393fa76473",
+   "strain_parsed": "113.4T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807842.1",
+   "isolate_group": "Prevotella intermedia|113.3T",
+   "label": "Prevotella intermedia",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b35c17f454a2df0d73d2124205d9c31",
+   "strain_parsed": "113.3T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807799.1",
+   "isolate_group": "Prevotella intermedia|102.1T",
+   "label": "Prevotella intermedia",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82a6732b3115eb86148ec4e7eab127c8",
+   "strain_parsed": "102.1T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807798.1",
+   "isolate_group": "Prevotella intermedia|101.4T",
+   "label": "Prevotella intermedia",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d77f1e04f8b0107face5d4ad86ab0e8d",
+   "strain_parsed": "101.4T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807637.1",
+   "isolate_group": "Prevotella intermedia|28.2T",
+   "label": "Prevotella intermedia",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6cca0851cdcdf0feec84060969cc52b",
+   "strain_parsed": "28.2T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807634.1",
+   "isolate_group": "Prevotella intermedia|27.3T",
+   "label": "Prevotella intermedia",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "52d3122d0ce1f7d37d04dabc669d816b",
+   "strain_parsed": "27.3T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807633.1",
+   "isolate_group": "Prevotella intermedia|27.2T",
+   "label": "Prevotella intermedia",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfbe61ddb65bc4833ee837dee452b1e4",
+   "strain_parsed": "27.2T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807622.1",
+   "isolate_group": "Prevotella intermedia|25.1T",
+   "label": "Prevotella intermedia",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d2c22f864d558a5ecf74ffae23dfe9d",
+   "strain_parsed": "25.1T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807621.1",
+   "isolate_group": "Prevotella intermedia|24.4T",
+   "label": "Prevotella intermedia",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "KNRSY",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "acb96a7d5b9c252e0463d954f96edcc6",
+   "strain_parsed": "24.4T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807607.1",
+   "isolate_group": "Prevotella intermedia|20.4T",
+   "label": "Prevotella intermedia",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7110a90f62ba0c9a483e9ae3206b413c",
+   "strain_parsed": "20.4T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807606.1",
+   "isolate_group": "Prevotella intermedia|20.3T",
+   "label": "Prevotella intermedia",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "451def000296e4309d0a87e8b107fd6d",
+   "strain_parsed": "20.3T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807584.1",
+   "isolate_group": "Prevotella intermedia|16.3T",
+   "label": "Prevotella intermedia",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "379e7199c7a50b413a894c180a45ed4a",
+   "strain_parsed": "16.3T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807577.1",
+   "isolate_group": "Prevotella intermedia|15.2T",
+   "label": "Prevotella intermedia",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e029c39eb1c0de9d13c2bb3685b2b40",
+   "strain_parsed": "15.2T",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807454.1",
+   "isolate_group": "Prevotella intermedia|442.3",
+   "label": "Prevotella intermedia",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb5143537bdfa32eb48b0fdba31689f6",
+   "strain_parsed": "442.3",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807452.1",
+   "isolate_group": "Prevotella intermedia|442.1",
+   "label": "Prevotella intermedia",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b815f7049e59a6df81fa1c3bab91bc6",
+   "strain_parsed": "442.1",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807372.1",
+   "isolate_group": "Prevotella intermedia|385.2",
+   "label": "Prevotella intermedia",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d58d95d0c677878fbffc85b25e9c8a0",
+   "strain_parsed": "385.2",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807370.1",
+   "isolate_group": "Prevotella intermedia|384.4",
+   "label": "Prevotella intermedia",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "KMS",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ae37c6b57b4fbeb3a95124b496cf443",
+   "strain_parsed": "384.4",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807319.1",
+   "isolate_group": "Prevotella intermedia|351.4",
+   "label": "Prevotella intermedia",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df6401f34031f6c84197ce6a0913066d",
+   "strain_parsed": "351.4",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807317.1",
+   "isolate_group": "Prevotella intermedia|351.2",
+   "label": "Prevotella intermedia",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "483819e8d3d68483024d296a1221f543",
+   "strain_parsed": "351.2",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807312.1",
+   "isolate_group": "Prevotella intermedia|348.1",
+   "label": "Prevotella intermedia",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6e02f8101f896c793e6cab07f8ab241",
+   "strain_parsed": "348.1",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807289.1",
+   "isolate_group": "Prevotella intermedia|332.3",
+   "label": "Prevotella intermedia",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16228b0a93b7f3f7498e440d597c9630",
+   "strain_parsed": "332.3",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807288.1",
+   "isolate_group": "Prevotella intermedia|332.2",
+   "label": "Prevotella intermedia",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8cf5620ece9cd583629f32322b556a28",
+   "strain_parsed": "332.2",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT807286.1",
+   "isolate_group": "Prevotella intermedia|325.4",
+   "label": "Prevotella intermedia",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c816b749d4957d4918b14a078f7d428e",
+   "strain_parsed": "325.4",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT757904.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3452 (=JS420)",
+   "label": "Prevotella intermedia",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe15632863e490e45a9789f94428b5db",
+   "strain_parsed": "KCOM 3452 (=JS420)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT549186.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3435 (=JS403)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfa4a40705f20456d874e31cb1844f28",
+   "strain_parsed": "KCOM 3435 (=JS403)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT525219.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3410 (=JS378)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "690d411323fbe19f4b52a3670b613147",
+   "strain_parsed": "KCOM 3410 (=JS378)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT482609.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3323 (=ChDC P005-Tf2)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81b0500ba98a55482da1cce8e514a999",
+   "strain_parsed": "KCOM 3323 (=ChDC P005-Tf2)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT472097.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3311 (=JS374)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bc26db9a40ed311ae6dc6efefd1d8b2",
+   "strain_parsed": "KCOM 3311 (=JS374)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT472004.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3297 (=JS360)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "622814140bd0d6c66c9c6cd15ab9734c",
+   "strain_parsed": "KCOM 3297 (=JS360)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT459286.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3238 (=JS345)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a91053d5a5947f220dbce31a7da166ec",
+   "strain_parsed": "KCOM 3238 (=JS345)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT459276.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3234 (JS341)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "107aba6a714f762cf5535f48fec267fb",
+   "strain_parsed": "KCOM 3234 (JS341)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT448996.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2069 (= ChDC B507)",
+   "label": "Prevotella intermedia",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "826a1fb359304f2005cd574fee3ea2ea",
+   "strain_parsed": "KCOM 2069 (= ChDC B507)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT445020.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2033 (= ChDC B117)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e16e7080c576ebb564dc0ad50712621f",
+   "strain_parsed": "KCOM 2033 (= ChDC B117)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT436824.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3207 (=JS314)",
+   "label": "Prevotella intermedia",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e56c56f6f386838fd17acdbf8dd77e1",
+   "strain_parsed": "KCOM 3207 (=JS314)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT436811.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3204 (=JS311)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ca862888295cad222d3d70799bdfe2a",
+   "strain_parsed": "KCOM 3204 (=JS311)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT433919.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3191 (=JS298)",
+   "label": "Prevotella intermedia",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b510a018785ea816cc6f3bee6144da57",
+   "strain_parsed": "KCOM 3191 (=JS298)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328679.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3181 (=JS288)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "faf1e084beb900a9e1d7acf134585b67",
+   "strain_parsed": "KCOM 3181 (=JS288)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328674.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1971 (= ChDC B55)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "849e20a991282b26d9c28c8c7476f970",
+   "strain_parsed": "KCOM 1971 (= ChDC B55)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328659.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3173 (=JS280)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "738c4b024c672ad5a4b6be6408db11f5",
+   "strain_parsed": "KCOM 3173 (=JS280)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328651.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1960 (= ChDC B44)",
+   "label": "Prevotella intermedia",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ce23d56f9c3f70de8f496f98774a90b",
+   "strain_parsed": "KCOM 1960 (= ChDC B44)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328638.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1955 (= ChDC B39)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1c3fe98f9bf3540999a74ebecacaf2d",
+   "strain_parsed": "KCOM 1955 (= ChDC B39)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328630.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1950 (= ChDC B34)",
+   "label": "Prevotella intermedia",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45ac9fb37133f7aecef300630a1b11b8",
+   "strain_parsed": "KCOM 1950 (= ChDC B34)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328627.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1949 (= ChDC B33)",
+   "label": "Prevotella intermedia",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c95cf136ea859557d956762a1bdd7858",
+   "strain_parsed": "KCOM 1949 (= ChDC B33)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328622.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1945 (= ChDC B23)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61d96e6a377249ec02777bd97c3df2e2",
+   "strain_parsed": "KCOM 1945 (= ChDC B23)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT328620.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1944 (= ChDC B22)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "951e152aceb6de92810078f9db45b2ac",
+   "strain_parsed": "KCOM 1944 (= ChDC B22)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT323055.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3152 (=JS259)",
+   "label": "Prevotella intermedia",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af34e9d4b18e50efc3a5c3805f2e42f8",
+   "strain_parsed": "KCOM 3152 (=JS259)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT323065.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3156 (=JS263)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b7ca8818b5604a98c90b6152f51ebc6",
+   "strain_parsed": "KCOM 3156 (=JS263)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT318594.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1933 (= ChDC B11)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51ee62209217672096284ca52b7aa624",
+   "strain_parsed": "KCOM 1933 (= ChDC B11)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT318585.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3142 (=JS249)",
+   "label": "Prevotella intermedia",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfdae658ea49082f9e31e1bf17140ca8",
+   "strain_parsed": "KCOM 3142 (=JS249)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT312837.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3128 (=JS235)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1cadd325283a0a413fad1b4bd27accc0",
+   "strain_parsed": "KCOM 3128 (=JS235)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT299680.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1779 (= ChDC B460)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02b44679509d6b70dddc0029026d968d",
+   "strain_parsed": "KCOM 1779 (= ChDC B460)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT280308.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3099 (=JS206)",
+   "label": "Prevotella intermedia",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b43a0d1489bfdc8106d8f254f969a50c",
+   "strain_parsed": "KCOM 3099 (=JS206)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT280212.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1741 (= ChDC B435)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a189d0de98986a1f57821e837170d9d2",
+   "strain_parsed": "KCOM 1741 (= ChDC B435)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT271929.1",
+   "isolate_group": "Prevotella intermedia|KCOM 1653 (= ChDC B147)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ad2b4e8bafa25a5e855e83b00b3ebf3",
+   "strain_parsed": "KCOM 1653 (= ChDC B147)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT269310.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3034 (=JS176)",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c48e4c75f65f8177e7841ba161fe08b0",
+   "strain_parsed": "KCOM 3034 (=JS176)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT269309.1",
+   "isolate_group": "Prevotella intermedia|KCOM 3033 (=JS175)",
+   "label": "Prevotella intermedia",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "11534553ecf7c8935dbcd8d102623929",
+   "strain_parsed": "KCOM 3033 (=JS175)",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MT242518.1",
+   "isolate_group": "Prevotella intermedia|KCOM 2977",
+   "label": "Prevotella intermedia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09e53d5e5e62425e473c27de1e001d12",
+   "strain_parsed": "KCOM 2977",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MN744544.1",
+   "isolate_group": "Prevotella intermedia|HAP490",
+   "label": "Prevotella intermedia",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3baaf7459311a9ecbe1f55d420033d4",
+   "strain_parsed": "HAP490",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "MN744541.1",
+   "isolate_group": "Prevotella intermedia|HA5142-1120",
+   "label": "Prevotella intermedia",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06bbb6f4b3ab4842b55bb9ef9e227262",
+   "strain_parsed": "HA5142-1120",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "NR_026119.1",
+   "isolate_group": "Prevotella intermedia|B422",
+   "label": "Prevotella intermedia",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b140af11086a086bf20bb93b0da3eeae",
+   "strain_parsed": "B422",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "NR_116809.1",
+   "isolate_group": "Prevotella intermedia|NR_116809.1",
+   "label": "Prevotella intermedia",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "028710aab06855271b8c1a432c43ebc2",
+   "strain_parsed": null,
+   "taxid": "28131"
+  },
+  {
+   "accession": "NR_114639.1",
+   "isolate_group": "Prevotella intermedia|NR_114639.1",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e2e21d80cb6d97d55cf98335e5ee4251",
+   "strain_parsed": null,
+   "taxid": "28131"
+  },
+  {
+   "accession": "NR_113107.1",
+   "isolate_group": "Prevotella intermedia|JCM 11150",
+   "label": "Prevotella intermedia",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a02fc222aec3431c846b60dec862842d",
+   "strain_parsed": "JCM 11150",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "NR_113106.1",
+   "isolate_group": "Prevotella intermedia|JCM 12248",
+   "label": "Prevotella intermedia",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "NS",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a43f4a9d061f900c1fec7f327d653329",
+   "strain_parsed": "JCM 12248",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "KF933765.1",
+   "isolate_group": "Prevotella intermedia|ChDC B133",
+   "label": "Prevotella intermedia",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c68d6aa9236c2cdb0ad270718c88a3c",
+   "strain_parsed": "ChDC B133",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "KF030203.1",
+   "isolate_group": "Prevotella intermedia|OH5061",
+   "label": "Prevotella intermedia",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd8b45c3bd6e2466ab23adebf4f6d5f2",
+   "strain_parsed": "OH5061",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "KF030193.1",
+   "isolate_group": "Prevotella intermedia|KF030193.1",
+   "label": "Prevotella intermedia",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "34cdb49bce7018702309c6ec783aaa3e",
+   "strain_parsed": null,
+   "taxid": "28131"
+  },
+  {
+   "accession": "AB547687.1",
+   "isolate_group": "Prevotella intermedia|AB547687.1",
+   "label": "Prevotella intermedia",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a02fc222aec3431c846b60dec862842d",
+   "strain_parsed": null,
+   "taxid": "28131"
+  },
+  {
+   "accession": "AB547686.1",
+   "isolate_group": "Prevotella intermedia|AB547686.1",
+   "label": "Prevotella intermedia",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "NS",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a43f4a9d061f900c1fec7f327d653329",
+   "strain_parsed": null,
+   "taxid": "28131"
+  },
+  {
+   "accession": "JN867297.1",
+   "isolate_group": "Prevotella intermedia|SEQ223",
+   "label": "Prevotella intermedia",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "987bc1f74d559f4321081fbe48a9acc6",
+   "strain_parsed": "SEQ223",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "JN867268.1",
+   "isolate_group": "Prevotella intermedia|SEQ193",
+   "label": "Prevotella intermedia",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9bed530bb6b886176a26061eeca6b5d",
+   "strain_parsed": "SEQ193",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "JN867235.1",
+   "isolate_group": "Prevotella intermedia|SEQ067",
+   "label": "Prevotella intermedia",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "60f597a84cb56106367e0d3762e448c9",
+   "strain_parsed": "SEQ067",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414832.1",
+   "isolate_group": "Prevotella intermedia|24-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "95635f3a2ff2c497a83420aab44c8fd6",
+   "strain_parsed": "24-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414831.1",
+   "isolate_group": "Prevotella intermedia|23-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "95635f3a2ff2c497a83420aab44c8fd6",
+   "strain_parsed": "23-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414830.1",
+   "isolate_group": "Prevotella intermedia|22-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "95635f3a2ff2c497a83420aab44c8fd6",
+   "strain_parsed": "22-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414829.1",
+   "isolate_group": "Prevotella intermedia|16-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fd7758a7429da2129d380ed6e93a5a7",
+   "strain_parsed": "16-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414828.1",
+   "isolate_group": "Prevotella intermedia|15-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fd7758a7429da2129d380ed6e93a5a7",
+   "strain_parsed": "15-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414827.1",
+   "isolate_group": "Prevotella intermedia|10-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11ee63f0414f6a9350727bf7fb4eec22",
+   "strain_parsed": "10-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414826.1",
+   "isolate_group": "Prevotella intermedia|36-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "df708ff14d8d0e43a5dfd19a60eecfe2",
+   "strain_parsed": "36-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414825.1",
+   "isolate_group": "Prevotella intermedia|35-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9106e8a6aeee82b47456ad9a948cb7c",
+   "strain_parsed": "35-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414824.1",
+   "isolate_group": "Prevotella intermedia|32-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11ee63f0414f6a9350727bf7fb4eec22",
+   "strain_parsed": "32-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414823.1",
+   "isolate_group": "Prevotella intermedia|6-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "KMY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ac07709078dfdf6d568e26b0110d895",
+   "strain_parsed": "6-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414822.1",
+   "isolate_group": "Prevotella intermedia|5-PIN",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3409b0d50b9f00dca98643c8b2789b08",
+   "strain_parsed": "5-PIN",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AF414821.1",
+   "isolate_group": "Prevotella intermedia|ATCC 25611",
+   "label": "Prevotella intermedia",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2e21d80cb6d97d55cf98335e5ee4251",
+   "strain_parsed": "ATCC 25611",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "GU561340.1",
+   "isolate_group": "Prevotella intermedia|GRG13",
+   "label": "Prevotella intermedia",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b2dc4d4284986e4fb24734731360e94",
+   "strain_parsed": "GRG13",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "GU561339.1",
+   "isolate_group": "Prevotella intermedia|AGU1",
+   "label": "Prevotella intermedia",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "97093ff44f629352bf58238fc32bb7cc",
+   "strain_parsed": "AGU1",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AY689226.1",
+   "isolate_group": "Prevotella intermedia|ChDC KB53",
+   "label": "Prevotella intermedia",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f92215a4c8c0ac188c751f9c817d919",
+   "strain_parsed": "ChDC KB53",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AY689225.1",
+   "isolate_group": "Prevotella intermedia|ChDC KB29",
+   "label": "Prevotella intermedia",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a70df9fb9eef10c4ab55189312093443",
+   "strain_parsed": "ChDC KB29",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AY689223.1",
+   "isolate_group": "Prevotella intermedia|ChDC KB18",
+   "label": "Prevotella intermedia",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b820e44a3e6ba57276b0af6099aabbf2",
+   "strain_parsed": "ChDC KB18",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AY689222.1",
+   "isolate_group": "Prevotella intermedia|ChDC KB14",
+   "label": "Prevotella intermedia",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc193437f67f4e9cbaf68ccc5b190198",
+   "strain_parsed": "ChDC KB14",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AY689221.1",
+   "isolate_group": "Prevotella intermedia|ChDC KB3",
+   "label": "Prevotella intermedia",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0dbd8317adac4a8f6bec22830f5f1c42",
+   "strain_parsed": "ChDC KB3",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "AY689220.1",
+   "isolate_group": "Prevotella intermedia|ChDC KB2",
+   "label": "Prevotella intermedia",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf770767099108a1b5e0c1767de1f486",
+   "strain_parsed": "ChDC KB2",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "FJ792535.1",
+   "isolate_group": "Prevotella intermedia|ATCC 25611",
+   "label": "Prevotella intermedia",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "028710aab06855271b8c1a432c43ebc2",
+   "strain_parsed": "ATCC 25611",
+   "strand": "+",
+   "taxid": "28131"
+  },
+  {
+   "accession": "L16468.1",
+   "isolate_group": "Prevotella intermedia|L16468.1",
+   "label": "Prevotella intermedia",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "MNRY",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "516cb686cb731c530afc21781b990d6c",
+   "strain_parsed": null,
+   "taxid": "28131"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28131.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28131",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

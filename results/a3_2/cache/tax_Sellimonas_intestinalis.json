@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.155181
+  ],
+  [
+   "infant_gut",
+   0.120259
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Sellimonas intestinalis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1653434"
+   ],
+   "term": "Sellimonas intestinalis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Sellimonas",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Sellimonas",
+    "rank": "genus",
+    "taxid": "1769710"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Clostridium sp. BR72"
+   ],
+   "Name": [
+    "Sellimonas intestinalis Seo et al. 2016",
+    "JCM 30749",
+    "JCM:30749",
+    "KCTC 15479",
+    "KCTC:15479",
+    "personal::BR72",
+    "strain BR72"
+   ]
+  },
+  "parent_taxid": "1769710",
+  "rank": "species",
+  "scientific_name": "Sellimonas intestinalis",
+  "taxid": "1653434"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1653434"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

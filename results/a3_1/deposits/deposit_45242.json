@@ -1,0 +1,342 @@
+{
+ "habitats": "oral",
+ "label": "Capnocytophaga granulosa",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Capnocytophaga granulosa",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW555275.1",
+   "isolate_group": "Capnocytophaga granulosa|KCOM 3622 (=ChDC P022-Td1)",
+   "label": "Capnocytophaga granulosa",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7bc102fee93ea0f4b4399f79c038323",
+   "strain_parsed": "KCOM 3622 (=ChDC P022-Td1)",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "MW485751.1",
+   "isolate_group": "Capnocytophaga granulosa|KCOM 3513 (=ChDC P021-Td1)",
+   "label": "Capnocytophaga granulosa",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d94420ed98ac8f7905d6dd6468e8bc8",
+   "strain_parsed": "KCOM 3513 (=ChDC P021-Td1)",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "MT509857.1",
+   "isolate_group": "Capnocytophaga granulosa|KCOM 3394 (=ChDC P012-Td2)",
+   "label": "Capnocytophaga granulosa",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e687656334e41586bca27cda3eb24edc",
+   "strain_parsed": "KCOM 3394 (=ChDC P012-Td2)",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "MT459295.1",
+   "isolate_group": "Capnocytophaga granulosa|KCOM 3246 (=JS352)",
+   "label": "Capnocytophaga granulosa",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7e41e0cc1816f9b2800da657780802a",
+   "strain_parsed": "KCOM 3246 (=JS352)",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "MT436769.1",
+   "isolate_group": "Capnocytophaga granulosa|KCOM 3200 (=JS307)",
+   "label": "Capnocytophaga granulosa",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36efb5b30e256b2675a90e0ae4c84322",
+   "strain_parsed": "KCOM 3200 (=JS307)",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "NR_119228.1",
+   "isolate_group": "Capnocytophaga granulosa|NR_119228.1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "10a21cff4c0111289efe457afc86f7c9",
+   "strain_parsed": null,
+   "taxid": "45242"
+  },
+  {
+   "accession": "NR_044777.1",
+   "isolate_group": "Capnocytophaga granulosa|B0611",
+   "label": "Capnocytophaga granulosa",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "824c23063552385917789f0544695401",
+   "strain_parsed": "B0611",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "LC037222.1",
+   "isolate_group": "Capnocytophaga granulosa|LC037222.1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a4def5584fdade95e8f0ff162a4f5d66",
+   "strain_parsed": null,
+   "taxid": "45242"
+  },
+  {
+   "accession": "LC019779.1",
+   "isolate_group": "Capnocytophaga granulosa|LC019779.1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "58399afaf416d255e6b2f96bf43e1230",
+   "strain_parsed": null,
+   "taxid": "45242"
+  },
+  {
+   "accession": "LC019781.1",
+   "isolate_group": "Capnocytophaga granulosa|LC019781.1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5fd7a478ea976e33e9f52d954c24afb9",
+   "strain_parsed": null,
+   "taxid": "45242"
+  },
+  {
+   "accession": "AB649273.1",
+   "isolate_group": "Capnocytophaga granulosa|AB649273.1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3a44758b7149f9246cce4c6a99c15973",
+   "strain_parsed": null,
+   "taxid": "45242"
+  },
+  {
+   "accession": "FJ823150.1",
+   "isolate_group": "Capnocytophaga granulosa|GiTC",
+   "label": "Capnocytophaga granulosa",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a903134bcf390b127ea3f95187a975bd",
+   "strain_parsed": "GiTC",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "GU561332.1",
+   "isolate_group": "Capnocytophaga granulosa|ST1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1232,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1232,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bebc32115fa92a680a45dd2f0cf9bd8",
+   "strain_parsed": "ST1",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "GU561331.1",
+   "isolate_group": "Capnocytophaga granulosa|MG1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c8fd5dc7e6dd88275b056c2e0aca075",
+   "strain_parsed": "MG1",
+   "strand": "+",
+   "taxid": "45242"
+  },
+  {
+   "accession": "U41347.1",
+   "isolate_group": "Capnocytophaga granulosa|U41347.1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "824c23063552385917789f0544695401",
+   "strain_parsed": null,
+   "taxid": "45242"
+  },
+  {
+   "accession": "U41348.1",
+   "isolate_group": "Capnocytophaga granulosa|U41348.1",
+   "label": "Capnocytophaga granulosa",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f30debb4d9fa9ace18d78721d8fcc758",
+   "strain_parsed": null,
+   "taxid": "45242"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_45242.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "45242",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

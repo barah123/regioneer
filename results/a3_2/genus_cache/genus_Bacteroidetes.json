@@ -1,0 +1,39 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "division": "Bacteria",
+   "phylum": "Bacteroidota",
+   "rank": "class",
+   "scientific_name": "Bacteroidia",
+   "taxid": "200643"
+  },
+  {
+   "division": "Bacteria",
+   "rank": "phylum",
+   "scientific_name": "Bacteroidota",
+   "taxid": "976"
+  }
+ ],
+ "family": null,
+ "genus": "Bacteroidetes",
+ "n_prokaryotic_candidates": 2,
+ "note": "resolved to rank class, not genus - no genus standing",
+ "order": null,
+ "phylum": null,
+ "rank": "class",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Bacteroidia",
+ "superseded": {
+  "family": null,
+  "note": "resolved to rank class, not genus",
+  "phylum": "Bacteroidota",
+  "rank": "class",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "200643"
+ },
+ "taxid": "200643"
+}

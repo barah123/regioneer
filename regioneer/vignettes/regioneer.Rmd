@@ -1,0 +1,62 @@
+---
+title: "Regioneer"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Regioneer}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+```
+
+## What this package answers
+
+Given a target species, a declared or habitat-supplied neighbour panel, and a set of assays
+you can actually run, Regioneer reports whether those organisms can be told apart at each
+assay, and refuses with a stated reason when the reference data is too thin to say.
+
+It is not a region recommender. Published region advice does not transport across habitats,
+because resolvability is collision-dominated and the neighbour set is habitat-determined.
+
+## Status
+
+This vignette is a skeleton created by activity A2.1. The engine is not implemented: every
+engine function stops and names the activity that will implement it.
+
+```{r}
+library(regioneer)
+cli_verbs()
+```
+
+## The unit attribute
+
+Every object the package returns carries a `unit` attribute naming its unit of analysis. This
+is standing check D11, enforced in code.
+
+```{r}
+p <- panel("Streptococcus mitis", c("Streptococcus oralis", "Streptococcus pneumoniae"))
+unit_of(p)
+print(p)
+```
+
+```{r}
+a <- assay("V4", "GTGYCAGCMGCCGCGGTAA", "GGACTACNVGGGTWTCTAAT")
+unit_of(a)
+```
+
+## Failure codes are values
+
+A missing amplicon is not an empty sequence. Dropping it inflates performance, so the four
+failure codes are first-class and a row must carry exactly one of an insert or a code.
+
+```{r}
+failure_codes()
+```
+
+```{r, error = TRUE}
+validate_observation(observation(data.frame(
+  genome = "G1", copy_id = "c1", assay = "V4",
+  insert = NA_character_, failure_code = NA_character_)))
+```

@@ -1,0 +1,111 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.131514
+  ],
+  [
+   "oral",
+   0.672112
+  ],
+  [
+   "skin",
+   0.257937
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus gordonii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1302"
+   ],
+   "term": "Streptococcus gordonii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus gordonii Kilian et al. 1989",
+    "ATCC 10558",
+    "ATCC:10558",
+    "BCCM/LMG:14518",
+    "CCUG 25608",
+    "CCUG 33482",
+    "CCUG 35801",
+    "CCUG:25608",
+    "CCUG:33482",
+    "CCUG:35801",
+    "CIP 105258",
+    "CIP:105258",
+    "DSM 6777",
+    "DSM:6777",
+    "JCM 12995",
+    "JCM:12995",
+    "LMG 14518",
+    "LMG:14518",
+    "NCTC 7865",
+    "NCTC:7865",
+    "personal::SK3",
+    "strain SK3"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus gordonii",
+  "taxid": "1302"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1302"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

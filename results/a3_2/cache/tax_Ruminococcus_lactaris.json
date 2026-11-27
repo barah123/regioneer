@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.462845
+  ],
+  [
+   "infant_gut",
+   0.117016
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Ruminococcus] lactaris",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Ruminococcus] lactaris"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "46228"
+   ],
+   "term": "Ruminococcus lactaris"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Mediterraneibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Mediterraneibacter",
+    "rank": "genus",
+    "taxid": "2316020"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Mediterraneibacter lactaris\" Togo et al. 2018",
+    "Ruminococcus lactaris Moore et al. 1976 (Approved Lists 1980)",
+    "ATCC 29176",
+    "ATCC:29176",
+    "VPI X6-29",
+    "VPI:X6-29",
+    "Eubacterium lactaris"
+   ],
+   "Synonym": [
+    "Mediterraneibacter lactaris",
+    "Ruminococcus lactaris"
+   ]
+  },
+  "parent_taxid": "2316020",
+  "rank": "species",
+  "scientific_name": "[Ruminococcus] lactaris",
+  "taxid": "46228"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "46228"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

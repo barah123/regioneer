@@ -1,0 +1,77 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_025144545.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2514454v1",
+   "biosample": "SAMN20222632",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988235215.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "JF-1C-12",
+   "biosample": "SAMEA123409853",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_042852945.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM4285294v1",
+   "biosample": "SAMD00759019",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988235245.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "JF-1C-11",
+   "biosample": "SAMEA123409852",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_000230275.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM23027v1",
+   "biosample": "SAMN02603738",
+   "n_16s": 3,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Acidaminococcus intestini",
+ "metadata_file": "meta_187327.json",
+ "n_16s": 15,
+ "n_16s_passing_6_4": 15,
+ "n_assemblies_declared": 5,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 5,
+ "n_assemblies_ok": 5,
+ "ncbi_name": "Acidaminococcus intestini",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_187327.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "187327",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

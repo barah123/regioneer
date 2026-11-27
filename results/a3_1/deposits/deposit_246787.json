@@ -1,0 +1,408 @@
+{
+ "habitats": "adult_gut",
+ "label": "Bacteroides cellulosilyticus",
+ "n_declared": 19,
+ "n_failed_batches": 0,
+ "n_fetched": 19,
+ "n_listed": 19,
+ "n_pdb_excluded": 0,
+ "n_seq": 19,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 18,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Bacteroides cellulosilyticus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ498089.1",
+   "isolate_group": "Bacteroides cellulosilyticus|SU16",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35ba0333bb040901d5b138e51493b700",
+   "strain_parsed": "SU16",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "PV960219.1",
+   "isolate_group": "Bacteroides cellulosilyticus|28571",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa7a323e1dd044b3d1fb6450cd6f73ce",
+   "strain_parsed": "28571",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "PP978106.1",
+   "isolate_group": "Bacteroides cellulosilyticus|CLA-SR-H013",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4aeef6c9899e7ac99287496149cce9a0",
+   "strain_parsed": "CLA-SR-H013",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "PP978020.1",
+   "isolate_group": "Bacteroides cellulosilyticus|CLA-JM-H2",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7bdd2ff439d75d71b2e972b638b3a49",
+   "strain_parsed": "CLA-JM-H2",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "PQ225921.1",
+   "isolate_group": "Bacteroides cellulosilyticus|C3-BN-3-73",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ddb3d18cc46807ed8e073fa53de5add5",
+   "strain_parsed": "C3-BN-3-73",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "PQ225917.1",
+   "isolate_group": "Bacteroides cellulosilyticus|C3-BN-3-63",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3b87a7b9e8070a43abf5ac7fa14d7b9",
+   "strain_parsed": "C3-BN-3-63",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "PQ225899.1",
+   "isolate_group": "Bacteroides cellulosilyticus|C3-N-0-1-68",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e054ae8dee138a4f8082e1f4717bd4bc",
+   "strain_parsed": "C3-N-0-1-68",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "PQ225881.1",
+   "isolate_group": "Bacteroides cellulosilyticus|C3-N-0-2-13",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a084072bd33b307dae93161bb744da2f",
+   "strain_parsed": "C3-N-0-2-13",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "MT448902.1",
+   "isolate_group": "Bacteroides cellulosilyticus|BCELL1",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62372512c7c7b9ce895a2a4b9c84b6cb",
+   "strain_parsed": "BCELL1",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "OR945891.1",
+   "isolate_group": "Bacteroides cellulosilyticus|V4821",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8aa4a1bb6a24c1e92745cec07fde1a53",
+   "strain_parsed": "V4821",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "OQ645444.1",
+   "isolate_group": "Bacteroides cellulosilyticus|807",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1307,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1307,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30f5fcc84a88eb40cb0bb4e3f96b9444",
+   "strain_parsed": "807",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "OP690569.1",
+   "isolate_group": "Bacteroides cellulosilyticus|UO.H1028",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c52a9a66dfaffe9423f2e074e6175403",
+   "strain_parsed": "UO.H1028",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "OP690568.1",
+   "isolate_group": "Bacteroides cellulosilyticus|UO.H1027",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b955c4527095676a1baf8936692251b",
+   "strain_parsed": "UO.H1027",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "OK510348.1",
+   "isolate_group": "Bacteroides cellulosilyticus|CLA-AA-H214",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa3f38d1ad538df1554282e929cbb00c",
+   "strain_parsed": "CLA-AA-H214",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "MZ310641.1",
+   "isolate_group": "Bacteroides cellulosilyticus|N101",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08f13d81b9719fe41fb737c5ff72b88f",
+   "strain_parsed": "N101",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "MT902964.1",
+   "isolate_group": "Bacteroides cellulosilyticus|CP-GAM-D15-39",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a04ace4a67a51363817308ea4762d605",
+   "strain_parsed": "CP-GAM-D15-39",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "NR_112933.1",
+   "isolate_group": "Bacteroides cellulosilyticus|JCM 15632",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd4eb225b97d59ffef4dd47b1d9d5ab3",
+   "strain_parsed": "JCM 15632",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "NR_042203.1",
+   "isolate_group": "Bacteroides cellulosilyticus|CRE21",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34a8517887379b6f3a7e2a449c7acdd7",
+   "strain_parsed": "CRE21",
+   "strand": "+",
+   "taxid": "246787"
+  },
+  {
+   "accession": "AB510698.1",
+   "isolate_group": "Bacteroides cellulosilyticus|AB510698.1",
+   "label": "Bacteroides cellulosilyticus",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dd4eb225b97d59ffef4dd47b1d9d5ab3",
+   "strain_parsed": null,
+   "taxid": "246787"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_246787.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "246787",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

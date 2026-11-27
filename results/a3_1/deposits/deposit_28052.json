@@ -1,0 +1,247 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Lachnospira pectinoschiza",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Lachnospira pectinoschiza",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT903136.1",
+   "isolate_group": "Lachnospira pectinoschiza|1AT-D10-75",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "750d9ff757cfdab1a272033171405cdc",
+   "strain_parsed": "1AT-D10-75",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "NR_118667.1",
+   "isolate_group": "Lachnospira pectinoschiza|150-1",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "df3e9bdc6134341c6e06f2688d1badfe",
+   "strain_parsed": "150-1",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY699283.1",
+   "isolate_group": "Lachnospira pectinoschiza|M56",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a1c6fec80a58be6b4177a2241ddce92",
+   "strain_parsed": "M56",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY699282.1",
+   "isolate_group": "Lachnospira pectinoschiza|M41",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a345ddcc63c304ebb338ef7ee453bd66",
+   "strain_parsed": "M41",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY699281.1",
+   "isolate_group": "Lachnospira pectinoschiza|M46",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cef7bd2242067a72b252b60d21c9575",
+   "strain_parsed": "M46",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY699280.1",
+   "isolate_group": "Lachnospira pectinoschiza|M59",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "272645b212e9475174d6173caf38dbb9",
+   "strain_parsed": "M59",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY699279.1",
+   "isolate_group": "Lachnospira pectinoschiza|M83",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e751d16bb0fd594059175d24a7958138",
+   "strain_parsed": "M83",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY699278.1",
+   "isolate_group": "Lachnospira pectinoschiza|M60",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a66b41abc9c2d3731724342f8e4a64f2",
+   "strain_parsed": "M60",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY699277.1",
+   "isolate_group": "Lachnospira pectinoschiza|M81",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b570d12fdf127e22e4ff2a9100b3ef91",
+   "strain_parsed": "M81",
+   "strand": "+",
+   "taxid": "28052"
+  },
+  {
+   "accession": "AY169414.1",
+   "isolate_group": "Lachnospira pectinoschiza|AY169414.1",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e9e63ef37d0f39b45603be3b206fd1ac",
+   "strain_parsed": null,
+   "taxid": "28052"
+  },
+  {
+   "accession": "L14675.1",
+   "isolate_group": "Lachnospira pectinoschiza|L14675.1",
+   "label": "Lachnospira pectinoschiza",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "566fc1e32f80cd460eb20acce72b04f9",
+   "strain_parsed": null,
+   "taxid": "28052"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28052.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28052",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

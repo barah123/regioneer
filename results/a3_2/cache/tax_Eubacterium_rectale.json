@@ -1,0 +1,136 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.858063
+  ],
+  [
+   "infant_gut",
+   0.243014
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Eubacterium] rectale",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Eubacterium] rectale"
+  },
+  {
+   "count": 0,
+   "form": "brackets_removed",
+   "idlist": [],
+   "term": "Eubacterium rectale"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "39491"
+   ],
+   "reason": "",
+   "term": "[Eubacterium] rectale"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Agathobacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Agathobacter",
+    "rank": "genus",
+    "taxid": "1766253"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "s__Roseburia rectalis"
+   ],
+   "Name": [
+    "\"Pseudobacterium rectale\" (Hauduroy et al. 1937) Krasil'nikov 1949",
+    "Agathobacter rectalis (Hauduroy et al. 1937) Rosero et al. 2016",
+    "ATCC 25578",
+    "ATCC 33656",
+    "ATCC:25578(dead)",
+    "ATCC:33656",
+    "CIP 105953",
+    "CIP-105953",
+    "CIP105953",
+    "CIP:105953",
+    "CIP:105953",
+    "DSM 17629",
+    "DSM-17629",
+    "DSM17629",
+    "DSM:17629",
+    "DSM:17629",
+    "NCIMB 14373",
+    "NCIMB-14373",
+    "NCIMB14373",
+    "NCIMB:14373",
+    "NCIMB:14373",
+    "VPI 0989",
+    "VPI 0990",
+    "VPI-0989",
+    "VPI0989",
+    "VPI:0989",
+    "VPI:0989(dead)",
+    "VPI:0990",
+    "personal::A1-86",
+    "strain A1-86"
+   ],
+   "Synonym": [
+    "Eubacterium rectale (Hauduroy et al. 1937) Pre\u0301vot 1938 (Approved Lists 1980)",
+    "Pseudobacterium rectale"
+   ]
+  },
+  "parent_taxid": "1766253",
+  "rank": "species",
+  "scientific_name": "Agathobacter rectalis",
+  "taxid": "39491"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39491"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

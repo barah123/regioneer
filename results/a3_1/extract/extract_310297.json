@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_988231925.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "AF24-15AC",
+   "biosample": "SAMEA123409548",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988239495.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "RSZYD15090838_A",
+   "biosample": "SAMEA123410313",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988235725.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "IF3HA05007",
+   "biosample": "SAMEA123409833",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Phocaeicola plebeius",
+ "metadata_file": "meta_310297.json",
+ "n_16s": 18,
+ "n_16s_passing_6_4": 18,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Phocaeicola plebeius",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_310297.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "310297",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

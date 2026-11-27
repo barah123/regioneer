@@ -1,0 +1,404 @@
+{
+ "habitats": "oral",
+ "label": "Capnocytophaga gingivalis",
+ "n_declared": 19,
+ "n_failed_batches": 0,
+ "n_fetched": 19,
+ "n_listed": 19,
+ "n_pdb_excluded": 0,
+ "n_seq": 19,
+ "n_seq_passing_6_4_evaluated_dimensions": 17,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Capnocytophaga gingivalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV776611.1",
+   "isolate_group": "Capnocytophaga gingivalis|CCUG 13156",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f71b821f95c4665d03c7bc6aac57c64",
+   "strain_parsed": "CCUG 13156",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "PV776409.1",
+   "isolate_group": "Capnocytophaga gingivalis|CCUG 13095",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf093259dd54c67f3bb8d2a4a42ea3b6",
+   "strain_parsed": "CCUG 13095",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MW581847.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3722 (= JS586)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a414e43feb0bb29a912dde4e0ddcd9ec",
+   "strain_parsed": "KCOM 3722 (= JS586)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MW555440.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3637 (=JS515)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1553d13283126263e9b917bc5d18a0d8",
+   "strain_parsed": "KCOM 3637 (=JS515)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MW555243.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3619 (=ChDC P022-Pg1)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8db9665bd9fb57b2aca70d15ffd2c1f",
+   "strain_parsed": "KCOM 3619 (=ChDC P022-Pg1)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MW527370.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3540 (=JS452)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4f4ac1d6eb7cbb5ada5ccf419b3803d",
+   "strain_parsed": "KCOM 3540 (=JS452)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MT525343.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3416 (=JS384)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be69a71c3c6df026bf6ff158d4711139",
+   "strain_parsed": "KCOM 3416 (=JS384)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MT505516.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3362 (=ChDC P009-Tf3)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f5cb0e3f412770b8281f40a9886ac9e",
+   "strain_parsed": "KCOM 3362 (=ChDC P009-Tf3)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MT436771.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3197 (=JS304)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9dd8de4d430f1c8ecc83067ed21f3eda",
+   "strain_parsed": "KCOM 3197 (=JS304)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "MT299748.1",
+   "isolate_group": "Capnocytophaga gingivalis|KCOM 3117 (=JS224)",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "608739f90d47bcfa1474f1004ac7a20b",
+   "strain_parsed": "KCOM 3117 (=JS224)",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "NR_113368.1",
+   "isolate_group": "Capnocytophaga gingivalis|JCM 12953",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0da5cfbb1c1597baa39a80de34265345",
+   "strain_parsed": "JCM 12953",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "NR_026094.1",
+   "isolate_group": "Capnocytophaga gingivalis|ATCC 33624",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e6fc8d1bc08f396eb632182feb4a32f",
+   "strain_parsed": "ATCC 33624",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "AB638448.1",
+   "isolate_group": "Capnocytophaga gingivalis|AB638448.1",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0da5cfbb1c1597baa39a80de34265345",
+   "strain_parsed": null,
+   "taxid": "1017"
+  },
+  {
+   "accession": "GU561334.1",
+   "isolate_group": "Capnocytophaga gingivalis|TG20",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fee4cf10334b21db4ae2f5cd2f36bc26",
+   "strain_parsed": "TG20",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "GU561333.1",
+   "isolate_group": "Capnocytophaga gingivalis|GumJ10",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aafe7a00dd516c38170e3e0eba8fea96",
+   "strain_parsed": "GumJ10",
+   "strand": "+",
+   "taxid": "1017"
+  },
+  {
+   "accession": "AF543295.1",
+   "isolate_group": "Capnocytophaga gingivalis|AF543295.1",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e0c8074a61e766c9f27c1711d5049e2e",
+   "strain_parsed": null,
+   "taxid": "1017"
+  },
+  {
+   "accession": "U41346.1",
+   "isolate_group": "Capnocytophaga gingivalis|U41346.1",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6574ccb25d527a8f4748dcc71904943c",
+   "strain_parsed": null,
+   "taxid": "1017"
+  },
+  {
+   "accession": "X67608.1",
+   "isolate_group": "Capnocytophaga gingivalis|X67608.1",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9e6fc8d1bc08f396eb632182feb4a32f",
+   "strain_parsed": null,
+   "taxid": "1017"
+  },
+  {
+   "accession": "L14639.1",
+   "isolate_group": "Capnocytophaga gingivalis|L14639.1",
+   "label": "Capnocytophaga gingivalis",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "40a04db1174e733c3c389d55901c8e44",
+   "strain_parsed": null,
+   "taxid": "1017"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1017.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1017",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

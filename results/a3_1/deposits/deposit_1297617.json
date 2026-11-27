@@ -1,0 +1,227 @@
+{
+ "habitats": "adult_gut",
+ "label": "Intestinimonas butyriciproducens",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Intestinimonas butyriciproducens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OP542471.1",
+   "isolate_group": "Intestinimonas butyriciproducens|CM9",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a893c1cd6c6c62f599af257d1044c7c6",
+   "strain_parsed": "CM9",
+   "strand": "+",
+   "taxid": "1297617"
+  },
+  {
+   "accession": "MZ310684.1",
+   "isolate_group": "Intestinimonas butyriciproducens|O-10",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2f4de935e7677dd60a0f781ff37ddd2",
+   "strain_parsed": "O-10",
+   "strand": "+",
+   "taxid": "1297617"
+  },
+  {
+   "accession": "MT903146.1",
+   "isolate_group": "Intestinimonas butyriciproducens|5-CP1-AT-SP3-D3-26",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c858f458499044fccac584f530f3257",
+   "strain_parsed": "5-CP1-AT-SP3-D3-26",
+   "strand": "+",
+   "taxid": "1297617"
+  },
+  {
+   "accession": "LC515551.1",
+   "isolate_group": "Intestinimonas butyriciproducens|LC515551.1",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ea0362475817818f088d3d65cf78c291",
+   "strain_parsed": null,
+   "taxid": "1297617"
+  },
+  {
+   "accession": "MN537471.1",
+   "isolate_group": "Intestinimonas butyriciproducens|DSM 104946",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6aed7947ac880103335b74c51c80552",
+   "strain_parsed": "DSM 104946",
+   "strand": "+",
+   "taxid": "1297617"
+  },
+  {
+   "accession": "NR_118554.1",
+   "isolate_group": "Intestinimonas butyriciproducens|SRB-521-5-I",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af69245ea7f9e3391d88b626eb599439",
+   "strain_parsed": "SRB-521-5-I",
+   "strand": "+",
+   "taxid": "1297617"
+  },
+  {
+   "accession": "MH282453.1",
+   "isolate_group": "Intestinimonas butyriciproducens|35Y26",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "286942ab29ef06b79686ac91022abe0f",
+   "strain_parsed": "35Y26",
+   "strand": "+",
+   "taxid": "1297617"
+  },
+  {
+   "accession": "JX101685.1",
+   "isolate_group": "Intestinimonas butyriciproducens|JX101685.1",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "24216297c1c7ffe05ceb6298ba2cffcc",
+   "strain_parsed": null,
+   "taxid": "1297617"
+  },
+  {
+   "accession": "JX273469.1",
+   "isolate_group": "Intestinimonas butyriciproducens|AF211",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "891b605b6f76fd31d066914e918220df",
+   "strain_parsed": "AF211",
+   "strand": "+",
+   "taxid": "1297617"
+  },
+  {
+   "accession": "KC311367.1",
+   "isolate_group": "Intestinimonas butyriciproducens|SRB-521-5-I",
+   "label": "Intestinimonas butyriciproducens",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af69245ea7f9e3391d88b626eb599439",
+   "strain_parsed": "SRB-521-5-I",
+   "strand": "+",
+   "taxid": "1297617"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1297617.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1297617",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

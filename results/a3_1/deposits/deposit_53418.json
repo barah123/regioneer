@@ -1,0 +1,259 @@
+{
+ "habitats": "oral",
+ "label": "Treponema lecithinolyticum",
+ "n_declared": 12,
+ "n_failed_batches": 0,
+ "n_fetched": 12,
+ "n_listed": 12,
+ "n_pdb_excluded": 0,
+ "n_seq": 12,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Treponema lecithinolyticum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_114699.1",
+   "isolate_group": "Treponema lecithinolyticum|PFB4G",
+   "label": "Treponema lecithinolyticum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d1f34d652417f58a8c435c97289bd37",
+   "strain_parsed": "PFB4G",
+   "strand": "+",
+   "taxid": "53418"
+  },
+  {
+   "accession": "NR_026247.1",
+   "isolate_group": "Treponema lecithinolyticum|OMZ 684",
+   "label": "Treponema lecithinolyticum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d1f34d652417f58a8c435c97289bd37",
+   "strain_parsed": "OMZ 684",
+   "strand": "+",
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420641.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420641.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f3237b260d6a38d04f9faf04a8785072",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420640.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420640.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "df5b0384928a46b723d1d4579d46b97a",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420639.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420639.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "68cafbc0d8d7cb514a802d1497cf8909",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420638.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420638.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "475f5d281088736905b36c507058ddda",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420637.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420637.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "280c536e74313de595f481b89bdf34f5",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420636.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420636.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d881001d0f49a4b34557c5515ae4cb6e",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420635.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420635.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "582bc94807060363cdbb1842be154c56",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420634.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420634.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "df5b0384928a46b723d1d4579d46b97a",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420631.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420631.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "291b21fbcf892bf8b81534b9e5f14eb0",
+   "strain_parsed": null,
+   "taxid": "53418"
+  },
+  {
+   "accession": "GU420630.1",
+   "isolate_group": "Treponema lecithinolyticum|GU420630.1",
+   "label": "Treponema lecithinolyticum",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3061f06ff706e7f4c631c2d548ec6e19",
+   "strain_parsed": null,
+   "taxid": "53418"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_53418.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "53418",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

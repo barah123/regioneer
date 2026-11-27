@@ -1,0 +1,185 @@
+{
+ "habitats": "oral;skin",
+ "label": "Porphyromonas somerae",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Porphyromonas somerae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ763949.1",
+   "isolate_group": "Porphyromonas somerae|PQ763949.1",
+   "label": "Porphyromonas somerae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "348d597461bf6002b36a7a01cd61353a",
+   "strain_parsed": null,
+   "taxid": "322095"
+  },
+  {
+   "accession": "PQ222912.1",
+   "isolate_group": "Porphyromonas somerae|D22-N-11-75",
+   "label": "Porphyromonas somerae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfbf55981f1bc45747fc932a5702d789",
+   "strain_parsed": "D22-N-11-75",
+   "strand": "+",
+   "taxid": "322095"
+  },
+  {
+   "accession": "PQ222903.1",
+   "isolate_group": "Porphyromonas somerae|D22-N-7-85",
+   "label": "Porphyromonas somerae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff606306b1af2706e4df485a216998fa",
+   "strain_parsed": "D22-N-7-85",
+   "strand": "+",
+   "taxid": "322095"
+  },
+  {
+   "accession": "NR_113090.1",
+   "isolate_group": "Porphyromonas somerae|JCM 13867",
+   "label": "Porphyromonas somerae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c512cab2aab9f1a79b7854c28f0087ee",
+   "strain_parsed": "JCM 13867",
+   "strand": "+",
+   "taxid": "322095"
+  },
+  {
+   "accession": "NR_043312.1",
+   "isolate_group": "Porphyromonas somerae|NR_043312.1",
+   "label": "Porphyromonas somerae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "348d597461bf6002b36a7a01cd61353a",
+   "strain_parsed": null,
+   "taxid": "322095"
+  },
+  {
+   "accession": "KP192301.1",
+   "isolate_group": "Porphyromonas somerae|KA00683",
+   "label": "Porphyromonas somerae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "faf968825bbcc34d5c41c6ec6f8d33b4",
+   "strain_parsed": "KA00683",
+   "strand": "+",
+   "taxid": "322095"
+  },
+  {
+   "accession": "AB547667.1",
+   "isolate_group": "Porphyromonas somerae|AB547667.1",
+   "label": "Porphyromonas somerae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c512cab2aab9f1a79b7854c28f0087ee",
+   "strain_parsed": null,
+   "taxid": "322095"
+  },
+  {
+   "accession": "AY968205.1",
+   "isolate_group": "Porphyromonas somerae|AY968205.1",
+   "label": "Porphyromonas somerae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "348d597461bf6002b36a7a01cd61353a",
+   "strain_parsed": null,
+   "taxid": "322095"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_322095.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "322095",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

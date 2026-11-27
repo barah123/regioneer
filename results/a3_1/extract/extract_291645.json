@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_019930665.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1993066v1",
+   "biosample": "SAMN20888878",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_055391565.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5539156v1",
+   "biosample": "SAMD01611112",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988231235.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "AF120-3-104",
+   "biosample": "SAMEA123409472",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Bacteroides nordii",
+ "metadata_file": "meta_291645.json",
+ "n_16s": 15,
+ "n_16s_passing_6_4": 15,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Bacteroides nordii",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_291645.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "291645",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

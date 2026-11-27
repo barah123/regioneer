@@ -1,0 +1,188 @@
+{
+ "habitats": "oral",
+ "label": "Fusobacterium periodonticum",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Fusobacterium periodonticum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_117839.1",
+   "isolate_group": "Fusobacterium periodonticum|ATCC 33693",
+   "label": "Fusobacterium periodonticum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bd3a33ac87075c07fb02566159e71e2",
+   "strain_parsed": "ATCC 33693",
+   "strand": "+",
+   "taxid": "860"
+  },
+  {
+   "accession": "NR_117292.1",
+   "isolate_group": "Fusobacterium periodonticum|ATCC 33693",
+   "label": "Fusobacterium periodonticum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9b38ceaf1868fc0ddc693bd84e5a025",
+   "strain_parsed": "ATCC 33693",
+   "strand": "+",
+   "taxid": "860"
+  },
+  {
+   "accession": "NR_026085.1",
+   "isolate_group": "Fusobacterium periodonticum|EK1-15",
+   "label": "Fusobacterium periodonticum",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "37f7474d0b5bf56e44ff00e510045113",
+   "strain_parsed": "EK1-15",
+   "strand": "+",
+   "taxid": "860"
+  },
+  {
+   "accession": "AB910749.1",
+   "isolate_group": "Fusobacterium periodonticum|AB910749.1",
+   "label": "Fusobacterium periodonticum",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "027816a716fd8bfe39d89caf254c1913",
+   "strain_parsed": null,
+   "taxid": "860"
+  },
+  {
+   "accession": "HM347071.1",
+   "isolate_group": "Fusobacterium periodonticum|ATCC 33693",
+   "label": "Fusobacterium periodonticum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bd3a33ac87075c07fb02566159e71e2",
+   "strain_parsed": "ATCC 33693",
+   "strand": "+",
+   "taxid": "860"
+  },
+  {
+   "accession": "HM347058.1",
+   "isolate_group": "Fusobacterium periodonticum|WAL 10061",
+   "label": "Fusobacterium periodonticum",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "269db03dea19fdd1ec0838b611b0c54c",
+   "strain_parsed": "WAL 10061",
+   "strand": "+",
+   "taxid": "860"
+  },
+  {
+   "accession": "GQ301043.1",
+   "isolate_group": "Fusobacterium periodonticum|ATCC 33693",
+   "label": "Fusobacterium periodonticum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9b38ceaf1868fc0ddc693bd84e5a025",
+   "strain_parsed": "ATCC 33693",
+   "strand": "+",
+   "taxid": "860"
+  },
+  {
+   "accession": "GU561359.1",
+   "isolate_group": "Fusobacterium periodonticum|H1_18",
+   "label": "Fusobacterium periodonticum",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "480cb80c2b9d36302bce86bb093848f0",
+   "strain_parsed": "H1_18",
+   "strand": "+",
+   "taxid": "860"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_860.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "860",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

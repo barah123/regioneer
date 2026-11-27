@@ -1,0 +1,109 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Gemmiger formicilis",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Gemmiger formicilis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977934.1",
+   "isolate_group": "Gemmiger formicilis|CLA-AA-H284",
+   "label": "Gemmiger formicilis",
+   "length": 1305,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1305,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c70a07de45985ca85b64eaf2c284dfb",
+   "strain_parsed": "CLA-AA-H284",
+   "strand": "+",
+   "taxid": "745368"
+  },
+  {
+   "accession": "MT903192.1",
+   "isolate_group": "Gemmiger formicilis|FAB_D4_2",
+   "label": "Gemmiger formicilis",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d584e49d520aa68fe9a7739303706480",
+   "strain_parsed": "FAB_D4_2",
+   "strand": "+",
+   "taxid": "745368"
+  },
+  {
+   "accession": "NR_104846.1",
+   "isolate_group": "Gemmiger formicilis|X2-56",
+   "label": "Gemmiger formicilis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "426374cafbf796f074c0ad35fe1a1f7c",
+   "strain_parsed": "X2-56",
+   "strand": "+",
+   "taxid": "745368"
+  },
+  {
+   "accession": "GU562446.1",
+   "isolate_group": "Gemmiger formicilis|ATCC 27749",
+   "label": "Gemmiger formicilis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "426374cafbf796f074c0ad35fe1a1f7c",
+   "strain_parsed": "ATCC 27749",
+   "strand": "+",
+   "taxid": "745368"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_745368.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "745368",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

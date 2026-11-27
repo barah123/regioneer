@@ -1,0 +1,168 @@
+{
+ "habitats": "adult_gut",
+ "label": "Parabacteroides johnsonii",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Parabacteroides johnsonii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978097.1",
+   "isolate_group": "Parabacteroides johnsonii|CLA-SR-H003",
+   "label": "Parabacteroides johnsonii",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "154e2a8ee5130dc49e09e2176fe32003",
+   "strain_parsed": "CLA-SR-H003",
+   "strand": "+",
+   "taxid": "387661"
+  },
+  {
+   "accession": "PQ223345.1",
+   "isolate_group": "Parabacteroides johnsonii|D15-N-30-11",
+   "label": "Parabacteroides johnsonii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01333bc73784e4cbc959e60bde867dee",
+   "strain_parsed": "D15-N-30-11",
+   "strand": "+",
+   "taxid": "387661"
+  },
+  {
+   "accession": "PP512859.1",
+   "isolate_group": "Parabacteroides johnsonii|27-258",
+   "label": "Parabacteroides johnsonii",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14259b3497bfb3a4905420e6c9ed0d61",
+   "strain_parsed": "27-258",
+   "strand": "+",
+   "taxid": "387661"
+  },
+  {
+   "accession": "MT902994.1",
+   "isolate_group": "Parabacteroides johnsonii|3_CP_F_D5_66.mj",
+   "label": "Parabacteroides johnsonii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1cdba4adaa57b9373efa1517bdc54ea3",
+   "strain_parsed": "3_CP_F_D5_66.mj",
+   "strand": "+",
+   "taxid": "387661"
+  },
+  {
+   "accession": "MK743930.1",
+   "isolate_group": "Parabacteroides johnsonii|DM-PJ29",
+   "label": "Parabacteroides johnsonii",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a014370c84022bd23cf7545aa81b58e2",
+   "strain_parsed": "DM-PJ29",
+   "strand": "+",
+   "taxid": "387661"
+  },
+  {
+   "accession": "NR_041464.1",
+   "isolate_group": "Parabacteroides johnsonii|M-165",
+   "label": "Parabacteroides johnsonii",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "900a5bf14a66f7a39f08d151e6e51083",
+   "strain_parsed": "M-165",
+   "strand": "+",
+   "taxid": "387661"
+  },
+  {
+   "accession": "AB261128.1",
+   "isolate_group": "Parabacteroides johnsonii|AB261128.1",
+   "label": "Parabacteroides johnsonii",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "900a5bf14a66f7a39f08d151e6e51083",
+   "strain_parsed": null,
+   "taxid": "387661"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_387661.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "387661",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

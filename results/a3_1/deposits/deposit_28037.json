@@ -1,0 +1,5019 @@
+{
+ "habitats": "adult_gut;infant_gut;oral;skin",
+ "label": "Streptococcus mitis",
+ "n_declared": 250,
+ "n_failed_batches": 0,
+ "n_fetched": 250,
+ "n_listed": 250,
+ "n_pdb_excluded": 0,
+ "n_seq": 250,
+ "n_seq_passing_6_4_evaluated_dimensions": 227,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 240,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Streptococcus mitis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX420573.1",
+   "isolate_group": "Streptococcus mitis|26248",
+   "label": "Streptococcus mitis",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "318e2b1dd3a1c74d46b3a29de4b728d6",
+   "strain_parsed": "26248",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX420561.1",
+   "isolate_group": "Streptococcus mitis|26013",
+   "label": "Streptococcus mitis",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86e808df14172a8fc5dc34ae2d30b177",
+   "strain_parsed": "26013",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX420553.1",
+   "isolate_group": "Streptococcus mitis|25820",
+   "label": "Streptococcus mitis",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a631c9f413fd20c83cc25774d82b985",
+   "strain_parsed": "25820",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419761.1",
+   "isolate_group": "Streptococcus mitis|30157",
+   "label": "Streptococcus mitis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b88a1f3e353361c7f27b79d737aec95",
+   "strain_parsed": "30157",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419702.1",
+   "isolate_group": "Streptococcus mitis|30098",
+   "label": "Streptococcus mitis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c59519a3a10ade51e98b6de165bc4fc",
+   "strain_parsed": "30098",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419632.1",
+   "isolate_group": "Streptococcus mitis|30028",
+   "label": "Streptococcus mitis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c02544da7350e8a24fdfd774c0214b3",
+   "strain_parsed": "30028",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419618.1",
+   "isolate_group": "Streptococcus mitis|30014",
+   "label": "Streptococcus mitis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a40ad59db5d19debe9e2b88a0da094e6",
+   "strain_parsed": "30014",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419616.1",
+   "isolate_group": "Streptococcus mitis|30012",
+   "label": "Streptococcus mitis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a5a564c48259c900e42747a802b6c97",
+   "strain_parsed": "30012",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419611.1",
+   "isolate_group": "Streptococcus mitis|30007",
+   "label": "Streptococcus mitis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "466b5405f6681cfd188d352b5529c524",
+   "strain_parsed": "30007",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419601.1",
+   "isolate_group": "Streptococcus mitis|29997",
+   "label": "Streptococcus mitis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "698484b07f294acd4ecf79076133b0b5",
+   "strain_parsed": "29997",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419567.1",
+   "isolate_group": "Streptococcus mitis|29963",
+   "label": "Streptococcus mitis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "baa9217db87358674b733b3e0410152c",
+   "strain_parsed": "29963",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PX419560.1",
+   "isolate_group": "Streptococcus mitis|29956",
+   "label": "Streptococcus mitis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ee3c051c94ff979370df7ed832569e5",
+   "strain_parsed": "29956",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV954031.1",
+   "isolate_group": "Streptococcus mitis|27662",
+   "label": "Streptococcus mitis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "198725a9b0cc2a4199700b19a3915b50",
+   "strain_parsed": "27662",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV765549.1",
+   "isolate_group": "Streptococcus mitis|BEB7",
+   "label": "Streptococcus mitis",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b8ce44824fff6643b44370135605065",
+   "strain_parsed": "BEB7",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV602327.1",
+   "isolate_group": "Streptococcus mitis|EL7_907R",
+   "label": "Streptococcus mitis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61feed6d138679c950601f5134b9feca",
+   "strain_parsed": "EL7_907R",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "NR_199545.1",
+   "isolate_group": "Streptococcus mitis|SK608",
+   "label": "Streptococcus mitis",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "465df2b44f420054524b2df0b5de9f91",
+   "strain_parsed": "SK608",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PP270279.1",
+   "isolate_group": "Streptococcus mitis|SK608",
+   "label": "Streptococcus mitis",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "465df2b44f420054524b2df0b5de9f91",
+   "strain_parsed": "SK608",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV383166.1",
+   "isolate_group": "Streptococcus mitis|N8",
+   "label": "Streptococcus mitis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "369ebb39202374f67239422e2d591055",
+   "strain_parsed": "N8",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270839.1",
+   "isolate_group": "Streptococcus mitis|26635",
+   "label": "Streptococcus mitis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "827077a62d953f3afc1c6f910d523b72",
+   "strain_parsed": "26635",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270731.1",
+   "isolate_group": "Streptococcus mitis|26474",
+   "label": "Streptococcus mitis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d32d9d1bc6e0b3f07d361dee159d73f",
+   "strain_parsed": "26474",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270701.1",
+   "isolate_group": "Streptococcus mitis|26423",
+   "label": "Streptococcus mitis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edc0232880ae94dd7bfb500518df642c",
+   "strain_parsed": "26423",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270685.1",
+   "isolate_group": "Streptococcus mitis|26401",
+   "label": "Streptococcus mitis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2cb402d98a7391e7c5950cc37e50ee0",
+   "strain_parsed": "26401",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270684.1",
+   "isolate_group": "Streptococcus mitis|26400",
+   "label": "Streptococcus mitis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5be559970079f154b2280bdbb00dbcef",
+   "strain_parsed": "26400",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270667.1",
+   "isolate_group": "Streptococcus mitis|26376",
+   "label": "Streptococcus mitis",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a8aa20a5fecc9848aa462ba2d8c662b",
+   "strain_parsed": "26376",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270660.1",
+   "isolate_group": "Streptococcus mitis|26368",
+   "label": "Streptococcus mitis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a908802789434f47399173514f4b2db",
+   "strain_parsed": "26368",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270657.1",
+   "isolate_group": "Streptococcus mitis|26365",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dce4d4e80c9d341f0e4dcf2882fdd8e",
+   "strain_parsed": "26365",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270566.1",
+   "isolate_group": "Streptococcus mitis|26235",
+   "label": "Streptococcus mitis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "861bfefbc90961a04f645a0ad0e6fe73",
+   "strain_parsed": "26235",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270564.1",
+   "isolate_group": "Streptococcus mitis|26233",
+   "label": "Streptococcus mitis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ca09df55c2ff6932448c8274219df76",
+   "strain_parsed": "26233",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270552.1",
+   "isolate_group": "Streptococcus mitis|26216",
+   "label": "Streptococcus mitis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03a266caf4d4d3f87f07a3d0b0f7174f",
+   "strain_parsed": "26216",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270549.1",
+   "isolate_group": "Streptococcus mitis|26212",
+   "label": "Streptococcus mitis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92b57d59bddf2e6dfd15374f065ab9b7",
+   "strain_parsed": "26212",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270547.1",
+   "isolate_group": "Streptococcus mitis|26210",
+   "label": "Streptococcus mitis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92b57d59bddf2e6dfd15374f065ab9b7",
+   "strain_parsed": "26210",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270546.1",
+   "isolate_group": "Streptococcus mitis|26209",
+   "label": "Streptococcus mitis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e16a1d7613ef47daa929b743cd7f249c",
+   "strain_parsed": "26209",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270545.1",
+   "isolate_group": "Streptococcus mitis|26208",
+   "label": "Streptococcus mitis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b3e82ebbd23a0bfa0adb58d46d62e209",
+   "strain_parsed": "26208",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270505.1",
+   "isolate_group": "Streptococcus mitis|26067",
+   "label": "Streptococcus mitis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b16f3cb2b08a0ceaa85a96b5c77df30",
+   "strain_parsed": "26067",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV270493.1",
+   "isolate_group": "Streptococcus mitis|26052",
+   "label": "Streptococcus mitis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57553e9ec203981adf8f8dc99b84eeab",
+   "strain_parsed": "26052",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PV040823.1",
+   "isolate_group": "Streptococcus mitis|NCTC12261",
+   "label": "Streptococcus mitis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "130f8a115082b669b07491900db93870",
+   "strain_parsed": "NCTC12261",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PQ788189.1",
+   "isolate_group": "Streptococcus mitis|NS51 1",
+   "label": "Streptococcus mitis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "506c7a49dcf6021eb877c8ec54ab0954",
+   "strain_parsed": "NS51 1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PQ779444.1",
+   "isolate_group": "Streptococcus mitis|25825",
+   "label": "Streptococcus mitis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d27321e7a1e552d9404b16418b3f504",
+   "strain_parsed": "25825",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PQ779417.1",
+   "isolate_group": "Streptococcus mitis|25772",
+   "label": "Streptococcus mitis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae077c92f6527a5942d9ee8ec991b20e",
+   "strain_parsed": "25772",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PP825377.1",
+   "isolate_group": "Streptococcus mitis|HP19-2",
+   "label": "Streptococcus mitis",
+   "length": 1225,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1225,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29795e6c78ef13928d2e1e1458db0371",
+   "strain_parsed": "HP19-2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PP825360.1",
+   "isolate_group": "Streptococcus mitis|HP17-2",
+   "label": "Streptococcus mitis",
+   "length": 1279,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1279,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3567f8afd8e4aef60262d0a721c2d991",
+   "strain_parsed": "HP17-2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PP819194.1",
+   "isolate_group": "Streptococcus mitis|HP16-6",
+   "label": "Streptococcus mitis",
+   "length": 1273,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1273,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dee1cc294a792532d62ae9368015fe0",
+   "strain_parsed": "HP16-6",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PP818937.1",
+   "isolate_group": "Streptococcus mitis|HP3-11",
+   "label": "Streptococcus mitis",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9aecd37ebd4bbe58d6f4d3aefbfe9e8f",
+   "strain_parsed": "HP3-11",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "PP818928.1",
+   "isolate_group": "Streptococcus mitis|HP3-5",
+   "label": "Streptococcus mitis",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49578f7579ab5d0d2dac43e1578fe1a3",
+   "strain_parsed": "HP3-5",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501325.1",
+   "isolate_group": "Streptococcus mitis|ATCC 49456",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69ef0f5c54ff343ef2e528f612e5622e",
+   "strain_parsed": "ATCC 49456",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501287.1",
+   "isolate_group": "Streptococcus mitis|V68",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e90e488d1ca3b38e7463be3bf15c52c9",
+   "strain_parsed": "V68",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501286.1",
+   "isolate_group": "Streptococcus mitis|V67",
+   "label": "Streptococcus mitis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4b76ba6eb3f32ac9312342006cf6a23",
+   "strain_parsed": "V67",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501285.1",
+   "isolate_group": "Streptococcus mitis|V66",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fad08536d213630d5f33e3282e822738",
+   "strain_parsed": "V66",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501271.1",
+   "isolate_group": "Streptococcus mitis|V52",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "060a84f99e449bf3baee51ef4d1b4b89",
+   "strain_parsed": "V52",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501266.1",
+   "isolate_group": "Streptococcus mitis|V47",
+   "label": "Streptococcus mitis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0aeb505ace6bca2ca82e96b2d615ce17",
+   "strain_parsed": "V47",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501265.1",
+   "isolate_group": "Streptococcus mitis|V45",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "312576ca889db89d2007357903960c73",
+   "strain_parsed": "V45",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501248.1",
+   "isolate_group": "Streptococcus mitis|V28",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df90314220ef0cccc56abf9a5d488e59",
+   "strain_parsed": "V28",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501245.1",
+   "isolate_group": "Streptococcus mitis|V25",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9983bbbf29772dc08771ecbb289ac5c4",
+   "strain_parsed": "V25",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501242.1",
+   "isolate_group": "Streptococcus mitis|V22",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc23b7f6cb2481f0898db5fbcb4843bf",
+   "strain_parsed": "V22",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501240.1",
+   "isolate_group": "Streptococcus mitis|V20",
+   "label": "Streptococcus mitis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "769e5b91102136283bad49ead654be72",
+   "strain_parsed": "V20",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OR501236.1",
+   "isolate_group": "Streptococcus mitis|V16",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7bf13d40279d5adbf046cdaf486411e4",
+   "strain_parsed": "V16",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "ON478996.1",
+   "isolate_group": "Streptococcus mitis|S2.44",
+   "label": "Streptococcus mitis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4e39b56e532cace6b26a939faeb9ccd",
+   "strain_parsed": "S2.44",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "ON243608.1",
+   "isolate_group": "Streptococcus mitis|NCT112",
+   "label": "Streptococcus mitis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d199cd8aae8dc550315efd8939d4f07",
+   "strain_parsed": "NCT112",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "ON055613.1",
+   "isolate_group": "Streptococcus mitis|RMB018",
+   "label": "Streptococcus mitis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "581b721686049678a588308c9820b8ec",
+   "strain_parsed": "RMB018",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "ON055612.1",
+   "isolate_group": "Streptococcus mitis|RMB017",
+   "label": "Streptococcus mitis",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bcb3c2923c2b2f3c611667bbc25d8da",
+   "strain_parsed": "RMB017",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "ON055611.1",
+   "isolate_group": "Streptococcus mitis|RMB016",
+   "label": "Streptococcus mitis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb1a8c1424f643d0d8949ecd0b820b07",
+   "strain_parsed": "RMB016",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "ON055610.1",
+   "isolate_group": "Streptococcus mitis|RMB015",
+   "label": "Streptococcus mitis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0810023fdf308bc7253fdc3009c86f0d",
+   "strain_parsed": "RMB015",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OM368584.1",
+   "isolate_group": "Streptococcus mitis|FC6538",
+   "label": "Streptococcus mitis",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06a156574342d4c45899083c60c63315",
+   "strain_parsed": "FC6538",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OM368574.1",
+   "isolate_group": "Streptococcus mitis|FC6528",
+   "label": "Streptococcus mitis",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8571eb4b6641398b5782a21f6c45f866",
+   "strain_parsed": "FC6528",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OL636245.1",
+   "isolate_group": "Streptococcus mitis|S_WE.A9.049",
+   "label": "Streptococcus mitis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75efc03fd2797e46e2fb7d7d68af16fc",
+   "strain_parsed": "S_WE.A9.049",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MZ735463.1",
+   "isolate_group": "Streptococcus mitis|IMAU99199",
+   "label": "Streptococcus mitis",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a447ce5179a99d53791248401ac5dfb",
+   "strain_parsed": "IMAU99199",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "OK033364.1",
+   "isolate_group": "Streptococcus mitis|FDZH13",
+   "label": "Streptococcus mitis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6856c03945a9e2cbf5803b1e8bb909c4",
+   "strain_parsed": "FDZH13",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MZ723751.1",
+   "isolate_group": "Streptococcus mitis|MUS31",
+   "label": "Streptococcus mitis",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b849d5ddb4469586def886683385cf7e",
+   "strain_parsed": "MUS31",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MW463365.1",
+   "isolate_group": "Streptococcus mitis|SDCM 4804",
+   "label": "Streptococcus mitis",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9267f012726f0b1fc5a868b92634339",
+   "strain_parsed": "SDCM 4804",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT535872.1",
+   "isolate_group": "Streptococcus mitis|PL431",
+   "label": "Streptococcus mitis",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bbc9d7f3eab48c906122dc66b15fff8",
+   "strain_parsed": "PL431",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MN473326.1",
+   "isolate_group": "Streptococcus mitis|IMAU99199",
+   "label": "Streptococcus mitis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6efbf1a0af01a7d577c6a14cc0dbc667",
+   "strain_parsed": "IMAU99199",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT954617.1",
+   "isolate_group": "Streptococcus mitis|MT954617.1",
+   "label": "Streptococcus mitis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "25083ff710190e3ede1582fd70c46b95",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807891.1",
+   "isolate_group": "Streptococcus mitis|131.1T",
+   "label": "Streptococcus mitis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b98e5f5372c17b4ec34f36723fcdd47",
+   "strain_parsed": "131.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807876.1",
+   "isolate_group": "Streptococcus mitis|126.2T",
+   "label": "Streptococcus mitis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "804e493edac751134662e61aeb7a6417",
+   "strain_parsed": "126.2T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807840.1",
+   "isolate_group": "Streptococcus mitis|113.1T",
+   "label": "Streptococcus mitis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b98e5f5372c17b4ec34f36723fcdd47",
+   "strain_parsed": "113.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807839.1",
+   "isolate_group": "Streptococcus mitis|112.8T",
+   "label": "Streptococcus mitis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10f6e0cfa46c898bead38ab58e93e680",
+   "strain_parsed": "112.8T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807812.1",
+   "isolate_group": "Streptococcus mitis|106.5T",
+   "label": "Streptococcus mitis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c754ac1b3096f550e0a70aa8fc2bf142",
+   "strain_parsed": "106.5T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807811.1",
+   "isolate_group": "Streptococcus mitis|106.4T",
+   "label": "Streptococcus mitis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "WY",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d60ca77a1160c23358a0f5981094541",
+   "strain_parsed": "106.4T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807802.1",
+   "isolate_group": "Streptococcus mitis|103.3T",
+   "label": "Streptococcus mitis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20c474e6313b17c3ea4b6177478aff56",
+   "strain_parsed": "103.3T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807797.1",
+   "isolate_group": "Streptococcus mitis|101.3T",
+   "label": "Streptococcus mitis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "701a3f53d42a1ce3042a5caf510794bd",
+   "strain_parsed": "101.3T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807796.1",
+   "isolate_group": "Streptococcus mitis|101.2T",
+   "label": "Streptococcus mitis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09654e119d7ddafccff0e5f0fe346468",
+   "strain_parsed": "101.2T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807791.1",
+   "isolate_group": "Streptococcus mitis|100.1T",
+   "label": "Streptococcus mitis",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10adae3ce426d9fba3564b6fda7cede3",
+   "strain_parsed": "100.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807790.1",
+   "isolate_group": "Streptococcus mitis|98.4T",
+   "label": "Streptococcus mitis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6651ceadbb52721deaa724bf0df5e31",
+   "strain_parsed": "98.4T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807783.1",
+   "isolate_group": "Streptococcus mitis|94.4T",
+   "label": "Streptococcus mitis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "RW",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4da5e0e53c458f896246e7a1bd1c59cf",
+   "strain_parsed": "94.4T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807771.1",
+   "isolate_group": "Streptococcus mitis|91.3T",
+   "label": "Streptococcus mitis",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8043255488ff89cd83249deac1672588",
+   "strain_parsed": "91.3T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807740.1",
+   "isolate_group": "Streptococcus mitis|74.1T",
+   "label": "Streptococcus mitis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "51b314312a146be9330388aafb584d10",
+   "strain_parsed": "74.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807739.1",
+   "isolate_group": "Streptococcus mitis|73.4T",
+   "label": "Streptococcus mitis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e21dcc2de00a61da9df09f53c0032c2",
+   "strain_parsed": "73.4T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807712.1",
+   "isolate_group": "Streptococcus mitis|61.2T",
+   "label": "Streptococcus mitis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb098d0979e53ca2e44cb540d7d8722f",
+   "strain_parsed": "61.2T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807711.1",
+   "isolate_group": "Streptococcus mitis|61.1T",
+   "label": "Streptococcus mitis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74de8069092169a4d85b3a708326302d",
+   "strain_parsed": "61.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807703.1",
+   "isolate_group": "Streptococcus mitis|57.1T",
+   "label": "Streptococcus mitis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac69f6fc35ca64bd2263096966aa3885",
+   "strain_parsed": "57.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807697.1",
+   "isolate_group": "Streptococcus mitis|55.1T",
+   "label": "Streptococcus mitis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "460e6f6ad7510e1044b46766f42237bd",
+   "strain_parsed": "55.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807692.1",
+   "isolate_group": "Streptococcus mitis|52.2T",
+   "label": "Streptococcus mitis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7a01e6f66c711af6b8096bd2bbad799",
+   "strain_parsed": "52.2T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807679.1",
+   "isolate_group": "Streptococcus mitis|44.1T",
+   "label": "Streptococcus mitis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "780a86a1146ae07d90494e8491ff87bd",
+   "strain_parsed": "44.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807671.1",
+   "isolate_group": "Streptococcus mitis|39.2T",
+   "label": "Streptococcus mitis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a2f2bdf1609f0097c05e12070b843b7",
+   "strain_parsed": "39.2T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807670.1",
+   "isolate_group": "Streptococcus mitis|39.1T",
+   "label": "Streptococcus mitis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77176ecc2b5f01e9a54da63c3170bba9",
+   "strain_parsed": "39.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807641.1",
+   "isolate_group": "Streptococcus mitis|29.2T",
+   "label": "Streptococcus mitis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b2aeade9ae5318fda1372e6b624ee41",
+   "strain_parsed": "29.2T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807640.1",
+   "isolate_group": "Streptococcus mitis|29.1T",
+   "label": "Streptococcus mitis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "969e132bf4ede0e36d57733ebc459d08",
+   "strain_parsed": "29.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807611.1",
+   "isolate_group": "Streptococcus mitis|21.4T",
+   "label": "Streptococcus mitis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50c4f8d94211b349e1f0ffb0b9ca53cc",
+   "strain_parsed": "21.4T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807610.1",
+   "isolate_group": "Streptococcus mitis|21.3T",
+   "label": "Streptococcus mitis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecf39a60eebc8f4aaed8fda127668b8a",
+   "strain_parsed": "21.3T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807565.1",
+   "isolate_group": "Streptococcus mitis|12.2T",
+   "label": "Streptococcus mitis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c5ea7f538e36b52dd85b6d51c9c435a",
+   "strain_parsed": "12.2T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807564.1",
+   "isolate_group": "Streptococcus mitis|12.1T",
+   "label": "Streptococcus mitis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41ca4b541a936e9fb9c03f05f231d93d",
+   "strain_parsed": "12.1T",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807500.1",
+   "isolate_group": "Streptococcus mitis|465.3",
+   "label": "Streptococcus mitis",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5085e81e3ba89b7e9d8c83f8c07a07a6",
+   "strain_parsed": "465.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807494.1",
+   "isolate_group": "Streptococcus mitis|464.1",
+   "label": "Streptococcus mitis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4c0496acd421cc5cc8d1187894081f6",
+   "strain_parsed": "464.1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807479.1",
+   "isolate_group": "Streptococcus mitis|457.4",
+   "label": "Streptococcus mitis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fd7ff57ce48c19451b9affe2bbe1e15",
+   "strain_parsed": "457.4",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807453.1",
+   "isolate_group": "Streptococcus mitis|442.2",
+   "label": "Streptococcus mitis",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13ca95e1db63de4fb83b8166539d93a6",
+   "strain_parsed": "442.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807451.1",
+   "isolate_group": "Streptococcus mitis|437.2",
+   "label": "Streptococcus mitis",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f45c834944ce3b2f9c35e32333b7abc6",
+   "strain_parsed": "437.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807430.1",
+   "isolate_group": "Streptococcus mitis|425.1",
+   "label": "Streptococcus mitis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f6ca9406e2be97d0b06e688832f2758",
+   "strain_parsed": "425.1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807422.1",
+   "isolate_group": "Streptococcus mitis|422.3",
+   "label": "Streptococcus mitis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f186bbc058755ed97eb16d5af60661a",
+   "strain_parsed": "422.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807414.1",
+   "isolate_group": "Streptococcus mitis|418.2M",
+   "label": "Streptococcus mitis",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "822fe10f9058025b5e9bb7b923c08c13",
+   "strain_parsed": "418.2M",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807413.1",
+   "isolate_group": "Streptococcus mitis|418.1M",
+   "label": "Streptococcus mitis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9383d587d14453fe2fb48a947ee26ac",
+   "strain_parsed": "418.1M",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807406.1",
+   "isolate_group": "Streptococcus mitis|410.2",
+   "label": "Streptococcus mitis",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7dfac6a28d04643d41d31b283d0c0e19",
+   "strain_parsed": "410.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807392.1",
+   "isolate_group": "Streptococcus mitis|394.2",
+   "label": "Streptococcus mitis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eeec0b9386e46e7f89428ee4357b5748",
+   "strain_parsed": "394.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807382.1",
+   "isolate_group": "Streptococcus mitis|387.4",
+   "label": "Streptococcus mitis",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "808fa9c0a51f194e1d9111d7e72c5c77",
+   "strain_parsed": "387.4",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807357.1",
+   "isolate_group": "Streptococcus mitis|376.3",
+   "label": "Streptococcus mitis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "871caca7a71ab85726227989d2f460bc",
+   "strain_parsed": "376.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807352.1",
+   "isolate_group": "Streptococcus mitis|375.3",
+   "label": "Streptococcus mitis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b323fa73427c78d3099eeae90e2aa3eb",
+   "strain_parsed": "375.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807345.1",
+   "isolate_group": "Streptococcus mitis|370.3",
+   "label": "Streptococcus mitis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20e1b9800f8a061f173c2c508fe85898",
+   "strain_parsed": "370.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807341.1",
+   "isolate_group": "Streptococcus mitis|367.3",
+   "label": "Streptococcus mitis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1dee28582c71193c9afe63b526f0dec",
+   "strain_parsed": "367.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807340.1",
+   "isolate_group": "Streptococcus mitis|367.2M",
+   "label": "Streptococcus mitis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e66dff92c6a6863e856dd9c7b6961e3c",
+   "strain_parsed": "367.2M",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807338.1",
+   "isolate_group": "Streptococcus mitis|367.1M",
+   "label": "Streptococcus mitis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef0e8852bb68b49c68e830e9f21bea75",
+   "strain_parsed": "367.1M",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807337.1",
+   "isolate_group": "Streptococcus mitis|367.1",
+   "label": "Streptococcus mitis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "776b849945f111faccd86747f6bbbc55",
+   "strain_parsed": "367.1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807330.1",
+   "isolate_group": "Streptococcus mitis|354.3",
+   "label": "Streptococcus mitis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45a129ca63f92973ee696c9628861d15",
+   "strain_parsed": "354.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807323.1",
+   "isolate_group": "Streptococcus mitis|353.2",
+   "label": "Streptococcus mitis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e3a58adf22c98038865117207cd7c36",
+   "strain_parsed": "353.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807322.1",
+   "isolate_group": "Streptococcus mitis|353.1",
+   "label": "Streptococcus mitis",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e6bbb74681145b8e9f37b6ce0fd93cf",
+   "strain_parsed": "353.1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807321.1",
+   "isolate_group": "Streptococcus mitis|351.6",
+   "label": "Streptococcus mitis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b56dda08bc4fb04173429dccb5b3c782",
+   "strain_parsed": "351.6",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807320.1",
+   "isolate_group": "Streptococcus mitis|351.5",
+   "label": "Streptococcus mitis",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5716d3d277b7b9e95ab4b3bb8ed0c563",
+   "strain_parsed": "351.5",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807315.1",
+   "isolate_group": "Streptococcus mitis|348.4",
+   "label": "Streptococcus mitis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "189b1977de1dcebd598991cf0c8114c0",
+   "strain_parsed": "348.4",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807314.1",
+   "isolate_group": "Streptococcus mitis|348.3",
+   "label": "Streptococcus mitis",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba5286eb8a2eb41086c96549a6e716ab",
+   "strain_parsed": "348.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807310.1",
+   "isolate_group": "Streptococcus mitis|346.2",
+   "label": "Streptococcus mitis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68c0cda8b5ad78d00b4e6a49e5b7e80f",
+   "strain_parsed": "346.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807300.1",
+   "isolate_group": "Streptococcus mitis|341.5",
+   "label": "Streptococcus mitis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eaa0b89cc49bc918552276dddbb3b169",
+   "strain_parsed": "341.5",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807299.1",
+   "isolate_group": "Streptococcus mitis|341.4",
+   "label": "Streptococcus mitis",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c11aa39b27db26a5f0306ed01ff0749f",
+   "strain_parsed": "341.4",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807236.1",
+   "isolate_group": "Streptococcus mitis|306.2",
+   "label": "Streptococcus mitis",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd2f0c55fd06bf30b10880359d10b562",
+   "strain_parsed": "306.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807235.1",
+   "isolate_group": "Streptococcus mitis|306.1",
+   "label": "Streptococcus mitis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f12bd542beb3408ec73f6af3c7c96175",
+   "strain_parsed": "306.1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807227.1",
+   "isolate_group": "Streptococcus mitis|301.1",
+   "label": "Streptococcus mitis",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc97d1a7d22f5fc281490bf3a9fd513b",
+   "strain_parsed": "301.1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807226.1",
+   "isolate_group": "Streptococcus mitis|300.2",
+   "label": "Streptococcus mitis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ae665de735795e10788e2a2d6fbfa9a",
+   "strain_parsed": "300.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807218.1",
+   "isolate_group": "Streptococcus mitis|297.2",
+   "label": "Streptococcus mitis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f14cf4054a74da59a985ed245f9d395",
+   "strain_parsed": "297.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807209.1",
+   "isolate_group": "Streptococcus mitis|293.1",
+   "label": "Streptococcus mitis",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd94978c998477203a0f7367cbebf159",
+   "strain_parsed": "293.1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807199.1",
+   "isolate_group": "Streptococcus mitis|289.3",
+   "label": "Streptococcus mitis",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a50f18c7a40844b820b127e10e8771e",
+   "strain_parsed": "289.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807197.1",
+   "isolate_group": "Streptococcus mitis|289.2",
+   "label": "Streptococcus mitis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e380fd122b20725479e90c2b36245b7",
+   "strain_parsed": "289.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807196.1",
+   "isolate_group": "Streptococcus mitis|289.1AE",
+   "label": "Streptococcus mitis",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1531cd298546bf9a0801dd8528075ce8",
+   "strain_parsed": "289.1AE",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807193.1",
+   "isolate_group": "Streptococcus mitis|287.3",
+   "label": "Streptococcus mitis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2dbf67f42c046cfcc51a3db371be157b",
+   "strain_parsed": "287.3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807174.1",
+   "isolate_group": "Streptococcus mitis|282.3AE",
+   "label": "Streptococcus mitis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68fb98daf916df8ab96385da97bd0465",
+   "strain_parsed": "282.3AE",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807172.1",
+   "isolate_group": "Streptococcus mitis|282.2",
+   "label": "Streptococcus mitis",
+   "length": 1300,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1300,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b557089c83c12a999745ce013ed3d2cd",
+   "strain_parsed": "282.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807168.1",
+   "isolate_group": "Streptococcus mitis|281.2AE",
+   "label": "Streptococcus mitis",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef428f8a3e07e8ab59992770e9c618d5",
+   "strain_parsed": "281.2AE",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807165.1",
+   "isolate_group": "Streptococcus mitis|280.2AE",
+   "label": "Streptococcus mitis",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6d260a2d04bc5b8dad22c8037956715",
+   "strain_parsed": "280.2AE",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807141.1",
+   "isolate_group": "Streptococcus mitis|275.2",
+   "label": "Streptococcus mitis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59729168bf806c0eb7c1b08277ead072",
+   "strain_parsed": "275.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807133.1",
+   "isolate_group": "Streptococcus mitis|272.2",
+   "label": "Streptococcus mitis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f3c01a6ddec5f4c72762e167b50c3ea",
+   "strain_parsed": "272.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807132.1",
+   "isolate_group": "Streptococcus mitis|272.1AE",
+   "label": "Streptococcus mitis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76d25d55de35e4364541ef1cc91247d2",
+   "strain_parsed": "272.1AE",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807119.1",
+   "isolate_group": "Streptococcus mitis|268.3AE",
+   "label": "Streptococcus mitis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "203b041e5b5e3cbb97b3030276740635",
+   "strain_parsed": "268.3AE",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT807115.1",
+   "isolate_group": "Streptococcus mitis|266.2",
+   "label": "Streptococcus mitis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "981996683b4d6401648b7b5c6a657dc7",
+   "strain_parsed": "266.2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MK330533.1",
+   "isolate_group": "Streptococcus mitis|PL429",
+   "label": "Streptococcus mitis",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81a0270870ad7f5a660a5d74815ab4a5",
+   "strain_parsed": "PL429",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT573139.1",
+   "isolate_group": "Streptococcus mitis|582",
+   "label": "Streptococcus mitis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "defb859054176ed4044e77e3bfd14585",
+   "strain_parsed": "582",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT512130.1",
+   "isolate_group": "Streptococcus mitis|5031",
+   "label": "Streptococcus mitis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65934f851dc743e10d207e14ddbdaef0",
+   "strain_parsed": "5031",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT512126.1",
+   "isolate_group": "Streptococcus mitis|5026",
+   "label": "Streptococcus mitis",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70c8daa1a07ae797068abd59bc021e61",
+   "strain_parsed": "5026",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT512123.1",
+   "isolate_group": "Streptococcus mitis|5022",
+   "label": "Streptococcus mitis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b8605e9934bfe83c4146e293cd085d3",
+   "strain_parsed": "5022",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT512114.1",
+   "isolate_group": "Streptococcus mitis|5013",
+   "label": "Streptococcus mitis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8555ac70e4fe4c7cbd500136b1a9dd8",
+   "strain_parsed": "5013",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT512111.1",
+   "isolate_group": "Streptococcus mitis|5009",
+   "label": "Streptococcus mitis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a5e072e44e8d115b28cfcb6c4f0bf28",
+   "strain_parsed": "5009",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT512094.1",
+   "isolate_group": "Streptococcus mitis|4982",
+   "label": "Streptococcus mitis",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd04ca437bd283820fb4cd5534fb6c4d",
+   "strain_parsed": "4982",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT512077.1",
+   "isolate_group": "Streptococcus mitis|4954",
+   "label": "Streptococcus mitis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5e53ee70b8c60251cb416325d577148",
+   "strain_parsed": "4954",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MT463455.1",
+   "isolate_group": "Streptococcus mitis|5294",
+   "label": "Streptococcus mitis",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "86cf1ca6fad6dcc7af1fb1fcc7d2df6a",
+   "strain_parsed": "5294",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MN882720.1",
+   "isolate_group": "Streptococcus mitis|LSRBMoFPIKRGCFTRI18",
+   "label": "Streptococcus mitis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ed067c790eea7203fba1cec9181519a",
+   "strain_parsed": "LSRBMoFPIKRGCFTRI18",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "AB600875.1",
+   "isolate_group": "Streptococcus mitis|AB600875.1",
+   "label": "Streptococcus mitis",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ae70f5b1f99f4de09be6d26871df7641",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "NR_116207.1",
+   "isolate_group": "Streptococcus mitis|ATCC 49456",
+   "label": "Streptococcus mitis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6a67a44922be88187069dc94cf0c6bb",
+   "strain_parsed": "ATCC 49456",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "NR_115732.1",
+   "isolate_group": "Streptococcus mitis|ATCC 49456",
+   "label": "Streptococcus mitis",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "061db16f4100ea455231061471add99d",
+   "strain_parsed": "ATCC 49456",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "NR_115560.1",
+   "isolate_group": "Streptococcus mitis|NCTC12261",
+   "label": "Streptococcus mitis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "130f8a115082b669b07491900db93870",
+   "strain_parsed": "NCTC12261",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "NR_115240.1",
+   "isolate_group": "Streptococcus mitis|ATCC 49456",
+   "label": "Streptococcus mitis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3db62d52829c1fdfa3d558ce33ffd18",
+   "strain_parsed": "ATCC 49456",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "NR_028664.1",
+   "isolate_group": "Streptococcus mitis|NS51",
+   "label": "Streptococcus mitis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "506c7a49dcf6021eb877c8ec54ab0954",
+   "strain_parsed": "NS51",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MK131309.1",
+   "isolate_group": "Streptococcus mitis|32P.4B2",
+   "label": "Streptococcus mitis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b507ca692ebd6882498891ad0d622f29",
+   "strain_parsed": "32P.4B2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MK131308.1",
+   "isolate_group": "Streptococcus mitis|58P.4S1",
+   "label": "Streptococcus mitis",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cb2241f635bf4548a3a4ab69768b525",
+   "strain_parsed": "58P.4S1",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MG383375.1",
+   "isolate_group": "Streptococcus mitis|HMF7345",
+   "label": "Streptococcus mitis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c6b570e1b420901dfcffab2bbac01d1",
+   "strain_parsed": "HMF7345",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MH817385.1",
+   "isolate_group": "Streptococcus mitis|11",
+   "label": "Streptococcus mitis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d6baf63cda55ac90f2816c642e637b9",
+   "strain_parsed": "11",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MH817379.1",
+   "isolate_group": "Streptococcus mitis|3",
+   "label": "Streptococcus mitis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c30e641c2c2db3cb34813506d2f03629",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MF578813.1",
+   "isolate_group": "Streptococcus mitis|K56",
+   "label": "Streptococcus mitis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "52999206afd8225f81bf56bfeed5eaf4",
+   "strain_parsed": "K56",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MF578796.1",
+   "isolate_group": "Streptococcus mitis|K34",
+   "label": "Streptococcus mitis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd3e6107924e810e661ec5f694018e4f",
+   "strain_parsed": "K34",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MF578794.1",
+   "isolate_group": "Streptococcus mitis|K32",
+   "label": "Streptococcus mitis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7fe3e748ecb7d83424aecebed3ec295",
+   "strain_parsed": "K32",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MF578787.1",
+   "isolate_group": "Streptococcus mitis|K23",
+   "label": "Streptococcus mitis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17a2f54e373b33023a144b5cca268be0",
+   "strain_parsed": "K23",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MF578779.1",
+   "isolate_group": "Streptococcus mitis|K14",
+   "label": "Streptococcus mitis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93e10cf5d9833c1b4f243a9cd9bd35e2",
+   "strain_parsed": "K14",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MF578774.1",
+   "isolate_group": "Streptococcus mitis|K9",
+   "label": "Streptococcus mitis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c9ffafff9b6296fea7d72ae859a0463",
+   "strain_parsed": "K9",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MF578767.1",
+   "isolate_group": "Streptococcus mitis|K2",
+   "label": "Streptococcus mitis",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7c123b303dbb3cbea955a0c0508f0e6",
+   "strain_parsed": "K2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "MH447039.1",
+   "isolate_group": "Streptococcus mitis|L0020-03R",
+   "label": "Streptococcus mitis",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "528aaf85b3c3d77c1227933dbec38bfb",
+   "strain_parsed": "L0020-03R",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "LC383836.1",
+   "isolate_group": "Streptococcus mitis|LC383836.1",
+   "label": "Streptococcus mitis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cf8aa653f3cd006a77dae916ae71f6dc",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX682247.1",
+   "isolate_group": "Streptococcus mitis|3ET5",
+   "label": "Streptococcus mitis",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "78ec5ad5fa5a1098b24db0519d83b126",
+   "strain_parsed": "3ET5",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KY347886.1",
+   "isolate_group": "Streptococcus mitis|HKG 265",
+   "label": "Streptococcus mitis",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9596c1c33f2e477be27a9294a354acd5",
+   "strain_parsed": "HKG 265",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KY347884.1",
+   "isolate_group": "Streptococcus mitis|HKG 263",
+   "label": "Streptococcus mitis",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5dff12457773c6b201de83524f1325d6",
+   "strain_parsed": "HKG 263",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX880968.1",
+   "isolate_group": "Streptococcus mitis|SU171",
+   "label": "Streptococcus mitis",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d7fe1ba997f3dbe87e6bb3118d9d911",
+   "strain_parsed": "SU171",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661129.1",
+   "isolate_group": "Streptococcus mitis|PUA087",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa49fb0e81eef520cf291080ca73559a",
+   "strain_parsed": "PUA087",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661128.1",
+   "isolate_group": "Streptococcus mitis|PUA086",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "293bbf698a12b2e4fd5cf97a2eed69c9",
+   "strain_parsed": "PUA086",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661106.1",
+   "isolate_group": "Streptococcus mitis|PUA064",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "71ddf9b42b0522040baf79358d4bd219",
+   "strain_parsed": "PUA064",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661103.1",
+   "isolate_group": "Streptococcus mitis|PUA061",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5e6355a745af4f7e0a283ea1a725c3b",
+   "strain_parsed": "PUA061",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661101.1",
+   "isolate_group": "Streptococcus mitis|PUA059",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c23fed3befec0db62407f58469e4bd06",
+   "strain_parsed": "PUA059",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661100.1",
+   "isolate_group": "Streptococcus mitis|PUA058",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "73289cc110c57392f2337eb2f3dc7b2c",
+   "strain_parsed": "PUA058",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661099.1",
+   "isolate_group": "Streptococcus mitis|PUA057",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c23fed3befec0db62407f58469e4bd06",
+   "strain_parsed": "PUA057",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661098.1",
+   "isolate_group": "Streptococcus mitis|PUA056",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c56c6e2818c295448171fb4931e6b2c",
+   "strain_parsed": "PUA056",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661097.1",
+   "isolate_group": "Streptococcus mitis|PUA055",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9de54aa04ab9456ec7092ea243f76178",
+   "strain_parsed": "PUA055",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661060.1",
+   "isolate_group": "Streptococcus mitis|PUA018",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecb96a49031eb39c60c5f8d83cc498a8",
+   "strain_parsed": "PUA018",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KX661053.1",
+   "isolate_group": "Streptococcus mitis|PUA011",
+   "label": "Streptococcus mitis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b61f26aa397040f06db929a5377a1ef1",
+   "strain_parsed": "PUA011",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KR819488.1",
+   "isolate_group": "Streptococcus mitis|SS233",
+   "label": "Streptococcus mitis",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a13ce33e1af4172e33774301391d558b",
+   "strain_parsed": "SS233",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KF933785.1",
+   "isolate_group": "Streptococcus mitis|ChDC B553",
+   "label": "Streptococcus mitis",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4552204696908efb705eda19b8b84651",
+   "strain_parsed": "ChDC B553",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KP233800.1",
+   "isolate_group": "Streptococcus mitis|V24-180",
+   "label": "Streptococcus mitis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99e22c3f8795c795bfeaace12f8cdbd1",
+   "strain_parsed": "V24-180",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KP189213.1",
+   "isolate_group": "Streptococcus mitis|V24-181",
+   "label": "Streptococcus mitis",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a684754c9b62564524bc5db35d4b581d",
+   "strain_parsed": "V24-181",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KM225752.1",
+   "isolate_group": "Streptococcus mitis|C13",
+   "label": "Streptococcus mitis",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "01c29e81feb0a3ef2c607b903219ab7b",
+   "strain_parsed": "C13",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KM225742.1",
+   "isolate_group": "Streptococcus mitis|B4",
+   "label": "Streptococcus mitis",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "KW",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "82880c8784ad5a807c77f22e28dec307",
+   "strain_parsed": "B4",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817299.1",
+   "isolate_group": "Streptococcus mitis|M679",
+   "label": "Streptococcus mitis",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "046767316d4b1c1fbece2314680163f6",
+   "strain_parsed": "M679",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817282.1",
+   "isolate_group": "Streptococcus mitis|M522",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "M522",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817265.1",
+   "isolate_group": "Streptococcus mitis|M241",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "M241",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817258.1",
+   "isolate_group": "Streptococcus mitis|M82",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "M82",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817252.1",
+   "isolate_group": "Streptococcus mitis|M56",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "M56",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817251.1",
+   "isolate_group": "Streptococcus mitis|M52",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "M52",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817241.1",
+   "isolate_group": "Streptococcus mitis|C986",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C986",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817238.1",
+   "isolate_group": "Streptococcus mitis|C864",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C864",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817231.1",
+   "isolate_group": "Streptococcus mitis|C599",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C599",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817227.1",
+   "isolate_group": "Streptococcus mitis|C433",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C433",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817223.1",
+   "isolate_group": "Streptococcus mitis|C393",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C393",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817222.1",
+   "isolate_group": "Streptococcus mitis|C391",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C391",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817205.1",
+   "isolate_group": "Streptococcus mitis|C101",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C101",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC817204.1",
+   "isolate_group": "Streptococcus mitis|C100",
+   "label": "Streptococcus mitis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91e666f1685c8038c398cba66920c259",
+   "strain_parsed": "C100",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC589357.1",
+   "isolate_group": "Streptococcus mitis|ChDC PV-F26",
+   "label": "Streptococcus mitis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19bba7efaa0c8136c8d62fb5a84fb600",
+   "strain_parsed": "ChDC PV-F26",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC589356.1",
+   "isolate_group": "Streptococcus mitis|ChDC F276",
+   "label": "Streptococcus mitis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5959541380663d61e588a6030a1a875",
+   "strain_parsed": "ChDC F276",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "KC589355.1",
+   "isolate_group": "Streptococcus mitis|ChDC B183",
+   "label": "Streptococcus mitis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3871636f7df6bbc65bffd266a398897",
+   "strain_parsed": "ChDC B183",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "JQ342909.1",
+   "isolate_group": "Streptococcus mitis|GYR10",
+   "label": "Streptococcus mitis",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9968411f0c8481dd9cd51a77bde1bcd",
+   "strain_parsed": "GYR10",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "HQ219654.1",
+   "isolate_group": "Streptococcus mitis|HQ219654.1",
+   "label": "Streptococcus mitis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "467e8e9a7d0261b2e992879abca57f99",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "JF803497.1",
+   "isolate_group": "Streptococcus mitis|C91",
+   "label": "Streptococcus mitis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7fd132d20744f013fac8438f836e852",
+   "strain_parsed": "C91",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "AY281077.1",
+   "isolate_group": "Streptococcus mitis|AY281077.1",
+   "label": "Streptococcus mitis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5d22a25a00135a613e9096d7e84664fd",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "AY281076.1",
+   "isolate_group": "Streptococcus mitis|AY281076.1",
+   "label": "Streptococcus mitis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7d565d6cbdbf1b7158c2c483b740ddc9",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "EU156765.1",
+   "isolate_group": "Streptococcus mitis|CCRI-15082",
+   "label": "Streptococcus mitis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd9f2a807e84ac457c5dab65eff67b58",
+   "strain_parsed": "CCRI-15082",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "EU156764.1",
+   "isolate_group": "Streptococcus mitis|CCRI-15034",
+   "label": "Streptococcus mitis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b2e58e1815cf08780630586490b37ce",
+   "strain_parsed": "CCRI-15034",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "EU156763.1",
+   "isolate_group": "Streptococcus mitis|CCRI-15020",
+   "label": "Streptococcus mitis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cfd4deb8b407bf1a848b03972e6b9ef",
+   "strain_parsed": "CCRI-15020",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "EU156762.1",
+   "isolate_group": "Streptococcus mitis|CCRI-14955",
+   "label": "Streptococcus mitis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "be4ece38652ed40bd138a80df9487b77",
+   "strain_parsed": "CCRI-14955",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "EU156761.1",
+   "isolate_group": "Streptococcus mitis|CCRI-1398",
+   "label": "Streptococcus mitis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "554a2dd23aa4ccb245899593d5c313e8",
+   "strain_parsed": "CCRI-1398",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "EU156760.1",
+   "isolate_group": "Streptococcus mitis|ATCC 49456",
+   "label": "Streptococcus mitis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6a67a44922be88187069dc94cf0c6bb",
+   "strain_parsed": "ATCC 49456",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "FJ823148.1",
+   "isolate_group": "Streptococcus mitis|GiT2Miv",
+   "label": "Streptococcus mitis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef9bf2940839a118f086de96f635cdc2",
+   "strain_parsed": "GiT2Miv",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "EU200182.1",
+   "isolate_group": "Streptococcus mitis|EU200182.1",
+   "label": "Streptococcus mitis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5b564ebc34280942765170521f83754c",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU561382.1",
+   "isolate_group": "Streptococcus mitis|MG3",
+   "label": "Streptococcus mitis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "659e4580927598a1f3c19ef5d17b8138",
+   "strain_parsed": "MG3",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU561381.1",
+   "isolate_group": "Streptococcus mitis|PTO18",
+   "label": "Streptococcus mitis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4de4acaf1554d51629b4294f34f950b",
+   "strain_parsed": "PTO18",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU561380.1",
+   "isolate_group": "Streptococcus mitis|H1_4",
+   "label": "Streptococcus mitis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d66969dca8807e6c17aad7985454aa5",
+   "strain_parsed": "H1_4",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU561379.1",
+   "isolate_group": "Streptococcus mitis|TonEJ2",
+   "label": "Streptococcus mitis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af2addee0602b29075d3d6a64c997e79",
+   "strain_parsed": "TonEJ2",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "AF543291.1",
+   "isolate_group": "Streptococcus mitis|AF543291.1",
+   "label": "Streptococcus mitis",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3ab9203b54c5f608e2122ef82d939174",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU907521.1",
+   "isolate_group": "Streptococcus mitis|C42",
+   "label": "Streptococcus mitis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79d662c62411436bf095db5f37531eb0",
+   "strain_parsed": "C42",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU045393.1",
+   "isolate_group": "Streptococcus mitis|KCOM 1388",
+   "label": "Streptococcus mitis",
+   "length": 1305,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1305,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "843fb1590dc62e3f94067beb25b608ac",
+   "strain_parsed": "KCOM 1388",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU045392.1",
+   "isolate_group": "Streptococcus mitis|KCOM 1286",
+   "label": "Streptococcus mitis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07758a298f4b39d3d65a714ab5dcda75",
+   "strain_parsed": "KCOM 1286",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU045391.1",
+   "isolate_group": "Streptococcus mitis|KCOM 1285",
+   "label": "Streptococcus mitis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae0cceb2398b280e03d9e2fdcac23efc",
+   "strain_parsed": "KCOM 1285",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU045390.1",
+   "isolate_group": "Streptococcus mitis|KCOM 1050",
+   "label": "Streptococcus mitis",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5995ebc7fa462b4de0e0391dc8ec149",
+   "strain_parsed": "KCOM 1050",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU045389.1",
+   "isolate_group": "Streptococcus mitis|KCOM 1379",
+   "label": "Streptococcus mitis",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db968b5069cb102cedeb106dadd06fa0",
+   "strain_parsed": "KCOM 1379",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU045388.1",
+   "isolate_group": "Streptococcus mitis|KCOM 1350",
+   "label": "Streptococcus mitis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1410a8572c6fcdc232098b292efa67f3",
+   "strain_parsed": "KCOM 1350",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "GU045387.1",
+   "isolate_group": "Streptococcus mitis|KCTC 13047",
+   "label": "Streptococcus mitis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7fbda0d934cc76f70de3768502b1d74",
+   "strain_parsed": "KCTC 13047",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "DQ232534.1",
+   "isolate_group": "Streptococcus mitis|CIP 104997",
+   "label": "Streptococcus mitis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0be6044a7dffbac3ad3156cf799bd44b",
+   "strain_parsed": "CIP 104997",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "DQ232533.1",
+   "isolate_group": "Streptococcus mitis|CIP 104996",
+   "label": "Streptococcus mitis",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2740aa662c365c6c0a4fd907fb1af4f4",
+   "strain_parsed": "CIP 104996",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "DQ303188.1",
+   "isolate_group": "Streptococcus mitis|ATCC 49456",
+   "label": "Streptococcus mitis",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "061db16f4100ea455231061471add99d",
+   "strain_parsed": "ATCC 49456",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "AY518677.1",
+   "isolate_group": "Streptococcus mitis|Sm91",
+   "label": "Streptococcus mitis",
+   "length": 1540,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1540,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd6df21bbc53b61f582a2b06971fae10",
+   "strain_parsed": "Sm91",
+   "strand": "+",
+   "taxid": "28037"
+  },
+  {
+   "accession": "AF479580.1",
+   "isolate_group": "Streptococcus mitis|AF479580.1",
+   "label": "Streptococcus mitis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ecfac7740f3d7a59797d31697e991f6f",
+   "strain_parsed": null,
+   "taxid": "28037"
+  },
+  {
+   "accession": "AF003929.1",
+   "isolate_group": "Streptococcus mitis|AF003929.1",
+   "label": "Streptococcus mitis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "506c7a49dcf6021eb877c8ec54ab0954",
+   "strain_parsed": null,
+   "taxid": "28037"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28037.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28037",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

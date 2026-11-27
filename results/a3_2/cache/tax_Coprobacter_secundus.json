@@ -1,0 +1,105 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.220969
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Coprobacter secundus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1501392"
+   ],
+   "term": "Coprobacter secundus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Barnesiellaceae; Coprobacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Barnesiellaceae",
+    "rank": "family",
+    "taxid": "2005519"
+   },
+   {
+    "name": "Coprobacter",
+    "rank": "genus",
+    "taxid": "1348911"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Barnesiella sp. 177",
+    "Coprobacter sp. 177"
+   ],
+   "Name": [
+    "Coprobacter secundus Shkoporov et al. 2015",
+    "DSM 28864",
+    "DSM:28864",
+    "JCM 33897",
+    "JCM:33897",
+    "VKM B-2857",
+    "VKM:B-2857",
+    "VKM:B:2857",
+    "personal::177",
+    "strain 177"
+   ]
+  },
+  "parent_taxid": "1348911",
+  "rank": "species",
+  "scientific_name": "Coprobacter secundus",
+  "taxid": "1501392"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1501392"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

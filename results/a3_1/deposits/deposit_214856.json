@@ -1,0 +1,268 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Alistipes finegoldii",
+ "n_declared": 12,
+ "n_failed_batches": 0,
+ "n_fetched": 12,
+ "n_listed": 12,
+ "n_pdb_excluded": 0,
+ "n_seq": 12,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Alistipes finegoldii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977969.1",
+   "isolate_group": "Alistipes finegoldii|CLA-AP-H12",
+   "label": "Alistipes finegoldii",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bf6128d215fde297a127c360978d321",
+   "strain_parsed": "CLA-AP-H12",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "PQ225891.1",
+   "isolate_group": "Alistipes finegoldii|C3-N-0-2-40",
+   "label": "Alistipes finegoldii",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae1795db32fe834743ee0efe4c675f20",
+   "strain_parsed": "C3-N-0-2-40",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "OM900033.1",
+   "isolate_group": "Alistipes finegoldii|Granada",
+   "label": "Alistipes finegoldii",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff902b6044d2dc8bf0bd4be0e19255b6",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "MT902998.1",
+   "isolate_group": "Alistipes finegoldii|2_1669N_D14_75",
+   "label": "Alistipes finegoldii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f4d286af9f828759f4ef98f230f58c2",
+   "strain_parsed": "2_1669N_D14_75",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "NR_102944.1",
+   "isolate_group": "Alistipes finegoldii|DSM 17242",
+   "label": "Alistipes finegoldii",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb1992f95aa30acdae5fb735af8e8990",
+   "strain_parsed": "DSM 17242",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "NR_115300.1",
+   "isolate_group": "Alistipes finegoldii|CIP 107999",
+   "label": "Alistipes finegoldii",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d122d54d59c27385490b4dff717aeaf5",
+   "strain_parsed": "CIP 107999",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "NR_113150.1",
+   "isolate_group": "Alistipes finegoldii|JCM 16770",
+   "label": "Alistipes finegoldii",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a85fcc3071e0b1bacea202e1ed94772e",
+   "strain_parsed": "JCM 16770",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "NR_043064.1",
+   "isolate_group": "Alistipes finegoldii|AHN 2437",
+   "label": "Alistipes finegoldii",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05e2a084a675ed82ce16f04f828df935",
+   "strain_parsed": "AHN 2437",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "AB554230.1",
+   "isolate_group": "Alistipes finegoldii|AB554230.1",
+   "label": "Alistipes finegoldii",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a85fcc3071e0b1bacea202e1ed94772e",
+   "strain_parsed": null,
+   "taxid": "214856"
+  },
+  {
+   "accession": "AY643084.1",
+   "isolate_group": "Alistipes finegoldii|CIP 107999 sequence clone 4",
+   "label": "Alistipes finegoldii",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d122d54d59c27385490b4dff717aeaf5",
+   "strain_parsed": "CIP 107999 sequence clone 4",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "AY643083.1",
+   "isolate_group": "Alistipes finegoldii|CIP 107999 sequence clone 3",
+   "label": "Alistipes finegoldii",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05e2a084a675ed82ce16f04f828df935",
+   "strain_parsed": "CIP 107999 sequence clone 3",
+   "strand": "+",
+   "taxid": "214856"
+  },
+  {
+   "accession": "AY643082.1",
+   "isolate_group": "Alistipes finegoldii|4401054",
+   "label": "Alistipes finegoldii",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "130a595780b5e5faf90aa00ad877a1e2",
+   "strain_parsed": "4401054",
+   "strand": "+",
+   "taxid": "214856"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_214856.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "214856",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

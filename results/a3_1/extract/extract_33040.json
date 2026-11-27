@@ -1,0 +1,44 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_900636715.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "43908_E01",
+   "biosample": "SAMEA3729939",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_900636525.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "42685_G01",
+   "biosample": "SAMEA3649034",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "oral",
+ "label": "Streptococcus milleri",
+ "metadata_file": "meta_33040.json",
+ "n_16s": 8,
+ "n_16s_passing_6_4": 8,
+ "n_assemblies_declared": 2,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 2,
+ "n_assemblies_ok": 2,
+ "ncbi_name": "Streptococcus milleri",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_33040.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "33040",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,91 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.101226
+  ],
+  [
+   "oral",
+   0.458576
+  ],
+  [
+   "skin",
+   0.10119
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus sp. A12",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1759399"
+   ],
+   "term": "Streptococcus sp. A12"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus; unclassified Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   },
+   {
+    "name": "unclassified Streptococcus",
+    "rank": "no rank",
+    "taxid": "2608887"
+   }
+  ],
+  "other_names": {},
+  "parent_taxid": "2608887",
+  "rank": "species",
+  "scientific_name": "Streptococcus sp. A12",
+  "taxid": "1759399"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1759399"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

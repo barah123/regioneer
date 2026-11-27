@@ -1,0 +1,4683 @@
+{
+ "habitats": "adult_gut",
+ "label": "Bifidobacterium animalis",
+ "n_declared": 233,
+ "n_failed_batches": 0,
+ "n_fetched": 233,
+ "n_listed": 233,
+ "n_pdb_excluded": 0,
+ "n_seq": 233,
+ "n_seq_passing_6_4_evaluated_dimensions": 206,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 227,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Bifidobacterium animalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OP748915.1",
+   "isolate_group": "Bifidobacterium animalis|BL-99",
+   "label": "Bifidobacterium animalis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "13b962c6747a9f063cc1c17d3abda05b",
+   "strain_parsed": "BL-99",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "QB181418.1",
+   "isolate_group": "Bifidobacterium animalis|FLB057",
+   "label": "Bifidobacterium animalis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a518cd59314097622fd3afe05c8f72d",
+   "strain_parsed": "FLB057",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "QB132179.1",
+   "isolate_group": "Bifidobacterium animalis|LAB-S6",
+   "label": "Bifidobacterium animalis",
+   "length": 1213,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1213,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f71491277c41ba254bf7be7d9a387d9",
+   "strain_parsed": "LAB-S6",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PZ364500.1",
+   "isolate_group": "Bifidobacterium animalis|M19",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "M19",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PZ780078.1",
+   "isolate_group": "Bifidobacterium animalis|ZM211-R1",
+   "label": "Bifidobacterium animalis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9882c31ac91f1589fe4567f28b8c102",
+   "strain_parsed": "ZM211-R1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PZ566197.1",
+   "isolate_group": "Bifidobacterium animalis|32253",
+   "label": "Bifidobacterium animalis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87142251b0346e9fa3a86e38748bf4e6",
+   "strain_parsed": "32253",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PZ566196.1",
+   "isolate_group": "Bifidobacterium animalis|32252",
+   "label": "Bifidobacterium animalis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af6f26e6e2115bd61694a24f850c61dd",
+   "strain_parsed": "32252",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PZ267070.1",
+   "isolate_group": "Bifidobacterium animalis|12SY/TP1",
+   "label": "Bifidobacterium animalis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cc3d7b312590bffa7374aaa08807b20",
+   "strain_parsed": "12SY/TP1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PX796444.1",
+   "isolate_group": "Bifidobacterium animalis|BL-G101",
+   "label": "Bifidobacterium animalis",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b944b572f8e6d2e67acc3969f826cc",
+   "strain_parsed": "BL-G101",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PQ817751.1",
+   "isolate_group": "Bifidobacterium animalis|3309G31",
+   "label": "Bifidobacterium animalis",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93bd4ad2f19c3d7d562f81f9044099c2",
+   "strain_parsed": "3309G31",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PX480719.1",
+   "isolate_group": "Bifidobacterium animalis|AG211-R1",
+   "label": "Bifidobacterium animalis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad772755094481af0b811695b34c983c",
+   "strain_parsed": "AG211-R1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PX352428.1",
+   "isolate_group": "Bifidobacterium animalis|MBBALM27 (MTCC 25633)",
+   "label": "Bifidobacterium animalis",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0590038a5ff5b85a3d3f648c122cb552",
+   "strain_parsed": "MBBALM27 (MTCC 25633)",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PX218824.1",
+   "isolate_group": "Bifidobacterium animalis|MN-Gup",
+   "label": "Bifidobacterium animalis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "523187202489143edd7070bbbf0f7530",
+   "strain_parsed": "MN-Gup",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PX149076.1",
+   "isolate_group": "Bifidobacterium animalis|Y6-byj",
+   "label": "Bifidobacterium animalis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f46ee247ea9c35a4388a41748f69b3a",
+   "strain_parsed": "Y6-byj",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PV765526.1",
+   "isolate_group": "Bifidobacterium animalis|BIA-1",
+   "label": "Bifidobacterium animalis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e5d06f5364b8bcf98be7278a60fae3e",
+   "strain_parsed": "BIA-1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "LC884926.1",
+   "isolate_group": "Bifidobacterium animalis|LC884926.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b65a48d4413393b65f863ab7adac12ee",
+   "strain_parsed": null,
+   "taxid": "28025"
+  },
+  {
+   "accession": "PV687423.1",
+   "isolate_group": "Bifidobacterium animalis|BIA-6",
+   "label": "Bifidobacterium animalis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95df3d60ba699d01cef8929d922d471b",
+   "strain_parsed": "BIA-6",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PV478449.1",
+   "isolate_group": "Bifidobacterium animalis|S-WH-1_1",
+   "label": "Bifidobacterium animalis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bf97d454e78fb20f28a224152f6a628",
+   "strain_parsed": "S-WH-1_1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PV130119.1",
+   "isolate_group": "Bifidobacterium animalis|H4R2",
+   "label": "Bifidobacterium animalis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "464ffb8194a7b774c2ec9ccdacfeaeaa",
+   "strain_parsed": "H4R2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PV130118.1",
+   "isolate_group": "Bifidobacterium animalis|H3B4",
+   "label": "Bifidobacterium animalis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "464ffb8194a7b774c2ec9ccdacfeaeaa",
+   "strain_parsed": "H3B4",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP978031.1",
+   "isolate_group": "Bifidobacterium animalis|CLA-JM-H29",
+   "label": "Bifidobacterium animalis",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b944b572f8e6d2e67acc3969f826cc",
+   "strain_parsed": "CLA-JM-H29",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PQ203313.1",
+   "isolate_group": "Bifidobacterium animalis|BL03",
+   "label": "Bifidobacterium animalis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "673b96b0835d588e6accb657ca0a3825",
+   "strain_parsed": "BL03",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP963420.1",
+   "isolate_group": "Bifidobacterium animalis|V7767",
+   "label": "Bifidobacterium animalis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d4e2ff55575f4cf441e167a3fbcaf64",
+   "strain_parsed": "V7767",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP837434.1",
+   "isolate_group": "Bifidobacterium animalis|BF-P-131",
+   "label": "Bifidobacterium animalis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "32aabdddb867a3600353c4ff2de32c16",
+   "strain_parsed": "BF-P-131",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP783529.1",
+   "isolate_group": "Bifidobacterium animalis|BfH2",
+   "label": "Bifidobacterium animalis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9d6751bdce21693a9c04bdff3d15842",
+   "strain_parsed": "BfH2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP669631.1",
+   "isolate_group": "Bifidobacterium animalis|S1",
+   "label": "Bifidobacterium animalis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b20a0b2d3f934767ff1596dff4c23413",
+   "strain_parsed": "S1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP542517.1",
+   "isolate_group": "Bifidobacterium animalis|B01",
+   "label": "Bifidobacterium animalis",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b944b572f8e6d2e67acc3969f826cc",
+   "strain_parsed": "B01",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP429734.1",
+   "isolate_group": "Bifidobacterium animalis|B211",
+   "label": "Bifidobacterium animalis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4741852a04b87dc90eb56d2b19d7b3ea",
+   "strain_parsed": "B211",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "PP320868.1",
+   "isolate_group": "Bifidobacterium animalis|ProB2",
+   "label": "Bifidobacterium animalis",
+   "length": 1210,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1210,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e45441ca623a37ba8dd9cbb4f658e22",
+   "strain_parsed": "ProB2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OR717521.1",
+   "isolate_group": "Bifidobacterium animalis|BB18",
+   "label": "Bifidobacterium animalis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6799b7e4ac9cab20e7e4b56e0febb1bb",
+   "strain_parsed": "BB18",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OR567251.1",
+   "isolate_group": "Bifidobacterium animalis|MMB 117",
+   "label": "Bifidobacterium animalis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5a61f21727b43e859bbd142ac372c26",
+   "strain_parsed": "MMB 117",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OR229789.1",
+   "isolate_group": "Bifidobacterium animalis|W",
+   "label": "Bifidobacterium animalis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "210c0de594c57213906481d65722e4b6",
+   "strain_parsed": "W",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OR105051.1",
+   "isolate_group": "Bifidobacterium animalis|NBP",
+   "label": "Bifidobacterium animalis",
+   "length": 1271,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1271,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45711593fe01b11423e39a1137f7b7e7",
+   "strain_parsed": "NBP",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OQ836630.1",
+   "isolate_group": "Bifidobacterium animalis|VPP4",
+   "label": "Bifidobacterium animalis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93bedbf6db6ce7b1114d196b31744219",
+   "strain_parsed": "VPP4",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OQ836629.1",
+   "isolate_group": "Bifidobacterium animalis|VPP3",
+   "label": "Bifidobacterium animalis",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6754bdb58870f32772549d1e1eee8427",
+   "strain_parsed": "VPP3",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OQ642132.1",
+   "isolate_group": "Bifidobacterium animalis|GBW8051",
+   "label": "Bifidobacterium animalis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "316a0b1662648f2b3df61ddaceb434df",
+   "strain_parsed": "GBW8051",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OQ547258.1",
+   "isolate_group": "Bifidobacterium animalis|MK19-2-1",
+   "label": "Bifidobacterium animalis",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13c3c364e191fc8cc048dc56ed1f7bb9",
+   "strain_parsed": "MK19-2-1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OQ438883.1",
+   "isolate_group": "Bifidobacterium animalis|20-01",
+   "label": "Bifidobacterium animalis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0653bf09adaecebf3acea640ff01037",
+   "strain_parsed": "20-01",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OQ062656.1",
+   "isolate_group": "Bifidobacterium animalis|12",
+   "label": "Bifidobacterium animalis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b71f5c715425a746ba2c1662f5963cad",
+   "strain_parsed": "12",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OP778043.1",
+   "isolate_group": "Bifidobacterium animalis|PG2",
+   "label": "Bifidobacterium animalis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad390171274ac62a4be14155714cf4b1",
+   "strain_parsed": "PG2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OP024013.1",
+   "isolate_group": "Bifidobacterium animalis|MG4778",
+   "label": "Bifidobacterium animalis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe1abacb16ab94d6f3d1f96b5bbd4628",
+   "strain_parsed": "MG4778",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OP024010.1",
+   "isolate_group": "Bifidobacterium animalis|MG4776",
+   "label": "Bifidobacterium animalis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29f2954d76db668a1a1d7066508f8364",
+   "strain_parsed": "MG4776",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "ON863910.1",
+   "isolate_group": "Bifidobacterium animalis|SSBB2",
+   "label": "Bifidobacterium animalis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "321d64a37fe1a5105347cf8b191911ed",
+   "strain_parsed": "SSBB2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "ON863909.1",
+   "isolate_group": "Bifidobacterium animalis|SSBB1",
+   "label": "Bifidobacterium animalis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "321d64a37fe1a5105347cf8b191911ed",
+   "strain_parsed": "SSBB1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OM085660.1",
+   "isolate_group": "Bifidobacterium animalis|F1-7",
+   "label": "Bifidobacterium animalis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c47e16e9fa8022683bb0641860202453",
+   "strain_parsed": "F1-7",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "ON706014.1",
+   "isolate_group": "Bifidobacterium animalis|515",
+   "label": "Bifidobacterium animalis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6622ee5368efdebace573256af0a8b56",
+   "strain_parsed": "515",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "ON171680.1",
+   "isolate_group": "Bifidobacterium animalis|KS14",
+   "label": "Bifidobacterium animalis",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9aa702556bbaab08681598626852191",
+   "strain_parsed": "KS14",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "OL677373.1",
+   "isolate_group": "Bifidobacterium animalis|B157",
+   "label": "Bifidobacterium animalis",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aca41f13a286492334d6a94b9c562c89",
+   "strain_parsed": "B157",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MZ675764.1",
+   "isolate_group": "Bifidobacterium animalis|yyds666",
+   "label": "Bifidobacterium animalis",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f9a21886aa1df65d32e351f76078d75",
+   "strain_parsed": "yyds666",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MZ675763.1",
+   "isolate_group": "Bifidobacterium animalis|wyby666",
+   "label": "Bifidobacterium animalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a456b785a939cbe87e292dda0e02f0d",
+   "strain_parsed": "wyby666",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MZ437017.1",
+   "isolate_group": "Bifidobacterium animalis|20604-1",
+   "label": "Bifidobacterium animalis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d7fbe8854078ac0c82a216c4956482c",
+   "strain_parsed": "20604-1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MZ437016.1",
+   "isolate_group": "Bifidobacterium animalis|14448-1",
+   "label": "Bifidobacterium animalis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e688f6d2966b651e26cdd42201a16a58",
+   "strain_parsed": "14448-1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MZ323908.1",
+   "isolate_group": "Bifidobacterium animalis|CACC 789",
+   "label": "Bifidobacterium animalis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4db059607956f9ce6cd13a0f1eb5e9b",
+   "strain_parsed": "CACC 789",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MZ268628.1",
+   "isolate_group": "Bifidobacterium animalis|HN-3",
+   "label": "Bifidobacterium animalis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe381a79944c219d10af58067e2ad210",
+   "strain_parsed": "HN-3",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW757270.1",
+   "isolate_group": "Bifidobacterium animalis|CKDB005",
+   "label": "Bifidobacterium animalis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1085cd9a60ff479444d5105be0db915",
+   "strain_parsed": "CKDB005",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW617276.1",
+   "isolate_group": "Bifidobacterium animalis|SDCM 8902",
+   "label": "Bifidobacterium animalis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9d2ae00d73ffa467349de3b3850bbfd",
+   "strain_parsed": "SDCM 8902",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW617273.1",
+   "isolate_group": "Bifidobacterium animalis|SDCM 8901",
+   "label": "Bifidobacterium animalis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bf87277342f6553d608f072f6d4c973",
+   "strain_parsed": "SDCM 8901",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW450559.1",
+   "isolate_group": "Bifidobacterium animalis|14161",
+   "label": "Bifidobacterium animalis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fe60f39d4194296c649c06bf6b258b1",
+   "strain_parsed": "14161",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW450482.1",
+   "isolate_group": "Bifidobacterium animalis|13669",
+   "label": "Bifidobacterium animalis",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "baa850fbdafdaa94c65d629002f1edb4",
+   "strain_parsed": "13669",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW450369.1",
+   "isolate_group": "Bifidobacterium animalis|13676",
+   "label": "Bifidobacterium animalis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cd3e7da54be6b5807687532d537acf1",
+   "strain_parsed": "13676",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW147142.1",
+   "isolate_group": "Bifidobacterium animalis|MSMC83",
+   "label": "Bifidobacterium animalis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf089bb72f9d3a0973567c4ff5fc4c22",
+   "strain_parsed": "MSMC83",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW126565.1",
+   "isolate_group": "Bifidobacterium animalis|12257",
+   "label": "Bifidobacterium animalis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac53a85fd1e006849f56be451a0f4c25",
+   "strain_parsed": "12257",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW063513.1",
+   "isolate_group": "Bifidobacterium animalis|RHD17",
+   "label": "Bifidobacterium animalis",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af25adce143c853f60074aeaf676a6a4",
+   "strain_parsed": "RHD17",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW063510.1",
+   "isolate_group": "Bifidobacterium animalis|RHD14",
+   "label": "Bifidobacterium animalis",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff419fb1de0cd95de99a8acd6815fad4",
+   "strain_parsed": "RHD14",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MW039340.1",
+   "isolate_group": "Bifidobacterium animalis|TA-1",
+   "label": "Bifidobacterium animalis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b10aeb4d91537a209131b1cf6e3414e0",
+   "strain_parsed": "TA-1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT902940.1",
+   "isolate_group": "Bifidobacterium animalis|ban1-6101-FNS-D20-50",
+   "label": "Bifidobacterium animalis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8392653e6ca0719b3d6cfa7c0c7f9def",
+   "strain_parsed": "ban1-6101-FNS-D20-50",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT813461.1",
+   "isolate_group": "Bifidobacterium animalis|HBM6",
+   "label": "Bifidobacterium animalis",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bcce140f02eda7b7ff57660d3a4de81",
+   "strain_parsed": "HBM6",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT613598.1",
+   "isolate_group": "Bifidobacterium animalis|3296",
+   "label": "Bifidobacterium animalis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a000e21379dcd82bc32302a1c7dadb93",
+   "strain_parsed": "3296",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT613597.1",
+   "isolate_group": "Bifidobacterium animalis|3295",
+   "label": "Bifidobacterium animalis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f448cbb2edd1dd9c7af206b95f1fd196",
+   "strain_parsed": "3295",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT613564.1",
+   "isolate_group": "Bifidobacterium animalis|3227",
+   "label": "Bifidobacterium animalis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec49582c6fa104029df963cca24107b2",
+   "strain_parsed": "3227",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT613563.1",
+   "isolate_group": "Bifidobacterium animalis|3226",
+   "label": "Bifidobacterium animalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c44bfa079fd19c4da0a2c9d795379417",
+   "strain_parsed": "3226",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT613562.1",
+   "isolate_group": "Bifidobacterium animalis|3225",
+   "label": "Bifidobacterium animalis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84bea535f98a4be284d430fd0fa65eb7",
+   "strain_parsed": "3225",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT613561.1",
+   "isolate_group": "Bifidobacterium animalis|3224",
+   "label": "Bifidobacterium animalis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49bbf7e1ef25032f6ea3d9675b1a5d18",
+   "strain_parsed": "3224",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT613560.1",
+   "isolate_group": "Bifidobacterium animalis|3223",
+   "label": "Bifidobacterium animalis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "357b93ff7c051927e5a4fe978f8058d8",
+   "strain_parsed": "3223",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT611861.1",
+   "isolate_group": "Bifidobacterium animalis|2901",
+   "label": "Bifidobacterium animalis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "effafb0a9d66574146687d14f15e4d69",
+   "strain_parsed": "2901",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT611780.1",
+   "isolate_group": "Bifidobacterium animalis|2772",
+   "label": "Bifidobacterium animalis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8009acd27f665414c965a8c8c8c953d",
+   "strain_parsed": "2772",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT611715.1",
+   "isolate_group": "Bifidobacterium animalis|2700",
+   "label": "Bifidobacterium animalis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2eca61266cdebdf91ecdeb2d3e2e8a28",
+   "strain_parsed": "2700",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT611625.1",
+   "isolate_group": "Bifidobacterium animalis|2601",
+   "label": "Bifidobacterium animalis",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea9cd37e94bbf38fc2fa528fb4480de9",
+   "strain_parsed": "2601",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT611622.1",
+   "isolate_group": "Bifidobacterium animalis|2598",
+   "label": "Bifidobacterium animalis",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b99af31b1c8ea0a9f131c5f343c96a6",
+   "strain_parsed": "2598",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT604907.1",
+   "isolate_group": "Bifidobacterium animalis|2498",
+   "label": "Bifidobacterium animalis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d74d1a99cd4ab501f79a2d40c42b0c1",
+   "strain_parsed": "2498",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT604831.1",
+   "isolate_group": "Bifidobacterium animalis|2386",
+   "label": "Bifidobacterium animalis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab2aa38841dc57fc96934e2027f11036",
+   "strain_parsed": "2386",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585610.1",
+   "isolate_group": "Bifidobacterium animalis|952",
+   "label": "Bifidobacterium animalis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "081c33aa3b7cf76e8a2221537f7bf0b3",
+   "strain_parsed": "952",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585609.1",
+   "isolate_group": "Bifidobacterium animalis|951",
+   "label": "Bifidobacterium animalis",
+   "length": 1307,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1307,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ca5760a2b53d6eb942e5e327d292cf2",
+   "strain_parsed": "951",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585584.1",
+   "isolate_group": "Bifidobacterium animalis|915",
+   "label": "Bifidobacterium animalis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "171f0801dc071ae81c6d26b3685bf3ee",
+   "strain_parsed": "915",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585583.1",
+   "isolate_group": "Bifidobacterium animalis|914",
+   "label": "Bifidobacterium animalis",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dcbfb702ff00e5ef9ec83b4b7366af2",
+   "strain_parsed": "914",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585582.1",
+   "isolate_group": "Bifidobacterium animalis|913",
+   "label": "Bifidobacterium animalis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "314fc771fa5d44c21ccf12d5327f4a7f",
+   "strain_parsed": "913",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585581.1",
+   "isolate_group": "Bifidobacterium animalis|912",
+   "label": "Bifidobacterium animalis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da23c00ced7e7f360422b047151b2735",
+   "strain_parsed": "912",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585570.1",
+   "isolate_group": "Bifidobacterium animalis|891",
+   "label": "Bifidobacterium animalis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afc0a3a6e7064d0b7188bdf265d98e6d",
+   "strain_parsed": "891",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585569.1",
+   "isolate_group": "Bifidobacterium animalis|890",
+   "label": "Bifidobacterium animalis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3baa1822389e6a0fd79db54934ef0137",
+   "strain_parsed": "890",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585568.1",
+   "isolate_group": "Bifidobacterium animalis|889",
+   "label": "Bifidobacterium animalis",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7988cab75a39831f19b982641eb79ef5",
+   "strain_parsed": "889",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585567.1",
+   "isolate_group": "Bifidobacterium animalis|887",
+   "label": "Bifidobacterium animalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d42a6b049134d062230501088582517",
+   "strain_parsed": "887",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585566.1",
+   "isolate_group": "Bifidobacterium animalis|886",
+   "label": "Bifidobacterium animalis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b39657f549c2254475fedfcce0a02ae2",
+   "strain_parsed": "886",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585565.1",
+   "isolate_group": "Bifidobacterium animalis|885",
+   "label": "Bifidobacterium animalis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63f540cf4b5392ce1d5b263f7654a26b",
+   "strain_parsed": "885",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585564.1",
+   "isolate_group": "Bifidobacterium animalis|884",
+   "label": "Bifidobacterium animalis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c90e4351d442d37e02c3928bf7acbae",
+   "strain_parsed": "884",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585563.1",
+   "isolate_group": "Bifidobacterium animalis|883",
+   "label": "Bifidobacterium animalis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b8684588890b7f7d6e655b90d6200b5",
+   "strain_parsed": "883",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585531.1",
+   "isolate_group": "Bifidobacterium animalis|832",
+   "label": "Bifidobacterium animalis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4da7074c7a4cbf8f51041edb529ae150",
+   "strain_parsed": "832",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585530.1",
+   "isolate_group": "Bifidobacterium animalis|831",
+   "label": "Bifidobacterium animalis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c73fa810b59e3deebdc52cf7ba3ff0b",
+   "strain_parsed": "831",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT585529.1",
+   "isolate_group": "Bifidobacterium animalis|830",
+   "label": "Bifidobacterium animalis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f951331f3203a8c3a887573965896bf6",
+   "strain_parsed": "830",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT573686.1",
+   "isolate_group": "Bifidobacterium animalis|1241",
+   "label": "Bifidobacterium animalis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "750674770dfb8ec9de45b4950da35c17",
+   "strain_parsed": "1241",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT573654.1",
+   "isolate_group": "Bifidobacterium animalis|1191",
+   "label": "Bifidobacterium animalis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "550d9d1e9714a3a58a44212842308cc3",
+   "strain_parsed": "1191",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT573653.1",
+   "isolate_group": "Bifidobacterium animalis|1190",
+   "label": "Bifidobacterium animalis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "306b6fbec63a323c9487ea545168e977",
+   "strain_parsed": "1190",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT573620.1",
+   "isolate_group": "Bifidobacterium animalis|1136",
+   "label": "Bifidobacterium animalis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96de7960449ec531f66f90857593e653",
+   "strain_parsed": "1136",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT573612.1",
+   "isolate_group": "Bifidobacterium animalis|1122",
+   "label": "Bifidobacterium animalis",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b53b173990b78a21d596159a815bee1",
+   "strain_parsed": "1122",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT538462.1",
+   "isolate_group": "Bifidobacterium animalis|3575",
+   "label": "Bifidobacterium animalis",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0974bb07679c3786f53786369f6099a",
+   "strain_parsed": "3575",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT476744.1",
+   "isolate_group": "Bifidobacterium animalis|2390",
+   "label": "Bifidobacterium animalis",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63eb93487dd65a1161b0ea4e82c1165c",
+   "strain_parsed": "2390",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT476743.1",
+   "isolate_group": "Bifidobacterium animalis|2384",
+   "label": "Bifidobacterium animalis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a1d530bcfe2536a0d3103cb41c72741",
+   "strain_parsed": "2384",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT355433.1",
+   "isolate_group": "Bifidobacterium animalis|KMP-H9-01",
+   "label": "Bifidobacterium animalis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1e2d398b2470110347274be75c87e59",
+   "strain_parsed": "KMP-H9-01",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT225594.1",
+   "isolate_group": "Bifidobacterium animalis|MG4589",
+   "label": "Bifidobacterium animalis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9909bbbc8ba139b932332f42eaf5e4b7",
+   "strain_parsed": "MG4589",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN372119.1",
+   "isolate_group": "Bifidobacterium animalis|M8",
+   "label": "Bifidobacterium animalis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3401cf5531bab832bf16e03d56226ff",
+   "strain_parsed": "M8",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT225569.1",
+   "isolate_group": "Bifidobacterium animalis|MG4570",
+   "label": "Bifidobacterium animalis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8532fd36e7805bc457961d69e95ab01b",
+   "strain_parsed": "MG4570",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT225568.1",
+   "isolate_group": "Bifidobacterium animalis|MG4569",
+   "label": "Bifidobacterium animalis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0565801ebc80e6d53f69366278bb0446",
+   "strain_parsed": "MG4569",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MT225567.1",
+   "isolate_group": "Bifidobacterium animalis|MG4568",
+   "label": "Bifidobacterium animalis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b818948de5a707829dd1a199cadc0350",
+   "strain_parsed": "MG4568",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN833001.1",
+   "isolate_group": "Bifidobacterium animalis|MG4516",
+   "label": "Bifidobacterium animalis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8f295011b1065711bbc268652311992",
+   "strain_parsed": "MG4516",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN736368.1",
+   "isolate_group": "Bifidobacterium animalis|N73",
+   "label": "Bifidobacterium animalis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ba79b4fc8df316aff36ed4a2f370dbd",
+   "strain_parsed": "N73",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN736358.1",
+   "isolate_group": "Bifidobacterium animalis|N45",
+   "label": "Bifidobacterium animalis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4dd029a648d8ed76efc690c228ef65e4",
+   "strain_parsed": "N45",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN736348.1",
+   "isolate_group": "Bifidobacterium animalis|N30",
+   "label": "Bifidobacterium animalis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afe389c8102d8ed361acc55b08de9a8c",
+   "strain_parsed": "N30",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435721.1",
+   "isolate_group": "Bifidobacterium animalis|56",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "56",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435720.1",
+   "isolate_group": "Bifidobacterium animalis|55",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "55",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435719.1",
+   "isolate_group": "Bifidobacterium animalis|54",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "54",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435718.1",
+   "isolate_group": "Bifidobacterium animalis|53",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "53",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435717.1",
+   "isolate_group": "Bifidobacterium animalis|52",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "52",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435716.1",
+   "isolate_group": "Bifidobacterium animalis|51",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "51",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435715.1",
+   "isolate_group": "Bifidobacterium animalis|50",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "50",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435714.1",
+   "isolate_group": "Bifidobacterium animalis|49",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "49",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435713.1",
+   "isolate_group": "Bifidobacterium animalis|48",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "48",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435712.1",
+   "isolate_group": "Bifidobacterium animalis|47",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "47",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435711.1",
+   "isolate_group": "Bifidobacterium animalis|46",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "46",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435710.1",
+   "isolate_group": "Bifidobacterium animalis|45",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "45",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435709.1",
+   "isolate_group": "Bifidobacterium animalis|44",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "44",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435708.1",
+   "isolate_group": "Bifidobacterium animalis|43",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "43",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435707.1",
+   "isolate_group": "Bifidobacterium animalis|42",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "42",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435706.1",
+   "isolate_group": "Bifidobacterium animalis|41",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "41",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435705.1",
+   "isolate_group": "Bifidobacterium animalis|40",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "40",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435704.1",
+   "isolate_group": "Bifidobacterium animalis|39",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "39",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435703.1",
+   "isolate_group": "Bifidobacterium animalis|38",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "38",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435702.1",
+   "isolate_group": "Bifidobacterium animalis|37",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "37",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435701.1",
+   "isolate_group": "Bifidobacterium animalis|36",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "36",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435700.1",
+   "isolate_group": "Bifidobacterium animalis|35",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "35",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435699.1",
+   "isolate_group": "Bifidobacterium animalis|34",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "34",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435698.1",
+   "isolate_group": "Bifidobacterium animalis|33",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "33",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435697.1",
+   "isolate_group": "Bifidobacterium animalis|32",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "32",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435696.1",
+   "isolate_group": "Bifidobacterium animalis|31",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "31",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435695.1",
+   "isolate_group": "Bifidobacterium animalis|30",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "30",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435694.1",
+   "isolate_group": "Bifidobacterium animalis|29",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "29",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435693.1",
+   "isolate_group": "Bifidobacterium animalis|28",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "28",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435692.1",
+   "isolate_group": "Bifidobacterium animalis|27",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "27",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435691.1",
+   "isolate_group": "Bifidobacterium animalis|26",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "26",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435690.1",
+   "isolate_group": "Bifidobacterium animalis|25",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "25",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435689.1",
+   "isolate_group": "Bifidobacterium animalis|24",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "24",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435688.1",
+   "isolate_group": "Bifidobacterium animalis|23",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "23",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435687.1",
+   "isolate_group": "Bifidobacterium animalis|22",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "22",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435686.1",
+   "isolate_group": "Bifidobacterium animalis|21",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "21",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435685.1",
+   "isolate_group": "Bifidobacterium animalis|20",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "20",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435684.1",
+   "isolate_group": "Bifidobacterium animalis|19",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "19",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435683.1",
+   "isolate_group": "Bifidobacterium animalis|18",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "18",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435682.1",
+   "isolate_group": "Bifidobacterium animalis|17",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "17",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435681.1",
+   "isolate_group": "Bifidobacterium animalis|16",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "16",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435680.1",
+   "isolate_group": "Bifidobacterium animalis|15",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "15",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435679.1",
+   "isolate_group": "Bifidobacterium animalis|14",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "14",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435678.1",
+   "isolate_group": "Bifidobacterium animalis|13",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "13",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435677.1",
+   "isolate_group": "Bifidobacterium animalis|12",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "12",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435676.1",
+   "isolate_group": "Bifidobacterium animalis|11",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "11",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435675.1",
+   "isolate_group": "Bifidobacterium animalis|10",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "10",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435674.1",
+   "isolate_group": "Bifidobacterium animalis|9",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "9",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435673.1",
+   "isolate_group": "Bifidobacterium animalis|8",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "8",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435672.1",
+   "isolate_group": "Bifidobacterium animalis|7",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "7",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435671.1",
+   "isolate_group": "Bifidobacterium animalis|6",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "6",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435670.1",
+   "isolate_group": "Bifidobacterium animalis|5",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "5",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435669.1",
+   "isolate_group": "Bifidobacterium animalis|4",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "4",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435668.1",
+   "isolate_group": "Bifidobacterium animalis|3",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435667.1",
+   "isolate_group": "Bifidobacterium animalis|2",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN435666.1",
+   "isolate_group": "Bifidobacterium animalis|1",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MN069035.1",
+   "isolate_group": "Bifidobacterium animalis|MG741",
+   "label": "Bifidobacterium animalis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bc02e8bcd4e6f426784916f4ed36743",
+   "strain_parsed": "MG741",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MK962476.1",
+   "isolate_group": "Bifidobacterium animalis|FC13646",
+   "label": "Bifidobacterium animalis",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d57f1f343c5032f7c1079a14ceffcc30",
+   "strain_parsed": "FC13646",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MK962471.1",
+   "isolate_group": "Bifidobacterium animalis|FC13291",
+   "label": "Bifidobacterium animalis",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22050b9727557f70471adc67e78643f1",
+   "strain_parsed": "FC13291",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "NR_040867.1",
+   "isolate_group": "Bifidobacterium animalis|YIT 4121",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b9db2c9e1f5ad65adc3b8a5b80de418",
+   "strain_parsed": "YIT 4121",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "NR_119007.1",
+   "isolate_group": "Bifidobacterium animalis|NR_119007.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "674641143be2c8088a3f153e22d26ddb",
+   "strain_parsed": null,
+   "taxid": "28025"
+  },
+  {
+   "accession": "NR_043438.1",
+   "isolate_group": "Bifidobacterium animalis|JCM 1190",
+   "label": "Bifidobacterium animalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b85ec99c473996617c667c1b9e73392",
+   "strain_parsed": "JCM 1190",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MK561779.1",
+   "isolate_group": "Bifidobacterium animalis|L56.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1289,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1289,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2151ecd89e826227a310f3f5cdf54656",
+   "strain_parsed": "L56.1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MK561776.1",
+   "isolate_group": "Bifidobacterium animalis|S34.10",
+   "label": "Bifidobacterium animalis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc4a28c94c6c68367737b2a34b794f9b",
+   "strain_parsed": "S34.10",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MK561774.1",
+   "isolate_group": "Bifidobacterium animalis|S34.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20fb709cb3b219c6ba3fcd95d680dd6a",
+   "strain_parsed": "S34.1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MK123484.1",
+   "isolate_group": "Bifidobacterium animalis|PNW2",
+   "label": "Bifidobacterium animalis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9360e164e9e94041128ea72ada91aa35",
+   "strain_parsed": "PNW2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MH828367.1",
+   "isolate_group": "Bifidobacterium animalis|S7",
+   "label": "Bifidobacterium animalis",
+   "length": 1549,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1549,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28bb4ed176ec55dd71654d6578b6165c",
+   "strain_parsed": "S7",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MH685110.1",
+   "isolate_group": "Bifidobacterium animalis|LET401",
+   "label": "Bifidobacterium animalis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c497ac843d4a21084c07847af1cd736",
+   "strain_parsed": "LET401",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MG751853.1",
+   "isolate_group": "Bifidobacterium animalis|FD-Bi.an.101",
+   "label": "Bifidobacterium animalis",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b71fc869b194829f62b53629dda4b4f",
+   "strain_parsed": "FD-Bi.an.101",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "MG751807.1",
+   "isolate_group": "Bifidobacterium animalis|FD-Bi.an.111",
+   "label": "Bifidobacterium animalis",
+   "length": 1250,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1250,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d891ecd0c52a9afb14a3a03f916fa34",
+   "strain_parsed": "FD-Bi.an.111",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KR364745.1",
+   "isolate_group": "Bifidobacterium animalis|YL2",
+   "label": "Bifidobacterium animalis",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a40b36fc0c5320f53af3bd3058dcb0fd",
+   "strain_parsed": "YL2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KR364744.1",
+   "isolate_group": "Bifidobacterium animalis|SJ19",
+   "label": "Bifidobacterium animalis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1811b2a2a770b5bd2dd0f5c1f899f887",
+   "strain_parsed": "SJ19",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KU593501.1",
+   "isolate_group": "Bifidobacterium animalis|DR2-1",
+   "label": "Bifidobacterium animalis",
+   "length": 1312,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1312,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45a2684284fdf62799b854cb9ffb0b2d",
+   "strain_parsed": "DR2-1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KX298841.1",
+   "isolate_group": "Bifidobacterium animalis|BfH",
+   "label": "Bifidobacterium animalis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "430cb144b007a89425cc6e9ac1a861f1",
+   "strain_parsed": "BfH",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KU821112.1",
+   "isolate_group": "Bifidobacterium animalis|P2N1",
+   "label": "Bifidobacterium animalis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c0a94123b1a3e8690bc3ff0a951a475",
+   "strain_parsed": "P2N1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "LC071817.1",
+   "isolate_group": "Bifidobacterium animalis|LC071817.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f6308202ea05d06adfa764c9b4957984",
+   "strain_parsed": null,
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM577188.1",
+   "isolate_group": "Bifidobacterium animalis|KM577188.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d2d21cf754f589d7f44758dd9f61c569",
+   "strain_parsed": null,
+   "taxid": "28025"
+  },
+  {
+   "accession": "LC065042.1",
+   "isolate_group": "Bifidobacterium animalis|LC065042.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5001594af406c8ab1c65d25acf7b9a95",
+   "strain_parsed": null,
+   "taxid": "28025"
+  },
+  {
+   "accession": "KJ463393.1",
+   "isolate_group": "Bifidobacterium animalis|S7",
+   "label": "Bifidobacterium animalis",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e171e98b8ae6967854dad348f2c5a6d",
+   "strain_parsed": "S7",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KJ679481.1",
+   "isolate_group": "Bifidobacterium animalis|Bf26/2012/CA",
+   "label": "Bifidobacterium animalis",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c95c0a0b2a806532afd187e78fdd7e3f",
+   "strain_parsed": "Bf26/2012/CA",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KP202873.1",
+   "isolate_group": "Bifidobacterium animalis|CECT 8145",
+   "label": "Bifidobacterium animalis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9360e164e9e94041128ea72ada91aa35",
+   "strain_parsed": "CECT 8145",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM092502.1",
+   "isolate_group": "Bifidobacterium animalis|NBIF-9",
+   "label": "Bifidobacterium animalis",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5478f52b120d9349bcc5a1a2fd06641",
+   "strain_parsed": "NBIF-9",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM092501.1",
+   "isolate_group": "Bifidobacterium animalis|NBIF-8",
+   "label": "Bifidobacterium animalis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b40b5a50b59e41a186b55eb2a55309e",
+   "strain_parsed": "NBIF-8",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM092499.1",
+   "isolate_group": "Bifidobacterium animalis|NBIF-6",
+   "label": "Bifidobacterium animalis",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c1af92673ff34170e3c9cf58bc17d98",
+   "strain_parsed": "NBIF-6",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM092498.1",
+   "isolate_group": "Bifidobacterium animalis|NBIF-5",
+   "label": "Bifidobacterium animalis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fee1469e9aaed0c6231424ead83a24f6",
+   "strain_parsed": "NBIF-5",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM092497.1",
+   "isolate_group": "Bifidobacterium animalis|NBIF-4",
+   "label": "Bifidobacterium animalis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42781e13b0926e7b68cfd1fb8d073b1b",
+   "strain_parsed": "NBIF-4",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM092496.1",
+   "isolate_group": "Bifidobacterium animalis|NBIF-3",
+   "label": "Bifidobacterium animalis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cbf749bc3da06121cdf57325f8434fd",
+   "strain_parsed": "NBIF-3",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KM096589.1",
+   "isolate_group": "Bifidobacterium animalis|HTBS-007",
+   "label": "Bifidobacterium animalis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "043ce5f5fac937501b1221b755247018",
+   "strain_parsed": "HTBS-007",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KJ997978.1",
+   "isolate_group": "Bifidobacterium animalis|CICC 6165",
+   "label": "Bifidobacterium animalis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41872c59a39bdfef46931c66cc9d791f",
+   "strain_parsed": "CICC 6165",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KJ160516.1",
+   "isolate_group": "Bifidobacterium animalis|CM MSU 473",
+   "label": "Bifidobacterium animalis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5aa7978ad74f910f2e67c299fa15c58",
+   "strain_parsed": "CM MSU 473",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KJ160515.1",
+   "isolate_group": "Bifidobacterium animalis|CM MSU 472",
+   "label": "Bifidobacterium animalis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5aa7978ad74f910f2e67c299fa15c58",
+   "strain_parsed": "CM MSU 472",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "KJ160510.1",
+   "isolate_group": "Bifidobacterium animalis|CM MSU 469",
+   "label": "Bifidobacterium animalis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5aa7978ad74f910f2e67c299fa15c58",
+   "strain_parsed": "CM MSU 469",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ845205.1",
+   "isolate_group": "Bifidobacterium animalis|Bi30",
+   "label": "Bifidobacterium animalis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26bd493ce0194abe414d26c5f6403525",
+   "strain_parsed": "Bi30",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ851037.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 12 II1",
+   "label": "Bifidobacterium animalis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4ab53a2c90b961f1e49606262e90f12",
+   "strain_parsed": "TEEV 12 II1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ851036.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 4/9 AG",
+   "label": "Bifidobacterium animalis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1792e82133e3705675b51dae1367b124",
+   "strain_parsed": "TEEV 4/9 AG",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ851035.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 1/11",
+   "label": "Bifidobacterium animalis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "81026f93ab6293393d8d06dcce130029",
+   "strain_parsed": "TEEV 1/11",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ851034.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 5/10",
+   "label": "Bifidobacterium animalis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "KNR",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b97fb4799eaca98c19f112f9aa046b5",
+   "strain_parsed": "TEEV 5/10",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ851033.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 4/10",
+   "label": "Bifidobacterium animalis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "KNR",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "55edba4df2bd4124d183021dee39adb0",
+   "strain_parsed": "TEEV 4/10",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ851032.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 3/10",
+   "label": "Bifidobacterium animalis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfde59fdfc3b4278a936654b3afc9a51",
+   "strain_parsed": "TEEV 3/10",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ851028.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 3/9",
+   "label": "Bifidobacterium animalis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0cf1b5b02ced7c390ac31c35c842c766",
+   "strain_parsed": "TEEV 3/9",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "JQ031740.1",
+   "isolate_group": "Bifidobacterium animalis|2501H",
+   "label": "Bifidobacterium animalis",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0b5a13b7e6daf9620133896c958cd14",
+   "strain_parsed": "2501H",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "JQ002527.1",
+   "isolate_group": "Bifidobacterium animalis|2 VCIFM",
+   "label": "Bifidobacterium animalis",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5d1b03b396083690e19d781c316dc4d",
+   "strain_parsed": "2 VCIFM",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "JQ002521.1",
+   "isolate_group": "Bifidobacterium animalis|3 II",
+   "label": "Bifidobacterium animalis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebd8d9e99d15e0756948a41cbe29cb5a",
+   "strain_parsed": "3 II",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "JN020359.1",
+   "isolate_group": "Bifidobacterium animalis|I1",
+   "label": "Bifidobacterium animalis",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60b4ec28d9055e01f39c57d03f02551c",
+   "strain_parsed": "I1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "JN020357.1",
+   "isolate_group": "Bifidobacterium animalis|A6",
+   "label": "Bifidobacterium animalis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6f9c876ae4aaf253084a499793cbbdb",
+   "strain_parsed": "A6",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ293104.1",
+   "isolate_group": "Bifidobacterium animalis|NWL81",
+   "label": "Bifidobacterium animalis",
+   "length": 1313,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1313,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e29863d870ed701ba4f90cca9f6d9bd3",
+   "strain_parsed": "NWL81",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "GU116483.1",
+   "isolate_group": "Bifidobacterium animalis|GU116483.1",
+   "label": "Bifidobacterium animalis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "771a4f1e72ac8eb7352266f7e85b05e2",
+   "strain_parsed": null,
+   "taxid": "28025"
+  },
+  {
+   "accession": "GQ913435.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 9",
+   "label": "Bifidobacterium animalis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e4d13e24d15af3dfad0eddb3d982446",
+   "strain_parsed": "TEEV 9",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "GQ913434.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 8",
+   "label": "Bifidobacterium animalis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b355922f377c5b3cfafc4c04ba6c84d",
+   "strain_parsed": "TEEV 8",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "GQ913431.1",
+   "isolate_group": "Bifidobacterium animalis|TEEV 5",
+   "label": "Bifidobacterium animalis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5845019517b5c8966ae161dfd0a1312e",
+   "strain_parsed": "TEEV 5",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ259736.1",
+   "isolate_group": "Bifidobacterium animalis|LCR26",
+   "label": "Bifidobacterium animalis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50479d7a630e5e7742226572191b0888",
+   "strain_parsed": "LCR26",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "HQ259732.1",
+   "isolate_group": "Bifidobacterium animalis|LCR22",
+   "label": "Bifidobacterium animalis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8215f9f5a9de8a9d1248d4973c3606f",
+   "strain_parsed": "LCR22",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "DQ295042.1",
+   "isolate_group": "Bifidobacterium animalis|JSQ1",
+   "label": "Bifidobacterium animalis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "836a16f901fddc775a27a1bab48c97ea",
+   "strain_parsed": "JSQ1",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "DQ295040.1",
+   "isolate_group": "Bifidobacterium animalis|LZCL",
+   "label": "Bifidobacterium animalis",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31362570ea4841e5c78cd899484fd50c",
+   "strain_parsed": "LZCL",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "GU361812.1",
+   "isolate_group": "Bifidobacterium animalis|KCTC 3219",
+   "label": "Bifidobacterium animalis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1dc0862cdadc32bcd4ee9b7da14ca7c",
+   "strain_parsed": "KCTC 3219",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "AY700230.1",
+   "isolate_group": "Bifidobacterium animalis|BL2",
+   "label": "Bifidobacterium animalis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f291c003914a96b03cfcbc1dc283b8b7",
+   "strain_parsed": "BL2",
+   "strand": "+",
+   "taxid": "28025"
+  },
+  {
+   "accession": "EF589111.1",
+   "isolate_group": "Bifidobacterium animalis|IDCC 4301",
+   "label": "Bifidobacterium animalis",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f309c0599dbac2e2b8d91c8633c68791",
+   "strain_parsed": "IDCC 4301",
+   "strand": "+",
+   "taxid": "28025"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28025.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28025",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

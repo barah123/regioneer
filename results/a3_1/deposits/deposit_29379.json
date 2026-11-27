@@ -1,0 +1,384 @@
+{
+ "habitats": "skin",
+ "label": "Staphylococcus auricularis",
+ "n_declared": 18,
+ "n_failed_batches": 0,
+ "n_fetched": 18,
+ "n_listed": 18,
+ "n_pdb_excluded": 0,
+ "n_seq": 18,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 13,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Staphylococcus auricularis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ384968.1",
+   "isolate_group": "Staphylococcus auricularis|BTCSAH2",
+   "label": "Staphylococcus auricularis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55e8e87dc7afcb008a5a2eda5693ae13",
+   "strain_parsed": "BTCSAH2",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "PX760561.1",
+   "isolate_group": "Staphylococcus auricularis|ERUVET-S56",
+   "label": "Staphylococcus auricularis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65606649b9c935f6c9406d2040c158c0",
+   "strain_parsed": "ERUVET-S56",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "PP683101.1",
+   "isolate_group": "Staphylococcus auricularis|TWD11",
+   "label": "Staphylococcus auricularis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff2e93c5a1e547bd70576c47aed7ccd6",
+   "strain_parsed": "TWD11",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "MZ014401.1",
+   "isolate_group": "Staphylococcus auricularis|CEMTC_2920/2921",
+   "label": "Staphylococcus auricularis",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3169c14f1a86d460901a9d4ffef118a8",
+   "strain_parsed": "CEMTC_2920/2921",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "MN704766.1",
+   "isolate_group": "Staphylococcus auricularis|B1",
+   "label": "Staphylococcus auricularis",
+   "length": 1248,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1248,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3657d238440f1fd7a8851126db7ba8ef",
+   "strain_parsed": "B1",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "MF678922.1",
+   "isolate_group": "Staphylococcus auricularis|PCM 2428",
+   "label": "Staphylococcus auricularis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0b6736f67e6380d2be9d946974a7a93",
+   "strain_parsed": "PCM 2428",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "NR_118683.1",
+   "isolate_group": "Staphylococcus auricularis|ATCC 33753",
+   "label": "Staphylococcus auricularis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d5abfeaa1ce9b05a23aeefc02c215bf",
+   "strain_parsed": "ATCC 33753",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "NR_036897.1",
+   "isolate_group": "Staphylococcus auricularis|WK 811M",
+   "label": "Staphylococcus auricularis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a5602bfe9e20fee8a51ac1ccbae2406",
+   "strain_parsed": "WK 811M",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "MK093899.1",
+   "isolate_group": "Staphylococcus auricularis|FPB5",
+   "label": "Staphylococcus auricularis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d5abfeaa1ce9b05a23aeefc02c215bf",
+   "strain_parsed": "FPB5",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "MH468747.1",
+   "isolate_group": "Staphylococcus auricularis|H2",
+   "label": "Staphylococcus auricularis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c77d063b8837a3abfddde8b6588aecdf",
+   "strain_parsed": "H2",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "LC383924.1",
+   "isolate_group": "Staphylococcus auricularis|LC383924.1",
+   "label": "Staphylococcus auricularis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d881f1432292b03a66e778735d16f336",
+   "strain_parsed": null,
+   "taxid": "29379"
+  },
+  {
+   "accession": "MH158258.1",
+   "isolate_group": "Staphylococcus auricularis|18CS1",
+   "label": "Staphylococcus auricularis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "48a2b94c86a806e4ddf59445c27321e6",
+   "strain_parsed": "18CS1",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "MH158257.1",
+   "isolate_group": "Staphylococcus auricularis|17CS1",
+   "label": "Staphylococcus auricularis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c34a0bc7e9693ee961d170886c05b5df",
+   "strain_parsed": "17CS1",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "JQ282819.1",
+   "isolate_group": "Staphylococcus auricularis|RKHC-48",
+   "label": "Staphylococcus auricularis",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1b850aa07de751d20f90c33902ddbff",
+   "strain_parsed": "RKHC-48",
+   "strand": "+",
+   "taxid": "29379"
+  },
+  {
+   "accession": "JQ624774.1",
+   "isolate_group": "Staphylococcus auricularis|JQ624774.1",
+   "label": "Staphylococcus auricularis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "20c81661e28d41d1b6ae9ccaa03a2556",
+   "strain_parsed": null,
+   "taxid": "29379"
+  },
+  {
+   "accession": "JQ624773.1",
+   "isolate_group": "Staphylococcus auricularis|JQ624773.1",
+   "label": "Staphylococcus auricularis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "da730d092d57817aa44684af6b9b07fd",
+   "strain_parsed": null,
+   "taxid": "29379"
+  },
+  {
+   "accession": "JQ624770.1",
+   "isolate_group": "Staphylococcus auricularis|JQ624770.1",
+   "label": "Staphylococcus auricularis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9af00d768e3dc02180d249a0a738def9",
+   "strain_parsed": null,
+   "taxid": "29379"
+  },
+  {
+   "accession": "L37598.1",
+   "isolate_group": "Staphylococcus auricularis|L37598.1",
+   "label": "Staphylococcus auricularis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9d5abfeaa1ce9b05a23aeefc02c215bf",
+   "strain_parsed": null,
+   "taxid": "29379"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_29379.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "29379",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

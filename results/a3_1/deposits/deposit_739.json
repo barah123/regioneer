@@ -1,0 +1,244 @@
+{
+ "habitats": "oral",
+ "label": "Aggregatibacter segnis",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Aggregatibacter segnis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT505560.1",
+   "isolate_group": "Aggregatibacter segnis|KCOM 3371 (=ChDC P010-Aa1)",
+   "label": "Aggregatibacter segnis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbd34cc6b9fab0ad521648831f47f877",
+   "strain_parsed": "KCOM 3371 (=ChDC P010-Aa1)",
+   "strand": "+",
+   "taxid": "739"
+  },
+  {
+   "accession": "NR_044749.1",
+   "isolate_group": "Aggregatibacter segnis|NR_044749.1",
+   "label": "Aggregatibacter segnis",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "16b2f4f9aa18692bbe2819c909ae5278",
+   "strain_parsed": null,
+   "taxid": "739"
+  },
+  {
+   "accession": "M75043.1",
+   "isolate_group": "Aggregatibacter segnis|M75043.1",
+   "label": "Aggregatibacter segnis",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "16b2f4f9aa18692bbe2819c909ae5278",
+   "strain_parsed": null,
+   "taxid": "739"
+  },
+  {
+   "accession": "JN713257.1",
+   "isolate_group": "Aggregatibacter segnis|JN713257.1",
+   "label": "Aggregatibacter segnis",
+   "length": 1531,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1531,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "125fbedcf4683c35b67e1c142cfafd7d",
+   "strain_parsed": null,
+   "taxid": "739"
+  },
+  {
+   "accession": "GU561421.1",
+   "isolate_group": "Aggregatibacter segnis|GHT2",
+   "label": "Aggregatibacter segnis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "865e890d47c3c3b3ae67c755653bc155",
+   "strain_parsed": "GHT2",
+   "strand": "+",
+   "taxid": "739"
+  },
+  {
+   "accession": "GU561420.1",
+   "isolate_group": "Aggregatibacter segnis|TG11",
+   "label": "Aggregatibacter segnis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d5f1735e6fe0f0baa0b3723fca632c0",
+   "strain_parsed": "TG11",
+   "strand": "+",
+   "taxid": "739"
+  },
+  {
+   "accession": "AY365454.1",
+   "isolate_group": "Aggregatibacter segnis|53916",
+   "label": "Aggregatibacter segnis",
+   "length": 1217,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1217,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "46dc3bc32c3ce24baa3a7e81e146e74a",
+   "strain_parsed": "53916",
+   "strand": "+",
+   "taxid": "739"
+  },
+  {
+   "accession": "AY365448.1",
+   "isolate_group": "Aggregatibacter segnis|116388",
+   "label": "Aggregatibacter segnis",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8cc759dca424a65ae1ae6b0dd00e470",
+   "strain_parsed": "116388",
+   "strand": "+",
+   "taxid": "739"
+  },
+  {
+   "accession": "AY365447.1",
+   "isolate_group": "Aggregatibacter segnis|116275",
+   "label": "Aggregatibacter segnis",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8cc759dca424a65ae1ae6b0dd00e470",
+   "strain_parsed": "116275",
+   "strand": "+",
+   "taxid": "739"
+  },
+  {
+   "accession": "AF300472.1",
+   "isolate_group": "Aggregatibacter segnis|AF300472.1",
+   "label": "Aggregatibacter segnis",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cc1fab5e2413c7bd4811e0f87231d727",
+   "strain_parsed": null,
+   "taxid": "739"
+  },
+  {
+   "accession": "AF224299.1",
+   "isolate_group": "Aggregatibacter segnis|AF224299.1",
+   "label": "Aggregatibacter segnis",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "da5d13478be1fd11a5fe7b293543c3ac",
+   "strain_parsed": null,
+   "taxid": "739"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_739.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "739",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

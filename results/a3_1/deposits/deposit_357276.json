@@ -1,0 +1,846 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Phocaeicola dorei",
+ "n_declared": 41,
+ "n_failed_batches": 0,
+ "n_fetched": 41,
+ "n_listed": 41,
+ "n_pdb_excluded": 0,
+ "n_seq": 41,
+ "n_seq_passing_6_4_evaluated_dimensions": 40,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 38,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Phocaeicola dorei",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ558029.1",
+   "isolate_group": "Phocaeicola dorei|32121",
+   "label": "Phocaeicola dorei",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a9321860b69b430d7156d4fc973da79",
+   "strain_parsed": "32121",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ543228.1",
+   "isolate_group": "Phocaeicola dorei|31260",
+   "label": "Phocaeicola dorei",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a110ded4d62fb4002ea4cbd68960d74",
+   "strain_parsed": "31260",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ543226.1",
+   "isolate_group": "Phocaeicola dorei|31258",
+   "label": "Phocaeicola dorei",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74b8da0d86483b2d2441e785dcc23c54",
+   "strain_parsed": "31258",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ543225.1",
+   "isolate_group": "Phocaeicola dorei|31257",
+   "label": "Phocaeicola dorei",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a61b09e5700ad9493c3f0f9d707d6ad4",
+   "strain_parsed": "31257",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ543224.1",
+   "isolate_group": "Phocaeicola dorei|31256",
+   "label": "Phocaeicola dorei",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c2f4583e8e7393a1d7db7a398c3f6b6",
+   "strain_parsed": "31256",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ543223.1",
+   "isolate_group": "Phocaeicola dorei|31255",
+   "label": "Phocaeicola dorei",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84d639ae105a09c8d763b13e99740e4b",
+   "strain_parsed": "31255",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ543221.1",
+   "isolate_group": "Phocaeicola dorei|31253",
+   "label": "Phocaeicola dorei",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62df8c10fcde62dc887689f45e8ff208",
+   "strain_parsed": "31253",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ543220.1",
+   "isolate_group": "Phocaeicola dorei|31252",
+   "label": "Phocaeicola dorei",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84d639ae105a09c8d763b13e99740e4b",
+   "strain_parsed": "31252",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PZ542875.1",
+   "isolate_group": "Phocaeicola dorei|30835",
+   "label": "Phocaeicola dorei",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "293ca461403f5dd480204023c463715e",
+   "strain_parsed": "30835",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PX617848.1",
+   "isolate_group": "Phocaeicola dorei|DS6",
+   "label": "Phocaeicola dorei",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "832dcd224c31c9ed347b8e99139b797b",
+   "strain_parsed": "DS6",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PX591454.1",
+   "isolate_group": "Phocaeicola dorei|H6",
+   "label": "Phocaeicola dorei",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c53b59f8a581eb96df6b3015cf64397e",
+   "strain_parsed": "H6",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PV954545.1",
+   "isolate_group": "Phocaeicola dorei|27868",
+   "label": "Phocaeicola dorei",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90ad946122af8d690bf4daa91959809f",
+   "strain_parsed": "27868",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PV954543.1",
+   "isolate_group": "Phocaeicola dorei|27866",
+   "label": "Phocaeicola dorei",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "785d5637cd56154fe1a1e3e6169e169d",
+   "strain_parsed": "27866",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP978092.1",
+   "isolate_group": "Phocaeicola dorei|CLA-KB-H95",
+   "label": "Phocaeicola dorei",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f371f0880032ff1225d93a09668e0f77",
+   "strain_parsed": "CLA-KB-H95",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP978078.1",
+   "isolate_group": "Phocaeicola dorei|CLA-KB-H130",
+   "label": "Phocaeicola dorei",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5fee0b3964705fc2482be6183deb7020",
+   "strain_parsed": "CLA-KB-H130",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP978069.1",
+   "isolate_group": "Phocaeicola dorei|CLA-KB-H103",
+   "label": "Phocaeicola dorei",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f371f0880032ff1225d93a09668e0f77",
+   "strain_parsed": "CLA-KB-H103",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP978060.1",
+   "isolate_group": "Phocaeicola dorei|CLA-JM-H56",
+   "label": "Phocaeicola dorei",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f371f0880032ff1225d93a09668e0f77",
+   "strain_parsed": "CLA-JM-H56",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP977938.1",
+   "isolate_group": "Phocaeicola dorei|CLA-AA-H296",
+   "label": "Phocaeicola dorei",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f371f0880032ff1225d93a09668e0f77",
+   "strain_parsed": "CLA-AA-H296",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP977899.1",
+   "isolate_group": "Phocaeicola dorei|CLA-AA-H245",
+   "label": "Phocaeicola dorei",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f371f0880032ff1225d93a09668e0f77",
+   "strain_parsed": "CLA-AA-H245",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP977807.1",
+   "isolate_group": "Phocaeicola dorei|CLA-AA-H12",
+   "label": "Phocaeicola dorei",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f371f0880032ff1225d93a09668e0f77",
+   "strain_parsed": "CLA-AA-H12",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "PP512857.1",
+   "isolate_group": "Phocaeicola dorei|27-255",
+   "label": "Phocaeicola dorei",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5cb983a56bf3bd8f56b2b86fb7f0b23",
+   "strain_parsed": "27-255",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "OR125614.1",
+   "isolate_group": "Phocaeicola dorei|YGMCC 0564",
+   "label": "Phocaeicola dorei",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "564fde441c40240b71fd2ad24ea4c408",
+   "strain_parsed": "YGMCC 0564",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "OP690574.1",
+   "isolate_group": "Phocaeicola dorei|UO.H1033",
+   "label": "Phocaeicola dorei",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cab26c38adad88c58645a6e361ae970",
+   "strain_parsed": "UO.H1033",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "ON705222.1",
+   "isolate_group": "Phocaeicola dorei|CA-25",
+   "label": "Phocaeicola dorei",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "618475ffc87c84d77a2d1875110983fb",
+   "strain_parsed": "CA-25",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "OK510324.1",
+   "isolate_group": "Phocaeicola dorei|CLA-AA-H245",
+   "label": "Phocaeicola dorei",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70e35789ba9a106e1a42b005c6399884",
+   "strain_parsed": "CLA-AA-H245",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "NR_041351.1",
+   "isolate_group": "Phocaeicola dorei|175",
+   "label": "Phocaeicola dorei",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1984414cbfae429840b93144b2060b6",
+   "strain_parsed": "175",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "OK398429.1",
+   "isolate_group": "Phocaeicola dorei|Granada",
+   "label": "Phocaeicola dorei",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9f07cff49fd8c43c98531dc118d1569",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "OK326510.1",
+   "isolate_group": "Phocaeicola dorei|W1-O-103",
+   "label": "Phocaeicola dorei",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "431048c05424ea8f83d7bcc7e842bf6d",
+   "strain_parsed": "W1-O-103",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "OK325743.1",
+   "isolate_group": "Phocaeicola dorei|B2-I-105",
+   "label": "Phocaeicola dorei",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4dc58df12be99dfb59d7e6c7afc50f6c",
+   "strain_parsed": "B2-I-105",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "MT902966.1",
+   "isolate_group": "Phocaeicola dorei|3M3-1669B-D7-11",
+   "label": "Phocaeicola dorei",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e579e978dd0c67bdad9775888e80807",
+   "strain_parsed": "3M3-1669B-D7-11",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "MT749285.1",
+   "isolate_group": "Phocaeicola dorei|PB-SNPAX",
+   "label": "Phocaeicola dorei",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68ce9f55ea6ca8104f2319dda75761d3",
+   "strain_parsed": "PB-SNPAX",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "MT464394.1",
+   "isolate_group": "Phocaeicola dorei|8642",
+   "label": "Phocaeicola dorei",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d07186d250967f8a4559253c4a10685a",
+   "strain_parsed": "8642",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "MT464306.1",
+   "isolate_group": "Phocaeicola dorei|8413",
+   "label": "Phocaeicola dorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67d2a21a0afcb847120b29f36df5fb4a",
+   "strain_parsed": "8413",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "LC515579.1",
+   "isolate_group": "Phocaeicola dorei|LC515579.1",
+   "label": "Phocaeicola dorei",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bd76b93b2b1535f3b1c0ab404b99089a",
+   "strain_parsed": null,
+   "taxid": "357276"
+  },
+  {
+   "accession": "MN055948.1",
+   "isolate_group": "Phocaeicola dorei|ClaCZ110",
+   "label": "Phocaeicola dorei",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14b1380be6211ad8b7d41361d43254b8",
+   "strain_parsed": "ClaCZ110",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "MH719037.1",
+   "isolate_group": "Phocaeicola dorei|HBUAS55078",
+   "label": "Phocaeicola dorei",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35420161a9025e6a2ee98bdd2eb32c89",
+   "strain_parsed": "HBUAS55078",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "KT221547.1",
+   "isolate_group": "Phocaeicola dorei|16.3",
+   "label": "Phocaeicola dorei",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c281e545467eedf87108309660a805e8",
+   "strain_parsed": "16.3",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "LC033790.1",
+   "isolate_group": "Phocaeicola dorei|LC033790.1",
+   "label": "Phocaeicola dorei",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8e7214be48b6758d77cd3d6d28c69d30",
+   "strain_parsed": null,
+   "taxid": "357276"
+  },
+  {
+   "accession": "KP944150.1",
+   "isolate_group": "Phocaeicola dorei|54034",
+   "label": "Phocaeicola dorei",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "763d1199b20048bba15581691e131262",
+   "strain_parsed": "54034",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "KJ145327.1",
+   "isolate_group": "Phocaeicola dorei|Z5",
+   "label": "Phocaeicola dorei",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f661a5758875bd44de0bb27a1915ee0c",
+   "strain_parsed": "Z5",
+   "strand": "+",
+   "taxid": "357276"
+  },
+  {
+   "accession": "EU722737.1",
+   "isolate_group": "Phocaeicola dorei|EU722737.1",
+   "label": "Phocaeicola dorei",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c1984414cbfae429840b93144b2060b6",
+   "strain_parsed": null,
+   "taxid": "357276"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_357276.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "357276",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

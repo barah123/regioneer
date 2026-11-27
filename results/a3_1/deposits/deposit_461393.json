@@ -1,0 +1,146 @@
+{
+ "habitats": "oral;skin",
+ "label": "Actinomyces massiliensis",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Actinomyces massiliensis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW407050.1",
+   "isolate_group": "Actinomyces massiliensis|KCOM 2827 (= ChDC KB103)",
+   "label": "Actinomyces massiliensis",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9cd3def52f670956618c5799c88624c6",
+   "strain_parsed": "KCOM 2827 (= ChDC KB103)",
+   "strand": "+",
+   "taxid": "461393"
+  },
+  {
+   "accession": "MN493064.1",
+   "isolate_group": "Actinomyces massiliensis|RSAA53",
+   "label": "Actinomyces massiliensis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81bd28a763873726d5bc8a4af136b99e",
+   "strain_parsed": "RSAA53",
+   "strand": "+",
+   "taxid": "461393"
+  },
+  {
+   "accession": "NR_113059.1",
+   "isolate_group": "Actinomyces massiliensis|NR_113059.1",
+   "label": "Actinomyces massiliensis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "97fa5e16124149bf23f0a1dce40d344f",
+   "strain_parsed": null,
+   "taxid": "461393"
+  },
+  {
+   "accession": "NR_044288.1",
+   "isolate_group": "Actinomyces massiliensis|NR_044288.1",
+   "label": "Actinomyces massiliensis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8501472aa2cd9d4bec17ffae478999e0",
+   "strain_parsed": null,
+   "taxid": "461393"
+  },
+  {
+   "accession": "AB545934.1",
+   "isolate_group": "Actinomyces massiliensis|AB545934.1",
+   "label": "Actinomyces massiliensis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "97fa5e16124149bf23f0a1dce40d344f",
+   "strain_parsed": null,
+   "taxid": "461393"
+  },
+  {
+   "accession": "EF558367.1",
+   "isolate_group": "Actinomyces massiliensis|4401292",
+   "label": "Actinomyces massiliensis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8501472aa2cd9d4bec17ffae478999e0",
+   "strain_parsed": "4401292",
+   "strand": "+",
+   "taxid": "461393"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_461393.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "461393",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

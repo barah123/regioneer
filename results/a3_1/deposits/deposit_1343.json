@@ -1,0 +1,428 @@
+{
+ "habitats": "adult_gut;infant_gut;oral",
+ "label": "Streptococcus vestibularis",
+ "n_declared": 20,
+ "n_failed_batches": 0,
+ "n_fetched": 20,
+ "n_listed": 20,
+ "n_pdb_excluded": 0,
+ "n_seq": 20,
+ "n_seq_passing_6_4_evaluated_dimensions": 19,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 19,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Streptococcus vestibularis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV450630.1",
+   "isolate_group": "Streptococcus vestibularis|26640",
+   "label": "Streptococcus vestibularis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90c10a2e5565283c71ad4776f07deb20",
+   "strain_parsed": "26640",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV270880.1",
+   "isolate_group": "Streptococcus vestibularis|26705",
+   "label": "Streptococcus vestibularis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9a177f07548f74338c8144614be40f9",
+   "strain_parsed": "26705",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV270879.1",
+   "isolate_group": "Streptococcus vestibularis|26704",
+   "label": "Streptococcus vestibularis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59360a8688b4631c9b31b8a4f770c23e",
+   "strain_parsed": "26704",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV270876.1",
+   "isolate_group": "Streptococcus vestibularis|26700",
+   "label": "Streptococcus vestibularis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bba8f6838582ff1c5dc3fd46786bdd8f",
+   "strain_parsed": "26700",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV270836.1",
+   "isolate_group": "Streptococcus vestibularis|26630",
+   "label": "Streptococcus vestibularis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "00ef5ac43648975d5dfb069f01987ca0",
+   "strain_parsed": "26630",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV270694.1",
+   "isolate_group": "Streptococcus vestibularis|26413",
+   "label": "Streptococcus vestibularis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d24192b81c542f356787a4eb87c96555",
+   "strain_parsed": "26413",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV270692.1",
+   "isolate_group": "Streptococcus vestibularis|26411",
+   "label": "Streptococcus vestibularis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6137936802c5803ba7f6e1b86613adf",
+   "strain_parsed": "26411",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV270691.1",
+   "isolate_group": "Streptococcus vestibularis|26410",
+   "label": "Streptococcus vestibularis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75aed7a60441298ee1f132b34f5de016",
+   "strain_parsed": "26410",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "PV269916.1",
+   "isolate_group": "Streptococcus vestibularis|26001",
+   "label": "Streptococcus vestibularis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4281e240a55dfdae84174ef8cda075af",
+   "strain_parsed": "26001",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "OR501277.1",
+   "isolate_group": "Streptococcus vestibularis|V58",
+   "label": "Streptococcus vestibularis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02b5bc097a19919bbffd7c5f6b599781",
+   "strain_parsed": "V58",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "OR262497.1",
+   "isolate_group": "Streptococcus vestibularis|FC6527",
+   "label": "Streptococcus vestibularis",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55971e99ba32db959f34344d15a57075",
+   "strain_parsed": "FC6527",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "OM368573.1",
+   "isolate_group": "Streptococcus vestibularis|FC6527",
+   "label": "Streptococcus vestibularis",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e35fa299dd0d011e9c0108f69cb8ebb4",
+   "strain_parsed": "FC6527",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "MT597602.1",
+   "isolate_group": "Streptococcus vestibularis|1749",
+   "label": "Streptococcus vestibularis",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a0cf07e12320a84bbd977b3d67db178",
+   "strain_parsed": "1749",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "NR_118942.1",
+   "isolate_group": "Streptococcus vestibularis|NCTC 12166",
+   "label": "Streptococcus vestibularis",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f49f29bed376fb9666274d6510399dd1",
+   "strain_parsed": "NCTC 12166",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "NR_042777.1",
+   "isolate_group": "Streptococcus vestibularis|NR_042777.1",
+   "label": "Streptococcus vestibularis",
+   "length": 1538,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1538,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0567828f04106cda64c2214574497269",
+   "strain_parsed": null,
+   "taxid": "1343"
+  },
+  {
+   "accession": "KX373563.1",
+   "isolate_group": "Streptococcus vestibularis|L1B1R6",
+   "label": "Streptococcus vestibularis",
+   "length": 1299,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1299,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb01a3faf8bf35b06cedc4e87e4b7d12",
+   "strain_parsed": "L1B1R6",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "KX673987.1",
+   "isolate_group": "Streptococcus vestibularis|MRS_87-5",
+   "label": "Streptococcus vestibularis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48e7b7a40a15311ea5ae6740e5b236bf",
+   "strain_parsed": "MRS_87-5",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "HM596286.1",
+   "isolate_group": "Streptococcus vestibularis|F0396",
+   "label": "Streptococcus vestibularis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "900648abf0190bfe8ea9391fefac13f9",
+   "strain_parsed": "F0396",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "AY188353.1",
+   "isolate_group": "Streptococcus vestibularis|ATCC 49124",
+   "label": "Streptococcus vestibularis",
+   "length": 1538,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1538,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0567828f04106cda64c2214574497269",
+   "strain_parsed": "ATCC 49124",
+   "strand": "+",
+   "taxid": "1343"
+  },
+  {
+   "accession": "FJ154805.1",
+   "isolate_group": "Streptococcus vestibularis|CCRI 17387",
+   "label": "Streptococcus vestibularis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f37d4bf27dfe96e8e9c98972c05675aa",
+   "strain_parsed": "CCRI 17387",
+   "strand": "+",
+   "taxid": "1343"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1343.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1343",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

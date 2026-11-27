@@ -1,0 +1,461 @@
+{
+ "habitats": "oral",
+ "label": "Lancefieldella parvula",
+ "n_declared": 22,
+ "n_failed_batches": 0,
+ "n_fetched": 22,
+ "n_listed": 22,
+ "n_pdb_excluded": 0,
+ "n_seq": 22,
+ "n_seq_passing_6_4_evaluated_dimensions": 22,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 8,
+ "ncbi_name": "Lancefieldella parvula",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ220341.1",
+   "isolate_group": "Lancefieldella parvula|16S-181037",
+   "label": "Lancefieldella parvula",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c025388dba7602f7b10997489c2c504a",
+   "strain_parsed": "16S-181037",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "PQ222531.1",
+   "isolate_group": "Lancefieldella parvula|D12-N-11-19",
+   "label": "Lancefieldella parvula",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5ea877bf1db3f14c02e45ec549a25cd",
+   "strain_parsed": "D12-N-11-19",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "OR398765.1",
+   "isolate_group": "Lancefieldella parvula|F63B",
+   "label": "Lancefieldella parvula",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd0b9b6c42e2651f9bfb2a6b48f4970c",
+   "strain_parsed": "F63B",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "OR398764.1",
+   "isolate_group": "Lancefieldella parvula|F63A",
+   "label": "Lancefieldella parvula",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea2bdd7bbbd286a8c4df6af5dbab0432",
+   "strain_parsed": "F63A",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "OP003524.1",
+   "isolate_group": "Lancefieldella parvula|Granada",
+   "label": "Lancefieldella parvula",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cc3a7539fd2897bbe204303435a60e7",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "NR_113159.1",
+   "isolate_group": "Lancefieldella parvula|JCM 10300",
+   "label": "Lancefieldella parvula",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8d22f09b935220174cda6b3523697d9",
+   "strain_parsed": "JCM 10300",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "NR_102936.1",
+   "isolate_group": "Lancefieldella parvula|NR_102936.1",
+   "label": "Lancefieldella parvula",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7ab135588f74286c5e2ced66dd2f70d1",
+   "strain_parsed": null,
+   "taxid": "1382"
+  },
+  {
+   "accession": "NR_026093.1",
+   "isolate_group": "Lancefieldella parvula|VPI 0546",
+   "label": "Lancefieldella parvula",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda93352a1c3edac68abb417d5921c39",
+   "strain_parsed": "VPI 0546",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "MW686925.1",
+   "isolate_group": "Lancefieldella parvula|KCOM 3931 (=ChDC P038-Pg1)",
+   "label": "Lancefieldella parvula",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d079c54b1cb3aaad0dd361fdcc2fa9b",
+   "strain_parsed": "KCOM 3931 (=ChDC P038-Pg1)",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "MW577116.1",
+   "isolate_group": "Lancefieldella parvula|KCOM 3690 (= JS554)",
+   "label": "Lancefieldella parvula",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b91d675ce31b439d2d0c204bc95554ea",
+   "strain_parsed": "KCOM 3690 (= JS554)",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "MW532249.1",
+   "isolate_group": "Lancefieldella parvula|KCOM 3533 (=JS445)",
+   "label": "Lancefieldella parvula",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "135f908dda33f91a0c084af6f5077158",
+   "strain_parsed": "KCOM 3533 (=JS445)",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "MT463722.1",
+   "isolate_group": "Lancefieldella parvula|KCOM 3283 (=ChDC P002-Tf4)",
+   "label": "Lancefieldella parvula",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8120050a5abaa1707c63d83a6ead5f7a",
+   "strain_parsed": "KCOM 3283 (=ChDC P002-Tf4)",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "MT463513.1",
+   "isolate_group": "Lancefieldella parvula|KCOM 3273 (=ChDC P002-Pg2)",
+   "label": "Lancefieldella parvula",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b91d675ce31b439d2d0c204bc95554ea",
+   "strain_parsed": "KCOM 3273 (=ChDC P002-Pg2)",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "KF933801.1",
+   "isolate_group": "Lancefieldella parvula|ChDC B703",
+   "label": "Lancefieldella parvula",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48d8472749fd508a1d7bdae489f55a52",
+   "strain_parsed": "ChDC B703",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "KC999391.1",
+   "isolate_group": "Lancefieldella parvula|KC999391.1",
+   "label": "Lancefieldella parvula",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a73092184aa95b5930075b0083f98fe3",
+   "strain_parsed": null,
+   "taxid": "1382"
+  },
+  {
+   "accession": "KC297229.1",
+   "isolate_group": "Lancefieldella parvula|DNF00906",
+   "label": "Lancefieldella parvula",
+   "length": 1248,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1248,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5702428bcecea6b631fd154dd3ff5964",
+   "strain_parsed": "DNF00906",
+   "strand": "+",
+   "taxid": "1382"
+  },
+  {
+   "accession": "AB640689.1",
+   "isolate_group": "Lancefieldella parvula|AB640689.1",
+   "label": "Lancefieldella parvula",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b8d22f09b935220174cda6b3523697d9",
+   "strain_parsed": null,
+   "taxid": "1382"
+  },
+  {
+   "accession": "AB639140.1",
+   "isolate_group": "Lancefieldella parvula|AB639140.1",
+   "label": "Lancefieldella parvula",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "74bd491bc93412c6c1dbfe543ca9de8c",
+   "strain_parsed": null,
+   "taxid": "1382"
+  },
+  {
+   "accession": "AB638447.1",
+   "isolate_group": "Lancefieldella parvula|AB638447.1",
+   "label": "Lancefieldella parvula",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b8d22f09b935220174cda6b3523697d9",
+   "strain_parsed": null,
+   "taxid": "1382"
+  },
+  {
+   "accession": "AB558168.1",
+   "isolate_group": "Lancefieldella parvula|AB558168.1",
+   "label": "Lancefieldella parvula",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b8d22f09b935220174cda6b3523697d9",
+   "strain_parsed": null,
+   "taxid": "1382"
+  },
+  {
+   "accession": "GU425143.1",
+   "isolate_group": "Lancefieldella parvula|GU425143.1",
+   "label": "Lancefieldella parvula",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b6deca47cb9308e1b597d6f43472658a",
+   "strain_parsed": null,
+   "taxid": "1382"
+  },
+  {
+   "accession": "AF292372.1",
+   "isolate_group": "Lancefieldella parvula|AF292372.1",
+   "label": "Lancefieldella parvula",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b6deca47cb9308e1b597d6f43472658a",
+   "strain_parsed": null,
+   "taxid": "1382"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1382.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1382",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

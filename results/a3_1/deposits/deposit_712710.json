@@ -1,0 +1,88 @@
+{
+ "habitats": "oral",
+ "label": "Tannerella serpentiformis",
+ "n_declared": 3,
+ "n_failed_batches": 0,
+ "n_fetched": 3,
+ "n_listed": 3,
+ "n_pdb_excluded": 0,
+ "n_seq": 3,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Tannerella serpentiformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_175436.1",
+   "isolate_group": "Tannerella serpentiformis|SP18_26",
+   "label": "Tannerella serpentiformis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f27a260c50a79414f4ac6c58fd0e90",
+   "strain_parsed": "SP18_26",
+   "strand": "+",
+   "taxid": "712710"
+  },
+  {
+   "accession": "KT861602.1",
+   "isolate_group": "Tannerella serpentiformis|SP18_26",
+   "label": "Tannerella serpentiformis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f27a260c50a79414f4ac6c58fd0e90",
+   "strain_parsed": "SP18_26",
+   "strand": "+",
+   "taxid": "712710"
+  },
+  {
+   "accession": "AY008308.1",
+   "isolate_group": "Tannerella serpentiformis|AY008308.1",
+   "label": "Tannerella serpentiformis",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "293e3ab53b13d968206674ebf67e902b",
+   "strain_parsed": null,
+   "taxid": "712710"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_712710.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "712710",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

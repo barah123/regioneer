@@ -1,0 +1,32 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "division": "Bacteria",
+   "rank": "phylum",
+   "scientific_name": "Synergistota",
+   "taxid": "508458"
+  }
+ ],
+ "family": null,
+ "genus": "Synergistetes",
+ "n_prokaryotic_candidates": 1,
+ "note": "resolved to rank phylum, not genus - no genus standing",
+ "order": null,
+ "phylum": null,
+ "rank": "phylum",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Synergistota",
+ "superseded": {
+  "family": null,
+  "note": "resolved to rank phylum, not genus",
+  "phylum": null,
+  "rank": "phylum",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "508458"
+ },
+ "taxid": "508458"
+}

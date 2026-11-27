@@ -1,0 +1,369 @@
+{
+ "habitats": "skin",
+ "label": "Cutibacterium namnetense",
+ "n_declared": 17,
+ "n_failed_batches": 0,
+ "n_fetched": 17,
+ "n_listed": 17,
+ "n_pdb_excluded": 0,
+ "n_seq": 17,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 17,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Cutibacterium namnetense",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV225247.1",
+   "isolate_group": "Cutibacterium namnetense|T4-465",
+   "label": "Cutibacterium namnetense",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c42d80054613a33ff0021f1788f9431",
+   "strain_parsed": "T4-465",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225246.1",
+   "isolate_group": "Cutibacterium namnetense|T4-464",
+   "label": "Cutibacterium namnetense",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ae1b4b00c272bf40de2d1abe9a15e34",
+   "strain_parsed": "T4-464",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225245.1",
+   "isolate_group": "Cutibacterium namnetense|T4-462",
+   "label": "Cutibacterium namnetense",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ae1b4b00c272bf40de2d1abe9a15e34",
+   "strain_parsed": "T4-462",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225242.1",
+   "isolate_group": "Cutibacterium namnetense|T4-458",
+   "label": "Cutibacterium namnetense",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08a2cd3fe39a9b4a8123afdc4e78f7fe",
+   "strain_parsed": "T4-458",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225241.1",
+   "isolate_group": "Cutibacterium namnetense|T4-457",
+   "label": "Cutibacterium namnetense",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce0718e6f3c9e75e19798e291f25cf36",
+   "strain_parsed": "T4-457",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225238.1",
+   "isolate_group": "Cutibacterium namnetense|T4-454",
+   "label": "Cutibacterium namnetense",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d736cd71500f414553d5f3d22377812f",
+   "strain_parsed": "T4-454",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225237.1",
+   "isolate_group": "Cutibacterium namnetense|T4-453",
+   "label": "Cutibacterium namnetense",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8a587a52fcf7d04c334324d203251b6",
+   "strain_parsed": "T4-453",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225232.1",
+   "isolate_group": "Cutibacterium namnetense|T4-448",
+   "label": "Cutibacterium namnetense",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8834f720b5864d48f866782972d06f4d",
+   "strain_parsed": "T4-448",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225231.1",
+   "isolate_group": "Cutibacterium namnetense|T4-447",
+   "label": "Cutibacterium namnetense",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06e50a4533084e44df813e9cf27c295f",
+   "strain_parsed": "T4-447",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225228.1",
+   "isolate_group": "Cutibacterium namnetense|T4-444",
+   "label": "Cutibacterium namnetense",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebbebfca0d00f631686ddacfbc5a573d",
+   "strain_parsed": "T4-444",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225078.1",
+   "isolate_group": "Cutibacterium namnetense|T4-262",
+   "label": "Cutibacterium namnetense",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "338409056f8fda12be4f2b687b48b25c",
+   "strain_parsed": "T4-262",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225074.1",
+   "isolate_group": "Cutibacterium namnetense|T4-258",
+   "label": "Cutibacterium namnetense",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6aab8f239ce7b5ceffd41124d450f09",
+   "strain_parsed": "T4-258",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225073.1",
+   "isolate_group": "Cutibacterium namnetense|T4-257",
+   "label": "Cutibacterium namnetense",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65f6b379310e9d5095f7894dd0275949",
+   "strain_parsed": "T4-257",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "PV225071.1",
+   "isolate_group": "Cutibacterium namnetense|T4-254",
+   "label": "Cutibacterium namnetense",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06e50a4533084e44df813e9cf27c295f",
+   "strain_parsed": "T4-254",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "NR_151943.1",
+   "isolate_group": "Cutibacterium namnetense|NTS 31307302",
+   "label": "Cutibacterium namnetense",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "KM",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cdc4e9c04576b6c7f34d577c8a8f5a3",
+   "strain_parsed": "NTS 31307302",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "KM507346.1",
+   "isolate_group": "Cutibacterium namnetense|NTS 31307302",
+   "label": "Cutibacterium namnetense",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "KM",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cdc4e9c04576b6c7f34d577c8a8f5a3",
+   "strain_parsed": "NTS 31307302",
+   "strand": "+",
+   "taxid": "1574624"
+  },
+  {
+   "accession": "MF564050.1",
+   "isolate_group": "Cutibacterium namnetense|81C",
+   "label": "Cutibacterium namnetense",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "923dbe69773e4af4c4a1acbb757eb6e8",
+   "strain_parsed": "81C",
+   "strand": "+",
+   "taxid": "1574624"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1574624.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1574624",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

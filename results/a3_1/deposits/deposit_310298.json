@@ -1,0 +1,209 @@
+{
+ "habitats": "adult_gut",
+ "label": "Phocaeicola coprocola",
+ "n_declared": 9,
+ "n_failed_batches": 0,
+ "n_fetched": 9,
+ "n_listed": 9,
+ "n_pdb_excluded": 0,
+ "n_seq": 9,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Phocaeicola coprocola",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ566046.1",
+   "isolate_group": "Phocaeicola coprocola|31176",
+   "label": "Phocaeicola coprocola",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2a1333277a1d3ab5a46f80bd39e65a9",
+   "strain_parsed": "31176",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "PZ543135.1",
+   "isolate_group": "Phocaeicola coprocola|31176",
+   "label": "Phocaeicola coprocola",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b50da1b21ea52bbfaddec916ebf9aeba",
+   "strain_parsed": "31176",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "PV954171.1",
+   "isolate_group": "Phocaeicola coprocola|28135",
+   "label": "Phocaeicola coprocola",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02d8a63b4c6e2a890c2f588420b0f030",
+   "strain_parsed": "28135",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "PP978036.1",
+   "isolate_group": "Phocaeicola coprocola|CLA-JM-H3",
+   "label": "Phocaeicola coprocola",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1437f179e4d14443bb73c176bbe04854",
+   "strain_parsed": "CLA-JM-H3",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "PQ225919.1",
+   "isolate_group": "Phocaeicola coprocola|C3-BN-3-65",
+   "label": "Phocaeicola coprocola",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0388b515ce8511fc1a998849bd2b1b8e",
+   "strain_parsed": "C3-BN-3-65",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "PQ225915.1",
+   "isolate_group": "Phocaeicola coprocola|C3-BN-3-58",
+   "label": "Phocaeicola coprocola",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4cb2b6ab6856c6affaef509f168ed312",
+   "strain_parsed": "C3-BN-3-58",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "ON705221.1",
+   "isolate_group": "Phocaeicola coprocola|CA-11",
+   "label": "Phocaeicola coprocola",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14ac432a6cf65dee4969c864a89f3ba7",
+   "strain_parsed": "CA-11",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "NR_041278.1",
+   "isolate_group": "Phocaeicola coprocola|M16",
+   "label": "Phocaeicola coprocola",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0360da1ab65ef7ee3b3c746afffea66",
+   "strain_parsed": "M16",
+   "strand": "+",
+   "taxid": "310298"
+  },
+  {
+   "accession": "MT902965.1",
+   "isolate_group": "Phocaeicola coprocola|MBEF-MGAM-D3-7",
+   "label": "Phocaeicola coprocola",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3047c5e03588e47269b7101d458c253",
+   "strain_parsed": "MBEF-MGAM-D3-7",
+   "strand": "+",
+   "taxid": "310298"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_310298.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "310298",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

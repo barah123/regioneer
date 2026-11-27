@@ -1,0 +1,1887 @@
+{
+ "habitats": "skin",
+ "label": "Acinetobacter schindleri",
+ "n_declared": 93,
+ "n_failed_batches": 0,
+ "n_fetched": 93,
+ "n_listed": 93,
+ "n_pdb_excluded": 0,
+ "n_seq": 93,
+ "n_seq_passing_6_4_evaluated_dimensions": 86,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 91,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Acinetobacter schindleri",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX803637.1",
+   "isolate_group": "Acinetobacter schindleri|AcW1802",
+   "label": "Acinetobacter schindleri",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "268ff83211d2fce62d1283c04868c0f4",
+   "strain_parsed": "AcW1802",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "QB208936.1",
+   "isolate_group": "Acinetobacter schindleri|LUH5832",
+   "label": "Acinetobacter schindleri",
+   "length": 1214,
+   "qc": {
+    "ambiguous_bases": "KNRY",
+    "chimera_evaluated": false,
+    "length": 1214,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "26aaaa7413d52ebcf06b199fd0883067",
+   "strain_parsed": "LUH5832",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ830365.1",
+   "isolate_group": "Acinetobacter schindleri|CP14",
+   "label": "Acinetobacter schindleri",
+   "length": 1287,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1287,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b86713501f6ab344a0733613f9386127",
+   "strain_parsed": "CP14",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ675069.1",
+   "isolate_group": "Acinetobacter schindleri|CP14",
+   "label": "Acinetobacter schindleri",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b88a6f166549bdcd5353d5048a81fb84",
+   "strain_parsed": "CP14",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ412082.1",
+   "isolate_group": "Acinetobacter schindleri|W20_3.2.1WR",
+   "label": "Acinetobacter schindleri",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a813516dd68d0dd02347f620c7851a1d",
+   "strain_parsed": "W20_3.2.1WR",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ384194.1",
+   "isolate_group": "Acinetobacter schindleri|G8_RTL_A023",
+   "label": "Acinetobacter schindleri",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e33075aa1bb03c0b051c9a83502677d5",
+   "strain_parsed": "G8_RTL_A023",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ155162.1",
+   "isolate_group": "Acinetobacter schindleri|SPb 18A",
+   "label": "Acinetobacter schindleri",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ea6f70816d9493c99c750535d2cdaa0",
+   "strain_parsed": "SPb 18A",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ155161.1",
+   "isolate_group": "Acinetobacter schindleri|SPb 17A",
+   "label": "Acinetobacter schindleri",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46ee7f48c39d724dba74ac12cf18107c",
+   "strain_parsed": "SPb 17A",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ155159.1",
+   "isolate_group": "Acinetobacter schindleri|SPb 14A",
+   "label": "Acinetobacter schindleri",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55f200e2816866be3c5bc64c485c22ee",
+   "strain_parsed": "SPb 14A",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PZ155158.1",
+   "isolate_group": "Acinetobacter schindleri|SPb 11A",
+   "label": "Acinetobacter schindleri",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb0bb59fb1313866c108dac354b97c19",
+   "strain_parsed": "SPb 11A",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PX678345.1",
+   "isolate_group": "Acinetobacter schindleri|EGI(Z)-VU7",
+   "label": "Acinetobacter schindleri",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da0ddc86e8582f97d35d702d85e939bf",
+   "strain_parsed": "EGI(Z)-VU7",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PX643199.1",
+   "isolate_group": "Acinetobacter schindleri|W99",
+   "label": "Acinetobacter schindleri",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb2d5d876058af235915618e6d7fabb9",
+   "strain_parsed": "W99",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PX457259.1",
+   "isolate_group": "Acinetobacter schindleri|ESB2",
+   "label": "Acinetobacter schindleri",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "570697d22409ac1fe8524de5ae19f976",
+   "strain_parsed": "ESB2",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PX218299.1",
+   "isolate_group": "Acinetobacter schindleri|BSFAS1",
+   "label": "Acinetobacter schindleri",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09af2f9c33c29b5e7cd23e014489572b",
+   "strain_parsed": "BSFAS1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PQ459997.1",
+   "isolate_group": "Acinetobacter schindleri|L39",
+   "label": "Acinetobacter schindleri",
+   "length": 1287,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1287,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e526bd7d942d12608408543637750ae0",
+   "strain_parsed": "L39",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PV596433.1",
+   "isolate_group": "Acinetobacter schindleri|AAA01",
+   "label": "Acinetobacter schindleri",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92541fca93a30a3d0fbbe2972a93f6f7",
+   "strain_parsed": "AAA01",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PV329692.1",
+   "isolate_group": "Acinetobacter schindleri|AF1",
+   "label": "Acinetobacter schindleri",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f315cb399e6b0bd00aa35918ca6aef8a",
+   "strain_parsed": "AF1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PV325053.1",
+   "isolate_group": "Acinetobacter schindleri|AM3",
+   "label": "Acinetobacter schindleri",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "62093a2117ed74ca6ce45c573ad9b5f3",
+   "strain_parsed": "AM3",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PV291966.1",
+   "isolate_group": "Acinetobacter schindleri|AP1",
+   "label": "Acinetobacter schindleri",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ea3834938029514102270fc6269751a",
+   "strain_parsed": "AP1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "ON209678.1",
+   "isolate_group": "Acinetobacter schindleri|KM37",
+   "label": "Acinetobacter schindleri",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6be3ccfed83b6403bfe58235c7042bdf",
+   "strain_parsed": "KM37",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PQ142314.1",
+   "isolate_group": "Acinetobacter schindleri|FMJ 1802",
+   "label": "Acinetobacter schindleri",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a9af187f0508b2f61c3356629ceaf4b",
+   "strain_parsed": "FMJ 1802",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PP723397.1",
+   "isolate_group": "Acinetobacter schindleri|JUb259",
+   "label": "Acinetobacter schindleri",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67bd0c366d1a3a565d7d60fa977e4f45",
+   "strain_parsed": "JUb259",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "PP474292.1",
+   "isolate_group": "Acinetobacter schindleri|B39",
+   "label": "Acinetobacter schindleri",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5efd7f8aa634712614c32a58fbe496b1",
+   "strain_parsed": "B39",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MN746716.1",
+   "isolate_group": "Acinetobacter schindleri|S1",
+   "label": "Acinetobacter schindleri",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02219f2b6d00c7dae34d81c0b9179366",
+   "strain_parsed": "S1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OR840659.1",
+   "isolate_group": "Acinetobacter schindleri|J30",
+   "label": "Acinetobacter schindleri",
+   "length": 1210,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1210,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6ee6533ec93fd0553f9ce514bf779b9",
+   "strain_parsed": "J30",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OR810933.1",
+   "isolate_group": "Acinetobacter schindleri|AQUA 4",
+   "label": "Acinetobacter schindleri",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a336da5c971bfcdf34796e8320edaa59",
+   "strain_parsed": "AQUA 4",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OP363188.1",
+   "isolate_group": "Acinetobacter schindleri|SWUw03",
+   "label": "Acinetobacter schindleri",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91b084514e07cb5e0983319d81d4126a",
+   "strain_parsed": "SWUw03",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OR563953.1",
+   "isolate_group": "Acinetobacter schindleri|C7 Pink brinjal",
+   "label": "Acinetobacter schindleri",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "KMNRSWY",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7099334e7c54f8492e0bfb63b94b09c1",
+   "strain_parsed": "C7 Pink brinjal",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OR563926.1",
+   "isolate_group": "Acinetobacter schindleri|DNchilli1",
+   "label": "Acinetobacter schindleri",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b172c4875c22878b3690955ce79207a",
+   "strain_parsed": "DNchilli1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OR234762.1",
+   "isolate_group": "Acinetobacter schindleri|NHXJ1",
+   "label": "Acinetobacter schindleri",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e57d3d6e4c99f02d736472a78d35862e",
+   "strain_parsed": "NHXJ1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OQ850118.1",
+   "isolate_group": "Acinetobacter schindleri|CEMTC_64",
+   "label": "Acinetobacter schindleri",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a01bfcf04e717ab9052079eea760cdc5",
+   "strain_parsed": "CEMTC_64",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OP684222.1",
+   "isolate_group": "Acinetobacter schindleri|FBC642",
+   "label": "Acinetobacter schindleri",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "712b572a6e2a75bb94e518f3bcefe451",
+   "strain_parsed": "FBC642",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OP615121.1",
+   "isolate_group": "Acinetobacter schindleri|FBC695",
+   "label": "Acinetobacter schindleri",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21f8a7ea54be4c51c059cc1815e7701d",
+   "strain_parsed": "FBC695",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "OP597492.1",
+   "isolate_group": "Acinetobacter schindleri|GXNNSY20210828-16S",
+   "label": "Acinetobacter schindleri",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f206f53bf69c817a18d1b85ac0b37264",
+   "strain_parsed": "GXNNSY20210828-16S",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MW805344.1",
+   "isolate_group": "Acinetobacter schindleri|HBU30113",
+   "label": "Acinetobacter schindleri",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7679db5ba2b5d576ab4cd3a7a4a0cd35",
+   "strain_parsed": "HBU30113",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MW718829.1",
+   "isolate_group": "Acinetobacter schindleri|Asc07",
+   "label": "Acinetobacter schindleri",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8311d42b0d0b149324fa024c6e428902",
+   "strain_parsed": "Asc07",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MW718828.1",
+   "isolate_group": "Acinetobacter schindleri|Asc06",
+   "label": "Acinetobacter schindleri",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7655815df0e1871be1308e27b6b9d2cf",
+   "strain_parsed": "Asc06",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MW718827.1",
+   "isolate_group": "Acinetobacter schindleri|Asc05",
+   "label": "Acinetobacter schindleri",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f82184d652a0313212a03a03c5c1024",
+   "strain_parsed": "Asc05",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MW291534.1",
+   "isolate_group": "Acinetobacter schindleri|AkPS4",
+   "label": "Acinetobacter schindleri",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48879086cc9c29e8b4081cc18739f9ed",
+   "strain_parsed": "AkPS4",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MW287254.1",
+   "isolate_group": "Acinetobacter schindleri|NG124",
+   "label": "Acinetobacter schindleri",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9864da6f1bf7f7e52521eb564985530d",
+   "strain_parsed": "NG124",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MW131512.1",
+   "isolate_group": "Acinetobacter schindleri|TZ1705",
+   "label": "Acinetobacter schindleri",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cb4e8976bd1bfaea3f58b8db2efd42f",
+   "strain_parsed": "TZ1705",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MT386148.1",
+   "isolate_group": "Acinetobacter schindleri|Atecer4K",
+   "label": "Acinetobacter schindleri",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c91b5fd377ef796de0c379ae3e3772b0",
+   "strain_parsed": "Atecer4K",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MK361105.1",
+   "isolate_group": "Acinetobacter schindleri|1406b",
+   "label": "Acinetobacter schindleri",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9f5ec6ef001b596ac9ff10278e29d5d",
+   "strain_parsed": "1406b",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MN833578.1",
+   "isolate_group": "Acinetobacter schindleri|DHN30",
+   "label": "Acinetobacter schindleri",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce31eecf10037409e7e7e26d9f162d73",
+   "strain_parsed": "DHN30",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MN833572.1",
+   "isolate_group": "Acinetobacter schindleri|DHN23",
+   "label": "Acinetobacter schindleri",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa01fb8b7e33333093e1101daefa3ae6",
+   "strain_parsed": "DHN23",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MN833570.1",
+   "isolate_group": "Acinetobacter schindleri|DHN21",
+   "label": "Acinetobacter schindleri",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "336a2fb7022ebf1eab90e4dc101a8842",
+   "strain_parsed": "DHN21",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MN833567.1",
+   "isolate_group": "Acinetobacter schindleri|DHN18",
+   "label": "Acinetobacter schindleri",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bb1022d7a6c1e343ccda2f936abf883",
+   "strain_parsed": "DHN18",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MN589756.1",
+   "isolate_group": "Acinetobacter schindleri|LrSB8",
+   "label": "Acinetobacter schindleri",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "392e60570d5216e13cfc54f61848dcc6",
+   "strain_parsed": "LrSB8",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MN099373.1",
+   "isolate_group": "Acinetobacter schindleri|ALB6",
+   "label": "Acinetobacter schindleri",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a058b660e47dc814fe43e795ad7c55a6",
+   "strain_parsed": "ALB6",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "LC482255.1",
+   "isolate_group": "Acinetobacter schindleri|LC482255.1",
+   "label": "Acinetobacter schindleri",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1087182f5721e3d69a85374345f483a8",
+   "strain_parsed": null,
+   "taxid": "108981"
+  },
+  {
+   "accession": "NR_025412.1",
+   "isolate_group": "Acinetobacter schindleri|LUH5832",
+   "label": "Acinetobacter schindleri",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a7a158975ad92b115035cd8a582f440",
+   "strain_parsed": "LUH5832",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MH160096.1",
+   "isolate_group": "Acinetobacter schindleri|KAA10",
+   "label": "Acinetobacter schindleri",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04dac9ae87b395c15b673860bcbeb1c8",
+   "strain_parsed": "KAA10",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MH542262.1",
+   "isolate_group": "Acinetobacter schindleri|OLM39",
+   "label": "Acinetobacter schindleri",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "75087860e350fe5bcc96ce84d5c08028",
+   "strain_parsed": "OLM39",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MG977679.1",
+   "isolate_group": "Acinetobacter schindleri|M3",
+   "label": "Acinetobacter schindleri",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8530e641e1b6dc6a0b9f188937189c7b",
+   "strain_parsed": "M3",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MG584984.1",
+   "isolate_group": "Acinetobacter schindleri|SNSK 752",
+   "label": "Acinetobacter schindleri",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a1f1a418fc8e80baf3172c017f210c3",
+   "strain_parsed": "SNSK 752",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MG551527.1",
+   "isolate_group": "Acinetobacter schindleri|XJ-10",
+   "label": "Acinetobacter schindleri",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5d8d333197171d13316bcf1a58a1e63",
+   "strain_parsed": "XJ-10",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MG461636.1",
+   "isolate_group": "Acinetobacter schindleri|RP1",
+   "label": "Acinetobacter schindleri",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cabd7c20f775797bcf515ee02716761b",
+   "strain_parsed": "RP1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MG461629.1",
+   "isolate_group": "Acinetobacter schindleri|RP4",
+   "label": "Acinetobacter schindleri",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c5d2b27de9efdb79a3a287b01e8d8b3",
+   "strain_parsed": "RP4",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MG231182.1",
+   "isolate_group": "Acinetobacter schindleri|CCT65",
+   "label": "Acinetobacter schindleri",
+   "length": 1236,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1236,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a2240f854f3fa3556b0b31967a71046",
+   "strain_parsed": "CCT65",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "MG231172.1",
+   "isolate_group": "Acinetobacter schindleri|BOT46",
+   "label": "Acinetobacter schindleri",
+   "length": 1236,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1236,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a2240f854f3fa3556b0b31967a71046",
+   "strain_parsed": "BOT46",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KY110414.1",
+   "isolate_group": "Acinetobacter schindleri|ADA-15",
+   "label": "Acinetobacter schindleri",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2197fedd35bfa776fb61e0182fff22c1",
+   "strain_parsed": "ADA-15",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KY393041.1",
+   "isolate_group": "Acinetobacter schindleri|MCDA04",
+   "label": "Acinetobacter schindleri",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4038f9733526d60508fae646f6590c1e",
+   "strain_parsed": "MCDA04",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KY393037.1",
+   "isolate_group": "Acinetobacter schindleri|MCDA03",
+   "label": "Acinetobacter schindleri",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "763f45113f017365a62e6cb76d87e116",
+   "strain_parsed": "MCDA03",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KX301303.1",
+   "isolate_group": "Acinetobacter schindleri|SJC46",
+   "label": "Acinetobacter schindleri",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b1af1db6689b42b05ac81bb9a26002d",
+   "strain_parsed": "SJC46",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KX301302.1",
+   "isolate_group": "Acinetobacter schindleri|SJC43",
+   "label": "Acinetobacter schindleri",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c552db4dffe837f5d4629721d7c88877",
+   "strain_parsed": "SJC43",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KX301301.1",
+   "isolate_group": "Acinetobacter schindleri|SJC6",
+   "label": "Acinetobacter schindleri",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "214432347c5762b22afab90c4553a751",
+   "strain_parsed": "SJC6",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KY385627.1",
+   "isolate_group": "Acinetobacter schindleri|MCDA01",
+   "label": "Acinetobacter schindleri",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be1028528bc886c89bbeed99769e9046",
+   "strain_parsed": "MCDA01",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KY305021.1",
+   "isolate_group": "Acinetobacter schindleri|ZSR6",
+   "label": "Acinetobacter schindleri",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e474057a21bfc4d8b9908b61334814f2",
+   "strain_parsed": "ZSR6",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KC429643.1",
+   "isolate_group": "Acinetobacter schindleri|XFB-BO",
+   "label": "Acinetobacter schindleri",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7eb527ad9cd163e9d7de4f3fcc6520dc",
+   "strain_parsed": "XFB-BO",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KT371475.1",
+   "isolate_group": "Acinetobacter schindleri|SB226",
+   "label": "Acinetobacter schindleri",
+   "length": 1317,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1317,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57f0d5a219f5270ea265717107b98c2d",
+   "strain_parsed": "SB226",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KC934833.1",
+   "isolate_group": "Acinetobacter schindleri|H56",
+   "label": "Acinetobacter schindleri",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4337212a67897348f8a8063db6a82c51",
+   "strain_parsed": "H56",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KR029982.1",
+   "isolate_group": "Acinetobacter schindleri|RM-13",
+   "label": "Acinetobacter schindleri",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef21779e8bf1f1f13ce8d7a696ef31d2",
+   "strain_parsed": "RM-13",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KT261413.1",
+   "isolate_group": "Acinetobacter schindleri|S7",
+   "label": "Acinetobacter schindleri",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8233d1bc4a0d680824635c9e5e77a940",
+   "strain_parsed": "S7",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KP192007.1",
+   "isolate_group": "Acinetobacter schindleri|BGSLP29",
+   "label": "Acinetobacter schindleri",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "192f423747e54d8c43de2577e9b5ead5",
+   "strain_parsed": "BGSLP29",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KM281503.1",
+   "isolate_group": "Acinetobacter schindleri|24",
+   "label": "Acinetobacter schindleri",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55e617f8a857496ad1195b59b5c94187",
+   "strain_parsed": "24",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KJ569367.1",
+   "isolate_group": "Acinetobacter schindleri|C47EM",
+   "label": "Acinetobacter schindleri",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b379e821bd870cd850e4ea3de05d7c1",
+   "strain_parsed": "C47EM",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KJ569366.1",
+   "isolate_group": "Acinetobacter schindleri|EM21",
+   "label": "Acinetobacter schindleri",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eddf4d4e95bf3067a7c6274cfc54b038",
+   "strain_parsed": "EM21",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KJ535396.1",
+   "isolate_group": "Acinetobacter schindleri|MDAZOXXIE252b",
+   "label": "Acinetobacter schindleri",
+   "length": 1585,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1585,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2af0dd9faceb39a59160dac5368faeb",
+   "strain_parsed": "MDAZOXXIE252b",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "JN644622.1",
+   "isolate_group": "Acinetobacter schindleri|SL10_1A",
+   "label": "Acinetobacter schindleri",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96fc02c12ba8f2cca63ae4e9f264e44f",
+   "strain_parsed": "SL10_1A",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "JN644578.1",
+   "isolate_group": "Acinetobacter schindleri|NB11_5B",
+   "label": "Acinetobacter schindleri",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c1928ed21955900ad33e324f81935e5",
+   "strain_parsed": "NB11_5B",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "AB859678.1",
+   "isolate_group": "Acinetobacter schindleri|AB859678.1",
+   "label": "Acinetobacter schindleri",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0a8e5d7c7ba4845d35673e5753840054",
+   "strain_parsed": null,
+   "taxid": "108981"
+  },
+  {
+   "accession": "KC609744.1",
+   "isolate_group": "Acinetobacter schindleri|FSHS9",
+   "label": "Acinetobacter schindleri",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10a032242a8f8a43bd624bb5efe02996",
+   "strain_parsed": "FSHS9",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "KC609742.1",
+   "isolate_group": "Acinetobacter schindleri|FSHS7",
+   "label": "Acinetobacter schindleri",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71cea661d69ac0fec812564ee6f4147a",
+   "strain_parsed": "FSHS7",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "JX315564.1",
+   "isolate_group": "Acinetobacter schindleri|URT27",
+   "label": "Acinetobacter schindleri",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a20a98393eeb5e15fcd8ac5fc8b7a35c",
+   "strain_parsed": "URT27",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "JQ039984.1",
+   "isolate_group": "Acinetobacter schindleri|YNB103",
+   "label": "Acinetobacter schindleri",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69c81754b9eda7109ef3d08dc32e2425",
+   "strain_parsed": "YNB103",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "JQ039980.1",
+   "isolate_group": "Acinetobacter schindleri|YNB16",
+   "label": "Acinetobacter schindleri",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33d8659d6ffdff276a3a63d59a7c4b4d",
+   "strain_parsed": "YNB16",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "JF837190.1",
+   "isolate_group": "Acinetobacter schindleri|GM1",
+   "label": "Acinetobacter schindleri",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd1e054b89820f925dd4265132e91c0c",
+   "strain_parsed": "GM1",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "HM209769.1",
+   "isolate_group": "Acinetobacter schindleri|GRA740",
+   "label": "Acinetobacter schindleri",
+   "length": 1315,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1315,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "064cde93066a62b54a4db322521fde5d",
+   "strain_parsed": "GRA740",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "HQ689693.1",
+   "isolate_group": "Acinetobacter schindleri|IBP-SL13",
+   "label": "Acinetobacter schindleri",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87600c8acfebd9ac54b87c33df341327",
+   "strain_parsed": "IBP-SL13",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "FJ373024.1",
+   "isolate_group": "Acinetobacter schindleri|W1-2",
+   "label": "Acinetobacter schindleri",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1839352c9268416244b745890136141",
+   "strain_parsed": "W1-2",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "FJ860881.1",
+   "isolate_group": "Acinetobacter schindleri|BL AcIso72",
+   "label": "Acinetobacter schindleri",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11b5d00a20cb8a41224f7810e3c89240",
+   "strain_parsed": "BL AcIso72",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "FJ860880.1",
+   "isolate_group": "Acinetobacter schindleri|BL AcIso69",
+   "label": "Acinetobacter schindleri",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf181ceeaf70323eceb36a482c2317b8",
+   "strain_parsed": "BL AcIso69",
+   "strand": "+",
+   "taxid": "108981"
+  },
+  {
+   "accession": "GU339299.1",
+   "isolate_group": "Acinetobacter schindleri|EH74",
+   "label": "Acinetobacter schindleri",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7c0a5a4abc512dc28a0a07a193edb60",
+   "strain_parsed": "EH74",
+   "strand": "+",
+   "taxid": "108981"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_108981.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "108981",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,36 @@
+{
+ "ambiguous": false,
+ "candidates": [],
+ "family": null,
+ "genus": "Spironema",
+ "n_prokaryotic_candidates": 0,
+ "note": "no prokaryotic record under this name; 1 non-prokaryotic candidate(s) rejected",
+ "order": null,
+ "phylum": null,
+ "rank": null,
+ "rejected_non_prokaryotic": [
+  {
+   "class": "Hemimastigea",
+   "division": "Invertebrates",
+   "family": "Spironematellidae",
+   "order": "Hemimastigida",
+   "phylum": "Hemimastigophora",
+   "rank": "genus",
+   "scientific_name": "Spironematella",
+   "taxid": "2027452"
+  }
+ ],
+ "resolution_pass": "all_candidates",
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "scientific_name": null,
+ "superseded": {
+  "family": "Spironematellidae",
+  "note": "division Invertebrates is not prokaryotic",
+  "phylum": "Hemimastigophora",
+  "rank": "genus",
+  "resolver": "datasets_v2_taxonomy_name",
+  "taxid": "2027452"
+ },
+ "taxid": null
+}

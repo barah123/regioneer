@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.340037
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Enterocloster citroniae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "358743"
+   ],
+   "term": "Enterocloster citroniae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Enterocloster",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Enterocloster",
+    "rank": "genus",
+    "taxid": "2719313"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium citroniae Warren et al. 2007",
+    "Enterocloster citroniae (Warren et al. 2007) Haas and Blanchard 2020",
+    "ATCC BAA-1317",
+    "ATCC:BAA-1317",
+    "ATCC:BAA:1317",
+    "CCUG 52203",
+    "CCUG:52203",
+    "DSM 19261",
+    "DSM:19261",
+    "personal::RMA 16102",
+    "strain RMA 16102"
+   ],
+   "Synonym": [
+    "Clostridium citroniae"
+   ]
+  },
+  "parent_taxid": "2719313",
+  "rank": "species",
+  "scientific_name": "Enterocloster citroniae",
+  "taxid": "358743"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "358743"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

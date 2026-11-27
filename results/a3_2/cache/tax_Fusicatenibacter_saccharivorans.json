@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.884243
+  ],
+  [
+   "infant_gut",
+   0.25025
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Fusicatenibacter saccharivorans",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1150298"
+   ],
+   "term": "Fusicatenibacter saccharivorans"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Fusicatenibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Fusicatenibacter",
+    "rank": "genus",
+    "taxid": "1407607"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Clostridium sp. HT03-11",
+    "Clostridium sp. HT03-14",
+    "Clostridium sp. HT03-186",
+    "Clostridium sp. HT03-22",
+    "Clostridium sp. KO-38",
+    "Clostridium sp. TT-111"
+   ],
+   "Name": [
+    "Fusicatenibacter saccharivorans Takada et al. 2013",
+    "DSM 26062",
+    "DSM:26062",
+    "JCM 18507",
+    "JCM:18507",
+    "YIT 12554",
+    "YIT:12554",
+    "personal::HT03-11",
+    "strain HT03-11"
+   ]
+  },
+  "parent_taxid": "1407607",
+  "rank": "species",
+  "scientific_name": "Fusicatenibacter saccharivorans",
+  "taxid": "1150298"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1150298"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,88 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_900478045.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "47555_C02",
+   "biosample": "SAMEA4030732",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_062011952.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM62011952v1",
+   "biosample": "SAMN13404542",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_016027615.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1602761v1",
+   "biosample": "SAMN13450424",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_016889765.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1688976v1",
+   "biosample": "SAMN16357338",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_016126915.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1612691v1",
+   "biosample": "SAMN16357161",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_900637065.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "46941_D01",
+   "biosample": "SAMEA4017705",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "skin",
+ "label": "Corynebacterium minutissimum",
+ "metadata_file": "meta_38301.json",
+ "n_16s": 24,
+ "n_16s_passing_6_4": 24,
+ "n_assemblies_declared": 6,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 6,
+ "n_assemblies_ok": 6,
+ "ncbi_name": "Corynebacterium minutissimum",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_38301.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "38301",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

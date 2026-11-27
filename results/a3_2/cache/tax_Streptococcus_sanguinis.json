@@ -1,0 +1,111 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.113489
+  ],
+  [
+   "oral",
+   0.805134
+  ],
+  [
+   "skin",
+   0.430556
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus sanguinis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1305"
+   ],
+   "term": "Streptococcus sanguinis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus sanguinis corrig. White and Niven 1946 (Approved Lists 1980) emend. Kilian et al. 1989",
+    "ATCC 10556",
+    "ATCC:10556",
+    "BCCM/LMG:14702",
+    "CCUG 17826",
+    "CCUG 35770",
+    "CCUG:17826",
+    "CCUG:35770",
+    "CIP 55.128",
+    "CIP:55.128",
+    "DSM 20567",
+    "DSM:20567",
+    "JCM 5708",
+    "JCM:5708",
+    "LMG 14702",
+    "LMG:14702",
+    "NCTC 7863",
+    "NCTC:7863",
+    "personal::SK1",
+    "strain SK1",
+    "Streptococcus sanguiinis",
+    "Streptococcus sanguis"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus sanguinis",
+  "taxid": "1305"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1305"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

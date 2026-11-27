@@ -1,0 +1,105 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.178357
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Bacteroides sp. CAG:144",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Bacteroides sp. CAG:144"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262736"
+   ],
+   "reason": "",
+   "term": "Bacteroides sp. CAG:144"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Bacteroides; unclassified Bacteroides",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Bacteroidaceae",
+    "rank": "family",
+    "taxid": "815"
+   },
+   {
+    "name": "Bacteroides",
+    "rank": "genus",
+    "taxid": "816"
+   },
+   {
+    "name": "unclassified Bacteroides",
+    "rank": "no rank",
+    "taxid": "2646097"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Bacteroides sp. MGS:144"
+   ]
+  },
+  "parent_taxid": "2646097",
+  "rank": "species",
+  "scientific_name": "Bacteroides sp. CAG:144",
+  "taxid": "1262736"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262736"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

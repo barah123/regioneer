@@ -1,0 +1,115 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.757143
+  ],
+  [
+   "infant_gut",
+   0.135729
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Odoribacter splanchnicus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "28118"
+   ],
+   "term": "Odoribacter splanchnicus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Odoribacteraceae; Odoribacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Odoribacteraceae",
+    "rank": "family",
+    "taxid": "1853231"
+   },
+   {
+    "name": "Odoribacter",
+    "rank": "genus",
+    "taxid": "283168"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Bacteroides splanchnicus Werner et al. 1975 (Approved Lists 1980)",
+    "ATCC 29572",
+    "ATCC:29572",
+    "BCCM/LMG:8202",
+    "CCUG 21054 A",
+    "CCUG:21054 A",
+    "CIP 104287",
+    "CIP:104287",
+    "DSM 20712",
+    "DSM:20712",
+    "JCM 15291",
+    "JCM:15291",
+    "LMG 8202",
+    "LMG:8202",
+    "NCTC 10825",
+    "NCTC:10825"
+   ],
+   "Synonym": [
+    "Bacteroides splanchnicus",
+    "Odoribacter splanchnicus (Werner et al. 1975) Hardham et al. 2008"
+   ]
+  },
+  "parent_taxid": "283168",
+  "rank": "species",
+  "scientific_name": "Odoribacter splanchnicus",
+  "taxid": "28118"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28118"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

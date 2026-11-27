@@ -1,0 +1,327 @@
+{
+ "habitats": "oral;skin",
+ "label": "Neisseria elongata",
+ "n_declared": 15,
+ "n_failed_batches": 0,
+ "n_fetched": 15,
+ "n_listed": 15,
+ "n_pdb_excluded": 0,
+ "n_seq": 15,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 13,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Neisseria elongata",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP825765.1",
+   "isolate_group": "Neisseria elongata|MP21-2",
+   "label": "Neisseria elongata",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3dc1a547db7a5410ddabde51368e55e5",
+   "strain_parsed": "MP21-2",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "OP480818.1",
+   "isolate_group": "Neisseria elongata|NCT301",
+   "label": "Neisseria elongata",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b0a8fd47db39d2757f6ca04a7a5ee65",
+   "strain_parsed": "NCT301",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "MW617279.1",
+   "isolate_group": "Neisseria elongata|KCOM 3661 (=ChDC P022-Tf)",
+   "label": "Neisseria elongata",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03ad476fba4e0a9f7d43c7437c2c06b7",
+   "strain_parsed": "KCOM 3661 (=ChDC P022-Tf)",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "MF480386.1",
+   "isolate_group": "Neisseria elongata|603_04",
+   "label": "Neisseria elongata",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c6a4e4f0c5ad5e51d679c30e2226d93",
+   "strain_parsed": "603_04",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "MF480371.1",
+   "isolate_group": "Neisseria elongata|150_16",
+   "label": "Neisseria elongata",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df782f2cfd76e74a0962d845a5eca147",
+   "strain_parsed": "150_16",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "MT482633.1",
+   "isolate_group": "Neisseria elongata|KCOM 3327 (=ChDC P005-Aa3)",
+   "label": "Neisseria elongata",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e62cb3459de9458575a88fd46d935813",
+   "strain_parsed": "KCOM 3327 (=ChDC P005-Aa3)",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "L06171.1",
+   "isolate_group": "Neisseria elongata|L06171.1",
+   "label": "Neisseria elongata",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3383bd9e47d729a57b755d4f57ecf7f9",
+   "strain_parsed": null,
+   "taxid": "495"
+  },
+  {
+   "accession": "NR_104944.1",
+   "isolate_group": "Neisseria elongata|B1019",
+   "label": "Neisseria elongata",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33cc98024e3a90ce223954578b3dde1f",
+   "strain_parsed": "B1019",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "NR_025893.1",
+   "isolate_group": "Neisseria elongata|ATCC 25295",
+   "label": "Neisseria elongata",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3383bd9e47d729a57b755d4f57ecf7f9",
+   "strain_parsed": "ATCC 25295",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "MH999434.1",
+   "isolate_group": "Neisseria elongata|14",
+   "label": "Neisseria elongata",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e02b46374622874016b27435dbc23fd3",
+   "strain_parsed": "14",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "MF578806.1",
+   "isolate_group": "Neisseria elongata|K49",
+   "label": "Neisseria elongata",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "997882f193dd8941e321c31fd0cd4b35",
+   "strain_parsed": "K49",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "MF578784.1",
+   "isolate_group": "Neisseria elongata|K20",
+   "label": "Neisseria elongata",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b0057f81eb6fda0da981ef96663e128",
+   "strain_parsed": "K20",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "KT591873.1",
+   "isolate_group": "Neisseria elongata|NE31508527",
+   "label": "Neisseria elongata",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33cc98024e3a90ce223954578b3dde1f",
+   "strain_parsed": "NE31508527",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "JN175349.1",
+   "isolate_group": "Neisseria elongata|CIP 103511",
+   "label": "Neisseria elongata",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33cc98024e3a90ce223954578b3dde1f",
+   "strain_parsed": "CIP 103511",
+   "strand": "+",
+   "taxid": "495"
+  },
+  {
+   "accession": "AY167422.1",
+   "isolate_group": "Neisseria elongata|AY167422.1",
+   "label": "Neisseria elongata",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6b9c50912d7c796b9b56190ffdba98ec",
+   "strain_parsed": null,
+   "taxid": "495"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_495.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "495",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

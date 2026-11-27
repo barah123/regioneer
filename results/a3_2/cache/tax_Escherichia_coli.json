@@ -1,0 +1,139 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.644513
+  ],
+  [
+   "infant_gut",
+   0.648204
+  ],
+  [
+   "skin",
+   0.105159
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Escherichia coli",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "562"
+   ],
+   "term": "Escherichia coli"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Enterobacterales; Enterobacteriaceae; Escherichia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Gammaproteobacteria",
+    "rank": "class",
+    "taxid": "1236"
+   },
+   {
+    "name": "Enterobacterales",
+    "rank": "order",
+    "taxid": "91347"
+   },
+   {
+    "name": "Enterobacteriaceae",
+    "rank": "family",
+    "taxid": "543"
+   },
+   {
+    "name": "Escherichia",
+    "rank": "genus",
+    "taxid": "561"
+   }
+  ],
+  "other_names": {
+   "CommonName": [
+    "E. coli"
+   ],
+   "EquivalentName": [
+    "Escherichia/Shigella coli"
+   ],
+   "Includes": [
+    "Achromobacter sp. ATCC 35328",
+    "Escherichia sp. 3_2_53FAA",
+    "Escherichia sp. MAR",
+    "bacterium 10a",
+    "bacterium E3"
+   ],
+   "Name": [
+    "\"Bacillus coli\" Migula 1895",
+    "\"Bacterium coli commune\" Escherich 1885",
+    "\"Bacterium coli\" (Migula 1895) Lehmann and Neumann 1896",
+    "Escherichia coli (Migula 1895) Castellani and Chalmers 1919 (Approved Lists 1980)",
+    "ATCC 11775",
+    "ATCC:11775",
+    "BCCM/LMG:2092",
+    "CCUG 24",
+    "CCUG 29300",
+    "CCUG:24",
+    "CCUG:29300",
+    "CIP 54.8",
+    "CIP:54.8",
+    "DSM 30083",
+    "DSM:30083",
+    "IAM 12119",
+    "IAM:12119",
+    "JCM 1649",
+    "JCM:1649",
+    "LMG 2092",
+    "LMG:2092",
+    "NBRC 102203",
+    "NBRC:102203",
+    "NCCB 54008",
+    "NCCB:54008",
+    "NCTC 9001",
+    "NCTC:9001",
+    "personal::U5/41",
+    "strain U5/41",
+    "Escherchia coli",
+    "Eschericia coli"
+   ],
+   "Synonym": [
+    "Bacillus coli",
+    "Bacterium coli",
+    "Bacterium coli commune",
+    "Enterococcus coli"
+   ]
+  },
+  "parent_taxid": "561",
+  "rank": "species",
+  "scientific_name": "Escherichia coli",
+  "taxid": "562"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "562"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

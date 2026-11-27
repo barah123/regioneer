@@ -1,0 +1,105 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.143041
+  ],
+  [
+   "infant_gut",
+   0.160429
+  ],
+  [
+   "oral",
+   0.376896
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus vestibularis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1343"
+   ],
+   "term": "Streptococcus vestibularis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus vestibularis Whiley and Hardie 1988",
+    "ATCC 49124",
+    "ATCC:49124",
+    "BCCM/LMG:13516",
+    "CCUG 24893",
+    "CCUG:24893",
+    "CIP 103363",
+    "CIP:103363",
+    "DSM 5636",
+    "DSM:5636",
+    "LMG 13516",
+    "LMG:13516",
+    "NCTC 12166",
+    "NCTC:12166",
+    "personal::MM1",
+    "strain MM1"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus vestibularis",
+  "taxid": "1343"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1343"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

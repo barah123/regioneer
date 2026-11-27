@@ -1,0 +1,115 @@
+{
+ "flags": {
+  "ehomd_genus_differs_from_ncbi_genus": 14,
+  "ehomd_taxid_differs_from_resolved_taxid": 18,
+  "genus_differs_from_metaphlan_label": 48,
+  "genus_not_a_lineage_rank": 21,
+  "label_is_a_retired_name_resolved_by_datasets_endpoint": 38,
+  "label_not_a_plain_binomial": 109,
+  "matched_only_after_label_alteration": 15,
+  "multiple_ncbi_hits": 1,
+  "name_differs_from_metaphlan_label": 41,
+  "ncbi_rank_is_strain": 1,
+  "ncbi_rank_is_subspecies": 1,
+  "no_ncbi_record": 3,
+  "oral_species_with_no_ehomd_mapping": 89,
+  "zero_hits_all_query_forms": 3
+ },
+ "habitat_sizes": {
+  "adult_gut": 113,
+  "infant_gut": 35,
+  "oral": 158,
+  "skin": 37,
+  "vaginal_PROVISIONAL": 6
+ },
+ "panel_counts": {
+  "all_three_classes": {
+   "adult_gut": {
+    "median_neighbours": 10,
+    "n_panels": 87
+   },
+   "infant_gut": {
+    "median_neighbours": 5,
+    "n_panels": 30
+   },
+   "oral": {
+    "median_neighbours": 8,
+    "n_panels": 148
+   },
+   "skin": {
+    "median_neighbours": 5,
+    "n_panels": 31
+   },
+   "vaginal_PROVISIONAL": {
+    "median_neighbours": 3,
+    "n_panels": 4
+   }
+  },
+  "current_naming_only": {
+   "adult_gut": {
+    "median_neighbours": 2,
+    "n_panels": 74
+   },
+   "infant_gut": {
+    "median_neighbours": 3,
+    "n_panels": 17
+   },
+   "oral": {
+    "median_neighbours": 6,
+    "n_panels": 137
+   },
+   "skin": {
+    "median_neighbours": 4,
+    "n_panels": 28
+   },
+   "vaginal_PROVISIONAL": {
+    "median_neighbours": 3,
+    "n_panels": 4
+   }
+  },
+  "synonym": {
+   "adult_gut": {
+    "median_neighbours": 5,
+    "n_panels": 87
+   },
+   "infant_gut": {
+    "median_neighbours": 5,
+    "n_panels": 30
+   },
+   "oral": {
+    "median_neighbours": 8,
+    "n_panels": 146
+   },
+   "skin": {
+    "median_neighbours": 5,
+    "n_panels": 31
+   },
+   "vaginal_PROVISIONAL": {
+    "median_neighbours": 3,
+    "n_panels": 4
+   }
+  },
+  "synonym_plus_name": {
+   "adult_gut": {
+    "median_neighbours": 10,
+    "n_panels": 87
+   },
+   "infant_gut": {
+    "median_neighbours": 5,
+    "n_panels": 30
+   },
+   "oral": {
+    "median_neighbours": 8,
+    "n_panels": 146
+   },
+   "skin": {
+    "median_neighbours": 5,
+    "n_panels": 31
+   },
+   "vaginal_PROVISIONAL": {
+    "median_neighbours": 3,
+    "n_panels": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.413174
+  ],
+  [
+   "skin",
+   0.934524
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Staphylococcus epidermidis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1282"
+   ],
+   "term": "Staphylococcus epidermidis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Caryophanales; Staphylococcaceae; Staphylococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Caryophanales",
+    "rank": "order",
+    "taxid": "1385"
+   },
+   {
+    "name": "Staphylococcaceae",
+    "rank": "family",
+    "taxid": "90964"
+   },
+   {
+    "name": "Staphylococcus",
+    "rank": "genus",
+    "taxid": "1279"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Albococcus epidermidis\" Winslow and Winslow 1908",
+    "\"Micrococcus epidermidis\" (Winslow and Winslow 1908) Hucker 1924",
+    "\"Staphylococcus epidermidis albus\" Welch 1891",
+    "Staphylococcus epidermis"
+   ],
+   "Synonym": [
+    "Albococcus epidermidis",
+    "Micrococcus epidermidis",
+    "Staphylococcus epidermidis albus"
+   ]
+  },
+  "parent_taxid": "1279",
+  "rank": "species",
+  "scientific_name": "Staphylococcus epidermidis",
+  "taxid": "1282"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1282"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

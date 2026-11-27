@@ -1,0 +1,148 @@
+{
+ "habitats": "adult_gut",
+ "label": "Butyricimonas virosa",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Butyricimonas virosa",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978056.1",
+   "isolate_group": "Butyricimonas virosa|CLA-JM-H5",
+   "label": "Butyricimonas virosa",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd010a20b7cfc4f9679725a5f22114e5",
+   "strain_parsed": "CLA-JM-H5",
+   "strand": "+",
+   "taxid": "544645"
+  },
+  {
+   "accession": "MT902988.1",
+   "isolate_group": "Butyricimonas virosa|YN_D14_68",
+   "label": "Butyricimonas virosa",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c298c9daaccbca57b19c57910bb4bca",
+   "strain_parsed": "YN_D14_68",
+   "strand": "+",
+   "taxid": "544645"
+  },
+  {
+   "accession": "NR_041691.1",
+   "isolate_group": "Butyricimonas virosa|MT12",
+   "label": "Butyricimonas virosa",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8afd0b5caa2e73ddf2d27a3becd18510",
+   "strain_parsed": "MT12",
+   "strand": "+",
+   "taxid": "544645"
+  },
+  {
+   "accession": "KT288267.1",
+   "isolate_group": "Butyricimonas virosa|FTC16",
+   "label": "Butyricimonas virosa",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70d47cf789aa7772a5d01383732ccaf0",
+   "strain_parsed": "FTC16",
+   "strand": "+",
+   "taxid": "544645"
+  },
+  {
+   "accession": "KP193456.1",
+   "isolate_group": "Butyricimonas virosa|MARMARA",
+   "label": "Butyricimonas virosa",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f60ec4837195c424dbb90db36d1488f0",
+   "strain_parsed": "MARMARA",
+   "strand": "+",
+   "taxid": "544645"
+  },
+  {
+   "accession": "AB443949.1",
+   "isolate_group": "Butyricimonas virosa|AB443949.1",
+   "label": "Butyricimonas virosa",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8afd0b5caa2e73ddf2d27a3becd18510",
+   "strain_parsed": null,
+   "taxid": "544645"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_544645.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "544645",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

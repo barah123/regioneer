@@ -1,0 +1,342 @@
+{
+ "habitats": "adult_gut",
+ "label": "Adlercreutzia equolifaciens",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Adlercreutzia equolifaciens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ746709.1",
+   "isolate_group": "Adlercreutzia equolifaciens|RC8",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c5c913291285ea28927b712ba4e5006",
+   "strain_parsed": "RC8",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "OK510307.1",
+   "isolate_group": "Adlercreutzia equolifaciens|CLA-AA-H266",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fb86ce1baf6546d25f229b48ca46534",
+   "strain_parsed": "CLA-AA-H266",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "NR_114402.1",
+   "isolate_group": "Adlercreutzia equolifaciens|JCM 14811",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ba6fe844ee8f45905d097c70eb46982",
+   "strain_parsed": "JCM 14811",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "NR_041494.1",
+   "isolate_group": "Adlercreutzia equolifaciens|do03",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "695042ffa6645258d0a726293fc090d7",
+   "strain_parsed": "do03",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "MT902953.1",
+   "isolate_group": "Adlercreutzia equolifaciens|2BLK-D5-20",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93dea5f1a187b7127be5372c1fdd1a72",
+   "strain_parsed": "2BLK-D5-20",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "MT902954.1",
+   "isolate_group": "Adlercreutzia equolifaciens|4PYG-DE-D15-28",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "badfeefd3b228e33c47b5f1ed32a01b0",
+   "strain_parsed": "4PYG-DE-D15-28",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "NR_041609.1",
+   "isolate_group": "Adlercreutzia equolifaciens|FJC-B9",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53e9bc0b88cd37de1e5ab25457ddcabb",
+   "strain_parsed": "FJC-B9",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "NR_121696.1",
+   "isolate_group": "Adlercreutzia equolifaciens|DSM 19450",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88f9086acd3f2b607bdc01271ec8204c",
+   "strain_parsed": "DSM 19450",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "NR_113407.1",
+   "isolate_group": "Adlercreutzia equolifaciens|JCM 14793",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "311ab1d1a6a6083677b075f91a1bd13a",
+   "strain_parsed": "JCM 14793",
+   "strand": "+",
+   "taxid": "446660"
+  },
+  {
+   "accession": "AB849124.1",
+   "isolate_group": "Adlercreutzia equolifaciens|AB849124.1",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1ba6fe844ee8f45905d097c70eb46982",
+   "strain_parsed": null,
+   "taxid": "446660"
+  },
+  {
+   "accession": "AB649147.1",
+   "isolate_group": "Adlercreutzia equolifaciens|AB649147.1",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "311ab1d1a6a6083677b075f91a1bd13a",
+   "strain_parsed": null,
+   "taxid": "446660"
+  },
+  {
+   "accession": "AB434709.1",
+   "isolate_group": "Adlercreutzia equolifaciens|AB434709.1",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4f92619c56d7902f1ef74acfdd35b830",
+   "strain_parsed": null,
+   "taxid": "446660"
+  },
+  {
+   "accession": "AB306663.1",
+   "isolate_group": "Adlercreutzia equolifaciens|AB306663.1",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e1f0cf4cc0d30d11c8d5a107cf8a24ae",
+   "strain_parsed": null,
+   "taxid": "446660"
+  },
+  {
+   "accession": "AB306662.1",
+   "isolate_group": "Adlercreutzia equolifaciens|AB306662.1",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3c83a2657b9fcc36e1f045ffbb904e58",
+   "strain_parsed": null,
+   "taxid": "446660"
+  },
+  {
+   "accession": "AB306660.1",
+   "isolate_group": "Adlercreutzia equolifaciens|AB306660.1",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bb697797d2920761c6201774975c26b1",
+   "strain_parsed": null,
+   "taxid": "446660"
+  },
+  {
+   "accession": "AB306661.1",
+   "isolate_group": "Adlercreutzia equolifaciens|AB306661.1",
+   "label": "Adlercreutzia equolifaciens",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "53e9bc0b88cd37de1e5ab25457ddcabb",
+   "strain_parsed": null,
+   "taxid": "446660"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_446660.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "446660",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,83 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.102085
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Eubacterium sp. OM08-24",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "2292352"
+   ],
+   "term": "Eubacterium sp. OM08-24"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Eubacteriaceae; Eubacterium; unclassified Eubacterium (in: firmicutes)",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Eubacteriaceae",
+    "rank": "family",
+    "taxid": "186806"
+   },
+   {
+    "name": "Eubacterium",
+    "rank": "genus",
+    "taxid": "1730"
+   },
+   {
+    "name": "unclassified Eubacterium (in: firmicutes)",
+    "rank": "no rank",
+    "taxid": "2624479"
+   }
+  ],
+  "other_names": {},
+  "parent_taxid": "2624479",
+  "rank": "species",
+  "scientific_name": "Eubacterium sp. OM08-24",
+  "taxid": "2292352"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "2292352"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

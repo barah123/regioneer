@@ -1,0 +1,988 @@
+{
+ "habitats": "oral;skin",
+ "label": "Neisseria flavescens",
+ "n_declared": 48,
+ "n_failed_batches": 0,
+ "n_fetched": 48,
+ "n_listed": 48,
+ "n_pdb_excluded": 0,
+ "n_seq": 48,
+ "n_seq_passing_6_4_evaluated_dimensions": 45,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 47,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Neisseria flavescens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OQ947769.1",
+   "isolate_group": "Neisseria flavescens|Sdc_ortho7",
+   "label": "Neisseria flavescens",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "48cda7207534bf329790bf67faa87423",
+   "strain_parsed": "Sdc_ortho7",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "OM368581.1",
+   "isolate_group": "Neisseria flavescens|FC6535",
+   "label": "Neisseria flavescens",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5e46f8f311890e43b6f53f31dbe0e69",
+   "strain_parsed": "FC6535",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "OM368572.1",
+   "isolate_group": "Neisseria flavescens|FC6526",
+   "label": "Neisseria flavescens",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d285a724476c22b1186e380409e02103",
+   "strain_parsed": "FC6526",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KF733721.1",
+   "isolate_group": "Neisseria flavescens|ChDC B580",
+   "label": "Neisseria flavescens",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d8c451410029be50a1937cdcd7eac35",
+   "strain_parsed": "ChDC B580",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MG996822.1",
+   "isolate_group": "Neisseria flavescens|BMC6N8",
+   "label": "Neisseria flavescens",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d5d2b2817908ca8db1c44e85a26d74c",
+   "strain_parsed": "BMC6N8",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "NR_025892.1",
+   "isolate_group": "Neisseria flavescens|N 155",
+   "label": "Neisseria flavescens",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f2435fa8693bc315d9dcc3c71e7101c",
+   "strain_parsed": "N 155",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999429.1",
+   "isolate_group": "Neisseria flavescens|9",
+   "label": "Neisseria flavescens",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "995c6e975c0ef94164c0cdb0b60faa85",
+   "strain_parsed": "9",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999428.1",
+   "isolate_group": "Neisseria flavescens|8",
+   "label": "Neisseria flavescens",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82b1698fee62a0444002f845934d92b4",
+   "strain_parsed": "8",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999427.1",
+   "isolate_group": "Neisseria flavescens|7",
+   "label": "Neisseria flavescens",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e907e27842b2b8d08812ae7c71d14fa",
+   "strain_parsed": "7",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999426.1",
+   "isolate_group": "Neisseria flavescens|6",
+   "label": "Neisseria flavescens",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0f4e22d1201a17ee22a644daf125395",
+   "strain_parsed": "6",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999425.1",
+   "isolate_group": "Neisseria flavescens|5",
+   "label": "Neisseria flavescens",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da932488381c5c5d2b9acc11c81d5000",
+   "strain_parsed": "5",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999424.1",
+   "isolate_group": "Neisseria flavescens|4",
+   "label": "Neisseria flavescens",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72f28b7dece59f4e7d3e0f53e5b831e9",
+   "strain_parsed": "4",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999423.1",
+   "isolate_group": "Neisseria flavescens|3",
+   "label": "Neisseria flavescens",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3ef313d47d6b82db80ad25132e1d683",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999422.1",
+   "isolate_group": "Neisseria flavescens|2",
+   "label": "Neisseria flavescens",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f940211afdcc47455127dcb44fccab8",
+   "strain_parsed": "2",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH999421.1",
+   "isolate_group": "Neisseria flavescens|1",
+   "label": "Neisseria flavescens",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7dd9e8102a1a6e543b50a5b018a1ab44",
+   "strain_parsed": "1",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MH817383.1",
+   "isolate_group": "Neisseria flavescens|9",
+   "label": "Neisseria flavescens",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "907ee3b9b5d684d50609e7e74c43a99d",
+   "strain_parsed": "9",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "MF144497.1",
+   "isolate_group": "Neisseria flavescens|FQB10",
+   "label": "Neisseria flavescens",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6639fa63b5f9c29c5285f0907621bccd",
+   "strain_parsed": "FQB10",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KY347882.1",
+   "isolate_group": "Neisseria flavescens|HKG 261",
+   "label": "Neisseria flavescens",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63fe450ed975853ada3014cee0b8c1d1",
+   "strain_parsed": "HKG 261",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KY347880.1",
+   "isolate_group": "Neisseria flavescens|HKG 259",
+   "label": "Neisseria flavescens",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "835e7e706ec4ef0f0584ff5e966894d1",
+   "strain_parsed": "HKG 259",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KY347879.1",
+   "isolate_group": "Neisseria flavescens|HKG 258",
+   "label": "Neisseria flavescens",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19690bab72ad6f3be13b19485d085829",
+   "strain_parsed": "HKG 258",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KY347878.1",
+   "isolate_group": "Neisseria flavescens|HKG 257",
+   "label": "Neisseria flavescens",
+   "length": 1271,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1271,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5c3eac0c02fa0f5d0b286f53d9a63bc",
+   "strain_parsed": "HKG 257",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KU922510.1",
+   "isolate_group": "Neisseria flavescens|SSW16",
+   "label": "Neisseria flavescens",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e919ba73527edd34101d898d02783912",
+   "strain_parsed": "SSW16",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KU922133.1",
+   "isolate_group": "Neisseria flavescens|C31",
+   "label": "Neisseria flavescens",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3eda336a7e2d6afc5d5306307acd96dd",
+   "strain_parsed": "C31",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KF030235.1",
+   "isolate_group": "Neisseria flavescens|OH1033A",
+   "label": "Neisseria flavescens",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a46c86a428e5b96e84942fd8b471626d",
+   "strain_parsed": "OH1033A",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC817806.1",
+   "isolate_group": "Neisseria flavescens|N155",
+   "label": "Neisseria flavescens",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3db797f1ccf880910a7029d0de93e664",
+   "strain_parsed": "N155",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178506.1",
+   "isolate_group": "Neisseria flavescens|3649a",
+   "label": "Neisseria flavescens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7073b5c142809df410276af23c6e894",
+   "strain_parsed": "3649a",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178511.1",
+   "isolate_group": "Neisseria flavescens|8642",
+   "label": "Neisseria flavescens",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "849c8b4cdb1eabdbce109a19c5e059da",
+   "strain_parsed": "8642",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178510.1",
+   "isolate_group": "Neisseria flavescens|6819",
+   "label": "Neisseria flavescens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4afc935f2d469476ab4e4c35aa7b4b9a",
+   "strain_parsed": "6819",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178509.1",
+   "isolate_group": "Neisseria flavescens|6597",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b43c8f5042a825a97013ff9043c07989",
+   "strain_parsed": "6597",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178508.1",
+   "isolate_group": "Neisseria flavescens|5232b",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3582c11cd9cde9cd660357948c1f0d48",
+   "strain_parsed": "5232b",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178507.1",
+   "isolate_group": "Neisseria flavescens|129",
+   "label": "Neisseria flavescens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ea53671a7111434442535e5be805429",
+   "strain_parsed": "129",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178505.1",
+   "isolate_group": "Neisseria flavescens|1258a",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1064f3406ad212a4b37501d2efdbb4c",
+   "strain_parsed": "1258a",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178504.1",
+   "isolate_group": "Neisseria flavescens|6862b",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3582c11cd9cde9cd660357948c1f0d48",
+   "strain_parsed": "6862b",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178503.1",
+   "isolate_group": "Neisseria flavescens|3974a",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3582c11cd9cde9cd660357948c1f0d48",
+   "strain_parsed": "3974a",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178502.1",
+   "isolate_group": "Neisseria flavescens|5870",
+   "label": "Neisseria flavescens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ea53671a7111434442535e5be805429",
+   "strain_parsed": "5870",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178501.1",
+   "isolate_group": "Neisseria flavescens|5009a",
+   "label": "Neisseria flavescens",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54b95622a40e37505bdb9894cfbd1f74",
+   "strain_parsed": "5009a",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178500.1",
+   "isolate_group": "Neisseria flavescens|3984c",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe9855f089d3bcb6ccdff3a2d10aa27d",
+   "strain_parsed": "3984c",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178499.1",
+   "isolate_group": "Neisseria flavescens|3129b",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64453bccef08a7553a936e2fcd3449fd",
+   "strain_parsed": "3129b",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178498.1",
+   "isolate_group": "Neisseria flavescens|2478c",
+   "label": "Neisseria flavescens",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92f4bc6d97b2e972ef7a3dcc2dc2de23",
+   "strain_parsed": "2478c",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178497.1",
+   "isolate_group": "Neisseria flavescens|1697a",
+   "label": "Neisseria flavescens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ea53671a7111434442535e5be805429",
+   "strain_parsed": "1697a",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178496.1",
+   "isolate_group": "Neisseria flavescens|898b",
+   "label": "Neisseria flavescens",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e638eb9cb33df51e6a6ad951874115b",
+   "strain_parsed": "898b",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178495.1",
+   "isolate_group": "Neisseria flavescens|598b",
+   "label": "Neisseria flavescens",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9745d6fee6382946d3c7fce477d34e97",
+   "strain_parsed": "598b",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178494.1",
+   "isolate_group": "Neisseria flavescens|6148b",
+   "label": "Neisseria flavescens",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9aba4f8e8fd7e9df43926e11e17db13",
+   "strain_parsed": "6148b",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178493.1",
+   "isolate_group": "Neisseria flavescens|4413d",
+   "label": "Neisseria flavescens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a8504cede6e93347ed77a6d8fc78840",
+   "strain_parsed": "4413d",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "KC178492.1",
+   "isolate_group": "Neisseria flavescens|3742C",
+   "label": "Neisseria flavescens",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a4ccf7b85eb8ee0c698e4f3df91c07b",
+   "strain_parsed": "3742C",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "JF803496.1",
+   "isolate_group": "Neisseria flavescens|C112",
+   "label": "Neisseria flavescens",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3f831ef2d0ae52e14827331ce5e287b",
+   "strain_parsed": "C112",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "GU561417.1",
+   "isolate_group": "Neisseria flavescens|TTE16",
+   "label": "Neisseria flavescens",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36d675e245f6235b9e7c0e402c0abff8",
+   "strain_parsed": "TTE16",
+   "strand": "+",
+   "taxid": "484"
+  },
+  {
+   "accession": "L06168.1",
+   "isolate_group": "Neisseria flavescens|L06168.1",
+   "label": "Neisseria flavescens",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4f2435fa8693bc315d9dcc3c71e7101c",
+   "strain_parsed": null,
+   "taxid": "484"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_484.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "484",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

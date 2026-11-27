@@ -1,0 +1,75 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.372961
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Proteobacteria bacterium CAG:139",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Proteobacteria bacterium CAG:139"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262986"
+   ],
+   "reason": "",
+   "term": "Proteobacteria bacterium CAG:139"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; unclassified Pseudomonadota",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "unclassified Pseudomonadota",
+    "rank": "no rank",
+    "taxid": "81684"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Proteobacteria bacterium MGS:139"
+   ]
+  },
+  "parent_taxid": "81684",
+  "rank": "species",
+  "scientific_name": "Proteobacteria bacterium CAG:139",
+  "taxid": "1262986"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262986"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

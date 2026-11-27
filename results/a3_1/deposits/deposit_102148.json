@@ -1,0 +1,624 @@
+{
+ "habitats": "oral",
+ "label": "Solobacterium moorei",
+ "n_declared": 30,
+ "n_failed_batches": 0,
+ "n_fetched": 30,
+ "n_listed": 30,
+ "n_pdb_excluded": 0,
+ "n_seq": 30,
+ "n_seq_passing_6_4_evaluated_dimensions": 28,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 25,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Solobacterium moorei",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW729393.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3976 (=ChDC P046-Pg2)",
+   "label": "Solobacterium moorei",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "953215d7818b6d0c1a8716ee10189f85",
+   "strain_parsed": "KCOM 3976 (=ChDC P046-Pg2)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MW548700.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3611 (=JS507)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14b7f46f44f44bea1e9f51d913b2eda9",
+   "strain_parsed": "KCOM 3611 (=JS507)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MW527131.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3526 (=JS438)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce8685e6f630d69d09ae4b9d1b2a65ab",
+   "strain_parsed": "KCOM 3526 (=JS438)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT758476.1",
+   "isolate_group": "Solobacterium moorei|MT758476.1",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d1b32d504290e9ab1719190035ba9343",
+   "strain_parsed": null,
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT658572.1",
+   "isolate_group": "Solobacterium moorei|KCOM 2386 (= ChDC PV-F104)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f7c390d38218bf8aea54b5400a74119",
+   "strain_parsed": "KCOM 2386 (= ChDC PV-F104)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT505504.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3354 (=ChDC P008-Tf4)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e13c0e18a7a3317e33927a15e2d7f203",
+   "strain_parsed": "KCOM 3354 (=ChDC P008-Tf4)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT505497.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3350 (=ChDC P008-Td3)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d90f3c107516c45f3d043df9871fbc5",
+   "strain_parsed": "KCOM 3350 (=ChDC P008-Td3)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT498455.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3341 (=ChDC P007-Td2)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90d259b2cfd8c5ed4c23a9b9d6a72937",
+   "strain_parsed": "KCOM 3341 (=ChDC P007-Td2)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT464459.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3291 (=ChDC P001-Td1)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99d24892f144223bd7f3ac4fcf095c34",
+   "strain_parsed": "KCOM 3291 (=ChDC P001-Td1)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT418896.1",
+   "isolate_group": "Solobacterium moorei|DC5",
+   "label": "Solobacterium moorei",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "268aab06c7563c5c49ba02d8adc2118a",
+   "strain_parsed": "DC5",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT328669.1",
+   "isolate_group": "Solobacterium moorei|KCOM 1975 (= ChDC B59)",
+   "label": "Solobacterium moorei",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "RW",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e740399ec1faed865a2eab4ce0a02eff",
+   "strain_parsed": "KCOM 1975 (= ChDC B59)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MT280312.1",
+   "isolate_group": "Solobacterium moorei|KCOM 3101 (=JS208)",
+   "label": "Solobacterium moorei",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1b32d504290e9ab1719190035ba9343",
+   "strain_parsed": "KCOM 3101 (=JS208)",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "MK989992.1",
+   "isolate_group": "Solobacterium moorei|17B10385",
+   "label": "Solobacterium moorei",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba8a22ba7b12f65fec4673bbbaa106b0",
+   "strain_parsed": "17B10385",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "LC480795.1",
+   "isolate_group": "Solobacterium moorei|LC480795.1",
+   "label": "Solobacterium moorei",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f5b53f0971e961df54c0064c76920e2f",
+   "strain_parsed": null,
+   "taxid": "102148"
+  },
+  {
+   "accession": "NR_115130.1",
+   "isolate_group": "Solobacterium moorei|JCM 10645",
+   "label": "Solobacterium moorei",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "471a0837a9577518389dd78d5ac97636",
+   "strain_parsed": "JCM 10645",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "NR_113039.1",
+   "isolate_group": "Solobacterium moorei|JCM 10645",
+   "label": "Solobacterium moorei",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96175982bd0bb8c272f7c061cdf336b4",
+   "strain_parsed": "JCM 10645",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "NR_036882.1",
+   "isolate_group": "Solobacterium moorei|RCA59-74",
+   "label": "Solobacterium moorei",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8e119ef1d8c86fb2c6bfa18e7168507",
+   "strain_parsed": "RCA59-74",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "KX683895.1",
+   "isolate_group": "Solobacterium moorei|CCUG 46647",
+   "label": "Solobacterium moorei",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7f5c9eb4c3acb0253f1e982e3400418",
+   "strain_parsed": "CCUG 46647",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "AB540988.1",
+   "isolate_group": "Solobacterium moorei|AB540988.1",
+   "label": "Solobacterium moorei",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "96175982bd0bb8c272f7c061cdf336b4",
+   "strain_parsed": null,
+   "taxid": "102148"
+  },
+  {
+   "accession": "AB540987.1",
+   "isolate_group": "Solobacterium moorei|AB540987.1",
+   "label": "Solobacterium moorei",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "96175982bd0bb8c272f7c061cdf336b4",
+   "strain_parsed": null,
+   "taxid": "102148"
+  },
+  {
+   "accession": "AY044916.1",
+   "isolate_group": "Solobacterium moorei|JCM 10645",
+   "label": "Solobacterium moorei",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "471a0837a9577518389dd78d5ac97636",
+   "strain_parsed": "JCM 10645",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "GU422964.1",
+   "isolate_group": "Solobacterium moorei|GU422964.1",
+   "label": "Solobacterium moorei",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5f99273360e0ec6ca1ab26c745b9a39b",
+   "strain_parsed": null,
+   "taxid": "102148"
+  },
+  {
+   "accession": "GU470893.1",
+   "isolate_group": "Solobacterium moorei|F0204",
+   "label": "Solobacterium moorei",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a534553ba6996c60b422ddad515a5514",
+   "strain_parsed": "F0204",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "GQ182984.1",
+   "isolate_group": "Solobacterium moorei|2068F",
+   "label": "Solobacterium moorei",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a484149c4e3f3cde82bc33852cb1843",
+   "strain_parsed": "2068F",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "GQ182983.1",
+   "isolate_group": "Solobacterium moorei|1855A",
+   "label": "Solobacterium moorei",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a484149c4e3f3cde82bc33852cb1843",
+   "strain_parsed": "1855A",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "GQ182982.1",
+   "isolate_group": "Solobacterium moorei|1794X",
+   "label": "Solobacterium moorei",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c07306b344875d1ae7ab3dc2a7589814",
+   "strain_parsed": "1794X",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "GQ182981.1",
+   "isolate_group": "Solobacterium moorei|1754V",
+   "label": "Solobacterium moorei",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c07306b344875d1ae7ab3dc2a7589814",
+   "strain_parsed": "1754V",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "GQ182980.1",
+   "isolate_group": "Solobacterium moorei|1724C",
+   "label": "Solobacterium moorei",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c07306b344875d1ae7ab3dc2a7589814",
+   "strain_parsed": "1724C",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "GQ182979.1",
+   "isolate_group": "Solobacterium moorei|1723E",
+   "label": "Solobacterium moorei",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c07306b344875d1ae7ab3dc2a7589814",
+   "strain_parsed": "1723E",
+   "strand": "+",
+   "taxid": "102148"
+  },
+  {
+   "accession": "AY044915.1",
+   "isolate_group": "Solobacterium moorei|AHP 13983",
+   "label": "Solobacterium moorei",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b1c5a9f4dfb0cd1bb8cb9e637e5689d",
+   "strain_parsed": "AHP 13983",
+   "strand": "+",
+   "taxid": "102148"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_102148.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "102148",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

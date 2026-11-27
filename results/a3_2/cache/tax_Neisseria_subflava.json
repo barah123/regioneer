@@ -1,0 +1,109 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.560093
+  ],
+  [
+   "skin",
+   0.103175
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Neisseria subflava",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "28449"
+   ],
+   "term": "Neisseria subflava"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Neisseria",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Neisseria",
+    "rank": "genus",
+    "taxid": "482"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Neisseria sp. KH1003-01",
+    "Neisseria sp. KH1003-02"
+   ],
+   "Name": [
+    "\"Micrococcus subflavus\" Flu\u0308gge 1886",
+    "Neisseria subflava (Flu\u0308gge 1886) Trevisan 1889 (Approved Lists 1980)",
+    "ATCC 49275",
+    "ATCC:49275",
+    "BCCM/LMG:5313",
+    "CCUG 23930",
+    "CCUG:23930",
+    "CIP 103343",
+    "CIP:103343",
+    "DSM 17610",
+    "DSM:17610",
+    "LMG 5313",
+    "LMG:5313",
+    "NRL 30,017",
+    "NRL:30,017",
+    "personal::U37",
+    "strain U37"
+   ],
+   "Synonym": [
+    "Micrococcus subflavus"
+   ]
+  },
+  "parent_taxid": "482",
+  "rank": "species",
+  "scientific_name": "Neisseria subflava",
+  "taxid": "28449"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28449"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.564316
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Eubacterium] siraeum",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Eubacterium] siraeum"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "39492"
+   ],
+   "term": "Eubacterium siraeum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Oscillospiraceae incertae sedis",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Oscillospiraceae incertae sedis",
+    "rank": "no rank",
+    "taxid": "552397"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Clostridium sp. MC_40"
+   ],
+   "Name": [
+    "\"Ruminiclostridium siraeum\" (Moore et al. 1976) Yutin and Galperin 2013",
+    "Eubacterium siraeum Moore et al. 1976 (Approved Lists 1980)",
+    "ATCC 29066",
+    "ATCC:29066",
+    "DSM 15702",
+    "DSM 3996",
+    "DSM:15702",
+    "DSM:3996"
+   ],
+   "Synonym": [
+    "Eubacterium siraeum",
+    "Ruminiclostridium siraeum"
+   ]
+  },
+  "parent_taxid": "552397",
+  "rank": "species",
+  "scientific_name": "[Eubacterium] siraeum",
+  "taxid": "39492"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39492"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

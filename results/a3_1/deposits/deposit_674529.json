@@ -1,0 +1,383 @@
+{
+ "habitats": "adult_gut",
+ "label": "Bacteroides faecis",
+ "n_declared": 18,
+ "n_failed_batches": 0,
+ "n_fetched": 18,
+ "n_listed": 18,
+ "n_pdb_excluded": 0,
+ "n_seq": 18,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 12,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Bacteroides faecis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV954394.1",
+   "isolate_group": "Bacteroides faecis|27638",
+   "label": "Bacteroides faecis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36230695cfaf178da39894dbdbf1c60a",
+   "strain_parsed": "27638",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "PP978071.1",
+   "isolate_group": "Bacteroides faecis|CLA-KB-H105",
+   "label": "Bacteroides faecis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "372844a47d708cfc0e32c266fcb14e70",
+   "strain_parsed": "CLA-KB-H105",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "PQ223364.1",
+   "isolate_group": "Bacteroides faecis|D15-N-30-1",
+   "label": "Bacteroides faecis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2643765ebaa939ca640d247e96ccf30",
+   "strain_parsed": "D15-N-30-1",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "PQ223356.1",
+   "isolate_group": "Bacteroides faecis|D15-N-30-37",
+   "label": "Bacteroides faecis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "882f89cb5f3b450b391fb4e3be3b4c68",
+   "strain_parsed": "D15-N-30-37",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "PQ223348.1",
+   "isolate_group": "Bacteroides faecis|D15-N-8-30",
+   "label": "Bacteroides faecis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "882f89cb5f3b450b391fb4e3be3b4c68",
+   "strain_parsed": "D15-N-8-30",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "PQ223346.1",
+   "isolate_group": "Bacteroides faecis|D15-N-30-34",
+   "label": "Bacteroides faecis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "953bec2a1828038d2e0f331f8a5a35a6",
+   "strain_parsed": "D15-N-30-34",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "OR398731.1",
+   "isolate_group": "Bacteroides faecis|F12",
+   "label": "Bacteroides faecis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42ba03c1aeebc9903b55eacbf496f9e4",
+   "strain_parsed": "F12",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "OP690590.1",
+   "isolate_group": "Bacteroides faecis|UO.H1051",
+   "label": "Bacteroides faecis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e714c02ddf0c1c7e6a68a9527847140c",
+   "strain_parsed": "UO.H1051",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "OP690589.1",
+   "isolate_group": "Bacteroides faecis|UO.H1050",
+   "label": "Bacteroides faecis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3e24b732d5b926fe7746a47081637ae",
+   "strain_parsed": "UO.H1050",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "MT902984.1",
+   "isolate_group": "Bacteroides faecis|ban2-v-P-D5-49",
+   "label": "Bacteroides faecis",
+   "length": 1301,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1301,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25c920feefc540a5b9d7d33fcd11d43d",
+   "strain_parsed": "ban2-v-P-D5-49",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "MT749282.1",
+   "isolate_group": "Bacteroides faecis|PB-SESWS",
+   "label": "Bacteroides faecis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89d04ec48bff95de91e1703eab948220",
+   "strain_parsed": "PB-SESWS",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "MT152627.1",
+   "isolate_group": "Bacteroides faecis|Bf",
+   "label": "Bacteroides faecis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a602b69aba51c62fa62620e2a05f4684",
+   "strain_parsed": "Bf",
+   "strand": "+",
+   "taxid": "674529"
+  },
+  {
+   "accession": "NR_117387.1",
+   "isolate_group": "Bacteroides faecis|NR_117387.1",
+   "label": "Bacteroides faecis",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "74d0e648944ccbf5559ec5e558987f1f",
+   "strain_parsed": null,
+   "taxid": "674529"
+  },
+  {
+   "accession": "NR_113067.1",
+   "isolate_group": "Bacteroides faecis|NR_113067.1",
+   "label": "Bacteroides faecis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3f0966c32ffd17edaacaafdf654a6358",
+   "strain_parsed": null,
+   "taxid": "674529"
+  },
+  {
+   "accession": "AB547641.1",
+   "isolate_group": "Bacteroides faecis|AB547641.1",
+   "label": "Bacteroides faecis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3f0966c32ffd17edaacaafdf654a6358",
+   "strain_parsed": null,
+   "taxid": "674529"
+  },
+  {
+   "accession": "AB547640.1",
+   "isolate_group": "Bacteroides faecis|AB547640.1",
+   "label": "Bacteroides faecis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3f0966c32ffd17edaacaafdf654a6358",
+   "strain_parsed": null,
+   "taxid": "674529"
+  },
+  {
+   "accession": "GQ496624.1",
+   "isolate_group": "Bacteroides faecis|GQ496624.1",
+   "label": "Bacteroides faecis",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "74d0e648944ccbf5559ec5e558987f1f",
+   "strain_parsed": null,
+   "taxid": "674529"
+  },
+  {
+   "accession": "GQ496623.1",
+   "isolate_group": "Bacteroides faecis|GQ496623.1",
+   "label": "Bacteroides faecis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7783b5eb82ae476d36abd5a2ac395f6f",
+   "strain_parsed": null,
+   "taxid": "674529"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_674529.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "674529",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

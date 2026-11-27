@@ -1,0 +1,147 @@
+{
+ "habitats": "oral",
+ "label": "Arachnia propionica",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Arachnia propionica",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ892106.1",
+   "isolate_group": "Arachnia propionica|E1715",
+   "label": "Arachnia propionica",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d41aad7a6c61e3812a0054e54d3b15bf",
+   "strain_parsed": "E1715",
+   "strand": "+",
+   "taxid": "1750"
+  },
+  {
+   "accession": "NR_114803.1",
+   "isolate_group": "Arachnia propionica|DSM 43307",
+   "label": "Arachnia propionica",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "454bd4c7caa774d528450782e677eddf",
+   "strain_parsed": "DSM 43307",
+   "strand": "+",
+   "taxid": "1750"
+  },
+  {
+   "accession": "MW652647.1",
+   "isolate_group": "Arachnia propionica|KCOM 3781 (= JS637)",
+   "label": "Arachnia propionica",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a97313b762a9fd50642ed822b7a6a17",
+   "strain_parsed": "KCOM 3781 (= JS637)",
+   "strand": "+",
+   "taxid": "1750"
+  },
+  {
+   "accession": "AB971802.1",
+   "isolate_group": "Arachnia propionica|AB971802.1",
+   "label": "Arachnia propionica",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4948bb38ff9396598c24a8a7dd2db57d",
+   "strain_parsed": null,
+   "taxid": "1750"
+  },
+  {
+   "accession": "GU470895.1",
+   "isolate_group": "Arachnia propionica|F0230",
+   "label": "Arachnia propionica",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29ec7ec8c1ba632714e070d3dc0d6f98",
+   "strain_parsed": "F0230",
+   "strand": "+",
+   "taxid": "1750"
+  },
+  {
+   "accession": "AF285117.1",
+   "isolate_group": "Arachnia propionica|AF285117.1",
+   "label": "Arachnia propionica",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "02cc8d285a1b5a86300b7ce9bccc2773",
+   "strain_parsed": null,
+   "taxid": "1750"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1750.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1750",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

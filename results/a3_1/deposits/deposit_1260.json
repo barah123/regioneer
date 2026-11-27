@@ -1,0 +1,663 @@
+{
+ "habitats": "skin",
+ "label": "Finegoldia magna",
+ "n_declared": 32,
+ "n_failed_batches": 0,
+ "n_fetched": 32,
+ "n_listed": 32,
+ "n_pdb_excluded": 0,
+ "n_seq": 32,
+ "n_seq_passing_6_4_evaluated_dimensions": 28,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 26,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Finegoldia magna",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978107.1",
+   "isolate_group": "Finegoldia magna|CLA-SR-H014",
+   "label": "Finegoldia magna",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed68ad5731e6d63bdf17b5b0f7bbf746",
+   "strain_parsed": "CLA-SR-H014",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ236891.1",
+   "isolate_group": "Finegoldia magna|C6-N-4s-67",
+   "label": "Finegoldia magna",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "93aaf76faf9b4749d1be4ae2bffaa6ec",
+   "strain_parsed": "C6-N-4s-67",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222841.1",
+   "isolate_group": "Finegoldia magna|D18-N-30-63",
+   "label": "Finegoldia magna",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4aa35ba2cfa2b2fe9a120de81d138cc7",
+   "strain_parsed": "D18-N-30-63",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222839.1",
+   "isolate_group": "Finegoldia magna|D18-N-12-77",
+   "label": "Finegoldia magna",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb7ca4c631237d09ce5a07189ca93b8f",
+   "strain_parsed": "D18-N-12-77",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222838.1",
+   "isolate_group": "Finegoldia magna|D18-N-8-42",
+   "label": "Finegoldia magna",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ecf2e2c56164eae0ed3ea7e9f18c2e",
+   "strain_parsed": "D18-N-8-42",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222837.1",
+   "isolate_group": "Finegoldia magna|D18-N-30-57",
+   "label": "Finegoldia magna",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c48b1bef1fe5f09eaf99b8f0196d52cf",
+   "strain_parsed": "D18-N-30-57",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222834.1",
+   "isolate_group": "Finegoldia magna|D18-N-30-56",
+   "label": "Finegoldia magna",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9eb2164c3e0e6180315d4a586d92289f",
+   "strain_parsed": "D18-N-30-56",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222826.1",
+   "isolate_group": "Finegoldia magna|D18-N-8-63",
+   "label": "Finegoldia magna",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb7ca4c631237d09ce5a07189ca93b8f",
+   "strain_parsed": "D18-N-8-63",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222822.1",
+   "isolate_group": "Finegoldia magna|D18-N-8-60",
+   "label": "Finegoldia magna",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9440cc8fc2691f24d10c4397d2e797d",
+   "strain_parsed": "D18-N-8-60",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "PQ222814.1",
+   "isolate_group": "Finegoldia magna|D18-N-8-46",
+   "label": "Finegoldia magna",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14964757ea152e5777a98f5d6d346d88",
+   "strain_parsed": "D18-N-8-46",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "OR398759.1",
+   "isolate_group": "Finegoldia magna|F66",
+   "label": "Finegoldia magna",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16cd46398c0b9bb320f932770321701",
+   "strain_parsed": "F66",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MZ452126.1",
+   "isolate_group": "Finegoldia magna|13a22",
+   "label": "Finegoldia magna",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8bf426b31216de2a9f76915b734a29b0",
+   "strain_parsed": "13a22",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MT903163.1",
+   "isolate_group": "Finegoldia magna|FABB-D21-31",
+   "label": "Finegoldia magna",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "30160663331ddd9e20f0585049bebdeb",
+   "strain_parsed": "FABB-D21-31",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MT269337.1",
+   "isolate_group": "Finegoldia magna|KCOM 1619 (= ChDC B29)",
+   "label": "Finegoldia magna",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "324ca932990048e2e7e1b84aa2be86ff",
+   "strain_parsed": "KCOM 1619 (= ChDC B29)",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MT261832.1",
+   "isolate_group": "Finegoldia magna|KCOM 1481 (= ChDC B654)",
+   "label": "Finegoldia magna",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66da957c01e1a9e2af9e075c2bb5ae93",
+   "strain_parsed": "KCOM 1481 (= ChDC B654)",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MK424042.1",
+   "isolate_group": "Finegoldia magna|DCW_SL_39B",
+   "label": "Finegoldia magna",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09826977adea6a0d4c2035c195e4e3f7",
+   "strain_parsed": "DCW_SL_39B",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MK424040.1",
+   "isolate_group": "Finegoldia magna|DCW_SL_38",
+   "label": "Finegoldia magna",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e5f5e8acf81864c0e440d593de3d7bf",
+   "strain_parsed": "DCW_SL_38",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MK424039.1",
+   "isolate_group": "Finegoldia magna|DCW_SL_37B",
+   "label": "Finegoldia magna",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13a96dcc30b2647572992f1eb358058a",
+   "strain_parsed": "DCW_SL_37B",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MK424036.1",
+   "isolate_group": "Finegoldia magna|DCW_SL_33",
+   "label": "Finegoldia magna",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c8cb64769b87325287915f82d7cace7",
+   "strain_parsed": "DCW_SL_33",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MK424029.1",
+   "isolate_group": "Finegoldia magna|DCW_SL_22",
+   "label": "Finegoldia magna",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ef817e728cd52383329223a8df6a90d",
+   "strain_parsed": "DCW_SL_22",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "MK424027.1",
+   "isolate_group": "Finegoldia magna|DCW_SL_20",
+   "label": "Finegoldia magna",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1746425a4ccccfd4c30614bccb8d656d",
+   "strain_parsed": "DCW_SL_20",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "NR_115511.1",
+   "isolate_group": "Finegoldia magna|GIFU 7881",
+   "label": "Finegoldia magna",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "352247e9d18ad5ac027a476468d932f1",
+   "strain_parsed": "GIFU 7881",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "NR_113383.1",
+   "isolate_group": "Finegoldia magna|JCM 1766",
+   "label": "Finegoldia magna",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8de0d293d1367d06015cf318b6003a03",
+   "strain_parsed": "JCM 1766",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "NR_041935.1",
+   "isolate_group": "Finegoldia magna|CCUG 17636",
+   "label": "Finegoldia magna",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b1d2fa64ffec5bf5c76e4e1e6495fa6",
+   "strain_parsed": "CCUG 17636",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "KP944179.1",
+   "isolate_group": "Finegoldia magna|1309-13310",
+   "label": "Finegoldia magna",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2d876b96789c7c92bf729616e5ecbed",
+   "strain_parsed": "1309-13310",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "AB691574.1",
+   "isolate_group": "Finegoldia magna|AB691574.1",
+   "label": "Finegoldia magna",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bf9547c0e475ae62a01871ded09ed1e1",
+   "strain_parsed": null,
+   "taxid": "1260"
+  },
+  {
+   "accession": "AB691573.1",
+   "isolate_group": "Finegoldia magna|AB691573.1",
+   "label": "Finegoldia magna",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7ab60db02e925d6bc1dda5c35dabf9dd",
+   "strain_parsed": null,
+   "taxid": "1260"
+  },
+  {
+   "accession": "AB640691.1",
+   "isolate_group": "Finegoldia magna|AB640691.1",
+   "label": "Finegoldia magna",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8de0d293d1367d06015cf318b6003a03",
+   "strain_parsed": null,
+   "taxid": "1260"
+  },
+  {
+   "accession": "D14149.1",
+   "isolate_group": "Finegoldia magna|D14149.1",
+   "label": "Finegoldia magna",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "352247e9d18ad5ac027a476468d932f1",
+   "strain_parsed": null,
+   "taxid": "1260"
+  },
+  {
+   "accession": "AF542227.1",
+   "isolate_group": "Finegoldia magna|CCUG 17636",
+   "label": "Finegoldia magna",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b1d2fa64ffec5bf5c76e4e1e6495fa6",
+   "strain_parsed": "CCUG 17636",
+   "strand": "+",
+   "taxid": "1260"
+  },
+  {
+   "accession": "AY169425.1",
+   "isolate_group": "Finegoldia magna|AY169425.1",
+   "label": "Finegoldia magna",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7a0bf65d6fe40912c53cecc593e8ea0f",
+   "strain_parsed": null,
+   "taxid": "1260"
+  },
+  {
+   "accession": "AY169413.1",
+   "isolate_group": "Finegoldia magna|AY169413.1",
+   "label": "Finegoldia magna",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8dd42159d8a7124b90f8ed1ec16af7cf",
+   "strain_parsed": null,
+   "taxid": "1260"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1260.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1260",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

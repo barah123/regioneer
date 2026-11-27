@@ -1,0 +1,2268 @@
+{
+ "habitats": "skin",
+ "label": "Mycolicibacterium mucogenicum",
+ "n_declared": 112,
+ "n_failed_batches": 0,
+ "n_fetched": 112,
+ "n_listed": 112,
+ "n_pdb_excluded": 0,
+ "n_seq": 112,
+ "n_seq_passing_6_4_evaluated_dimensions": 83,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 111,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Mycolicibacterium mucogenicum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB303334.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|1RB3C",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1215,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1215,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca6cee82a82c0686a43984806e7f3f77",
+   "strain_parsed": "1RB3C",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PZ476608.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49650",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d2e8fd5c595f5c711eccd30c8d475d4",
+   "strain_parsed": "ATCC 49650",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678772.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-T11-NTM71",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5363e75bed5788a6d846055d1811fd64",
+   "strain_parsed": "MJH-T11-NTM71",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678771.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P3-NTM60",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0211df07befc716b2bb1d3260540af24",
+   "strain_parsed": "MJH-P3-NTM60",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678770.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P3-NTM59",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "NSY",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b7ad80a7e7190987067cddaa9259cb7",
+   "strain_parsed": "MJH-P3-NTM59",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678764.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P3-NTM52",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b83d152be029118c29c044531422f4ef",
+   "strain_parsed": "MJH-P3-NTM52",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678763.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P3-NTM51",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd681afc12535b339512abef0297280e",
+   "strain_parsed": "MJH-P3-NTM51",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678752.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P2-NTM46",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f24b9a2bacd4c2ccbad04f8b60d245ce",
+   "strain_parsed": "MJH-P2-NTM46",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678750.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P2-NTM44",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e9032caf5fe687c0ed7b63042067e90",
+   "strain_parsed": "MJH-P2-NTM44",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678741.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P2-NTM34",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "59867cb1cecea25ce14447f592615046",
+   "strain_parsed": "MJH-P2-NTM34",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678740.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P2-NTM33",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a69a65c8c6157fa64132d4e493ec2a8d",
+   "strain_parsed": "MJH-P2-NTM33",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678738.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P2-NTM31",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "883c1e19d8ff166a35fcfe84e91f4dd9",
+   "strain_parsed": "MJH-P2-NTM31",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678734.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P2-NTM26",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9800a195640c55530f6bce71eea5561a",
+   "strain_parsed": "MJH-P2-NTM26",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678729.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P1-NTM7",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1281,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1281,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a71ff4465bbbb55771799ebe1d002a0d",
+   "strain_parsed": "MJH-P1-NTM7",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678727.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P1-NTM4",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8af51645e2e55a0ae516cfa8074c9f1f",
+   "strain_parsed": "MJH-P1-NTM4",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678720.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P1-NTM19",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "699cafa40eb8dbea6e9a5c5fc6ad1fc0",
+   "strain_parsed": "MJH-P1-NTM19",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678716.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P1-NTM15",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "13b6d9f4a4aeb58fbabbfcf9fdf912f7",
+   "strain_parsed": "MJH-P1-NTM15",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ678713.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MJH-P1-NTM1",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0211df07befc716b2bb1d3260540af24",
+   "strain_parsed": "MJH-P1-NTM1",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PV174590.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|TW-3",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ad0e5015c0049dd1aab71315c7cac2d",
+   "strain_parsed": "TW-3",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PQ285164.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|10HR1",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1288,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1288,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75dd6f512a83b419ffe15d31c115a20f",
+   "strain_parsed": "10HR1",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP921347.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|IB600",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2b18e825cd2cb48a7298bcc3617d9d5",
+   "strain_parsed": "IB600",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP348054.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|4-F-12",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1307,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1307,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67c0c88c55e1709fd9c710f9f6bf8ebe",
+   "strain_parsed": "4-F-12",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332989.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|61",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "61",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332988.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|60",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "60",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332987.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|59",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "59",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332986.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|58",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "58",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332985.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|57",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "57",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332984.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|56",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "56",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332983.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|55",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "55",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332982.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|54",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "54",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332981.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|53",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "53",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332980.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|52",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "52",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332979.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|51",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "51",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "PP332978.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|50",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "50",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OR801628.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49650",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "702ebefd723edcc9abee70d450cf75d4",
+   "strain_parsed": "ATCC 49650",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OR754784.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|PvR096",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71227e3be4ddcddd23cee1b9267fe34e",
+   "strain_parsed": "PvR096",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OR754741.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|PvR019",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "KMRSW",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "906564fa0a77723f7159bec2845421a0",
+   "strain_parsed": "PvR019",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OR346157.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|KR3-105",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56d66af47a54c583e22a21b7898c660a",
+   "strain_parsed": "KR3-105",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OQ096661.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ShilD7",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a4aa0a412df5c680fe7d9f61632c6b8",
+   "strain_parsed": "ShilD7",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP899901.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|58",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "58",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP899900.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|57",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "57",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP899899.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|56",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "56",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580794.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|141",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "141",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580793.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|140",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "140",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580792.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|139",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "139",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580791.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|138",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "138",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580790.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|137",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "137",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580789.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|136",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "136",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580788.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|135",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "135",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580787.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|134",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "134",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580786.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|133",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "133",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580785.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|132",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "132",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580784.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|131",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "131",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580783.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|130",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "130",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580782.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|129",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "129",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580781.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|128",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "128",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580780.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|127",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "127",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580779.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|126",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "126",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580778.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|125",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "125",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580777.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|124",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "124",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580776.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|123",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "123",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "OP580775.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|122",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "122",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MN181241.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|P9-77",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58e1ca0af5ca614e53f86521efe9f7c1",
+   "strain_parsed": "P9-77",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MN181224.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|P9-58",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bab1ef3b7274c75e2509d0e9e78deb51",
+   "strain_parsed": "P9-58",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MN181201.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|P9-28",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0f2b48774b56969a152a2b73c497233",
+   "strain_parsed": "P9-28",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MN180930.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|P1-58",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1300,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1300,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19c18bf3c4cdd55901f53e5fb52f804d",
+   "strain_parsed": "P1-58",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MN180899.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|P1-24",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d77038c929bf3c99a26a391d343473ad",
+   "strain_parsed": "P1-24",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MK890502.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MYC227",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdef4af2f64dcef74e75c3aa4a24707f",
+   "strain_parsed": "MYC227",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MK890490.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MYC0165",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdef4af2f64dcef74e75c3aa4a24707f",
+   "strain_parsed": "MYC0165",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MK890476.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|MYC077",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdef4af2f64dcef74e75c3aa4a24707f",
+   "strain_parsed": "MYC077",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "NR_114656.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49650",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "084fc86b3a82db589e7d1ee39df66b3d",
+   "strain_parsed": "ATCC 49650",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "AY457075.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49651",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "702ebefd723edcc9abee70d450cf75d4",
+   "strain_parsed": "ATCC 49651",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "AY457074.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49650",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "702ebefd723edcc9abee70d450cf75d4",
+   "strain_parsed": "ATCC 49650",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "AY457073.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49649",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "aabf4490e8923db154e560ea38a862c4",
+   "strain_parsed": "ATCC 49649",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "NR_042919.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49650",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "702ebefd723edcc9abee70d450cf75d4",
+   "strain_parsed": "ATCC 49650",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "MK446731.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|Guangzhou NFYY 181137",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfd3eb17317ab587ffba2e4fdd678b05",
+   "strain_parsed": "Guangzhou NFYY 181137",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "LC082324.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|LC082324.1",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "702ebefd723edcc9abee70d450cf75d4",
+   "strain_parsed": null,
+   "taxid": "56689"
+  },
+  {
+   "accession": "MG438542.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BN_1956",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f63f84921e5bf566b0b8e07ddbc9893",
+   "strain_parsed": "BN_1956",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KX380896.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|IIL-Asp06",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be08e45f9216b6e7cbaab8fef1e3cee8",
+   "strain_parsed": "IIL-Asp06",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU861843.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|Y32",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e739fc72b38cea2dba678fc667f967c3",
+   "strain_parsed": "Y32",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU861836.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|Y25",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e739fc72b38cea2dba678fc667f967c3",
+   "strain_parsed": "Y25",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU861829.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|Y18",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e739fc72b38cea2dba678fc667f967c3",
+   "strain_parsed": "Y18",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686943.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A14",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "MNRY",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "354af6b71f8bb49c44868850ffef3a08",
+   "strain_parsed": "A14",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686942.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A13",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "KNRS",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fbf4fc2712a6e036fb4340f651d45a74",
+   "strain_parsed": "A13",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686941.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A12",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "NRSWY",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9c2d55f6bba8c901ee3e68095f2c593",
+   "strain_parsed": "A12",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686940.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A11",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e8198b1735b2b5a8d2aafac5d726176",
+   "strain_parsed": "A11",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686939.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A10",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "facd4406a27928da034d15fd4ad7f9de",
+   "strain_parsed": "A10",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686938.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A9",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "MNRY",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7da6a9e6b113225caa0f737ee36ee9ed",
+   "strain_parsed": "A9",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686937.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A8",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7efe955e1fc8c108a490351605f8cb20",
+   "strain_parsed": "A8",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686936.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A7",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "KMNRSWY",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b176bb709f1a848d680af91a6144252e",
+   "strain_parsed": "A7",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KU686935.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|A2",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "KRSWY",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "155b1a61dcb1617533371af3837f7007",
+   "strain_parsed": "A2",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "KT347500.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|24AIII",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16e1af0e75da4b7c54e6a8fb78a754d5",
+   "strain_parsed": "24AIII",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EU379247.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|1RN-2A2",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e47ed8541c1d15ca664e8cbb47a3f964",
+   "strain_parsed": "1RN-2A2",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551403.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-694",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_06-694",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551402.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-690",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b19f3af09c542d39df043ccfc442a6d5",
+   "strain_parsed": "BCMUCO_06-690",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551401.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-693",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_06-693",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551400.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-707",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b19f3af09c542d39df043ccfc442a6d5",
+   "strain_parsed": "BCMUCO_06-707",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551399.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_07-445",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_07-445",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551398.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-692",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_06-692",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551396.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-704",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b19f3af09c542d39df043ccfc442a6d5",
+   "strain_parsed": "BCMUCO_06-704",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551395.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-700",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_06-700",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551394.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-13162",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b19f3af09c542d39df043ccfc442a6d5",
+   "strain_parsed": "BCMUCO_06-13162",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551393.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_07-710",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_07-710",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551391.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-691",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_06-691",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551390.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-697",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_06-697",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551389.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_07-442",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_07-442",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551388.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-698",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b983e65b30cc9068bac5acdd18ea5567",
+   "strain_parsed": "BCMUCO_06-698",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "EF551386.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|BCMUCO_06-606",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b19f3af09c542d39df043ccfc442a6d5",
+   "strain_parsed": "BCMUCO_06-606",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "DQ068745.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|Coh",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "702ebefd723edcc9abee70d450cf75d4",
+   "strain_parsed": "Coh",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "DQ068744.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|D3",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "702ebefd723edcc9abee70d450cf75d4",
+   "strain_parsed": "D3",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "AF480585.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49649",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fa42655b8fcefa30bddea341d65e310",
+   "strain_parsed": "ATCC 49649",
+   "strand": "+",
+   "taxid": "56689"
+  },
+  {
+   "accession": "AF480586.1",
+   "isolate_group": "Mycolicibacterium mucogenicum|ATCC 49650",
+   "label": "Mycolicibacterium mucogenicum",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "084fc86b3a82db589e7d1ee39df66b3d",
+   "strain_parsed": "ATCC 49650",
+   "strand": "+",
+   "taxid": "56689"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_56689.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "56689",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

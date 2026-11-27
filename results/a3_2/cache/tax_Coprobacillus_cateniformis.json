@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.115819
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Coprobacillus cateniformis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "100884"
+   ],
+   "term": "Coprobacillus cateniformis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Coprobacillaceae; Coprobacillus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Coprobacillaceae",
+    "rank": "family",
+    "taxid": "2810280"
+   },
+   {
+    "name": "Coprobacillus",
+    "rank": "genus",
+    "taxid": "100883"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Coprobacillus sp. 29_1",
+    "Coprobacillus sp. D6"
+   ],
+   "Name": [
+    "Coprobacillus cateniformis corrig. Kageyama and Benno 2000",
+    "CIP 106690",
+    "CIP:106690",
+    "JCM 10604",
+    "JCM:10604",
+    "personal::RCA1-24",
+    "strain RCA1-24"
+   ],
+   "Synonym": [
+    "Coprobacillus catenaformis"
+   ]
+  },
+  "parent_taxid": "100883",
+  "rank": "species",
+  "scientific_name": "Coprobacillus cateniformis",
+  "taxid": "100884"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "100884"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

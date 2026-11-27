@@ -1,0 +1,307 @@
+{
+ "habitats": "oral",
+ "label": "Leptotrichia wadei",
+ "n_declared": 14,
+ "n_failed_batches": 0,
+ "n_fetched": 14,
+ "n_listed": 14,
+ "n_pdb_excluded": 0,
+ "n_seq": 14,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 12,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Leptotrichia wadei",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT505498.1",
+   "isolate_group": "Leptotrichia wadei|KCOM 3351 (=ChDC P008-Td4)",
+   "label": "Leptotrichia wadei",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87fe59464985ba22aa91486524618375",
+   "strain_parsed": "KCOM 3351 (=ChDC P008-Td4)",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "MT500786.1",
+   "isolate_group": "Leptotrichia wadei|KCOM 2343 (= ChDC PV-F52)",
+   "label": "Leptotrichia wadei",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ed074e5f8ba1023b78b925d4ad5efc0",
+   "strain_parsed": "KCOM 2343 (= ChDC PV-F52)",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "MT482685.1",
+   "isolate_group": "Leptotrichia wadei|KCOM 2293 (= ChDC F51)",
+   "label": "Leptotrichia wadei",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ed074e5f8ba1023b78b925d4ad5efc0",
+   "strain_parsed": "KCOM 2293 (= ChDC F51)",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "MT330244.1",
+   "isolate_group": "Leptotrichia wadei|P004p(18)",
+   "label": "Leptotrichia wadei",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fde3d1c1456417fb1a574a29e0efbd2",
+   "strain_parsed": "P004p(18)",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "MT271968.1",
+   "isolate_group": "Leptotrichia wadei|KCOM 3067 (=JS185)",
+   "label": "Leptotrichia wadei",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3dbcbefdd866f26bad0f00bf684f838b",
+   "strain_parsed": "KCOM 3067 (=JS185)",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "NR_113229.1",
+   "isolate_group": "Leptotrichia wadei|JCM 16777",
+   "label": "Leptotrichia wadei",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02449d91d3c5b0e8cbfc91cec1468f81",
+   "strain_parsed": "JCM 16777",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "NR_036844.1",
+   "isolate_group": "Leptotrichia wadei|LB16",
+   "label": "Leptotrichia wadei",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "14f4542652177d138843ae60165eb09e",
+   "strain_parsed": "LB16",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "KX096288.1",
+   "isolate_group": "Leptotrichia wadei|KX096288.1",
+   "label": "Leptotrichia wadei",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "97f6d595590b0fd9dee97d7a8e604457",
+   "strain_parsed": null,
+   "taxid": "157687"
+  },
+  {
+   "accession": "KP192296.1",
+   "isolate_group": "Leptotrichia wadei|KA00185",
+   "label": "Leptotrichia wadei",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "MN",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c1e084fb3a2981bc54c6b13cf60750e",
+   "strain_parsed": "KA00185",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "AB588021.1",
+   "isolate_group": "Leptotrichia wadei|AB588021.1",
+   "label": "Leptotrichia wadei",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "02449d91d3c5b0e8cbfc91cec1468f81",
+   "strain_parsed": null,
+   "taxid": "157687"
+  },
+  {
+   "accession": "AY029802.1",
+   "isolate_group": "Leptotrichia wadei|LB16",
+   "label": "Leptotrichia wadei",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "14f4542652177d138843ae60165eb09e",
+   "strain_parsed": "LB16",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "GU561362.1",
+   "isolate_group": "Leptotrichia wadei|AGU20",
+   "label": "Leptotrichia wadei",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e4917ebdc911cebbfae238fbc8659eb",
+   "strain_parsed": "AGU20",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "FJ717336.2",
+   "isolate_group": "Leptotrichia wadei|F0279",
+   "label": "Leptotrichia wadei",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "861a0ab70c666b5a683538a845dfab4a",
+   "strain_parsed": "F0279",
+   "strand": "+",
+   "taxid": "157687"
+  },
+  {
+   "accession": "GU086188.1",
+   "isolate_group": "Leptotrichia wadei|PW1034",
+   "label": "Leptotrichia wadei",
+   "length": 1312,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1312,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "349ba4f8967d859d181976cb2417c25a",
+   "strain_parsed": "PW1034",
+   "strand": "+",
+   "taxid": "157687"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_157687.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "157687",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

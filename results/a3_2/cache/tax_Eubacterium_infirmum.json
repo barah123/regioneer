@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.38273
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Eubacterium] infirmum",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Eubacterium] infirmum"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "56774"
+   ],
+   "term": "Eubacterium infirmum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Anaerovoracaceae; unclassified Anaerovoracaceae Incertae Sedis",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Anaerovoracaceae",
+    "rank": "family",
+    "taxid": "543314"
+   },
+   {
+    "name": "unclassified Anaerovoracaceae Incertae Sedis",
+    "rank": "no rank",
+    "taxid": "3106714"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Eubacterium sp. (strain W 1417)"
+   ],
+   "Name": [
+    "Eubacterium infirmum Cheeseman et al. 1996",
+    "ATCC 700433",
+    "ATCC:700433",
+    "NCTC 12940",
+    "NCTC:12940",
+    "personal::W 1471",
+    "strain W 1471",
+    "Pareubacterium infirmum TC-77455"
+   ],
+   "Synonym": [
+    "Eubacterium infirmum"
+   ]
+  },
+  "parent_taxid": "3106714",
+  "rank": "species",
+  "scientific_name": "[Eubacterium] infirmum",
+  "taxid": "56774"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "56774"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.288215
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Eubacterium] yurii",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Eubacterium] yurii"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "39498"
+   ],
+   "term": "Eubacterium yurii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Filifactoraceae; Peptoanaerobacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Filifactoraceae",
+    "rank": "family",
+    "taxid": "3118655"
+   },
+   {
+    "name": "Peptoanaerobacter",
+    "rank": "genus",
+    "taxid": "1913599"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Eubacterium yurii Margaret and Krywolap 1986",
+    "ATCC 43714",
+    "ATCC:43714",
+    "personal::SM14",
+    "strain SM14",
+    "Peptoanaerobacter yurii",
+    "s__Peptoanaerobacter yurii"
+   ],
+   "Synonym": [
+    "Eubacterium yurii"
+   ]
+  },
+  "parent_taxid": "1913599",
+  "rank": "species",
+  "scientific_name": "[Eubacterium] yurii",
+  "taxid": "39498"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39498"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

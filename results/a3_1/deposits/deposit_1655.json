@@ -1,0 +1,1104 @@
+{
+ "habitats": "oral;skin",
+ "label": "Actinomyces naeslundii",
+ "n_declared": 54,
+ "n_failed_batches": 0,
+ "n_fetched": 54,
+ "n_listed": 54,
+ "n_pdb_excluded": 0,
+ "n_seq": 54,
+ "n_seq_passing_6_4_evaluated_dimensions": 46,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 49,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Actinomyces naeslundii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ776114.1",
+   "isolate_group": "Actinomyces naeslundii|SUL",
+   "label": "Actinomyces naeslundii",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce6c2c5eb9ec98dc7b041f5403c5e1a1",
+   "strain_parsed": "SUL",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "OR133756.1",
+   "isolate_group": "Actinomyces naeslundii|ATCC 12104",
+   "label": "Actinomyces naeslundii",
+   "length": 1567,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1567,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c889d296e9a2731a08f53ad2352099ef",
+   "strain_parsed": "ATCC 12104",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "OR133754.1",
+   "isolate_group": "Actinomyces naeslundii|NCTC 10301",
+   "label": "Actinomyces naeslundii",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f7461203dbae44c58c348a246c8fc9c",
+   "strain_parsed": "NCTC 10301",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "OR133753.1",
+   "isolate_group": "Actinomyces naeslundii|ATCC 13683",
+   "label": "Actinomyces naeslundii",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "baad62078713eff124fae888d739d061",
+   "strain_parsed": "ATCC 13683",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "OQ947772.1",
+   "isolate_group": "Actinomyces naeslundii|Sdc_ortho10",
+   "label": "Actinomyces naeslundii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2662f475caee8ee7ed495d07fd6df36",
+   "strain_parsed": "Sdc_ortho10",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "OQ625896.1",
+   "isolate_group": "Actinomyces naeslundii|CW",
+   "label": "Actinomyces naeslundii",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ad14c73be4f6e9dd570b123edbe3c08",
+   "strain_parsed": "CW",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "OQ608825.1",
+   "isolate_group": "Actinomyces naeslundii|SU_NSB_3",
+   "label": "Actinomyces naeslundii",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12f83aa40cb14b014c36b268b2b1eebe",
+   "strain_parsed": "SU_NSB_3",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MW563757.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 3649 (=JS527)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba2611754569f22d53f55bcc35ce5043",
+   "strain_parsed": "KCOM 3649 (=JS527)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MW555235.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2926 (= JS103)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8f65ce9b6e373ff976ab3f423f07471",
+   "strain_parsed": "KCOM 2926 (= JS103)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MW548728.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2904 (= JS85)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23280ce7afee09a683adde93f0f31f1c",
+   "strain_parsed": "KCOM 2904 (= JS85)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MW391748.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2710 (= ChDC KB48)",
+   "label": "Actinomyces naeslundii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34c860ec75a49e6c054b083ff84098e0",
+   "strain_parsed": "KCOM 2710 (= ChDC KB48)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MW391710.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2704 (= ChDC KB42)",
+   "label": "Actinomyces naeslundii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "699d46780ef62cbec26f3195c7fda6a6",
+   "strain_parsed": "KCOM 2704 (= ChDC KB42)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MW375580.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2699 (= ChDC KB37)",
+   "label": "Actinomyces naeslundii",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "894fb14f082f782f91601dbfff7ca60d",
+   "strain_parsed": "KCOM 2699 (= ChDC KB37)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT549305.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 3440 (=JS408)",
+   "label": "Actinomyces naeslundii",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0b6fe5c768b929c9b1dd284f65e7db5",
+   "strain_parsed": "KCOM 3440 (=JS408)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT498467.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 3344 (=ChDC P007-Tf2)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b8a46426ba0c64e5df9c307265853c4",
+   "strain_parsed": "KCOM 3344 (=ChDC P007-Tf2)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT482636.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2269 (= ChDC F27)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fb81b8d044efd109fc1a45eb37d569c",
+   "strain_parsed": "KCOM 2269 (= ChDC F27)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT463492.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 3252 (=JS358)",
+   "label": "Actinomyces naeslundii",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0e767f943780fa81e07bb58d0d09553",
+   "strain_parsed": "KCOM 3252 (=JS358)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT459801.1",
+   "isolate_group": "Actinomyces naeslundii|ChDC B815",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "104f868c9b3966b5588fb010981e8030",
+   "strain_parsed": "ChDC B815",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT459224.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2118 (= ChDC B769)",
+   "label": "Actinomyces naeslundii",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6d25c7cdf8965c9e52a8ce31cf12f14",
+   "strain_parsed": "KCOM 2118 (= ChDC B769)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT459208.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2113 (= ChDC B764)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35ba89d222395e6a5c1d79d2ef3f2c84",
+   "strain_parsed": "KCOM 2113 (= ChDC B764)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT445017.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 2027 (= ChDC B111)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99482642a692ca9a6c3e509fa3005210",
+   "strain_parsed": "KCOM 2027 (= ChDC B111)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT322989.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 1942 (= ChDC B20)",
+   "label": "Actinomyces naeslundii",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d903ecbbc2a3df73ce855042172d3f0e",
+   "strain_parsed": "KCOM 1942 (= ChDC B20)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT322975.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 1936 (= ChDC B14)",
+   "label": "Actinomyces naeslundii",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d9b843441773d6b0179d5934579c8ed",
+   "strain_parsed": "KCOM 1936 (= ChDC B14)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MT280231.1",
+   "isolate_group": "Actinomyces naeslundii|KCOM 3097 (=JS204)",
+   "label": "Actinomyces naeslundii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "104f868c9b3966b5588fb010981e8030",
+   "strain_parsed": "KCOM 3097 (=JS204)",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "NR_118900.1",
+   "isolate_group": "Actinomyces naeslundii|DSM 43013",
+   "label": "Actinomyces naeslundii",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce6c2c5eb9ec98dc7b041f5403c5e1a1",
+   "strain_parsed": "DSM 43013",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "NR_113326.1",
+   "isolate_group": "Actinomyces naeslundii|JCM 8349",
+   "label": "Actinomyces naeslundii",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30d19aabad96156944d1533c6c4d5144",
+   "strain_parsed": "JCM 8349",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "NR_037033.1",
+   "isolate_group": "Actinomyces naeslundii|CDC W826",
+   "label": "Actinomyces naeslundii",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23f16ee5f21703df9e4623e8a925d39a",
+   "strain_parsed": "CDC W826",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MF578812.1",
+   "isolate_group": "Actinomyces naeslundii|K55",
+   "label": "Actinomyces naeslundii",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cec1be5af8bbbac043e08334d05871ca",
+   "strain_parsed": "K55",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MF578811.1",
+   "isolate_group": "Actinomyces naeslundii|K54",
+   "label": "Actinomyces naeslundii",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aef5ffc688acac58277484171663087c",
+   "strain_parsed": "K54",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "MF578790.1",
+   "isolate_group": "Actinomyces naeslundii|K28",
+   "label": "Actinomyces naeslundii",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0baaefcb4c3a880e1383dec7a10274b",
+   "strain_parsed": "K28",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "KR822484.1",
+   "isolate_group": "Actinomyces naeslundii|TW1-1",
+   "label": "Actinomyces naeslundii",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d24b4ee7e29ed8b505c1f9718e1bd394",
+   "strain_parsed": "TW1-1",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "LC037216.1",
+   "isolate_group": "Actinomyces naeslundii|LC037216.1",
+   "label": "Actinomyces naeslundii",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "30d19aabad96156944d1533c6c4d5144",
+   "strain_parsed": null,
+   "taxid": "1655"
+  },
+  {
+   "accession": "KM225758.1",
+   "isolate_group": "Actinomyces naeslundii|S7",
+   "label": "Actinomyces naeslundii",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0595af5198f5ddb985eb48eaacc011c2",
+   "strain_parsed": "S7",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "AB618790.1",
+   "isolate_group": "Actinomyces naeslundii|AB618790.1",
+   "label": "Actinomyces naeslundii",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "30d19aabad96156944d1533c6c4d5144",
+   "strain_parsed": null,
+   "taxid": "1655"
+  },
+  {
+   "accession": "HQ219656.1",
+   "isolate_group": "Actinomyces naeslundii|HQ219656.1",
+   "label": "Actinomyces naeslundii",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "03c568cb55e1ae96dca70cc2ec07221d",
+   "strain_parsed": null,
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776391.1",
+   "isolate_group": "Actinomyces naeslundii|WE7B1",
+   "label": "Actinomyces naeslundii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59738c0a70e934ed1c6f88b5210d4e41",
+   "strain_parsed": "WE7B1",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776390.1",
+   "isolate_group": "Actinomyces naeslundii|WE6B-3",
+   "label": "Actinomyces naeslundii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4451d30a7d11ae3471dc51e3743ef5d",
+   "strain_parsed": "WE6B-3",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776389.1",
+   "isolate_group": "Actinomyces naeslundii|R8152",
+   "label": "Actinomyces naeslundii",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56cbf79db006dbad93e2f82251af3ba0",
+   "strain_parsed": "R8152",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776388.1",
+   "isolate_group": "Actinomyces naeslundii|R23340",
+   "label": "Actinomyces naeslundii",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "824f61069bf86cc66fdb79ba9072ceb3",
+   "strain_parsed": "R23340",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776387.1",
+   "isolate_group": "Actinomyces naeslundii|R19039",
+   "label": "Actinomyces naeslundii",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bcd361100bcb9560a3f9f37975e6d92",
+   "strain_parsed": "R19039",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776386.1",
+   "isolate_group": "Actinomyces naeslundii|F12B1",
+   "label": "Actinomyces naeslundii",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "289b9e9d3c55a3d0d15241b6398b182e",
+   "strain_parsed": "F12B1",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776385.1",
+   "isolate_group": "Actinomyces naeslundii|W8-2-3",
+   "label": "Actinomyces naeslundii",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e94d1221e22011231d7beafaaf74f51",
+   "strain_parsed": "W8-2-3",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776384.1",
+   "isolate_group": "Actinomyces naeslundii|MMRC12",
+   "label": "Actinomyces naeslundii",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59af767e8df16d70f9c1a84365059134",
+   "strain_parsed": "MMRC12",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776383.1",
+   "isolate_group": "Actinomyces naeslundii|F6E1",
+   "label": "Actinomyces naeslundii",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6a37d1c7d4ac1883e201818e03e5a4c",
+   "strain_parsed": "F6E1",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776382.1",
+   "isolate_group": "Actinomyces naeslundii|Pn6N",
+   "label": "Actinomyces naeslundii",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c011a0afea4a1a2a15fe7ce69839ca7",
+   "strain_parsed": "Pn6N",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF776381.1",
+   "isolate_group": "Actinomyces naeslundii|CCUG37599",
+   "label": "Actinomyces naeslundii",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6795b063ee55171e0322c4d07b508c9",
+   "strain_parsed": "CCUG37599",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "JF803528.1",
+   "isolate_group": "Actinomyces naeslundii|M166",
+   "label": "Actinomyces naeslundii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9532aa6047b7680c65e3ec347c51961",
+   "strain_parsed": "M166",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "FJ823149.1",
+   "isolate_group": "Actinomyces naeslundii|GiTB",
+   "label": "Actinomyces naeslundii",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5f62cb3cbf9761c9310bcffbf5e0305",
+   "strain_parsed": "GiTB",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "GU561312.1",
+   "isolate_group": "Actinomyces naeslundii|TeJ7",
+   "label": "Actinomyces naeslundii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "90bb8cd08c13cf85d3f22a7b086ddc6f",
+   "strain_parsed": "TeJ7",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "GU561311.1",
+   "isolate_group": "Actinomyces naeslundii|GumJ6B",
+   "label": "Actinomyces naeslundii",
+   "length": 1315,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1315,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "729c5dd97b0d6212b4d64ee8648461be",
+   "strain_parsed": "GumJ6B",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "GU561310.1",
+   "isolate_group": "Actinomyces naeslundii|GRG14",
+   "label": "Actinomyces naeslundii",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae294ab0812be5a4daf53d4a792994b9",
+   "strain_parsed": "GRG14",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "GU561309.1",
+   "isolate_group": "Actinomyces naeslundii|TG6",
+   "label": "Actinomyces naeslundii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "313870b0005a49fc3f6f3775fe311068",
+   "strain_parsed": "TG6",
+   "strand": "+",
+   "taxid": "1655"
+  },
+  {
+   "accession": "AF543282.1",
+   "isolate_group": "Actinomyces naeslundii|AF543282.1",
+   "label": "Actinomyces naeslundii",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a7a5bed2f3d013b98988cad79dd4961a",
+   "strain_parsed": null,
+   "taxid": "1655"
+  },
+  {
+   "accession": "M33911.1",
+   "isolate_group": "Actinomyces naeslundii|M33911.1",
+   "label": "Actinomyces naeslundii",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2cbdd48ce8548a52148faefb8d85060b",
+   "strain_parsed": null,
+   "taxid": "1655"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1655.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1655",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,328 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium tuberculostearicum",
+ "n_declared": 15,
+ "n_failed_batches": 0,
+ "n_fetched": 15,
+ "n_listed": 15,
+ "n_pdb_excluded": 0,
+ "n_seq": 15,
+ "n_seq_passing_6_4_evaluated_dimensions": 14,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Corynebacterium tuberculostearicum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB266488.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|LCNY-21",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ad450959c6f0018345b774e74571eed",
+   "strain_parsed": "LCNY-21",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "PP957096.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|V7094",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1a9da16ca4bd9237e09e8015dd647d4",
+   "strain_parsed": "V7094",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "PP957095.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|V7093",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1492f0099fb6549854c55465bd8221c",
+   "strain_parsed": "V7093",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "PP957093.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|V7091",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "982da7be0753a111a318efc6be81b3cd",
+   "strain_parsed": "V7091",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "PP277520.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|CEMTC_3816",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f7781fcfad49d2a6630de390b6d3854",
+   "strain_parsed": "CEMTC_3816",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "OK326313.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|P2-V-2",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1268,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1268,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "073c0d609499e74dde2200e29b4f139c",
+   "strain_parsed": "P2-V-2",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "OK325880.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|B12-R-100",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc7b196001fef1b836cc04a4988a4d78",
+   "strain_parsed": "B12-R-100",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "OK325843.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|B5-G-1",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56828e00758778b7ad5defb60ebe805b",
+   "strain_parsed": "B5-G-1",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "OK325804.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|B2-R-130",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a496e05c667c8e58cfa30af6e58c9c6c",
+   "strain_parsed": "B2-R-130",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "MN175944.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|DSM 1925",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d781dc9c00e13379fd51b2f9065c99ab",
+   "strain_parsed": "DSM 1925",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "MK465376.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|35",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdd145c1ec2c7b604479e6cf85881f9c",
+   "strain_parsed": "35",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "NR_119173.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|ATCC 35692",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0774cfa6647cc2b0882c2b33ef2067d7",
+   "strain_parsed": "ATCC 35692",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "NR_028975.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|Medalle X",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eade92e70dafe328ce2f11385b6de13e",
+   "strain_parsed": "Medalle X",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "FJ876397.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|3524BRRJ",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1248,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1248,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37df53b41418a504870f1e5051ad7c55",
+   "strain_parsed": "3524BRRJ",
+   "strand": "+",
+   "taxid": "38304"
+  },
+  {
+   "accession": "U87822.1",
+   "isolate_group": "Corynebacterium tuberculostearicum|U87822.1",
+   "label": "Corynebacterium tuberculostearicum",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "05bd03b646ade746356b787f83a04367",
+   "strain_parsed": null,
+   "taxid": "38304"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_38304.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "38304",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

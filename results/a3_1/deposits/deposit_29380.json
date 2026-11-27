@@ -1,0 +1,2440 @@
+{
+ "habitats": "skin",
+ "label": "Staphylococcus caprae",
+ "n_declared": 121,
+ "n_failed_batches": 0,
+ "n_fetched": 121,
+ "n_listed": 121,
+ "n_pdb_excluded": 0,
+ "n_seq": 121,
+ "n_seq_passing_6_4_evaluated_dimensions": 107,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 112,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 9,
+ "ncbi_name": "Staphylococcus caprae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ444145.1",
+   "isolate_group": "Staphylococcus caprae|13CB5",
+   "label": "Staphylococcus caprae",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1247c512a64c45f98743f893d9783cbe",
+   "strain_parsed": "13CB5",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "QB131004.1",
+   "isolate_group": "Staphylococcus caprae|MBLB6037",
+   "label": "Staphylococcus caprae",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42524723da2cf569cab3e7b3996d8c4c",
+   "strain_parsed": "MBLB6037",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PZ924966.1",
+   "isolate_group": "Staphylococcus caprae|SCSIO41601",
+   "label": "Staphylococcus caprae",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "121e7b209424508391e56b3d3b7f1fd3",
+   "strain_parsed": "SCSIO41601",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PZ924922.1",
+   "isolate_group": "Staphylococcus caprae|SCSIO32602",
+   "label": "Staphylococcus caprae",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27046c749212a9c1fd18665683cca418",
+   "strain_parsed": "SCSIO32602",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PZ924921.1",
+   "isolate_group": "Staphylococcus caprae|SCSIO32601",
+   "label": "Staphylococcus caprae",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e940e4efbcc01b710217ba6a43dc5df1",
+   "strain_parsed": "SCSIO32601",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PZ924628.1",
+   "isolate_group": "Staphylococcus caprae|SCSIO11702",
+   "label": "Staphylococcus caprae",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7257dd4c1844de82291a1fe311b81a6a",
+   "strain_parsed": "SCSIO11702",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PZ924627.1",
+   "isolate_group": "Staphylococcus caprae|SCSIO11701",
+   "label": "Staphylococcus caprae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e25cf7962ebe4bef615dcb790588fd0",
+   "strain_parsed": "SCSIO11701",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PX980818.1",
+   "isolate_group": "Staphylococcus caprae|P1L3LB1",
+   "label": "Staphylococcus caprae",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff9c11f65d1b8678af6b5c823c3960a1",
+   "strain_parsed": "P1L3LB1",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PX599637.1",
+   "isolate_group": "Staphylococcus caprae|YCGoat2024",
+   "label": "Staphylococcus caprae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1ef9ecce71f8f5f55c57b798e6fad9c",
+   "strain_parsed": "YCGoat2024",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV876240.1",
+   "isolate_group": "Staphylococcus caprae|A2_3_2",
+   "label": "Staphylococcus caprae",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ceda045e682941247354b7c099c4b84",
+   "strain_parsed": "A2_3_2",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV876227.1",
+   "isolate_group": "Staphylococcus caprae|FH_1_1",
+   "label": "Staphylococcus caprae",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a10c25c1deaf97df153a6854db27fcd",
+   "strain_parsed": "FH_1_1",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225212.1",
+   "isolate_group": "Staphylococcus caprae|T4-424",
+   "label": "Staphylococcus caprae",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12b85d3ffd9dcf7607015acf09b1697b",
+   "strain_parsed": "T4-424",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225192.1",
+   "isolate_group": "Staphylococcus caprae|T4-384",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-384",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225187.1",
+   "isolate_group": "Staphylococcus caprae|T4-379",
+   "label": "Staphylococcus caprae",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30ea32bebc914f7dac5ff531b9cb96ea",
+   "strain_parsed": "T4-379",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225185.1",
+   "isolate_group": "Staphylococcus caprae|T4-377",
+   "label": "Staphylococcus caprae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2366c0657b7dbacfe6b2a3839c18a3c2",
+   "strain_parsed": "T4-377",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225183.1",
+   "isolate_group": "Staphylococcus caprae|T4-375",
+   "label": "Staphylococcus caprae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c76c6a6469f28d3a591cdd67962794c",
+   "strain_parsed": "T4-375",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225115.1",
+   "isolate_group": "Staphylococcus caprae|T4-306",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-306",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225114.1",
+   "isolate_group": "Staphylococcus caprae|T4-305",
+   "label": "Staphylococcus caprae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3145a420c60ca2e1c34622e95f678974",
+   "strain_parsed": "T4-305",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225113.1",
+   "isolate_group": "Staphylococcus caprae|T4-304",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-304",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225099.1",
+   "isolate_group": "Staphylococcus caprae|T4-290",
+   "label": "Staphylococcus caprae",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c62e2583b921656c2d7b5d93231bca1",
+   "strain_parsed": "T4-290",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225094.1",
+   "isolate_group": "Staphylococcus caprae|T4-285",
+   "label": "Staphylococcus caprae",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a252eafc075267a90e95b6d5148352da",
+   "strain_parsed": "T4-285",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225016.1",
+   "isolate_group": "Staphylococcus caprae|T4-163",
+   "label": "Staphylococcus caprae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c76c6a6469f28d3a591cdd67962794c",
+   "strain_parsed": "T4-163",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV225013.1",
+   "isolate_group": "Staphylococcus caprae|T4-160",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-160",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224989.1",
+   "isolate_group": "Staphylococcus caprae|T4-136",
+   "label": "Staphylococcus caprae",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4012b94f7244c69f0d07e25151d6c55",
+   "strain_parsed": "T4-136",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224977.1",
+   "isolate_group": "Staphylococcus caprae|T4-124",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-124",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224957.1",
+   "isolate_group": "Staphylococcus caprae|T4-103",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-103",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224956.1",
+   "isolate_group": "Staphylococcus caprae|T4-102",
+   "label": "Staphylococcus caprae",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "12b85d3ffd9dcf7607015acf09b1697b",
+   "strain_parsed": "T4-102",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224953.1",
+   "isolate_group": "Staphylococcus caprae|T4-99",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-99",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224894.1",
+   "isolate_group": "Staphylococcus caprae|T4-39",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-39",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224893.1",
+   "isolate_group": "Staphylococcus caprae|T4-38",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-38",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224891.1",
+   "isolate_group": "Staphylococcus caprae|T4-36",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-36",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224890.1",
+   "isolate_group": "Staphylococcus caprae|T4-35",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-35",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224888.1",
+   "isolate_group": "Staphylococcus caprae|T4-33",
+   "label": "Staphylococcus caprae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c76c6a6469f28d3a591cdd67962794c",
+   "strain_parsed": "T4-33",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224883.1",
+   "isolate_group": "Staphylococcus caprae|T4-28",
+   "label": "Staphylococcus caprae",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "201c508eae5f50ba46b4b673d973671a",
+   "strain_parsed": "T4-28",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224882.1",
+   "isolate_group": "Staphylococcus caprae|T4-27",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-27",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224881.1",
+   "isolate_group": "Staphylococcus caprae|T4-26",
+   "label": "Staphylococcus caprae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64f6aa935128d2038262f68e2987ca19",
+   "strain_parsed": "T4-26",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PV224694.1",
+   "isolate_group": "Staphylococcus caprae|T31-97",
+   "label": "Staphylococcus caprae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bce75ff9ee07556421d2a951dc3ef57",
+   "strain_parsed": "T31-97",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PQ849146.1",
+   "isolate_group": "Staphylococcus caprae|TGH-20",
+   "label": "Staphylococcus caprae",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfb0664e1c5140f352f9f2ed14a72dbd",
+   "strain_parsed": "TGH-20",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PQ817954.1",
+   "isolate_group": "Staphylococcus caprae|PRF/2023/02",
+   "label": "Staphylococcus caprae",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f24bf8a7f370318b90a2b94ac533d794",
+   "strain_parsed": "PRF/2023/02",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PP833010.1",
+   "isolate_group": "Staphylococcus caprae|2A3B",
+   "label": "Staphylococcus caprae",
+   "length": 1318,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1318,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e527cfdf38d29deaeba161b628109272",
+   "strain_parsed": "2A3B",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PP412045.1",
+   "isolate_group": "Staphylococcus caprae|ABr-2",
+   "label": "Staphylococcus caprae",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db897af7a25f1081bcbd2c450c9bf4e2",
+   "strain_parsed": "ABr-2",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PP401704.1",
+   "isolate_group": "Staphylococcus caprae|RH",
+   "label": "Staphylococcus caprae",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f48474744fc62ca35508e156e143558e",
+   "strain_parsed": "RH",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PP380159.1",
+   "isolate_group": "Staphylococcus caprae|DSM",
+   "label": "Staphylococcus caprae",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db897af7a25f1081bcbd2c450c9bf4e2",
+   "strain_parsed": "DSM",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "PP053286.1",
+   "isolate_group": "Staphylococcus caprae|X100",
+   "label": "Staphylococcus caprae",
+   "length": 1200,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1200,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "250a77c874fcdb244458d16b206d2895",
+   "strain_parsed": "X100",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OP853029.1",
+   "isolate_group": "Staphylococcus caprae|E4-2",
+   "label": "Staphylococcus caprae",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a83e9883cc32f2b35595057afcd5b65",
+   "strain_parsed": "E4-2",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OP852897.1",
+   "isolate_group": "Staphylococcus caprae|C4-11",
+   "label": "Staphylococcus caprae",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33dc78f1f23fdc577c5b31e9f738b410",
+   "strain_parsed": "C4-11",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OP852823.1",
+   "isolate_group": "Staphylococcus caprae|A6-1",
+   "label": "Staphylococcus caprae",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4310a6fc29f2fc5955ec89a13c1311e",
+   "strain_parsed": "A6-1",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OR780581.1",
+   "isolate_group": "Staphylococcus caprae|SM16",
+   "label": "Staphylococcus caprae",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4edc5b7cdfbe99b0d71789b8535e70b",
+   "strain_parsed": "SM16",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OR335418.1",
+   "isolate_group": "Staphylococcus caprae|HMM9",
+   "label": "Staphylococcus caprae",
+   "length": 1209,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1209,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8f9b68133441d52506c0f5f2b9d313c",
+   "strain_parsed": "HMM9",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OR243845.1",
+   "isolate_group": "Staphylococcus caprae|ZG13-46",
+   "label": "Staphylococcus caprae",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0a38d962e964995065a05526173de10",
+   "strain_parsed": "ZG13-46",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OR121697.1",
+   "isolate_group": "Staphylococcus caprae|T192",
+   "label": "Staphylococcus caprae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66d30e33a554a6bf9020653796f29224",
+   "strain_parsed": "T192",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OR072864.1",
+   "isolate_group": "Staphylococcus caprae|SMF L39",
+   "label": "Staphylococcus caprae",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfd5b69b8ed77b9137284026f28ef935",
+   "strain_parsed": "SMF L39",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OR028952.1",
+   "isolate_group": "Staphylococcus caprae|SMF L37",
+   "label": "Staphylococcus caprae",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74e5d4b2177cc79e8eef7a899f5d84fc",
+   "strain_parsed": "SMF L37",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OQ981416.1",
+   "isolate_group": "Staphylococcus caprae|ZG14-9",
+   "label": "Staphylococcus caprae",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a63c7ce522c0f166963a2efce1c401cf",
+   "strain_parsed": "ZG14-9",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OQ789217.1",
+   "isolate_group": "Staphylococcus caprae|GBRC-CAB40",
+   "label": "Staphylococcus caprae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c574d6403c79083455587a701e3fa85b",
+   "strain_parsed": "GBRC-CAB40",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OP765338.1",
+   "isolate_group": "Staphylococcus caprae|NCT281",
+   "label": "Staphylococcus caprae",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3318cbeabd3bad087fad7db6e3b5d87",
+   "strain_parsed": "NCT281",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OP024043.1",
+   "isolate_group": "Staphylococcus caprae|HBUAS68633",
+   "label": "Staphylococcus caprae",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0f58d422f320ca3119daa2f89e8e86c",
+   "strain_parsed": "HBUAS68633",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "ON340527.1",
+   "isolate_group": "Staphylococcus caprae|DM4",
+   "label": "Staphylococcus caprae",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "858d7198540bd70d952ead48a759cfa6",
+   "strain_parsed": "DM4",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "ON326578.1",
+   "isolate_group": "Staphylococcus caprae|BOE121",
+   "label": "Staphylococcus caprae",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0387556994a550f04078c2882ed99e8",
+   "strain_parsed": "BOE121",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "ON117152.1",
+   "isolate_group": "Staphylococcus caprae|HBUAS59868",
+   "label": "Staphylococcus caprae",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8611a170314577b7d70a057a7634977",
+   "strain_parsed": "HBUAS59868",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "ON115037.1",
+   "isolate_group": "Staphylococcus caprae|HBUAS59274",
+   "label": "Staphylococcus caprae",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5304ab30e58dc43a649edf3638c1e12d",
+   "strain_parsed": "HBUAS59274",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MW665195.1",
+   "isolate_group": "Staphylococcus caprae|BSF100_V.planifolia_HTF",
+   "label": "Staphylococcus caprae",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55b5ad2d6d328ed301a229ec41aff7e5",
+   "strain_parsed": "BSF100_V.planifolia_HTF",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851639.1",
+   "isolate_group": "Staphylococcus caprae|BH011249",
+   "label": "Staphylococcus caprae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ab891ffe28be6c5fe08da59d8c66cd",
+   "strain_parsed": "BH011249",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851638.1",
+   "isolate_group": "Staphylococcus caprae|BH011243",
+   "label": "Staphylococcus caprae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ab891ffe28be6c5fe08da59d8c66cd",
+   "strain_parsed": "BH011243",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851637.1",
+   "isolate_group": "Staphylococcus caprae|BH011237",
+   "label": "Staphylococcus caprae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ab891ffe28be6c5fe08da59d8c66cd",
+   "strain_parsed": "BH011237",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851636.1",
+   "isolate_group": "Staphylococcus caprae|BG999229",
+   "label": "Staphylococcus caprae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ab891ffe28be6c5fe08da59d8c66cd",
+   "strain_parsed": "BG999229",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851635.1",
+   "isolate_group": "Staphylococcus caprae|BH017211",
+   "label": "Staphylococcus caprae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ab891ffe28be6c5fe08da59d8c66cd",
+   "strain_parsed": "BH017211",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851634.1",
+   "isolate_group": "Staphylococcus caprae|BH004203",
+   "label": "Staphylococcus caprae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4ab891ffe28be6c5fe08da59d8c66cd",
+   "strain_parsed": "BH004203",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851633.1",
+   "isolate_group": "Staphylococcus caprae|BH013143",
+   "label": "Staphylococcus caprae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "38f1435b089b05a8903bd2d78114f63c",
+   "strain_parsed": "BH013143",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851537.1",
+   "isolate_group": "Staphylococcus caprae|BH001214",
+   "label": "Staphylococcus caprae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "38f1435b089b05a8903bd2d78114f63c",
+   "strain_parsed": "BH001214",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851536.1",
+   "isolate_group": "Staphylococcus caprae|BH011239",
+   "label": "Staphylococcus caprae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "38f1435b089b05a8903bd2d78114f63c",
+   "strain_parsed": "BH011239",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "OL851535.1",
+   "isolate_group": "Staphylococcus caprae|BG999230",
+   "label": "Staphylococcus caprae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "38f1435b089b05a8903bd2d78114f63c",
+   "strain_parsed": "BG999230",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MW132421.1",
+   "isolate_group": "Staphylococcus caprae|AHS-1",
+   "label": "Staphylococcus caprae",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "528c2c871b3e86fcd2168452276bf920",
+   "strain_parsed": "AHS-1",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MZ310670.1",
+   "isolate_group": "Staphylococcus caprae|N99",
+   "label": "Staphylococcus caprae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be19305e7f17a5b59c9d925754d46031",
+   "strain_parsed": "N99",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MZ292211.1",
+   "isolate_group": "Staphylococcus caprae|TK19005",
+   "label": "Staphylococcus caprae",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cbb3bf0ff0518f2d7c64e67cae1a649e",
+   "strain_parsed": "TK19005",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MW689238.1",
+   "isolate_group": "Staphylococcus caprae|PHC 041",
+   "label": "Staphylococcus caprae",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b05f2a4f9750764ef36ede9d4911e91",
+   "strain_parsed": "PHC 041",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT032311.1",
+   "isolate_group": "Staphylococcus caprae|AN4",
+   "label": "Staphylococcus caprae",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e887c8faff8dd248ff8a3473d8177a10",
+   "strain_parsed": "AN4",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MW356846.1",
+   "isolate_group": "Staphylococcus caprae|A-SD29",
+   "label": "Staphylococcus caprae",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c53f170ad1f7f55cebffb32cd13951f4",
+   "strain_parsed": "A-SD29",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT903419.1",
+   "isolate_group": "Staphylococcus caprae|FC14313",
+   "label": "Staphylococcus caprae",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bcc60b2701339adb0be53bb270a7cb88",
+   "strain_parsed": "FC14313",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT487651.1",
+   "isolate_group": "Staphylococcus caprae|P75",
+   "label": "Staphylococcus caprae",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "81a3f0b1946a5aa1a01d4554fd147aa0",
+   "strain_parsed": "P75",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MN889352.1",
+   "isolate_group": "Staphylococcus caprae|OsEnb_ALM_C28",
+   "label": "Staphylococcus caprae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7dfc7bf43ba7b22fe133ee71e6671586",
+   "strain_parsed": "OsEnb_ALM_C28",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT225638.1",
+   "isolate_group": "Staphylococcus caprae|1910ICU114",
+   "label": "Staphylococcus caprae",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e5a330405a9616ea15c3f05d2af474b",
+   "strain_parsed": "1910ICU114",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT225637.1",
+   "isolate_group": "Staphylococcus caprae|1910ICU165",
+   "label": "Staphylococcus caprae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c55d84e446be4cf17ecfd39d0a5bd734",
+   "strain_parsed": "1910ICU165",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT214255.1",
+   "isolate_group": "Staphylococcus caprae|AS22a",
+   "label": "Staphylococcus caprae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1eae153ecbd1761d6832452d71610687",
+   "strain_parsed": "AS22a",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT071654.1",
+   "isolate_group": "Staphylococcus caprae|ZJH",
+   "label": "Staphylococcus caprae",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24e754dcaa87f9a74e0844f8992c6f43",
+   "strain_parsed": "ZJH",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KF733695.1",
+   "isolate_group": "Staphylococcus caprae|ChDC B376",
+   "label": "Staphylococcus caprae",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "baabcab9577f724dba2acb77ba1423af",
+   "strain_parsed": "ChDC B376",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MT023404.1",
+   "isolate_group": "Staphylococcus caprae|XM28",
+   "label": "Staphylococcus caprae",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8fb59fd1a281109ccc9405449cb908fa",
+   "strain_parsed": "XM28",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MK465360.1",
+   "isolate_group": "Staphylococcus caprae|19",
+   "label": "Staphylococcus caprae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e80cf2550423ff2393bb8078705b3ae3",
+   "strain_parsed": "19",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MF678925.1",
+   "isolate_group": "Staphylococcus caprae|DSM 20608",
+   "label": "Staphylococcus caprae",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bca62849e4e96f843aa9e26a5d39dbd1",
+   "strain_parsed": "DSM 20608",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MN198058.1",
+   "isolate_group": "Staphylococcus caprae|O8.1",
+   "label": "Staphylococcus caprae",
+   "length": 1281,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1281,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e06daa0bef61e05bf4982f6e0d95c7ae",
+   "strain_parsed": "O8.1",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "LC437050.1",
+   "isolate_group": "Staphylococcus caprae|LC437050.1",
+   "label": "Staphylococcus caprae",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d9ab74b8dafe2f08ab6f8aee3c3c5d67",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "LC437047.1",
+   "isolate_group": "Staphylococcus caprae|LC437047.1",
+   "label": "Staphylococcus caprae",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "93dcb314e30d372241f38048a6831623",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "LC437046.1",
+   "isolate_group": "Staphylococcus caprae|LC437046.1",
+   "label": "Staphylococcus caprae",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "93dcb314e30d372241f38048a6831623",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "LC437040.1",
+   "isolate_group": "Staphylococcus caprae|LC437040.1",
+   "label": "Staphylococcus caprae",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d9ab74b8dafe2f08ab6f8aee3c3c5d67",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "LC437034.1",
+   "isolate_group": "Staphylococcus caprae|LC437034.1",
+   "label": "Staphylococcus caprae",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d9ab74b8dafe2f08ab6f8aee3c3c5d67",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "NR_119252.1",
+   "isolate_group": "Staphylococcus caprae|DSM 20608",
+   "label": "Staphylococcus caprae",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc45887837af00560a909666877f5647",
+   "strain_parsed": "DSM 20608",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "NR_024665.1",
+   "isolate_group": "Staphylococcus caprae|ATCC 35538",
+   "label": "Staphylococcus caprae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66d30e33a554a6bf9020653796f29224",
+   "strain_parsed": "ATCC 35538",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "MF459027.1",
+   "isolate_group": "Staphylococcus caprae|AH23",
+   "label": "Staphylococcus caprae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "911e8cbb2a1d0936ee8838d495b278b9",
+   "strain_parsed": "AH23",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KX225392.1",
+   "isolate_group": "Staphylococcus caprae|NOR-36",
+   "label": "Staphylococcus caprae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89f8ad2a327776c3e325f56ad0f0d985",
+   "strain_parsed": "NOR-36",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KU922401.1",
+   "isolate_group": "Staphylococcus caprae|I40",
+   "label": "Staphylococcus caprae",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39fdf0bae95ba6ea09b403e75b8aad28",
+   "strain_parsed": "I40",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KU922215.1",
+   "isolate_group": "Staphylococcus caprae|D57",
+   "label": "Staphylococcus caprae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3562a0103ad3591a4ce4f9ffa5c41cff",
+   "strain_parsed": "D57",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KX946138.1",
+   "isolate_group": "Staphylococcus caprae|S-176",
+   "label": "Staphylococcus caprae",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c902c7c8274f3c291dfe7f13da9a4f9",
+   "strain_parsed": "S-176",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KX946137.1",
+   "isolate_group": "Staphylococcus caprae|S-72",
+   "label": "Staphylococcus caprae",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb915e35a11c6f39520aa6c908aeff33",
+   "strain_parsed": "S-72",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KX525727.1",
+   "isolate_group": "Staphylococcus caprae|116030216",
+   "label": "Staphylococcus caprae",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0539f8fd8d18730ab8ffcd42ae148717",
+   "strain_parsed": "116030216",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KX525725.1",
+   "isolate_group": "Staphylococcus caprae|116020223",
+   "label": "Staphylococcus caprae",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f926ffe76eb62bf9106d3aa126d49696",
+   "strain_parsed": "116020223",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KX064244.1",
+   "isolate_group": "Staphylococcus caprae|GRI-MR-PUM-AM",
+   "label": "Staphylococcus caprae",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a9408d29a80ddac2e7e3a131ad91956",
+   "strain_parsed": "GRI-MR-PUM-AM",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KT387321.1",
+   "isolate_group": "Staphylococcus caprae|ET_24",
+   "label": "Staphylococcus caprae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66d30e33a554a6bf9020653796f29224",
+   "strain_parsed": "ET_24",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KT591476.1",
+   "isolate_group": "Staphylococcus caprae|OZK14",
+   "label": "Staphylococcus caprae",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8886ae69a3737e30e0282d9e41f3d6c",
+   "strain_parsed": "OZK14",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KP979544.1",
+   "isolate_group": "Staphylococcus caprae|KP979544.1",
+   "label": "Staphylococcus caprae",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5bed8d962e73afc08e92cc00532b3bf1",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "KR080698.1",
+   "isolate_group": "Staphylococcus caprae|9557",
+   "label": "Staphylococcus caprae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "633b8af6c0d14a6ce2cbc35c3d768d91",
+   "strain_parsed": "9557",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KP860630.1",
+   "isolate_group": "Staphylococcus caprae|DAS5G63",
+   "label": "Staphylococcus caprae",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "933f6d7f8fc1ffa155d971ff88d03bdf",
+   "strain_parsed": "DAS5G63",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KF993661.1",
+   "isolate_group": "Staphylococcus caprae|3B",
+   "label": "Staphylococcus caprae",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fa1fe09f19fe2b2c6cae69389020195",
+   "strain_parsed": "3B",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KF740563.1",
+   "isolate_group": "Staphylococcus caprae|KMGL1309-AS9",
+   "label": "Staphylococcus caprae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e84b73d98bf8720c89681e43e97841a8",
+   "strain_parsed": "KMGL1309-AS9",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "JN644490.1",
+   "isolate_group": "Staphylococcus caprae|BB2_4A",
+   "label": "Staphylococcus caprae",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "001646c3bafe5b9b07f50f7d251cd2ca",
+   "strain_parsed": "BB2_4A",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KF575159.1",
+   "isolate_group": "Staphylococcus caprae|D0141",
+   "label": "Staphylococcus caprae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "911e8cbb2a1d0936ee8838d495b278b9",
+   "strain_parsed": "D0141",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "KC329825.1",
+   "isolate_group": "Staphylococcus caprae|11G",
+   "label": "Staphylococcus caprae",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37081468dffdb85e14db3682178e03fb",
+   "strain_parsed": "11G",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "AB009935.1",
+   "isolate_group": "Staphylococcus caprae|AB009935.1",
+   "label": "Staphylococcus caprae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "66d30e33a554a6bf9020653796f29224",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "JN175379.1",
+   "isolate_group": "Staphylococcus caprae|ECNU-Hd1",
+   "label": "Staphylococcus caprae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8cf4d5a4925caeb673c1065888d33e65",
+   "strain_parsed": "ECNU-Hd1",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "HM355630.1",
+   "isolate_group": "Staphylococcus caprae|BAC2039",
+   "label": "Staphylococcus caprae",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58f2914fd31e41b51dfa640e9bee052a",
+   "strain_parsed": "BAC2039",
+   "strand": "+",
+   "taxid": "29380"
+  },
+  {
+   "accession": "DQ191962.1",
+   "isolate_group": "Staphylococcus caprae|DQ191962.1",
+   "label": "Staphylococcus caprae",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "20c6b4637c376638a7b571dd784727c8",
+   "strain_parsed": null,
+   "taxid": "29380"
+  },
+  {
+   "accession": "AY346310.1",
+   "isolate_group": "Staphylococcus caprae|AY346310.1",
+   "label": "Staphylococcus caprae",
+   "length": 1565,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1565,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "44e172dfd3f81e29323d3b2f0b1c92bf",
+   "strain_parsed": null,
+   "taxid": "29380"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_29380.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "29380",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

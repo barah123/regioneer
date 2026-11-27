@@ -1,0 +1,944 @@
+{
+ "habitats": "oral",
+ "label": "Neisseria mucosa",
+ "n_declared": 46,
+ "n_failed_batches": 0,
+ "n_fetched": 46,
+ "n_listed": 46,
+ "n_pdb_excluded": 0,
+ "n_seq": 46,
+ "n_seq_passing_6_4_evaluated_dimensions": 41,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 41,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Neisseria mucosa",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV413388.1",
+   "isolate_group": "Neisseria mucosa|TakErb-20",
+   "label": "Neisseria mucosa",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8947f2c7fdde6e2a7313d814185ee179",
+   "strain_parsed": "TakErb-20",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "PP658547.1",
+   "isolate_group": "Neisseria mucosa|CEMTC_4121",
+   "label": "Neisseria mucosa",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b8b6721eb0608bb6757c4bf66ab265f",
+   "strain_parsed": "CEMTC_4121",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "PP052961.1",
+   "isolate_group": "Neisseria mucosa|N.mu1._sjz",
+   "label": "Neisseria mucosa",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8715aa4d82cf48fd096fbaee72dcdeda",
+   "strain_parsed": "N.mu1._sjz",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "OR192955.1",
+   "isolate_group": "Neisseria mucosa|NCT958",
+   "label": "Neisseria mucosa",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64bb0afb3deb5a6dc732a7a5507a0e37",
+   "strain_parsed": "NCT958",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "OR192952.1",
+   "isolate_group": "Neisseria mucosa|NCT955",
+   "label": "Neisseria mucosa",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "facad2a01939257db7afd5740a44b95c",
+   "strain_parsed": "NCT955",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "OR192950.1",
+   "isolate_group": "Neisseria mucosa|NCT953",
+   "label": "Neisseria mucosa",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53760d084658b5a8ec2fa93ef749e5ef",
+   "strain_parsed": "NCT953",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "OR167049.1",
+   "isolate_group": "Neisseria mucosa|NCT927",
+   "label": "Neisseria mucosa",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c03cea461e3641dae88c9be26c6c678",
+   "strain_parsed": "NCT927",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "OQ947792.1",
+   "isolate_group": "Neisseria mucosa|Sdc_ortho21",
+   "label": "Neisseria mucosa",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06ac301cbeb5fe50b9bdeaa4a662f0fa",
+   "strain_parsed": "Sdc_ortho21",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "OQ510001.1",
+   "isolate_group": "Neisseria mucosa|NCT382",
+   "label": "Neisseria mucosa",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b0bcf72985f1e7aa41d2de7ae32f8dd",
+   "strain_parsed": "NCT382",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "ON813244.1",
+   "isolate_group": "Neisseria mucosa|NCT267",
+   "label": "Neisseria mucosa",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "357267d6d27ff67ad53f79d5ce4619e8",
+   "strain_parsed": "NCT267",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "OM368576.1",
+   "isolate_group": "Neisseria mucosa|FC6530",
+   "label": "Neisseria mucosa",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5f2e1c1e21c9f238b86e4c71f63bfda",
+   "strain_parsed": "FC6530",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "MF480381.1",
+   "isolate_group": "Neisseria mucosa|269_13",
+   "label": "Neisseria mucosa",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2073e436b5cd56e35a63e6b46fe834d",
+   "strain_parsed": "269_13",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "MF480380.1",
+   "isolate_group": "Neisseria mucosa|238_16",
+   "label": "Neisseria mucosa",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "054482b6f8bf871942ebf5ed26f56151",
+   "strain_parsed": "238_16",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "MF480362.1",
+   "isolate_group": "Neisseria mucosa|44_00",
+   "label": "Neisseria mucosa",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40dd428c06939e2e3ecbf4cab932f2f8",
+   "strain_parsed": "44_00",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "MT256194.1",
+   "isolate_group": "Neisseria mucosa|KCOM 1361 (= ChDC B207)",
+   "label": "Neisseria mucosa",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "57af5301cd3476582d50105863d8dcca",
+   "strain_parsed": "KCOM 1361 (= ChDC B207)",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "NR_117696.1",
+   "isolate_group": "Neisseria mucosa|N16",
+   "label": "Neisseria mucosa",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81138092611ba15d3e908eaec3c01210",
+   "strain_parsed": "N16",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "NR_117717.1",
+   "isolate_group": "Neisseria mucosa|DSM 17611",
+   "label": "Neisseria mucosa",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ce3336703c4c51cdf82ad91c8bdb924",
+   "strain_parsed": "DSM 17611",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KX096331.1",
+   "isolate_group": "Neisseria mucosa|KX096331.1",
+   "label": "Neisseria mucosa",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a16e590501e8ad002eb1c35c10e9e79b",
+   "strain_parsed": null,
+   "taxid": "488"
+  },
+  {
+   "accession": "KX096322.1",
+   "isolate_group": "Neisseria mucosa|KX096322.1",
+   "label": "Neisseria mucosa",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cf7a2c64a9eb70b0a21cd354b42ec76e",
+   "strain_parsed": null,
+   "taxid": "488"
+  },
+  {
+   "accession": "KX096315.1",
+   "isolate_group": "Neisseria mucosa|KX096315.1",
+   "label": "Neisseria mucosa",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a48db1c98128f6e3468d7560886fa0d8",
+   "strain_parsed": null,
+   "taxid": "488"
+  },
+  {
+   "accession": "KX096314.1",
+   "isolate_group": "Neisseria mucosa|KX096314.1",
+   "label": "Neisseria mucosa",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2880fc0b21763c409f70aee6c54543f7",
+   "strain_parsed": null,
+   "taxid": "488"
+  },
+  {
+   "accession": "KU726663.1",
+   "isolate_group": "Neisseria mucosa|DNF00552",
+   "label": "Neisseria mucosa",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "457aafa47ed86351e1a33b9126ed8744",
+   "strain_parsed": "DNF00552",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "AB910739.1",
+   "isolate_group": "Neisseria mucosa|AB910739.1",
+   "label": "Neisseria mucosa",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b96e2a50e5428783591ac9784e9d983c",
+   "strain_parsed": null,
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178475.1",
+   "isolate_group": "Neisseria mucosa|2268an",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e3881dc41ed14121eceea1301382f55",
+   "strain_parsed": "2268an",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178471.1",
+   "isolate_group": "Neisseria mucosa|968",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e3881dc41ed14121eceea1301382f55",
+   "strain_parsed": "968",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178491.1",
+   "isolate_group": "Neisseria mucosa|5567a",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "82514a1919d26b9e1dc5a9607c389439",
+   "strain_parsed": "5567a",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178490.1",
+   "isolate_group": "Neisseria mucosa|1942b",
+   "label": "Neisseria mucosa",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "873c3bb27cc73f1b31607ddfde4f0493",
+   "strain_parsed": "1942b",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178489.1",
+   "isolate_group": "Neisseria mucosa|269A",
+   "label": "Neisseria mucosa",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51ae3d9a41f9d219d8fd2f6c5c9aa96e",
+   "strain_parsed": "269A",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178488.1",
+   "isolate_group": "Neisseria mucosa|3759b",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "342f44506f466f4f70c8afe856fca827",
+   "strain_parsed": "3759b",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178487.1",
+   "isolate_group": "Neisseria mucosa|1602a",
+   "label": "Neisseria mucosa",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c956b8f06f367fe832521b449c1f86c5",
+   "strain_parsed": "1602a",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178486.1",
+   "isolate_group": "Neisseria mucosa|5078d",
+   "label": "Neisseria mucosa",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f79dcf0a18ba16c0054bb3723be80fcc",
+   "strain_parsed": "5078d",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178485.1",
+   "isolate_group": "Neisseria mucosa|6950",
+   "label": "Neisseria mucosa",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46cee0db953ff0e4e4b1e9fd94445201",
+   "strain_parsed": "6950",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178484.1",
+   "isolate_group": "Neisseria mucosa|5355b",
+   "label": "Neisseria mucosa",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f3936ecd8b5f813bbfe2929ef939fd1",
+   "strain_parsed": "5355b",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178483.1",
+   "isolate_group": "Neisseria mucosa|3619a",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3becf6c3b646fe985d120e18ed870773",
+   "strain_parsed": "3619a",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178482.1",
+   "isolate_group": "Neisseria mucosa|269",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e0b169823589f305f02a846319a5b48",
+   "strain_parsed": "269",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178481.1",
+   "isolate_group": "Neisseria mucosa|3050",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7062d6f4e9e227b027d777ac3d399f27",
+   "strain_parsed": "3050",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178480.1",
+   "isolate_group": "Neisseria mucosa|5305b",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd6c5916598d1dea286c8a85ae1fad1d",
+   "strain_parsed": "5305b",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178479.1",
+   "isolate_group": "Neisseria mucosa|5556a",
+   "label": "Neisseria mucosa",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef1d52e1906d8656a79deca41ba528b5",
+   "strain_parsed": "5556a",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178478.1",
+   "isolate_group": "Neisseria mucosa|5884",
+   "label": "Neisseria mucosa",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c4a2caa656d5fc2e67dfae7382227d1",
+   "strain_parsed": "5884",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178477.1",
+   "isolate_group": "Neisseria mucosa|8643",
+   "label": "Neisseria mucosa",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b167c3e44a04e1794bc9bb1b8e33cd6",
+   "strain_parsed": "8643",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178476.1",
+   "isolate_group": "Neisseria mucosa|4883",
+   "label": "Neisseria mucosa",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5cf72a22692653856da718429390d03",
+   "strain_parsed": "4883",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178474.1",
+   "isolate_group": "Neisseria mucosa|5219b",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1c83f7a5d7239b4937db09bed1bd58f",
+   "strain_parsed": "5219b",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178473.1",
+   "isolate_group": "Neisseria mucosa|4940a",
+   "label": "Neisseria mucosa",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2afda2416dd2c27293ce0f5ea9eec353",
+   "strain_parsed": "4940a",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "KC178470.1",
+   "isolate_group": "Neisseria mucosa|3742",
+   "label": "Neisseria mucosa",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "661fba36f879767412d8b3b11a78400c",
+   "strain_parsed": "3742",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "FJ823154.1",
+   "isolate_group": "Neisseria mucosa|TeTa",
+   "label": "Neisseria mucosa",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1ab44c40b6df525dbe36c08d20c7519",
+   "strain_parsed": "TeTa",
+   "strand": "+",
+   "taxid": "488"
+  },
+  {
+   "accession": "GQ203292.1",
+   "isolate_group": "Neisseria mucosa|KCTC 5414",
+   "label": "Neisseria mucosa",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a759ad2b2469030ef5f20648d152f5ef",
+   "strain_parsed": "KCTC 5414",
+   "strand": "+",
+   "taxid": "488"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_488.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "488",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

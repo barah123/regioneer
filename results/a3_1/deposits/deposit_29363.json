@@ -1,0 +1,702 @@
+{
+ "habitats": "infant_gut",
+ "label": "Clostridium paraputrificum",
+ "n_declared": 34,
+ "n_failed_batches": 0,
+ "n_fetched": 34,
+ "n_listed": 34,
+ "n_pdb_excluded": 0,
+ "n_seq": 34,
+ "n_seq_passing_6_4_evaluated_dimensions": 30,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 27,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Clostridium paraputrificum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ111032.1",
+   "isolate_group": "Clostridium paraputrificum|3RH611",
+   "label": "Clostridium paraputrificum",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe39b5edac6949ad7991ed075c3b2942",
+   "strain_parsed": "3RH611",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PZ111031.1",
+   "isolate_group": "Clostridium paraputrificum|3RH614",
+   "label": "Clostridium paraputrificum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ffc1c0f2244c5691afb4e81b70ac01c",
+   "strain_parsed": "3RH614",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PZ111030.1",
+   "isolate_group": "Clostridium paraputrificum|3RH62",
+   "label": "Clostridium paraputrificum",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61ec15b4d434e408dcd86a61c4aa2cb0",
+   "strain_parsed": "3RH62",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PZ111029.1",
+   "isolate_group": "Clostridium paraputrificum|3RH610",
+   "label": "Clostridium paraputrificum",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e2fea717ceaeb6883d875b7187affc1",
+   "strain_parsed": "3RH610",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PV871047.1",
+   "isolate_group": "Clostridium paraputrificum|RM-2025",
+   "label": "Clostridium paraputrificum",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1822a276c3cceebc9aa8edbd34735d85",
+   "strain_parsed": "RM-2025",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PV954386.1",
+   "isolate_group": "Clostridium paraputrificum|27627",
+   "label": "Clostridium paraputrificum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa61f01be6053f7b749ba6c6d17e0a14",
+   "strain_parsed": "27627",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PV954324.1",
+   "isolate_group": "Clostridium paraputrificum|27498",
+   "label": "Clostridium paraputrificum",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d6da3db7eb94f6a7da2c9630ab35efd",
+   "strain_parsed": "27498",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PV276426.1",
+   "isolate_group": "Clostridium paraputrificum|27272",
+   "label": "Clostridium paraputrificum",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "153838f7fbd43e8bd82e28199f0de370",
+   "strain_parsed": "27272",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PQ865239.1",
+   "isolate_group": "Clostridium paraputrificum|CP_16767542",
+   "label": "Clostridium paraputrificum",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54849c4e7879583892a41729ffae1f4c",
+   "strain_parsed": "CP_16767542",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "PQ865218.1",
+   "isolate_group": "Clostridium paraputrificum|CP_3234",
+   "label": "Clostridium paraputrificum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "674685c57fd55e70fd259b489b67f7d2",
+   "strain_parsed": "CP_3234",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "OR398739.1",
+   "isolate_group": "Clostridium paraputrificum|F64B",
+   "label": "Clostridium paraputrificum",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e09aa08fe931bab30a5a5e2892b352c6",
+   "strain_parsed": "F64B",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "OR398738.1",
+   "isolate_group": "Clostridium paraputrificum|F60",
+   "label": "Clostridium paraputrificum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a89e4c456787eb834e9c1b40685b931",
+   "strain_parsed": "F60",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "OR398737.1",
+   "isolate_group": "Clostridium paraputrificum|F29",
+   "label": "Clostridium paraputrificum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af0e3125229f53fb4737677f229f0d9e",
+   "strain_parsed": "F29",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "OR398736.1",
+   "isolate_group": "Clostridium paraputrificum|F24",
+   "label": "Clostridium paraputrificum",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3233b05a877d63cb2dec0c9fad576ce6",
+   "strain_parsed": "F24",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "OP727736.1",
+   "isolate_group": "Clostridium paraputrificum|CPBR8",
+   "label": "Clostridium paraputrificum",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8933a48e1876d67d4f32a428e9c6433f",
+   "strain_parsed": "CPBR8",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "OP727735.1",
+   "isolate_group": "Clostridium paraputrificum|CPBR7",
+   "label": "Clostridium paraputrificum",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94665ced0f2c459601261742c4afb3b3",
+   "strain_parsed": "CPBR7",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "MZ234130.1",
+   "isolate_group": "Clostridium paraputrificum|Msf2",
+   "label": "Clostridium paraputrificum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da9e49146956ea6068b0a47be924d03e",
+   "strain_parsed": "Msf2",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "MT903094.1",
+   "isolate_group": "Clostridium paraputrificum|CjiaFAT-D2-73",
+   "label": "Clostridium paraputrificum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7374270e3530e2a2ec4b2735a489c62a",
+   "strain_parsed": "CjiaFAT-D2-73",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "LC515602.1",
+   "isolate_group": "Clostridium paraputrificum|LC515602.1",
+   "label": "Clostridium paraputrificum",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "37565e96dd1fd2c5698a8a775ce56b34",
+   "strain_parsed": null,
+   "taxid": "29363"
+  },
+  {
+   "accession": "LC515544.1",
+   "isolate_group": "Clostridium paraputrificum|LC515544.1",
+   "label": "Clostridium paraputrificum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5c571bbead00a8abef245acc85474d1f",
+   "strain_parsed": null,
+   "taxid": "29363"
+  },
+  {
+   "accession": "MN055965.1",
+   "isolate_group": "Clostridium paraputrificum|ClaCZ230",
+   "label": "Clostridium paraputrificum",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "084455d75bd2138c046e7284d81f9ab9",
+   "strain_parsed": "ClaCZ230",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "MN913836.1",
+   "isolate_group": "Clostridium paraputrificum|PCK079",
+   "label": "Clostridium paraputrificum",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ff3471f9203c0b1105a828e702dbd8a",
+   "strain_parsed": "PCK079",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "MN081661.1",
+   "isolate_group": "Clostridium paraputrificum|WYJ35_X30",
+   "label": "Clostridium paraputrificum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c52afb2a10c1e50bd3fc5b745711890",
+   "strain_parsed": "WYJ35_X30",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "NR_119032.1",
+   "isolate_group": "Clostridium paraputrificum|DSM 2630",
+   "label": "Clostridium paraputrificum",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc842189efeb0b4439dfd7c7a9d99208",
+   "strain_parsed": "DSM 2630",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "NR_113021.1",
+   "isolate_group": "Clostridium paraputrificum|JCM 1293",
+   "label": "Clostridium paraputrificum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f98fca2ebc19500a4f1908b3eebffdfc",
+   "strain_parsed": "JCM 1293",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "NR_026135.1",
+   "isolate_group": "Clostridium paraputrificum|ATCC 25780",
+   "label": "Clostridium paraputrificum",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1c99bbbf98a4787e333f470985f1a0d",
+   "strain_parsed": "ATCC 25780",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "MK287728.1",
+   "isolate_group": "Clostridium paraputrificum|WYJ28-X28",
+   "label": "Clostridium paraputrificum",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4689f81ebf221f9f497b12e05591abb8",
+   "strain_parsed": "WYJ28-X28",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "MH282445.1",
+   "isolate_group": "Clostridium paraputrificum|30Y4",
+   "label": "Clostridium paraputrificum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0cef6e5431d41218590b39e60b8f1bf",
+   "strain_parsed": "30Y4",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "KX766027.1",
+   "isolate_group": "Clostridium paraputrificum|J4",
+   "label": "Clostridium paraputrificum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7bfb3d61c1df2dfedee25aea7518d567",
+   "strain_parsed": "J4",
+   "strand": "+",
+   "taxid": "29363"
+  },
+  {
+   "accession": "AB627080.1",
+   "isolate_group": "Clostridium paraputrificum|AB627080.1",
+   "label": "Clostridium paraputrificum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "143e4b0f3c3e99b18187bb2e077ae60b",
+   "strain_parsed": null,
+   "taxid": "29363"
+  },
+  {
+   "accession": "AB627079.1",
+   "isolate_group": "Clostridium paraputrificum|AB627079.1",
+   "label": "Clostridium paraputrificum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "194a4bdc94a8c98d88832ec7d8ebd2d5",
+   "strain_parsed": null,
+   "taxid": "29363"
+  },
+  {
+   "accession": "AB536771.1",
+   "isolate_group": "Clostridium paraputrificum|AB536771.1",
+   "label": "Clostridium paraputrificum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f98fca2ebc19500a4f1908b3eebffdfc",
+   "strain_parsed": null,
+   "taxid": "29363"
+  },
+  {
+   "accession": "AY442815.1",
+   "isolate_group": "Clostridium paraputrificum|AY442815.1",
+   "label": "Clostridium paraputrificum",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7c5d4e7b7923361db476de515670b0bd",
+   "strain_parsed": null,
+   "taxid": "29363"
+  },
+  {
+   "accession": "AB032556.1",
+   "isolate_group": "Clostridium paraputrificum|AB032556.1",
+   "label": "Clostridium paraputrificum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b6be9274fe0a7200bcc3c947e2bc5b4b",
+   "strain_parsed": null,
+   "taxid": "29363"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_29363.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "29363",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

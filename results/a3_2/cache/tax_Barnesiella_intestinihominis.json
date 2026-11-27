@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.61073
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Barnesiella intestinihominis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "487174"
+   ],
+   "term": "Barnesiella intestinihominis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Barnesiellaceae; Barnesiella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Barnesiellaceae",
+    "rank": "family",
+    "taxid": "2005519"
+   },
+   {
+    "name": "Barnesiella",
+    "rank": "genus",
+    "taxid": "397864"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Barnesiella sp. YIT 11860"
+   ],
+   "Name": [
+    "Barnesiella intestinihominis Morotomi et al. 2008 emend. Hahnke et al. 2016",
+    "DSM 21032",
+    "DSM:21032",
+    "JCM 15079",
+    "JCM:15079",
+    "YIT 11860",
+    "YIT:11860"
+   ]
+  },
+  "parent_taxid": "397864",
+  "rank": "species",
+  "scientific_name": "Barnesiella intestinihominis",
+  "taxid": "487174"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "487174"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

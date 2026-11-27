@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_000024225.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2422v1",
+   "biosample": "SAMN00001907",
+   "n_16s": 1,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_056162645.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5616264v1",
+   "biosample": "SAMN55948402",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_059727165.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM5972716v1",
+   "biosample": "SAMD01780340",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "oral",
+ "label": "Lancefieldella parvula",
+ "metadata_file": "meta_1382.json",
+ "n_16s": 5,
+ "n_16s_passing_6_4": 5,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Lancefieldella parvula",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_1382.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "1382",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

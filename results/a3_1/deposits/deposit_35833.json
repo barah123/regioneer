@@ -1,0 +1,168 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bilophila wadsworthia",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Bilophila wadsworthia",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ205438.1",
+   "isolate_group": "Bilophila wadsworthia|BW_1",
+   "label": "Bilophila wadsworthia",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca362dff6f6f78f02dc2d0347a73156a",
+   "strain_parsed": "BW_1",
+   "strand": "+",
+   "taxid": "35833"
+  },
+  {
+   "accession": "PP977902.1",
+   "isolate_group": "Bilophila wadsworthia|CLA-AA-H248",
+   "label": "Bilophila wadsworthia",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb9a0c7e198bf6ed057d05f1997481d2",
+   "strain_parsed": "CLA-AA-H248",
+   "strand": "+",
+   "taxid": "35833"
+  },
+  {
+   "accession": "NR_176800.1",
+   "isolate_group": "Bilophila wadsworthia|CCUG 32349",
+   "label": "Bilophila wadsworthia",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27a6f02c8d60539ec24e42334a2e883c",
+   "strain_parsed": "CCUG 32349",
+   "strand": "+",
+   "taxid": "35833"
+  },
+  {
+   "accession": "MN988931.1",
+   "isolate_group": "Bilophila wadsworthia|GS69D",
+   "label": "Bilophila wadsworthia",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d3843202ab74fe7f77ce7d483c4c7a9",
+   "strain_parsed": "GS69D",
+   "strand": "+",
+   "taxid": "35833"
+  },
+  {
+   "accession": "MF536103.1",
+   "isolate_group": "Bilophila wadsworthia|SJTU",
+   "label": "Bilophila wadsworthia",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fec4bbbe69896e23de8f23bfe127929d",
+   "strain_parsed": "SJTU",
+   "strand": "+",
+   "taxid": "35833"
+  },
+  {
+   "accession": "KU749296.1",
+   "isolate_group": "Bilophila wadsworthia|CCUG 32349",
+   "label": "Bilophila wadsworthia",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27a6f02c8d60539ec24e42334a2e883c",
+   "strain_parsed": "CCUG 32349",
+   "strand": "+",
+   "taxid": "35833"
+  },
+  {
+   "accession": "U82813.1",
+   "isolate_group": "Bilophila wadsworthia|U82813.1",
+   "label": "Bilophila wadsworthia",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9740ea867c7c9042c6f9c452e8d6c34f",
+   "strain_parsed": null,
+   "taxid": "35833"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_35833.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "35833",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

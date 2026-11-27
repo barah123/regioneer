@@ -1,0 +1,329 @@
+{
+ "habitats": "oral",
+ "label": "Haemophilus parahaemolyticus",
+ "n_declared": 15,
+ "n_failed_batches": 0,
+ "n_fetched": 15,
+ "n_listed": 15,
+ "n_pdb_excluded": 0,
+ "n_seq": 15,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 15,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Pseudohaemophilus parahaemolyticus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_114764.1",
+   "isolate_group": "Haemophilus parahaemolyticus|NCTC 8479",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "38894272614fe0e90e76d1cf1d691908",
+   "strain_parsed": "NCTC 8479",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "NR_025938.1",
+   "isolate_group": "Haemophilus parahaemolyticus|536",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "52979f6d023ae3e8648f512a6f7ce1f8",
+   "strain_parsed": "536",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "M75073.1",
+   "isolate_group": "Haemophilus parahaemolyticus|NCTC 8479",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "52979f6d023ae3e8648f512a6f7ce1f8",
+   "strain_parsed": "NCTC 8479",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "JF506639.1",
+   "isolate_group": "Haemophilus parahaemolyticus|PN190",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bdb3add629b438f8fa52a687db30e15",
+   "strain_parsed": "PN190",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "JF506638.1",
+   "isolate_group": "Haemophilus parahaemolyticus|HK 1211",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e62f1dbd03e565fc803278e89610047",
+   "strain_parsed": "HK 1211",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "JF506637.1",
+   "isolate_group": "Haemophilus parahaemolyticus|HK 1189",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "KMRY",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "96bb07a846c3d8fb0c8184448f113f74",
+   "strain_parsed": "HK 1189",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "JF506636.1",
+   "isolate_group": "Haemophilus parahaemolyticus|HK 48",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "023a8ec17877a2c1f84a008af68b9f46",
+   "strain_parsed": "HK 48",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "JF506635.1",
+   "isolate_group": "Haemophilus parahaemolyticus|CCUG 36112",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2572ae4f423236f7296513989622af8a",
+   "strain_parsed": "CCUG 36112",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "JF506634.1",
+   "isolate_group": "Haemophilus parahaemolyticus|CCUG 36104",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9296c6fa3325c7dbe7ce54fa25940229",
+   "strain_parsed": "CCUG 36104",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "JF506633.1",
+   "isolate_group": "Haemophilus parahaemolyticus|NCTC 10794",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4e2031520f5918d769963b849cc3b12",
+   "strain_parsed": "NCTC 10794",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "HQ680861.1",
+   "isolate_group": "Haemophilus parahaemolyticus|12d",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b2e8b6902a4c0c528c08597a00a831",
+   "strain_parsed": "12d",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "GU561425.1",
+   "isolate_group": "Haemophilus parahaemolyticus|H2_3",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a9701576174ebc9ccb4fb810919d56a",
+   "strain_parsed": "H2_3",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "GU561424.1",
+   "isolate_group": "Haemophilus parahaemolyticus|TTE8",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "006f8d35848458a15debf58bcc090ad1",
+   "strain_parsed": "TTE8",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "FJ939596.1",
+   "isolate_group": "Haemophilus parahaemolyticus|PN137",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9223ea2427864028a9d3d42bf120f63b",
+   "strain_parsed": "PN137",
+   "strand": "+",
+   "taxid": "735"
+  },
+  {
+   "accession": "FJ939592.1",
+   "isolate_group": "Haemophilus parahaemolyticus|PN129",
+   "label": "Haemophilus parahaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "762ec42c4a905398e55f63efb7240ed0",
+   "strain_parsed": "PN129",
+   "strand": "+",
+   "taxid": "735"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_735.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "735",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,1284 @@
+{
+ "habitats": "oral;skin",
+ "label": "Neisseria subflava",
+ "n_declared": 64,
+ "n_failed_batches": 0,
+ "n_fetched": 64,
+ "n_listed": 64,
+ "n_pdb_excluded": 0,
+ "n_seq": 64,
+ "n_seq_passing_6_4_evaluated_dimensions": 59,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 39,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 25,
+ "ncbi_name": "Neisseria subflava",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR267430.1",
+   "isolate_group": "Neisseria subflava|FC16352",
+   "label": "Neisseria subflava",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3190df2164169f40cd70f4723a50dff",
+   "strain_parsed": "FC16352",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "OR262496.1",
+   "isolate_group": "Neisseria subflava|FC6526",
+   "label": "Neisseria subflava",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a533a9200b66edb984baed8efa700643",
+   "strain_parsed": "FC6526",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "OR167047.1",
+   "isolate_group": "Neisseria subflava|NCT925",
+   "label": "Neisseria subflava",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cfe283a7e38a0fbe41082925660eca2",
+   "strain_parsed": "NCT925",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "OQ947787.1",
+   "isolate_group": "Neisseria subflava|Sdc_ortho16",
+   "label": "Neisseria subflava",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7b0fc71513e1a8cd5be680ca6267370",
+   "strain_parsed": "Sdc_ortho16",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "OQ804209.1",
+   "isolate_group": "Neisseria subflava|NS1",
+   "label": "Neisseria subflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b02f3770e96bcada57204a56f5f829b",
+   "strain_parsed": "NS1",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "ON055690.1",
+   "isolate_group": "Neisseria subflava|RMB095",
+   "label": "Neisseria subflava",
+   "length": 1248,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1248,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "974db3927a08647607f5271ee875f5c4",
+   "strain_parsed": "RMB095",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "ON055689.1",
+   "isolate_group": "Neisseria subflava|RMB094",
+   "label": "Neisseria subflava",
+   "length": 1306,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1306,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1ea8426a30137fd5af1e0b2d66def93",
+   "strain_parsed": "RMB094",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "OL636243.1",
+   "isolate_group": "Neisseria subflava|S_WE.A9.047",
+   "label": "Neisseria subflava",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6264f0d6216ed126f5a6d8e84770e25",
+   "strain_parsed": "S_WE.A9.047",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MW565870.1",
+   "isolate_group": "Neisseria subflava|KCOM 2637 (= ChDC PV-A79)",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b5fedcd58aa6e1f3b23f678cb68c9bb",
+   "strain_parsed": "KCOM 2637 (= ChDC PV-A79)",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MW548661.1",
+   "isolate_group": "Neisseria subflava|KCOM 3596 (=ChDC EAa4)",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19c67ea71fb256493cbafd1bbca7f5e3",
+   "strain_parsed": "KCOM 3596 (=ChDC EAa4)",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MW463370.1",
+   "isolate_group": "Neisseria subflava|SDCM 9802",
+   "label": "Neisseria subflava",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "be765ad2b239fb276603565d8d638ab2",
+   "strain_parsed": "SDCM 9802",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MF480382.1",
+   "isolate_group": "Neisseria subflava|384_14",
+   "label": "Neisseria subflava",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ec12586fbd4b6b86999c0df96bd75f4",
+   "strain_parsed": "384_14",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MF480374.1",
+   "isolate_group": "Neisseria subflava|197_14",
+   "label": "Neisseria subflava",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ec12586fbd4b6b86999c0df96bd75f4",
+   "strain_parsed": "197_14",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MF480369.1",
+   "isolate_group": "Neisseria subflava|132_14",
+   "label": "Neisseria subflava",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f39af86fef39e56a9deeb8c623df6e12",
+   "strain_parsed": "132_14",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MF480367.1",
+   "isolate_group": "Neisseria subflava|106_04",
+   "label": "Neisseria subflava",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "027741772d3e1a55367a4708d8ffea3c",
+   "strain_parsed": "106_04",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MT807619.1",
+   "isolate_group": "Neisseria subflava|24.1T",
+   "label": "Neisseria subflava",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f5e4f1ea4fb3c4c13e540ec619c6655",
+   "strain_parsed": "24.1T",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MT807542.1",
+   "isolate_group": "Neisseria subflava|483.3",
+   "label": "Neisseria subflava",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8152a9499064964de9e8aa9323c861f1",
+   "strain_parsed": "483.3",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MT807538.1",
+   "isolate_group": "Neisseria subflava|482.5",
+   "label": "Neisseria subflava",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "KMNRSWY",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "71db845df3acc501643fc2e752b5c300",
+   "strain_parsed": "482.5",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MT807201.1",
+   "isolate_group": "Neisseria subflava|289.4",
+   "label": "Neisseria subflava",
+   "length": 1295,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1295,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "41ff711b56ec87e8218e26a632d7419b",
+   "strain_parsed": "289.4",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MT807200.1",
+   "isolate_group": "Neisseria subflava|289.3AE",
+   "label": "Neisseria subflava",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fafda2edff10d245bea8a854a085d52b",
+   "strain_parsed": "289.3AE",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MT796642.1",
+   "isolate_group": "Neisseria subflava|MT796642.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b5fedcd58aa6e1f3b23f678cb68c9bb",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "MT275736.1",
+   "isolate_group": "Neisseria subflava|KCOM 3085 (=ChDC 57Tf)",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84a14f68d73d901b98a6fd8e63f97153",
+   "strain_parsed": "KCOM 3085 (=ChDC 57Tf)",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MG996845.1",
+   "isolate_group": "Neisseria subflava|BMBLM7_1",
+   "label": "Neisseria subflava",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "210de4a8f99316cbf9cff77d0b6c7800",
+   "strain_parsed": "BMBLM7_1",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "NR_041989.1",
+   "isolate_group": "Neisseria subflava|U37",
+   "label": "Neisseria subflava",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe1eedfbb7e5c8a3584a43b5185b0de6",
+   "strain_parsed": "U37",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MK368777.1",
+   "isolate_group": "Neisseria subflava|Rh33",
+   "label": "Neisseria subflava",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f18e89832fa135db2f08788daff0f468",
+   "strain_parsed": "Rh33",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MK368774.1",
+   "isolate_group": "Neisseria subflava|Rh3",
+   "label": "Neisseria subflava",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2221e06b6814fb2801cca41ef0c8f56b",
+   "strain_parsed": "Rh3",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MH999441.1",
+   "isolate_group": "Neisseria subflava|21",
+   "label": "Neisseria subflava",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ea6f388cb86a65f96f7011ecdda0f6b",
+   "strain_parsed": "21",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MH999440.1",
+   "isolate_group": "Neisseria subflava|20",
+   "label": "Neisseria subflava",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96912b817ac6a643a36cd5a6a24772bc",
+   "strain_parsed": "20",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MH999439.1",
+   "isolate_group": "Neisseria subflava|19",
+   "label": "Neisseria subflava",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb1f9dad02026a1f7f4a704858055f8a",
+   "strain_parsed": "19",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MH999438.1",
+   "isolate_group": "Neisseria subflava|18",
+   "label": "Neisseria subflava",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84fa296291b0003d5ab31ba28819e835",
+   "strain_parsed": "18",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MH999437.1",
+   "isolate_group": "Neisseria subflava|17",
+   "label": "Neisseria subflava",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "788b3d7b169b1b0046655084be9bbf84",
+   "strain_parsed": "17",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "MH999436.1",
+   "isolate_group": "Neisseria subflava|16",
+   "label": "Neisseria subflava",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b02f55d8b176bbd974daa634754ec1d5",
+   "strain_parsed": "16",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096335.1",
+   "isolate_group": "Neisseria subflava|KX096335.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b80558de6a0a45d90e86cfc8477f18ed",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096330.1",
+   "isolate_group": "Neisseria subflava|KX096330.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b5fedcd58aa6e1f3b23f678cb68c9bb",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096329.1",
+   "isolate_group": "Neisseria subflava|KX096329.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b5fedcd58aa6e1f3b23f678cb68c9bb",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096325.1",
+   "isolate_group": "Neisseria subflava|KX096325.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "MS",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d8e9e2a5b274821d7ba814790c379acf",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096324.1",
+   "isolate_group": "Neisseria subflava|KX096324.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "72761f33e9e690ec97a733686e37dfe5",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096323.1",
+   "isolate_group": "Neisseria subflava|KX096323.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "294fb74ef4d98c5f53b0bceab5b76cc0",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096321.1",
+   "isolate_group": "Neisseria subflava|KX096321.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "75ee6a9ea41681a74caebaa37026883e",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096320.1",
+   "isolate_group": "Neisseria subflava|KX096320.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3726132547531d07b8321a9ce8b4cde5",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096317.1",
+   "isolate_group": "Neisseria subflava|KX096317.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4103e963174611235e7add5e334c940e",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096316.1",
+   "isolate_group": "Neisseria subflava|KX096316.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0dae594d38503a0ee44d254808518529",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096312.1",
+   "isolate_group": "Neisseria subflava|KX096312.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6f23e6bada395e27e6f4ba86164f64b7",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096310.1",
+   "isolate_group": "Neisseria subflava|KX096310.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b5fedcd58aa6e1f3b23f678cb68c9bb",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096309.1",
+   "isolate_group": "Neisseria subflava|KX096309.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f896cfc6b1a7bb4a1b67c41210100f53",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096308.1",
+   "isolate_group": "Neisseria subflava|KX096308.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b5fedcd58aa6e1f3b23f678cb68c9bb",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096307.1",
+   "isolate_group": "Neisseria subflava|KX096307.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7899397f4fce4df29e956d48ccc7f8c1",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096306.1",
+   "isolate_group": "Neisseria subflava|KX096306.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "757984c220c0ad966340423dc6c9705d",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096305.1",
+   "isolate_group": "Neisseria subflava|KX096305.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2a18b7aad0e9e29f77f4f67bc0011bfd",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096304.1",
+   "isolate_group": "Neisseria subflava|KX096304.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1b5fedcd58aa6e1f3b23f678cb68c9bb",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096303.1",
+   "isolate_group": "Neisseria subflava|KX096303.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e03e4dff0d9ecc69cdf52be4d0cf2f00",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096302.1",
+   "isolate_group": "Neisseria subflava|KX096302.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "04364ca6bf9bfc99df19a1494cb41223",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096301.1",
+   "isolate_group": "Neisseria subflava|KX096301.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7b04bb7c31e3295403b09891631eac15",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KX096300.1",
+   "isolate_group": "Neisseria subflava|KX096300.1",
+   "label": "Neisseria subflava",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9081394d96b211a57a1bd092abf993ec",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "KC178516.1",
+   "isolate_group": "Neisseria subflava|1C",
+   "label": "Neisseria subflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bafab5dc8bb8eb6ce8caef5ed433c4b",
+   "strain_parsed": "1C",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "KC178517.1",
+   "isolate_group": "Neisseria subflava|5572a",
+   "label": "Neisseria subflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bafab5dc8bb8eb6ce8caef5ed433c4b",
+   "strain_parsed": "5572a",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "KC178515.1",
+   "isolate_group": "Neisseria subflava|840",
+   "label": "Neisseria subflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bafab5dc8bb8eb6ce8caef5ed433c4b",
+   "strain_parsed": "840",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "KC178514.1",
+   "isolate_group": "Neisseria subflava|9a",
+   "label": "Neisseria subflava",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0df98047d47e6b1ad19d90e8f1745d8e",
+   "strain_parsed": "9a",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "KC178513.1",
+   "isolate_group": "Neisseria subflava|397a",
+   "label": "Neisseria subflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3678e7a95c2e238d60ae0f277a4ed934",
+   "strain_parsed": "397a",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "KC178512.1",
+   "isolate_group": "Neisseria subflava|4899a",
+   "label": "Neisseria subflava",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bafab5dc8bb8eb6ce8caef5ed433c4b",
+   "strain_parsed": "4899a",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "FJ823143.1",
+   "isolate_group": "Neisseria subflava|ToTA",
+   "label": "Neisseria subflava",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ce5c24ae9989dd05bde3aff7c5e552f",
+   "strain_parsed": "ToTA",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "GU561418.1",
+   "isolate_group": "Neisseria subflava|GHT1",
+   "label": "Neisseria subflava",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfa9627ab346963158ab4ace01ea5588",
+   "strain_parsed": "GHT1",
+   "strand": "+",
+   "taxid": "28449"
+  },
+  {
+   "accession": "AF479578.1",
+   "isolate_group": "Neisseria subflava|AF479578.1",
+   "label": "Neisseria subflava",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5585b84926db5a352c51e7ee129a0e7a",
+   "strain_parsed": null,
+   "taxid": "28449"
+  },
+  {
+   "accession": "AF479577.1",
+   "isolate_group": "Neisseria subflava|AF479577.1",
+   "label": "Neisseria subflava",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "96ebdcf23c6d9077335542f7bccc4ece",
+   "strain_parsed": null,
+   "taxid": "28449"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28449.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28449",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

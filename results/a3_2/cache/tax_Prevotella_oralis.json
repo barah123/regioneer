@@ -1,0 +1,119 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.117853
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella oralis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Prevotella oralis"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "28134"
+   ],
+   "reason": "",
+   "term": "Prevotella oralis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Hoylesella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Hoylesella",
+    "rank": "genus",
+    "taxid": "2974257"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Hoylesella oralis\" (Loesche et al. 1964) Hitch et al. 2022",
+    "\"Ristella oralis\" (Loesche et al. 1964) Prevot et al. 1967",
+    "Bacteroides oralis Loesche et al. 1964 (Approved Lists 1980)",
+    "Hoylesella oralis (Loesche et al. 1964) Hitch et al. 2023",
+    "ATCC 33269",
+    "ATCC:33269",
+    "CCUG 15408",
+    "CCUG:15408",
+    "DSM 20702",
+    "DSM:20702",
+    "JCM 12251",
+    "JCM:12251",
+    "NCTC 11459",
+    "NCTC:11459",
+    "VPI D27B-24"
+   ],
+   "Synonym": [
+    "Bacteroides oralis",
+    "Prevotella oralis (Loesche et al. 1964) Shah and Collins 1990",
+    "Ristella oralis"
+   ]
+  },
+  "parent_taxid": "2974257",
+  "rank": "species",
+  "scientific_name": "Hoylesella oralis",
+  "taxid": "28134"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28134"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

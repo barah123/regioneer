@@ -1,0 +1,167 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "[Ruminococcus] lactaris",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "[Ruminococcus] lactaris",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977961.1",
+   "isolate_group": "[Ruminococcus] lactaris|CLA-AA-H87",
+   "label": "[Ruminococcus] lactaris",
+   "length": 1241,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1241,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f430957ac76f3513029dc206afca6662",
+   "strain_parsed": "CLA-AA-H87",
+   "strand": "+",
+   "taxid": "46228"
+  },
+  {
+   "accession": "PP977930.1",
+   "isolate_group": "[Ruminococcus] lactaris|CLA-AA-H279",
+   "label": "[Ruminococcus] lactaris",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a466e2c0bf25aba8432c05828902371",
+   "strain_parsed": "CLA-AA-H279",
+   "strand": "+",
+   "taxid": "46228"
+  },
+  {
+   "accession": "PQ225793.1",
+   "isolate_group": "[Ruminococcus] lactaris|C1-N-0-29",
+   "label": "[Ruminococcus] lactaris",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "437ff1b0e474bd126158cd015c1ee75f",
+   "strain_parsed": "C1-N-0-29",
+   "strand": "+",
+   "taxid": "46228"
+  },
+  {
+   "accession": "PP101284.1",
+   "isolate_group": "[Ruminococcus] lactaris|BBH 039",
+   "label": "[Ruminococcus] lactaris",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a3f2667db0edd709ab996fab4e1d5f2",
+   "strain_parsed": "BBH 039",
+   "strand": "+",
+   "taxid": "46228"
+  },
+  {
+   "accession": "ON705230.1",
+   "isolate_group": "[Ruminococcus] lactaris|CA-92",
+   "label": "[Ruminococcus] lactaris",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "MNRW",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7136795f5ebe4b69a255c928bdb0d2c0",
+   "strain_parsed": "CA-92",
+   "strand": "+",
+   "taxid": "46228"
+  },
+  {
+   "accession": "NR_027579.1",
+   "isolate_group": "[Ruminococcus] lactaris|NR_027579.1",
+   "label": "[Ruminococcus] lactaris",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "MNRW",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7136795f5ebe4b69a255c928bdb0d2c0",
+   "strain_parsed": null,
+   "taxid": "46228"
+  },
+  {
+   "accession": "LC515559.1",
+   "isolate_group": "[Ruminococcus] lactaris|LC515559.1",
+   "label": "[Ruminococcus] lactaris",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5cf51cad7244920655ac5e268bad03a6",
+   "strain_parsed": null,
+   "taxid": "46228"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_46228.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "46228",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

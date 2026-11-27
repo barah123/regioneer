@@ -1,0 +1,66 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_001586235.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM158623v1",
+   "biosample": "SAMN04435330",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_062011422.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM62011422v1",
+   "biosample": "SAMN13404556",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_001586215.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM158621v1",
+   "biosample": "SAMN03455925",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_037852285.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM3785228v1",
+   "biosample": "SAMN37848892",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "skin",
+ "label": "Corynebacterium simulans",
+ "metadata_file": "meta_146827.json",
+ "n_16s": 16,
+ "n_16s_passing_6_4": 16,
+ "n_assemblies_declared": 4,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 4,
+ "n_assemblies_ok": 4,
+ "ncbi_name": "Corynebacterium simulans",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_146827.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "146827",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,12 @@
+#!/usr/bin/env Rscript
+# Command line entry point. R installs a top-level exec/ directory, so this lands beside the
+# package; put it on PATH, or call it as
+#   Rscript exec/regioneer <verb> [subcommand] [--flag value ...]
+#
+# It must NOT live in inst/exec: R CMD check warns that inst/exec interferes with the
+# subdirectory R itself uses.
+#
+# It does nothing except hand the arguments to cli_main(), so there is one place where the verb
+# set, the flag rules and the refusals live (R/cli.R) rather than two that can drift apart.
+suppressPackageStartupMessages(library(regioneer))
+cli_main(commandArgs(trailingOnly = TRUE))

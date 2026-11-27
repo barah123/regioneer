@@ -1,0 +1,287 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "[Clostridium] symbiosum",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "[Clostridium] symbiosum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB017480.1",
+   "isolate_group": "[Clostridium] symbiosum|N2J7",
+   "label": "[Clostridium] symbiosum",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca66a2f912ef1d4664624366783abcca",
+   "strain_parsed": "N2J7",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "PP660969.1",
+   "isolate_group": "[Clostridium] symbiosum|CBNU_12NB1",
+   "label": "[Clostridium] symbiosum",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c45abd94b05ec4f81b148ecff3383b21",
+   "strain_parsed": "CBNU_12NB1",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "MW398073.1",
+   "isolate_group": "[Clostridium] symbiosum|PC172",
+   "label": "[Clostridium] symbiosum",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aae213d8ae97534b7c339ab39584c6a2",
+   "strain_parsed": "PC172",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "OP727747.1",
+   "isolate_group": "[Clostridium] symbiosum|CPBR19",
+   "label": "[Clostridium] symbiosum",
+   "length": 1223,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1223,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf6535dbcac5b943c7679c3c76e3fe27",
+   "strain_parsed": "CPBR19",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "OP727746.1",
+   "isolate_group": "[Clostridium] symbiosum|CPBR18",
+   "label": "[Clostridium] symbiosum",
+   "length": 1264,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1264,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c76b05ec22a2fd4b0e17d33b3165244",
+   "strain_parsed": "CPBR18",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "MT903079.1",
+   "isolate_group": "[Clostridium] symbiosum|2CBN-DE-D5-12",
+   "label": "[Clostridium] symbiosum",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f16649bf6df4a818ce01c88dbc1cb41",
+   "strain_parsed": "2CBN-DE-D5-12",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "LC515566.1",
+   "isolate_group": "[Clostridium] symbiosum|LC515566.1",
+   "label": "[Clostridium] symbiosum",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d8f909ed31b4651f3a1ffd358408cad0",
+   "strain_parsed": null,
+   "taxid": "1512"
+  },
+  {
+   "accession": "NR_118730.1",
+   "isolate_group": "[Clostridium] symbiosum|ATCC 14940",
+   "label": "[Clostridium] symbiosum",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b018555aecdb3e4f549a7235e2e3bf5",
+   "strain_parsed": "ATCC 14940",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "KR364763.1",
+   "isolate_group": "[Clostridium] symbiosum|SRB539-5-G-R",
+   "label": "[Clostridium] symbiosum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06ed8da73ae2370f5f9e2b4d7b9e8d9b",
+   "strain_parsed": "SRB539-5-G-R",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "KU321267.1",
+   "isolate_group": "[Clostridium] symbiosum|VTT E-981051",
+   "label": "[Clostridium] symbiosum",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e2a560d0ab0029a2cf6cddc4532490c",
+   "strain_parsed": "VTT E-981051",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "LC036311.1",
+   "isolate_group": "[Clostridium] symbiosum|LC036311.1",
+   "label": "[Clostridium] symbiosum",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a71cf0f089d0540f5205f47a2ea7c4d9",
+   "strain_parsed": null,
+   "taxid": "1512"
+  },
+  {
+   "accession": "M59112.2",
+   "isolate_group": "[Clostridium] symbiosum|ATCC 14940",
+   "label": "[Clostridium] symbiosum",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b018555aecdb3e4f549a7235e2e3bf5",
+   "strain_parsed": "ATCC 14940",
+   "strand": "+",
+   "taxid": "1512"
+  },
+  {
+   "accession": "EF025909.1",
+   "isolate_group": "[Clostridium] symbiosum|69",
+   "label": "[Clostridium] symbiosum",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b191f30ca791084e9505b30b0d02d98b",
+   "strain_parsed": "69",
+   "strand": "+",
+   "taxid": "1512"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1512.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1512",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

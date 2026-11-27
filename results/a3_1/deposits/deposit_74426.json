@@ -1,0 +1,5670 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Collinsella aerofaciens",
+ "n_declared": 284,
+ "n_failed_batches": 0,
+ "n_fetched": 284,
+ "n_listed": 284,
+ "n_pdb_excluded": 0,
+ "n_seq": 284,
+ "n_seq_passing_6_4_evaluated_dimensions": 193,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 245,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 39,
+ "ncbi_name": "Collinsella aerofaciens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OP179847.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI49",
+   "label": "Collinsella aerofaciens",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "909e7323f4ffcd5553e98d7b6208ae4d",
+   "strain_parsed": "RACS_DI49",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179844.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI46",
+   "label": "Collinsella aerofaciens",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e29ad10d9297711658dfd2ed5d3d1af",
+   "strain_parsed": "RACS_DI46",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179842.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI44",
+   "label": "Collinsella aerofaciens",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70e8d70460f2a8186ff2c89202041abd",
+   "strain_parsed": "RACS_DI44",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179841.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI43",
+   "label": "Collinsella aerofaciens",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41d8462669234dc5f4ee625cb8d310a1",
+   "strain_parsed": "RACS_DI43",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179840.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI42",
+   "label": "Collinsella aerofaciens",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b3a2741c45c68c21a57f0bd5c66a443f",
+   "strain_parsed": "RACS_DI42",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179839.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI41",
+   "label": "Collinsella aerofaciens",
+   "length": 1315,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1315,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96dc90cbad2852b4b69a7411656422be",
+   "strain_parsed": "RACS_DI41",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179838.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI40",
+   "label": "Collinsella aerofaciens",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68e1f6aee084c3356d7e6d41d11c1cff",
+   "strain_parsed": "RACS_DI40",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179837.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI39",
+   "label": "Collinsella aerofaciens",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d491a7089b12ab5cb864abca9a295ac",
+   "strain_parsed": "RACS_DI39",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179835.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI37",
+   "label": "Collinsella aerofaciens",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04ffa31afbda81ebbea4bb994220bc51",
+   "strain_parsed": "RACS_DI37",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179833.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI35",
+   "label": "Collinsella aerofaciens",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64932962d5dcb60e24a691d471f99668",
+   "strain_parsed": "RACS_DI35",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP179803.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI05",
+   "label": "Collinsella aerofaciens",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cebb09150b09a73e9afcba881c00967",
+   "strain_parsed": "RACS_DI05",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ407771.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_D10.20",
+   "label": "Collinsella aerofaciens",
+   "length": 1206,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1206,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "673b1b3f938a845c24fe41e9f94ad11b",
+   "strain_parsed": "RACS_D10.20",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ407729.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_D3.21",
+   "label": "Collinsella aerofaciens",
+   "length": 1216,
+   "qc": {
+    "ambiguous_bases": "KMS",
+    "chimera_evaluated": false,
+    "length": 1216,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff27c6b65249437a4b1aad4e60d350fe",
+   "strain_parsed": "RACS_D3.21",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ407727.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_D3.19",
+   "label": "Collinsella aerofaciens",
+   "length": 1204,
+   "qc": {
+    "ambiguous_bases": "MS",
+    "chimera_evaluated": false,
+    "length": 1204,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "09731004308fbbec79e1d53627b12b3a",
+   "strain_parsed": "RACS_D3.19",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ407690.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_D2.9",
+   "label": "Collinsella aerofaciens",
+   "length": 1204,
+   "qc": {
+    "ambiguous_bases": "KMRS",
+    "chimera_evaluated": false,
+    "length": 1204,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1ebf9c5447cb5ac600fe9e6cb6930b9",
+   "strain_parsed": "RACS_D2.9",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ407687.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_D2.6",
+   "label": "Collinsella aerofaciens",
+   "length": 1226,
+   "qc": {
+    "ambiguous_bases": "KMRS",
+    "chimera_evaluated": false,
+    "length": 1226,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fca7d1b01d0f63fbfd5522cce3b6dcc7",
+   "strain_parsed": "RACS_D2.6",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236979.1",
+   "isolate_group": "Collinsella aerofaciens|C8-N-0s-18",
+   "label": "Collinsella aerofaciens",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ac656bfa4061dcc1fa77b24bfb320d9",
+   "strain_parsed": "C8-N-0s-18",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236976.1",
+   "isolate_group": "Collinsella aerofaciens|C8-N-0s-49",
+   "label": "Collinsella aerofaciens",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "591812739e9f115abe8d9a22d9cc5313",
+   "strain_parsed": "C8-N-0s-49",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236882.1",
+   "isolate_group": "Collinsella aerofaciens|C6-N-0s-66",
+   "label": "Collinsella aerofaciens",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca1570a685c57cf3b0d41c66aa042561",
+   "strain_parsed": "C6-N-0s-66",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236879.1",
+   "isolate_group": "Collinsella aerofaciens|C6-N-0s-41",
+   "label": "Collinsella aerofaciens",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1bf4d623afcc5bd9e42401d69dd91f8",
+   "strain_parsed": "C6-N-0s-41",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236824.1",
+   "isolate_group": "Collinsella aerofaciens|C5-N-0s-37",
+   "label": "Collinsella aerofaciens",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "340ff9bca329d357db4eae96a8115e8a",
+   "strain_parsed": "C5-N-0s-37",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236812.1",
+   "isolate_group": "Collinsella aerofaciens|C5-N-0s-33",
+   "label": "Collinsella aerofaciens",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a87160a90248a2db2a6ac53fc948bedb",
+   "strain_parsed": "C5-N-0s-33",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236811.1",
+   "isolate_group": "Collinsella aerofaciens|C5-N-0s-25",
+   "label": "Collinsella aerofaciens",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5971166bdd1e2f47b8eb7913e029e95",
+   "strain_parsed": "C5-N-0s-25",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236810.1",
+   "isolate_group": "Collinsella aerofaciens|C5-N-0s-17",
+   "label": "Collinsella aerofaciens",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88ed83e79104e4e6a661750672bbffe8",
+   "strain_parsed": "C5-N-0s-17",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ236683.1",
+   "isolate_group": "Collinsella aerofaciens|C4-N-5s-43",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "248c9cfbd30ce7dc7131674c47ad5bd9",
+   "strain_parsed": "C4-N-5s-43",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225929.1",
+   "isolate_group": "Collinsella aerofaciens|C3-BN-3-94",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "727f271cbf49b6649e4f98b38e09b831",
+   "strain_parsed": "C3-BN-3-94",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225926.1",
+   "isolate_group": "Collinsella aerofaciens|C3-BN-3-90",
+   "label": "Collinsella aerofaciens",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a031e6f654746a061982d7d250c2cff6",
+   "strain_parsed": "C3-BN-3-90",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225924.1",
+   "isolate_group": "Collinsella aerofaciens|C3-BN-3-84",
+   "label": "Collinsella aerofaciens",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92d0fe6f2af7cc4b56034466d99dd395",
+   "strain_parsed": "C3-BN-3-84",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225922.1",
+   "isolate_group": "Collinsella aerofaciens|C3-BN-3-75",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "727f271cbf49b6649e4f98b38e09b831",
+   "strain_parsed": "C3-BN-3-75",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225916.1",
+   "isolate_group": "Collinsella aerofaciens|C3-BN-3-59",
+   "label": "Collinsella aerofaciens",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a0816d42af920790d826f3132f10198",
+   "strain_parsed": "C3-BN-3-59",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225909.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-1-86",
+   "label": "Collinsella aerofaciens",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b158cf83dfaa9053b87070b268b57af",
+   "strain_parsed": "C3-N-0-1-86",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225906.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-1-8",
+   "label": "Collinsella aerofaciens",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2cf7a894d8398fb96eaa0275482b9ae",
+   "strain_parsed": "C3-N-0-1-8",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225903.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-1-74",
+   "label": "Collinsella aerofaciens",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30acb0aa47ad5add14cd90642b595174",
+   "strain_parsed": "C3-N-0-1-74",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225901.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-1-71",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84319d335f9918fb04b300cce7378547",
+   "strain_parsed": "C3-N-0-1-71",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225897.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-1-63",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "597b17972c2588f724fe7539993edb7b",
+   "strain_parsed": "C3-N-0-1-63",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225893.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-1-51",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84319d335f9918fb04b300cce7378547",
+   "strain_parsed": "C3-N-0-1-51",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225889.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-2-37",
+   "label": "Collinsella aerofaciens",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7c216b2ae67742cf9492f1d2dfb43f5",
+   "strain_parsed": "C3-N-0-2-37",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225880.1",
+   "isolate_group": "Collinsella aerofaciens|C3-N-0-1-12",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84319d335f9918fb04b300cce7378547",
+   "strain_parsed": "C3-N-0-1-12",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225839.1",
+   "isolate_group": "Collinsella aerofaciens|C2-BN-3-2-90",
+   "label": "Collinsella aerofaciens",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6fd2719ea71656c650ce9cf6294fd20",
+   "strain_parsed": "C2-BN-3-2-90",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ225838.1",
+   "isolate_group": "Collinsella aerofaciens|C2-BN-3-1-9",
+   "label": "Collinsella aerofaciens",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e219ed7b92824d4119ae3330c7f15f1",
+   "strain_parsed": "C2-BN-3-1-9",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ223319.1",
+   "isolate_group": "Collinsella aerofaciens|D13-N-0-2",
+   "label": "Collinsella aerofaciens",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69f9f7d07f7632705e9796ed0b06ce3a",
+   "strain_parsed": "D13-N-0-2",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ222981.1",
+   "isolate_group": "Collinsella aerofaciens|D3-N-0-35",
+   "label": "Collinsella aerofaciens",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "149e89fbe116ea513a1ef8b3aae53850",
+   "strain_parsed": "D3-N-0-35",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "PQ222892.1",
+   "isolate_group": "Collinsella aerofaciens|D20-N-5-68",
+   "label": "Collinsella aerofaciens",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3576236c447b8d0499fd8d12ed62f43",
+   "strain_parsed": "D20-N-5-68",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP183535.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI109",
+   "label": "Collinsella aerofaciens",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50e88d9927a5b2d559406c33f3fe4438",
+   "strain_parsed": "RACS_DI109",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "OP183534.1",
+   "isolate_group": "Collinsella aerofaciens|RACS_DI108",
+   "label": "Collinsella aerofaciens",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87d72b6b3ebbbc509c887ac3af6f28f6",
+   "strain_parsed": "RACS_DI108",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "MT902948.1",
+   "isolate_group": "Collinsella aerofaciens|1_YM_1669_D3_35",
+   "label": "Collinsella aerofaciens",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a52ec6b214335618c0a86d411b0fdbf1",
+   "strain_parsed": "1_YM_1669_D3_35",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC515556.1",
+   "isolate_group": "Collinsella aerofaciens|LC515556.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b8eba77fb1530856f4d0b7c640003e7f",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "MN759625.1",
+   "isolate_group": "Collinsella aerofaciens|LPB0332",
+   "label": "Collinsella aerofaciens",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b31edf6aaf30855adb5d9a8f5dd6068",
+   "strain_parsed": "LPB0332",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "MN537549.1",
+   "isolate_group": "Collinsella aerofaciens|DSM 108837",
+   "label": "Collinsella aerofaciens",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fba3a00bcee07b806283576463ab3bea",
+   "strain_parsed": "DSM 108837",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "MN537543.1",
+   "isolate_group": "Collinsella aerofaciens|DSM 108492",
+   "label": "Collinsella aerofaciens",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c05c03435da8f366c0d5f3cccf602779",
+   "strain_parsed": "DSM 108492",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "NR_113316.1",
+   "isolate_group": "Collinsella aerofaciens|JCM 10188",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b306c6f0754844171626468a7b712fe1",
+   "strain_parsed": "JCM 10188",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "NR_028604.1",
+   "isolate_group": "Collinsella aerofaciens|ATCC 25986",
+   "label": "Collinsella aerofaciens",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ca61937e01423cd6377a63f08ce245b",
+   "strain_parsed": "ATCC 25986",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "MH828352.1",
+   "isolate_group": "Collinsella aerofaciens|C11",
+   "label": "Collinsella aerofaciens",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6a414f3bad6cba782c9bd85a372bc79",
+   "strain_parsed": "C11",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258146.1",
+   "isolate_group": "Collinsella aerofaciens|LC258146.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "KMRY",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5945bb6ff4b9fc1f7d8cc201f03a54c3",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258145.1",
+   "isolate_group": "Collinsella aerofaciens|LC258145.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "eb5eb2c450b1ab176d95395ec34b96bc",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258144.1",
+   "isolate_group": "Collinsella aerofaciens|LC258144.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d0e5d73609d5e7ab54d3e406cd5f7905",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258143.1",
+   "isolate_group": "Collinsella aerofaciens|LC258143.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "85e6490e9a540bd61e48823f4a77f0d2",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258142.1",
+   "isolate_group": "Collinsella aerofaciens|LC258142.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b3dfd5f0ec781959a77adb9cc5de11f4",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258141.1",
+   "isolate_group": "Collinsella aerofaciens|LC258141.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8cd85ff780f381adfc7d5c98455fe49e",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258140.1",
+   "isolate_group": "Collinsella aerofaciens|LC258140.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "deff46c765ce8eace5eb45d8c69e5b1d",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258139.1",
+   "isolate_group": "Collinsella aerofaciens|LC258139.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fb1018a9e9383a8facc25c7b92dc082b",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC258138.1",
+   "isolate_group": "Collinsella aerofaciens|LC258138.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0a685cab3c9fc5b5ee445de4b4a4e2c6",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153563.1",
+   "isolate_group": "Collinsella aerofaciens|LC153563.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "KMRY",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "49cd53fc7327a4b982a7567494ed3525",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153562.1",
+   "isolate_group": "Collinsella aerofaciens|LC153562.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c4a3b5a43c18854528f4b722ec64ce5d",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153561.1",
+   "isolate_group": "Collinsella aerofaciens|LC153561.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bb449913b4b75b657eb5714db14109e5",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153560.1",
+   "isolate_group": "Collinsella aerofaciens|LC153560.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "BRVY",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8dd8fef15108cf2d16b6db62c3760be3",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153559.1",
+   "isolate_group": "Collinsella aerofaciens|LC153559.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2ae20159bed0299916b954981f6b0262",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153558.1",
+   "isolate_group": "Collinsella aerofaciens|LC153558.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "609283f911b33df212fed7d7466305d4",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153557.1",
+   "isolate_group": "Collinsella aerofaciens|LC153557.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bb3a32c161861473728b25fa7cc16b30",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153556.1",
+   "isolate_group": "Collinsella aerofaciens|LC153556.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9006e37b1fe47fa1f362046c93e00843",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153555.1",
+   "isolate_group": "Collinsella aerofaciens|LC153555.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "KMRSY",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "54486cbdb2c8922395d373e3fcd06d25",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC153554.1",
+   "isolate_group": "Collinsella aerofaciens|LC153554.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c51902abcb421940f3e02fa4bff4e078",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP944196.1",
+   "isolate_group": "Collinsella aerofaciens|W02027C2",
+   "label": "Collinsella aerofaciens",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d5434a09b9b21c036d4a25715f3f70d",
+   "strain_parsed": "W02027C2",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "LC037211.1",
+   "isolate_group": "Collinsella aerofaciens|LC037211.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9253ff80790e6967c846a9a761d043dc",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233454.1",
+   "isolate_group": "Collinsella aerofaciens|D9-82",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a101e7ece177278bb3bb612ffb263ca",
+   "strain_parsed": "D9-82",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233453.1",
+   "isolate_group": "Collinsella aerofaciens|D9-76",
+   "label": "Collinsella aerofaciens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34faaa2c5434083b6eb9487429421e6e",
+   "strain_parsed": "D9-76",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233452.1",
+   "isolate_group": "Collinsella aerofaciens|D9-74",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52b38a11fdc9880e25b6d3d1d3cb055c",
+   "strain_parsed": "D9-74",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233450.1",
+   "isolate_group": "Collinsella aerofaciens|D9-142",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D9-142",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233449.1",
+   "isolate_group": "Collinsella aerofaciens|D9-136",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e729463c35356b0025975052c21d43ef",
+   "strain_parsed": "D9-136",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233448.1",
+   "isolate_group": "Collinsella aerofaciens|D9-111",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e729463c35356b0025975052c21d43ef",
+   "strain_parsed": "D9-111",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233447.1",
+   "isolate_group": "Collinsella aerofaciens|D9-108",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "199ed8ba1411617363e2b5e3bdd412dd",
+   "strain_parsed": "D9-108",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233446.1",
+   "isolate_group": "Collinsella aerofaciens|D9-101",
+   "label": "Collinsella aerofaciens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34faaa2c5434083b6eb9487429421e6e",
+   "strain_parsed": "D9-101",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233445.1",
+   "isolate_group": "Collinsella aerofaciens|D8-75",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ead34cd6628807e1a570fe08ddf12563",
+   "strain_parsed": "D8-75",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233444.1",
+   "isolate_group": "Collinsella aerofaciens|D8-61",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "39723fa08f11ddb1487fea080ccbf9e9",
+   "strain_parsed": "D8-61",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233443.1",
+   "isolate_group": "Collinsella aerofaciens|D8-40",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66c2d00cf0380622fc11d6fd7cf8cb38",
+   "strain_parsed": "D8-40",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233442.1",
+   "isolate_group": "Collinsella aerofaciens|D8-146",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0105c5b2508a4129cd76e42d7feeaf90",
+   "strain_parsed": "D8-146",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233441.1",
+   "isolate_group": "Collinsella aerofaciens|D8-124",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "85be210f5b8db7b33414a3f57fcb4a71",
+   "strain_parsed": "D8-124",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233440.1",
+   "isolate_group": "Collinsella aerofaciens|D8-118",
+   "label": "Collinsella aerofaciens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e79ca015616eec872364e21dc76a99d",
+   "strain_parsed": "D8-118",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233439.1",
+   "isolate_group": "Collinsella aerofaciens|D7-89",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9132e703c82ccbc0c99531d1cab6f99c",
+   "strain_parsed": "D7-89",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233438.1",
+   "isolate_group": "Collinsella aerofaciens|D7-88",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c571b491d442a6f6d8953721277a6f7",
+   "strain_parsed": "D7-88",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233437.1",
+   "isolate_group": "Collinsella aerofaciens|D7-87",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de7ab2f534e6f69f334f5b7768b7f3d7",
+   "strain_parsed": "D7-87",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233436.1",
+   "isolate_group": "Collinsella aerofaciens|D7-83",
+   "label": "Collinsella aerofaciens",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72bdb6d089f5869b7ffb0d3e8dec9402",
+   "strain_parsed": "D7-83",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233435.1",
+   "isolate_group": "Collinsella aerofaciens|D7-82",
+   "label": "Collinsella aerofaciens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e79ca015616eec872364e21dc76a99d",
+   "strain_parsed": "D7-82",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233434.1",
+   "isolate_group": "Collinsella aerofaciens|D7-74",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "716aad6298a427ccdde9c857c37ee69f",
+   "strain_parsed": "D7-74",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233433.1",
+   "isolate_group": "Collinsella aerofaciens|D7-73",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "891f6424566268b62aa34378ca29aff8",
+   "strain_parsed": "D7-73",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233432.1",
+   "isolate_group": "Collinsella aerofaciens|D7-71",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "KMR",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "29f627307438c3600078b3b583f7e71a",
+   "strain_parsed": "D7-71",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233431.1",
+   "isolate_group": "Collinsella aerofaciens|D7-64",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a97693c29d3ffa95a27d70777014887a",
+   "strain_parsed": "D7-64",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233430.1",
+   "isolate_group": "Collinsella aerofaciens|D7-62",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D7-62",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233429.1",
+   "isolate_group": "Collinsella aerofaciens|D7-61",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4358f543950b2f911b530b4c3fac2c38",
+   "strain_parsed": "D7-61",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233428.1",
+   "isolate_group": "Collinsella aerofaciens|D7-57",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "804823da21da366213dde80cf299371a",
+   "strain_parsed": "D7-57",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233427.1",
+   "isolate_group": "Collinsella aerofaciens|D7-53",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0cec26e0786910d0ca0b389972c811b3",
+   "strain_parsed": "D7-53",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233426.1",
+   "isolate_group": "Collinsella aerofaciens|D7-52",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "79ba48a93b58086b12ebd97c6e16e526",
+   "strain_parsed": "D7-52",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233425.1",
+   "isolate_group": "Collinsella aerofaciens|D7-50",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab4f0ce4420294b3891fc1994e83f6a2",
+   "strain_parsed": "D7-50",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233424.1",
+   "isolate_group": "Collinsella aerofaciens|D7-49",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93d869641c6bc22c18ea98e613af34e9",
+   "strain_parsed": "D7-49",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233423.1",
+   "isolate_group": "Collinsella aerofaciens|D7-158",
+   "label": "Collinsella aerofaciens",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64ba04b352d982b3599c0d78cc0a8bbf",
+   "strain_parsed": "D7-158",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233422.1",
+   "isolate_group": "Collinsella aerofaciens|D7-154",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aef993e569297f81f87c9b41ab1dced2",
+   "strain_parsed": "D7-154",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233421.1",
+   "isolate_group": "Collinsella aerofaciens|D7-136",
+   "label": "Collinsella aerofaciens",
+   "length": 1250,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1250,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39f81b4560a6013fdfcd653af2eeea52",
+   "strain_parsed": "D7-136",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233420.1",
+   "isolate_group": "Collinsella aerofaciens|D7-135",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f4d3694581ed8abc173dc7c96543a02",
+   "strain_parsed": "D7-135",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233419.1",
+   "isolate_group": "Collinsella aerofaciens|D7-126",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "804823da21da366213dde80cf299371a",
+   "strain_parsed": "D7-126",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233418.1",
+   "isolate_group": "Collinsella aerofaciens|D7-122",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "804823da21da366213dde80cf299371a",
+   "strain_parsed": "D7-122",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233417.1",
+   "isolate_group": "Collinsella aerofaciens|D7-121",
+   "label": "Collinsella aerofaciens",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd2c0ded2e728eb4ad6b7d025b8840b1",
+   "strain_parsed": "D7-121",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233416.1",
+   "isolate_group": "Collinsella aerofaciens|D7-119",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "716aad6298a427ccdde9c857c37ee69f",
+   "strain_parsed": "D7-119",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233415.1",
+   "isolate_group": "Collinsella aerofaciens|D7-116",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f4d3694581ed8abc173dc7c96543a02",
+   "strain_parsed": "D7-116",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233414.1",
+   "isolate_group": "Collinsella aerofaciens|D7-113",
+   "label": "Collinsella aerofaciens",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b197cec0504104e09087e37192d70ff0",
+   "strain_parsed": "D7-113",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233413.1",
+   "isolate_group": "Collinsella aerofaciens|D7-110",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ccf0e10c9af6b280070cd3a75e8686d2",
+   "strain_parsed": "D7-110",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233412.1",
+   "isolate_group": "Collinsella aerofaciens|D7-104",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4358f543950b2f911b530b4c3fac2c38",
+   "strain_parsed": "D7-104",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233411.1",
+   "isolate_group": "Collinsella aerofaciens|D7-103",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "716aad6298a427ccdde9c857c37ee69f",
+   "strain_parsed": "D7-103",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233410.1",
+   "isolate_group": "Collinsella aerofaciens|D6-98",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e76f85b021ebc1c13f9c572ca91091af",
+   "strain_parsed": "D6-98",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233409.1",
+   "isolate_group": "Collinsella aerofaciens|D6-95",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4e68498cd7318726db461e1ff3b3e14",
+   "strain_parsed": "D6-95",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233408.1",
+   "isolate_group": "Collinsella aerofaciens|D6-9",
+   "label": "Collinsella aerofaciens",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae2c57cd8253c7a48868bae55dbb7fe1",
+   "strain_parsed": "D6-9",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233407.1",
+   "isolate_group": "Collinsella aerofaciens|D6-80",
+   "label": "Collinsella aerofaciens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64fe80ec87dfa4edffe1b2f59d8dddf4",
+   "strain_parsed": "D6-80",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233406.1",
+   "isolate_group": "Collinsella aerofaciens|D6-77",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5453cd9843526baa82f2ae306d46b8eb",
+   "strain_parsed": "D6-77",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233403.1",
+   "isolate_group": "Collinsella aerofaciens|D6-5",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4df4a28e50efe787a320e98048f4598",
+   "strain_parsed": "D6-5",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233402.1",
+   "isolate_group": "Collinsella aerofaciens|D6-4",
+   "label": "Collinsella aerofaciens",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "652cbe7730a44d4a91c0c8fd8e7bb983",
+   "strain_parsed": "D6-4",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233401.1",
+   "isolate_group": "Collinsella aerofaciens|D6-39",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "900a34bcad38c98c957a3f9b38f2b2e9",
+   "strain_parsed": "D6-39",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233400.1",
+   "isolate_group": "Collinsella aerofaciens|D6-34",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "80305c8c170a8a1e7c6b58428fd7aeb3",
+   "strain_parsed": "D6-34",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233398.1",
+   "isolate_group": "Collinsella aerofaciens|D6-3",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec082e2a5d5f85a897491ba043eeb18d",
+   "strain_parsed": "D6-3",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233396.1",
+   "isolate_group": "Collinsella aerofaciens|D6-155",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fefe2a62d5e30a7fdbd81fb7ccfc1b8",
+   "strain_parsed": "D6-155",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233395.1",
+   "isolate_group": "Collinsella aerofaciens|D6-15",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16509afdf474d7367871d2389d9c2c01",
+   "strain_parsed": "D6-15",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233394.1",
+   "isolate_group": "Collinsella aerofaciens|D6-147",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "KMRY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6044322991d81e6ae73d3994263deb47",
+   "strain_parsed": "D6-147",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233393.1",
+   "isolate_group": "Collinsella aerofaciens|D6-130",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "KMRY",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5facfb5d87c3686842703f0ec0f0f1d",
+   "strain_parsed": "D6-130",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233392.1",
+   "isolate_group": "Collinsella aerofaciens|D6-12",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0fb13e53b5592e6e1713cfff24531b6",
+   "strain_parsed": "D6-12",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233391.1",
+   "isolate_group": "Collinsella aerofaciens|D6-113",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3ebca92856e40e95e6222a8e741e6b1",
+   "strain_parsed": "D6-113",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233390.1",
+   "isolate_group": "Collinsella aerofaciens|D5-75",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c17650f7b3ddd99ffcdf3d9d6d76e648",
+   "strain_parsed": "D5-75",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233389.1",
+   "isolate_group": "Collinsella aerofaciens|D5-67",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c17650f7b3ddd99ffcdf3d9d6d76e648",
+   "strain_parsed": "D5-67",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233388.1",
+   "isolate_group": "Collinsella aerofaciens|D5-122",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b4dbb06d1487053e413a07d27c153b3",
+   "strain_parsed": "D5-122",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233371.1",
+   "isolate_group": "Collinsella aerofaciens|D2-99",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "eba431409141aba22c127c2fbe5081b6",
+   "strain_parsed": "D2-99",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233370.1",
+   "isolate_group": "Collinsella aerofaciens|D2-98",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd9639f51dbcc9cf19a8c6bdf5f4ca62",
+   "strain_parsed": "D2-98",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233369.1",
+   "isolate_group": "Collinsella aerofaciens|D2-97",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "684258ac9e12ef5ce60fff381e2f0de9",
+   "strain_parsed": "D2-97",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233368.1",
+   "isolate_group": "Collinsella aerofaciens|D2-96",
+   "label": "Collinsella aerofaciens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2a55bf41d7416e47a1a8b7288c45383",
+   "strain_parsed": "D2-96",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233367.1",
+   "isolate_group": "Collinsella aerofaciens|D2-94",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-94",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233366.1",
+   "isolate_group": "Collinsella aerofaciens|D2-93",
+   "label": "Collinsella aerofaciens",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a519b2d7da96a63e66fe8864c2a0850",
+   "strain_parsed": "D2-93",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233365.1",
+   "isolate_group": "Collinsella aerofaciens|D2-92",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8bccc57e1cf5d16662335ad09ed40ead",
+   "strain_parsed": "D2-92",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233364.1",
+   "isolate_group": "Collinsella aerofaciens|D2-91",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f337b6b34f0bff5bde3cb2f6750e9305",
+   "strain_parsed": "D2-91",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233363.1",
+   "isolate_group": "Collinsella aerofaciens|D2-89",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e79ecf6d8407589c5531c3869265919",
+   "strain_parsed": "D2-89",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233362.1",
+   "isolate_group": "Collinsella aerofaciens|D2-88",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-88",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233361.1",
+   "isolate_group": "Collinsella aerofaciens|D2-84",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-84",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233360.1",
+   "isolate_group": "Collinsella aerofaciens|D2-83",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e79ecf6d8407589c5531c3869265919",
+   "strain_parsed": "D2-83",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233359.1",
+   "isolate_group": "Collinsella aerofaciens|D2-79",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "efdbb5c74ff0b96d4ed062e260114c1d",
+   "strain_parsed": "D2-79",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233358.1",
+   "isolate_group": "Collinsella aerofaciens|D2-76",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-76",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233357.1",
+   "isolate_group": "Collinsella aerofaciens|D2-75",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-75",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233356.1",
+   "isolate_group": "Collinsella aerofaciens|D2-74",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-74",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233355.1",
+   "isolate_group": "Collinsella aerofaciens|D2-73",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d205ad2e8277a5c0c958dc02381142b",
+   "strain_parsed": "D2-73",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233354.1",
+   "isolate_group": "Collinsella aerofaciens|D2-70",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c961840dee22ca36c7604a97d62a637e",
+   "strain_parsed": "D2-70",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233353.1",
+   "isolate_group": "Collinsella aerofaciens|D2-69",
+   "label": "Collinsella aerofaciens",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39e96993bf712e75dd35f38ef6883326",
+   "strain_parsed": "D2-69",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233352.1",
+   "isolate_group": "Collinsella aerofaciens|D2-68",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "19401b5adbba984b80151812c29d9c68",
+   "strain_parsed": "D2-68",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233351.1",
+   "isolate_group": "Collinsella aerofaciens|D2-67",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98dbd4ebab75a133fa52cac736494712",
+   "strain_parsed": "D2-67",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233350.1",
+   "isolate_group": "Collinsella aerofaciens|D2-65",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "19401b5adbba984b80151812c29d9c68",
+   "strain_parsed": "D2-65",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233349.1",
+   "isolate_group": "Collinsella aerofaciens|D2-63",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a02da2bdda64921f3c521558686135c",
+   "strain_parsed": "D2-63",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233348.1",
+   "isolate_group": "Collinsella aerofaciens|D2-62",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af516c358291fe2dff290ededb3f0fc",
+   "strain_parsed": "D2-62",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233347.1",
+   "isolate_group": "Collinsella aerofaciens|D2-61",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8bccc57e1cf5d16662335ad09ed40ead",
+   "strain_parsed": "D2-61",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233346.1",
+   "isolate_group": "Collinsella aerofaciens|D2-59",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "631a0b1961e42b8757f065060331d742",
+   "strain_parsed": "D2-59",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233345.1",
+   "isolate_group": "Collinsella aerofaciens|D2-58",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "240550234ff1e9520c65814621271fca",
+   "strain_parsed": "D2-58",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233344.1",
+   "isolate_group": "Collinsella aerofaciens|D2-57",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0530f4f7418ac183f88c0649fe2521d6",
+   "strain_parsed": "D2-57",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233343.1",
+   "isolate_group": "Collinsella aerofaciens|D2-52",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71c16bc14396796a42d6844aeb75de37",
+   "strain_parsed": "D2-52",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233342.1",
+   "isolate_group": "Collinsella aerofaciens|D2-46",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30c9fc888ec6a93677be7525a749cf7d",
+   "strain_parsed": "D2-46",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233341.1",
+   "isolate_group": "Collinsella aerofaciens|D2-160",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e79ecf6d8407589c5531c3869265919",
+   "strain_parsed": "D2-160",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233340.1",
+   "isolate_group": "Collinsella aerofaciens|D2-159",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c961840dee22ca36c7604a97d62a637e",
+   "strain_parsed": "D2-159",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233339.1",
+   "isolate_group": "Collinsella aerofaciens|D2-158",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7019c5ad027f753acc7ef2dfbf91c69d",
+   "strain_parsed": "D2-158",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233338.1",
+   "isolate_group": "Collinsella aerofaciens|D2-157",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "684258ac9e12ef5ce60fff381e2f0de9",
+   "strain_parsed": "D2-157",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233337.1",
+   "isolate_group": "Collinsella aerofaciens|D2-154",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e72036feebf0952ff3c30bc40c0b33ff",
+   "strain_parsed": "D2-154",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233336.1",
+   "isolate_group": "Collinsella aerofaciens|D2-152",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "64156f2d84f081ab56df53a974cf17ad",
+   "strain_parsed": "D2-152",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233335.1",
+   "isolate_group": "Collinsella aerofaciens|D2-150",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6045921aced9bd3a98270b04df2d8721",
+   "strain_parsed": "D2-150",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233334.1",
+   "isolate_group": "Collinsella aerofaciens|D2-149",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e79ecf6d8407589c5531c3869265919",
+   "strain_parsed": "D2-149",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233333.1",
+   "isolate_group": "Collinsella aerofaciens|D2-144",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdaf5190b3d1a5e0e56182a4c8d50c65",
+   "strain_parsed": "D2-144",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233332.1",
+   "isolate_group": "Collinsella aerofaciens|D2-143",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1c83ba3fe3c2b665c65a71a62b5fce9",
+   "strain_parsed": "D2-143",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233331.1",
+   "isolate_group": "Collinsella aerofaciens|D2-140",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf22d0a3ee3de78fe3f846246a1ae513",
+   "strain_parsed": "D2-140",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233330.1",
+   "isolate_group": "Collinsella aerofaciens|D2-136",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ccadae40f325c7d147658f97a91f3ee2",
+   "strain_parsed": "D2-136",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233329.1",
+   "isolate_group": "Collinsella aerofaciens|D2-130",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdd267b57a94f2fafb86a50f7c5c5eb9",
+   "strain_parsed": "D2-130",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233328.1",
+   "isolate_group": "Collinsella aerofaciens|D2-129",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "66f7a49dbb3e9a7dde8eabad9698441d",
+   "strain_parsed": "D2-129",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233327.1",
+   "isolate_group": "Collinsella aerofaciens|D2-127",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0535785c2c0cbacfb20434414d766d0b",
+   "strain_parsed": "D2-127",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233326.1",
+   "isolate_group": "Collinsella aerofaciens|D2-125",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad546248f485e44b48cb65ee67294ff4",
+   "strain_parsed": "D2-125",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233325.1",
+   "isolate_group": "Collinsella aerofaciens|D2-124",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "23ff5f7dc2013a7fc8e3a67217131903",
+   "strain_parsed": "D2-124",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233324.1",
+   "isolate_group": "Collinsella aerofaciens|D2-122",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "16ba6a00d99cca3c9e9e7546086bd95e",
+   "strain_parsed": "D2-122",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233323.1",
+   "isolate_group": "Collinsella aerofaciens|D2-120",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a33e9e5fa2238f77299256eac90cc90d",
+   "strain_parsed": "D2-120",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233322.1",
+   "isolate_group": "Collinsella aerofaciens|D2-117",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "64156f2d84f081ab56df53a974cf17ad",
+   "strain_parsed": "D2-117",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233321.1",
+   "isolate_group": "Collinsella aerofaciens|D2-109",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-109",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233320.1",
+   "isolate_group": "Collinsella aerofaciens|D2-108",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e79ecf6d8407589c5531c3869265919",
+   "strain_parsed": "D2-108",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233319.1",
+   "isolate_group": "Collinsella aerofaciens|D2-107",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5c718a02b140211fea01a2992a65d4f",
+   "strain_parsed": "D2-107",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233318.1",
+   "isolate_group": "Collinsella aerofaciens|D2-105",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cf532e1f558047f715db8988572050",
+   "strain_parsed": "D2-105",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233316.1",
+   "isolate_group": "Collinsella aerofaciens|D11-9",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d7d795d42ea946d19b66c88e0a7965d",
+   "strain_parsed": "D11-9",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233315.1",
+   "isolate_group": "Collinsella aerofaciens|D11-84",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0abad638c49cbea00ea4edb4b3df1ed4",
+   "strain_parsed": "D11-84",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233314.1",
+   "isolate_group": "Collinsella aerofaciens|D11-81",
+   "label": "Collinsella aerofaciens",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d7d795d42ea946d19b66c88e0a7965d",
+   "strain_parsed": "D11-81",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233313.1",
+   "isolate_group": "Collinsella aerofaciens|D11-8",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eccf40ddf5e45b01e44a61a46198ef9d",
+   "strain_parsed": "D11-8",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233312.1",
+   "isolate_group": "Collinsella aerofaciens|D11-78",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-78",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233311.1",
+   "isolate_group": "Collinsella aerofaciens|D11-74",
+   "label": "Collinsella aerofaciens",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0b9ae91c4a0abe7fa154564da162515",
+   "strain_parsed": "D11-74",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233309.1",
+   "isolate_group": "Collinsella aerofaciens|D11-68",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb663c0a6f5d555eac88f39470955746",
+   "strain_parsed": "D11-68",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233308.1",
+   "isolate_group": "Collinsella aerofaciens|D11-61",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc8b195a5d49710e3cdcd1e86b64bd98",
+   "strain_parsed": "D11-61",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233307.1",
+   "isolate_group": "Collinsella aerofaciens|D11-6",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "83e5e859fb4ab4ec3c78c3f582ca2ebc",
+   "strain_parsed": "D11-6",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233306.1",
+   "isolate_group": "Collinsella aerofaciens|D11-58",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8f83909813bd02114e620ca703c10d9",
+   "strain_parsed": "D11-58",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233305.1",
+   "isolate_group": "Collinsella aerofaciens|D11-56",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "NS",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1dc0b9cdb748d875c931a22520be8b0c",
+   "strain_parsed": "D11-56",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233304.1",
+   "isolate_group": "Collinsella aerofaciens|D11-55",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-55",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233303.1",
+   "isolate_group": "Collinsella aerofaciens|D11-54",
+   "label": "Collinsella aerofaciens",
+   "length": 1252,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1252,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0effda9b609612719d28d36e61de7f12",
+   "strain_parsed": "D11-54",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233302.1",
+   "isolate_group": "Collinsella aerofaciens|D11-47",
+   "label": "Collinsella aerofaciens",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9254aaecc3c053589c2a3b7068d7790",
+   "strain_parsed": "D11-47",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233301.1",
+   "isolate_group": "Collinsella aerofaciens|D11-41",
+   "label": "Collinsella aerofaciens",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "df94c6853e77f0f3e6c9eca484c02ad5",
+   "strain_parsed": "D11-41",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233300.1",
+   "isolate_group": "Collinsella aerofaciens|D11-39",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c847bfe4bdae71ae755b650496fbebf4",
+   "strain_parsed": "D11-39",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233299.1",
+   "isolate_group": "Collinsella aerofaciens|D11-30",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "MRSWY",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "129d0f4a585b227eb9a3adc58eb5b86d",
+   "strain_parsed": "D11-30",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233298.1",
+   "isolate_group": "Collinsella aerofaciens|D11-29",
+   "label": "Collinsella aerofaciens",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e1c104aa726609f32c5119073da3421",
+   "strain_parsed": "D11-29",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233297.1",
+   "isolate_group": "Collinsella aerofaciens|D11-28",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-28",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233296.1",
+   "isolate_group": "Collinsella aerofaciens|D11-25",
+   "label": "Collinsella aerofaciens",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5fc81cde165558792908c43d2f8bc4f0",
+   "strain_parsed": "D11-25",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233295.1",
+   "isolate_group": "Collinsella aerofaciens|D11-2",
+   "label": "Collinsella aerofaciens",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05e74aa1d15d43178e2c2136251ea7d3",
+   "strain_parsed": "D11-2",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233294.1",
+   "isolate_group": "Collinsella aerofaciens|D11-19",
+   "label": "Collinsella aerofaciens",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "34e6dd1ece06d36fcfd1ca8eeda2db99",
+   "strain_parsed": "D11-19",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233293.1",
+   "isolate_group": "Collinsella aerofaciens|D11-18",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5ef4f7cbdb55cb4df019289d44a40a0",
+   "strain_parsed": "D11-18",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233292.1",
+   "isolate_group": "Collinsella aerofaciens|D11-157",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88b3aded5167c285c72894cf1690ad6e",
+   "strain_parsed": "D11-157",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233291.1",
+   "isolate_group": "Collinsella aerofaciens|D11-156",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-156",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233290.1",
+   "isolate_group": "Collinsella aerofaciens|D11-154",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-154",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233289.1",
+   "isolate_group": "Collinsella aerofaciens|D11-15",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3520eb4e5c230ca1162f1a136c1a5a3f",
+   "strain_parsed": "D11-15",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233288.1",
+   "isolate_group": "Collinsella aerofaciens|D11-145",
+   "label": "Collinsella aerofaciens",
+   "length": 1253,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1253,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9013b226f31216fca833256e284bc445",
+   "strain_parsed": "D11-145",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233287.1",
+   "isolate_group": "Collinsella aerofaciens|D11-13",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "682e131019fa087556b0dbd802628556",
+   "strain_parsed": "D11-13",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233286.1",
+   "isolate_group": "Collinsella aerofaciens|D11-129",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-129",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233285.1",
+   "isolate_group": "Collinsella aerofaciens|D11-124",
+   "label": "Collinsella aerofaciens",
+   "length": 1252,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1252,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4b1e033ab7d1493cd56b317bdc20d07",
+   "strain_parsed": "D11-124",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233284.1",
+   "isolate_group": "Collinsella aerofaciens|D11-122",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-122",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233283.1",
+   "isolate_group": "Collinsella aerofaciens|D11-12",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01eddab2465dac20db9212b40feaa9f1",
+   "strain_parsed": "D11-12",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233282.1",
+   "isolate_group": "Collinsella aerofaciens|D11-117",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda6fc1adbf867be11423560ff07d821",
+   "strain_parsed": "D11-117",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233281.1",
+   "isolate_group": "Collinsella aerofaciens|D11-112",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5be6467b54c1b7022379fd2f2dd769c3",
+   "strain_parsed": "D11-112",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233280.1",
+   "isolate_group": "Collinsella aerofaciens|D11-108",
+   "label": "Collinsella aerofaciens",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "KS",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e78dccd252fe7e427d9cd9f87af0650",
+   "strain_parsed": "D11-108",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233277.1",
+   "isolate_group": "Collinsella aerofaciens|D10-99",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-99",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233276.1",
+   "isolate_group": "Collinsella aerofaciens|D10-98",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-98",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233275.1",
+   "isolate_group": "Collinsella aerofaciens|D10-8",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "945e6de8e226cb007ea1e5a2aa827db7",
+   "strain_parsed": "D10-8",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233274.1",
+   "isolate_group": "Collinsella aerofaciens|D10-79",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fab608e67e4b2da92d3d8482e999eeae",
+   "strain_parsed": "D10-79",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233273.1",
+   "isolate_group": "Collinsella aerofaciens|D10-76",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-76",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233272.1",
+   "isolate_group": "Collinsella aerofaciens|D10-72",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-72",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233271.1",
+   "isolate_group": "Collinsella aerofaciens|D10-7",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-7",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233270.1",
+   "isolate_group": "Collinsella aerofaciens|D10-55",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-55",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233269.1",
+   "isolate_group": "Collinsella aerofaciens|D10-48",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-48",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233268.1",
+   "isolate_group": "Collinsella aerofaciens|D10-45",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-45",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233267.1",
+   "isolate_group": "Collinsella aerofaciens|D10-43",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-43",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233266.1",
+   "isolate_group": "Collinsella aerofaciens|D10-40",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-40",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233265.1",
+   "isolate_group": "Collinsella aerofaciens|D10-39",
+   "label": "Collinsella aerofaciens",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e7bae9a1a36c30641358ed3e25ddbd4",
+   "strain_parsed": "D10-39",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233264.1",
+   "isolate_group": "Collinsella aerofaciens|D10-34",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "55f3846ba29f8857fe27a7d20ea897e0",
+   "strain_parsed": "D10-34",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233263.1",
+   "isolate_group": "Collinsella aerofaciens|D10-3",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "129e4fb0a42afb81fc23ef807fb87d06",
+   "strain_parsed": "D10-3",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233262.1",
+   "isolate_group": "Collinsella aerofaciens|D10-26",
+   "label": "Collinsella aerofaciens",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f015d34417a0cc55984e6a4626581ccc",
+   "strain_parsed": "D10-26",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233261.1",
+   "isolate_group": "Collinsella aerofaciens|D10-24",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "589c669ec91981a21e39e04b52a8bd18",
+   "strain_parsed": "D10-24",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233260.1",
+   "isolate_group": "Collinsella aerofaciens|D10-23",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-23",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233259.1",
+   "isolate_group": "Collinsella aerofaciens|D10-18",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-18",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233258.1",
+   "isolate_group": "Collinsella aerofaciens|D10-16",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-16",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233257.1",
+   "isolate_group": "Collinsella aerofaciens|D10-15",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "945e6de8e226cb007ea1e5a2aa827db7",
+   "strain_parsed": "D10-15",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233256.1",
+   "isolate_group": "Collinsella aerofaciens|D10-142",
+   "label": "Collinsella aerofaciens",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62c1bc81e5457187e055df241ac718ee",
+   "strain_parsed": "D10-142",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233255.1",
+   "isolate_group": "Collinsella aerofaciens|D10-14",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-14",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233254.1",
+   "isolate_group": "Collinsella aerofaciens|D10-139",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-139",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233253.1",
+   "isolate_group": "Collinsella aerofaciens|D10-135",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52b38a11fdc9880e25b6d3d1d3cb055c",
+   "strain_parsed": "D10-135",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233252.1",
+   "isolate_group": "Collinsella aerofaciens|D10-130",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-130",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233251.1",
+   "isolate_group": "Collinsella aerofaciens|D10-129",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-129",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233250.1",
+   "isolate_group": "Collinsella aerofaciens|D10-120",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-120",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233249.1",
+   "isolate_group": "Collinsella aerofaciens|D10-119",
+   "label": "Collinsella aerofaciens",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52b38a11fdc9880e25b6d3d1d3cb055c",
+   "strain_parsed": "D10-119",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233248.1",
+   "isolate_group": "Collinsella aerofaciens|D10-11",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a86b8f878cf9cad4aa05fe0aef5edeae",
+   "strain_parsed": "D10-11",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233247.1",
+   "isolate_group": "Collinsella aerofaciens|D1-95",
+   "label": "Collinsella aerofaciens",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7ef4360d92c14220713710cab08520f",
+   "strain_parsed": "D1-95",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233246.1",
+   "isolate_group": "Collinsella aerofaciens|D1-87",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e377cd623627a64ea230cdd990a74f7",
+   "strain_parsed": "D1-87",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233245.1",
+   "isolate_group": "Collinsella aerofaciens|D1-59",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e377cd623627a64ea230cdd990a74f7",
+   "strain_parsed": "D1-59",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233244.1",
+   "isolate_group": "Collinsella aerofaciens|D1-35",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e377cd623627a64ea230cdd990a74f7",
+   "strain_parsed": "D1-35",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233243.1",
+   "isolate_group": "Collinsella aerofaciens|D1-34",
+   "label": "Collinsella aerofaciens",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45e978ef8fc270118f3c54f99b996784",
+   "strain_parsed": "D1-34",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233242.1",
+   "isolate_group": "Collinsella aerofaciens|D1-33",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e377cd623627a64ea230cdd990a74f7",
+   "strain_parsed": "D1-33",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233241.1",
+   "isolate_group": "Collinsella aerofaciens|D1-152",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e377cd623627a64ea230cdd990a74f7",
+   "strain_parsed": "D1-152",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233240.1",
+   "isolate_group": "Collinsella aerofaciens|D1-146",
+   "label": "Collinsella aerofaciens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "441eab7305d12c2286578f48089811a0",
+   "strain_parsed": "D1-146",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "KP233239.1",
+   "isolate_group": "Collinsella aerofaciens|D1-129",
+   "label": "Collinsella aerofaciens",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e377cd623627a64ea230cdd990a74f7",
+   "strain_parsed": "D1-129",
+   "strand": "+",
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB932545.1",
+   "isolate_group": "Collinsella aerofaciens|AB932545.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2ec914dde82c6b9d36f0f3178e56c5aa",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644271.1",
+   "isolate_group": "Collinsella aerofaciens|AB644271.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "060811f7c69cafb7c184c5b326c140be",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644270.1",
+   "isolate_group": "Collinsella aerofaciens|AB644270.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9253ff80790e6967c846a9a761d043dc",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644269.1",
+   "isolate_group": "Collinsella aerofaciens|AB644269.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2413d1fb1ba981e0b4a3d312a6d726a3",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644268.1",
+   "isolate_group": "Collinsella aerofaciens|AB644268.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2658ad37568db837d0109bb5d4046dca",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644267.1",
+   "isolate_group": "Collinsella aerofaciens|AB644267.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2c3f6f9bdc315de8e622975a0529c16d",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644266.1",
+   "isolate_group": "Collinsella aerofaciens|AB644266.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2413d1fb1ba981e0b4a3d312a6d726a3",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644265.1",
+   "isolate_group": "Collinsella aerofaciens|AB644265.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cc40d4f6ca53974246a983df09396a33",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644264.1",
+   "isolate_group": "Collinsella aerofaciens|AB644264.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "59481b3d07ca7e2cfb8da2117f4bce4e",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644263.1",
+   "isolate_group": "Collinsella aerofaciens|AB644263.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2658ad37568db837d0109bb5d4046dca",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644262.1",
+   "isolate_group": "Collinsella aerofaciens|AB644262.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9253ff80790e6967c846a9a761d043dc",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB644261.1",
+   "isolate_group": "Collinsella aerofaciens|AB644261.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a947b2877ce49a660ed9298321387825",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB643472.1",
+   "isolate_group": "Collinsella aerofaciens|AB643472.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d277718d473aa8be4726515c2eee58fd",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB643471.1",
+   "isolate_group": "Collinsella aerofaciens|AB643471.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "41c9033eb9119377c79c2d30ead1e62e",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB643470.1",
+   "isolate_group": "Collinsella aerofaciens|AB643470.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c4fc19b387db449d3665a2a5f9440c6f",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB643469.1",
+   "isolate_group": "Collinsella aerofaciens|AB643469.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cc40d4f6ca53974246a983df09396a33",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB595135.1",
+   "isolate_group": "Collinsella aerofaciens|AB595135.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3470cc69f9697c2210b1ad581cd53da6",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "AB616131.1",
+   "isolate_group": "Collinsella aerofaciens|AB616131.1",
+   "label": "Collinsella aerofaciens",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b306c6f0754844171626468a7b712fe1",
+   "strain_parsed": null,
+   "taxid": "74426"
+  },
+  {
+   "accession": "HQ259730.1",
+   "isolate_group": "Collinsella aerofaciens|LCR20",
+   "label": "Collinsella aerofaciens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b240fc4414c533b646f52925e2d87e2",
+   "strain_parsed": "LCR20",
+   "strand": "+",
+   "taxid": "74426"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_74426.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "74426",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

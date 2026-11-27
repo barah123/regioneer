@@ -1,0 +1,568 @@
+{
+ "habitats": "adult_gut;oral;skin",
+ "label": "Streptococcus australis",
+ "n_declared": 27,
+ "n_failed_batches": 0,
+ "n_fetched": 27,
+ "n_listed": 27,
+ "n_pdb_excluded": 0,
+ "n_seq": 27,
+ "n_seq_passing_6_4_evaluated_dimensions": 21,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 26,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Streptococcus australis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX271257.1",
+   "isolate_group": "Streptococcus australis|SM1",
+   "label": "Streptococcus australis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43694fea042b4a58c24e8be0dc2c524e",
+   "strain_parsed": "SM1",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "OR501280.1",
+   "isolate_group": "Streptococcus australis|V61",
+   "label": "Streptococcus australis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b996eb3a441b9352dcf324fed88b159",
+   "strain_parsed": "V61",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "ON055599.1",
+   "isolate_group": "Streptococcus australis|RMB004",
+   "label": "Streptococcus australis",
+   "length": 1221,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1221,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e75e3276e168c0d1cc1639aa7493edf7",
+   "strain_parsed": "RMB004",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "ON055598.1",
+   "isolate_group": "Streptococcus australis|RMB003",
+   "label": "Streptococcus australis",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ccbf5e23abe8a09d4f607506f6aefb03",
+   "strain_parsed": "RMB003",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "ON055597.1",
+   "isolate_group": "Streptococcus australis|RMB002",
+   "label": "Streptococcus australis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c61f523893a06fd48a699e2043b146c4",
+   "strain_parsed": "RMB002",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "ON055596.1",
+   "isolate_group": "Streptococcus australis|RMB001",
+   "label": "Streptococcus australis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0312752589b34e1c7dc5a2671fb555d",
+   "strain_parsed": "RMB001",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT535863.1",
+   "isolate_group": "Streptococcus australis|1226_14",
+   "label": "Streptococcus australis",
+   "length": 1279,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1279,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "daa68c669aa04a25f0a7dee9b0d33601",
+   "strain_parsed": "1226_14",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT535862.1",
+   "isolate_group": "Streptococcus australis|1816_15",
+   "label": "Streptococcus australis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca376058b281c1299f1f335b75366260",
+   "strain_parsed": "1816_15",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT807863.1",
+   "isolate_group": "Streptococcus australis|122.4T",
+   "label": "Streptococcus australis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cffde48c4538a30a58dfd003616f58af",
+   "strain_parsed": "122.4T",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT807518.1",
+   "isolate_group": "Streptococcus australis|473.1",
+   "label": "Streptococcus australis",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34b37a246d6ead0dc25d2a458c28abee",
+   "strain_parsed": "473.1",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT807296.1",
+   "isolate_group": "Streptococcus australis|341.1",
+   "label": "Streptococcus australis",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13e09cfe0b57da16b65cc584853fbec8",
+   "strain_parsed": "341.1",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT807295.1",
+   "isolate_group": "Streptococcus australis|340.2",
+   "label": "Streptococcus australis",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edcb854040b594ff43665b0d612d4a16",
+   "strain_parsed": "340.2",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MK330516.1",
+   "isolate_group": "Streptococcus australis|2086_09",
+   "label": "Streptococcus australis",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4411fbdcf87cabca188bb4d2d7dd2b54",
+   "strain_parsed": "2086_09",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT791354.1",
+   "isolate_group": "Streptococcus australis|KCOM 2544 (= ChDC F284)",
+   "label": "Streptococcus australis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ddf98abab05a1f2588a4ba358965444b",
+   "strain_parsed": "KCOM 2544 (= ChDC F284)",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT512129.1",
+   "isolate_group": "Streptococcus australis|5029",
+   "label": "Streptococcus australis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72ad13d1940fc4c2c2658d13094d1cb4",
+   "strain_parsed": "5029",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "MT233321.1",
+   "isolate_group": "Streptococcus australis|KCOM 1027",
+   "label": "Streptococcus australis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf9419ec98d9717eeaf71a38ea17a1b1",
+   "strain_parsed": "KCOM 1027",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "KF733658.1",
+   "isolate_group": "Streptococcus australis|ChDC B189",
+   "label": "Streptococcus australis",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4f403d74c09352f96267cab796e9794",
+   "strain_parsed": "ChDC B189",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "NR_114537.1",
+   "isolate_group": "Streptococcus australis|AI1",
+   "label": "Streptococcus australis",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8492b00396370bcfbf5ddfdc13e173b6",
+   "strain_parsed": "AI1",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "NR_036936.1",
+   "isolate_group": "Streptococcus australis|AI-1",
+   "label": "Streptococcus australis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd11759553c99df68298b0118b52ab6f",
+   "strain_parsed": "AI-1",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "KF933784.1",
+   "isolate_group": "Streptococcus australis|ChDC B547",
+   "label": "Streptococcus australis",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e2974e68cf537dcc3753fc05efcb04a",
+   "strain_parsed": "ChDC B547",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "KM225750.1",
+   "isolate_group": "Streptococcus australis|C7",
+   "label": "Streptococcus australis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47d0d49d28448a09501d58163bb71be4",
+   "strain_parsed": "C7",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "KC589348.1",
+   "isolate_group": "Streptococcus australis|ChDC B317",
+   "label": "Streptococcus australis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41b338a9a2a33abb64c984a985fd273e",
+   "strain_parsed": "ChDC B317",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "KC589347.1",
+   "isolate_group": "Streptococcus australis|ChDC B239",
+   "label": "Streptococcus australis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "WY",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ade0021e663b45f026836f71cfa3e93",
+   "strain_parsed": "ChDC B239",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "AF184974.1",
+   "isolate_group": "Streptococcus australis|AF184974.1",
+   "label": "Streptococcus australis",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8492b00396370bcfbf5ddfdc13e173b6",
+   "strain_parsed": null,
+   "taxid": "113107"
+  },
+  {
+   "accession": "FJ823144.1",
+   "isolate_group": "Streptococcus australis|ToTD",
+   "label": "Streptococcus australis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c091b519d743cf9f8d22b172b8e452bd",
+   "strain_parsed": "ToTD",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "GU561387.1",
+   "isolate_group": "Streptococcus australis|GRT5",
+   "label": "Streptococcus australis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d635bd7c1f9e55b5f5c2ae97ab2e6e67",
+   "strain_parsed": "GRT5",
+   "strand": "+",
+   "taxid": "113107"
+  },
+  {
+   "accession": "GU907517.1",
+   "isolate_group": "Streptococcus australis|C89",
+   "label": "Streptococcus australis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd1c3ebee821980c404ae7ac603fef18",
+   "strain_parsed": "C89",
+   "strand": "+",
+   "taxid": "113107"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_113107.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "113107",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

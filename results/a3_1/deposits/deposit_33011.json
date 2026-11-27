@@ -1,0 +1,444 @@
+{
+ "habitats": "skin",
+ "label": "Cutibacterium granulosum",
+ "n_declared": 21,
+ "n_failed_batches": 0,
+ "n_fetched": 21,
+ "n_listed": 21,
+ "n_pdb_excluded": 0,
+ "n_seq": 21,
+ "n_seq_passing_6_4_evaluated_dimensions": 19,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 16,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Cutibacterium granulosum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV225252.1",
+   "isolate_group": "Cutibacterium granulosum|T4-471",
+   "label": "Cutibacterium granulosum",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f878c069a9395911cf71b0d82f3576b0",
+   "strain_parsed": "T4-471",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "PV225250.1",
+   "isolate_group": "Cutibacterium granulosum|T4-469",
+   "label": "Cutibacterium granulosum",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20b2a0960bae7548eb2339864a17b9f9",
+   "strain_parsed": "T4-469",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "PV225226.1",
+   "isolate_group": "Cutibacterium granulosum|T4-442",
+   "label": "Cutibacterium granulosum",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac4dadb5859617bfe2f3615ba6d8d257",
+   "strain_parsed": "T4-442",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "PV225225.1",
+   "isolate_group": "Cutibacterium granulosum|T4-441",
+   "label": "Cutibacterium granulosum",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87b943be4064d80142750f33caf0cf0a",
+   "strain_parsed": "T4-441",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "PV224693.1",
+   "isolate_group": "Cutibacterium granulosum|T31-95",
+   "label": "Cutibacterium granulosum",
+   "length": 1281,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1281,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a7098ec7347bb0e3fceb2f19f431fb0",
+   "strain_parsed": "T31-95",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "PP981350.1",
+   "isolate_group": "Cutibacterium granulosum|KJC553",
+   "label": "Cutibacterium granulosum",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c10fced782b21e806f4c4c6083cfb639",
+   "strain_parsed": "KJC553",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "MW867042.1",
+   "isolate_group": "Cutibacterium granulosum|13002",
+   "label": "Cutibacterium granulosum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e669794444234dcc8c640455b4fd21a5",
+   "strain_parsed": "13002",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "NR_118646.1",
+   "isolate_group": "Cutibacterium granulosum|NR_118646.1",
+   "label": "Cutibacterium granulosum",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f3a96d86f1f8d627705cc8c6be0885cb",
+   "strain_parsed": null,
+   "taxid": "33011"
+  },
+  {
+   "accession": "NR_113367.1",
+   "isolate_group": "Cutibacterium granulosum|JCM 6498",
+   "label": "Cutibacterium granulosum",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09c0356f2fcbbdaf811bf4f39cff8444",
+   "strain_parsed": "JCM 6498",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "NR_025276.1",
+   "isolate_group": "Cutibacterium granulosum|NR_025276.1",
+   "label": "Cutibacterium granulosum",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "258879f968636266d45013a83ef6be57",
+   "strain_parsed": null,
+   "taxid": "33011"
+  },
+  {
+   "accession": "MG597270.1",
+   "isolate_group": "Cutibacterium granulosum|OCV26",
+   "label": "Cutibacterium granulosum",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51e41f655d050dcfa6c1743624f5a6ca",
+   "strain_parsed": "OCV26",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "MG597266.1",
+   "isolate_group": "Cutibacterium granulosum|OCV7",
+   "label": "Cutibacterium granulosum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1eb1b103a998cbd67e3dd72416a40470",
+   "strain_parsed": "OCV7",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "LC341278.1",
+   "isolate_group": "Cutibacterium granulosum|LC341278.1",
+   "label": "Cutibacterium granulosum",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0a89cff3a8c70f6e1e0b128cb859bf5f",
+   "strain_parsed": null,
+   "taxid": "33011"
+  },
+  {
+   "accession": "KY674879.1",
+   "isolate_group": "Cutibacterium granulosum|HKG 291",
+   "label": "Cutibacterium granulosum",
+   "length": 1214,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1214,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc68694b3c51a0f709470cf9f8c7f4eb",
+   "strain_parsed": "HKG 291",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "KY674875.1",
+   "isolate_group": "Cutibacterium granulosum|HKG 287",
+   "label": "Cutibacterium granulosum",
+   "length": 1225,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1225,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "974df0a7431c20bc54e9e2e08c737d2a",
+   "strain_parsed": "HKG 287",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "KY674874.1",
+   "isolate_group": "Cutibacterium granulosum|HKG 286",
+   "label": "Cutibacterium granulosum",
+   "length": 1238,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1238,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17c14521badeb5057c46e0b8a87da117",
+   "strain_parsed": "HKG 286",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "KY674869.1",
+   "isolate_group": "Cutibacterium granulosum|HKG 281",
+   "label": "Cutibacterium granulosum",
+   "length": 1236,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1236,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d5d728f84176e39c9f451340b697cd3",
+   "strain_parsed": "HKG 281",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "KY674868.1",
+   "isolate_group": "Cutibacterium granulosum|HKG 280",
+   "label": "Cutibacterium granulosum",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4eafd51fa2b965a2d9a595096fb5e2c9",
+   "strain_parsed": "HKG 280",
+   "strand": "+",
+   "taxid": "33011"
+  },
+  {
+   "accession": "KF906605.1",
+   "isolate_group": "Cutibacterium granulosum|KF906605.1",
+   "label": "Cutibacterium granulosum",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f3a96d86f1f8d627705cc8c6be0885cb",
+   "strain_parsed": null,
+   "taxid": "33011"
+  },
+  {
+   "accession": "AB638444.1",
+   "isolate_group": "Cutibacterium granulosum|AB638444.1",
+   "label": "Cutibacterium granulosum",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "09c0356f2fcbbdaf811bf4f39cff8444",
+   "strain_parsed": null,
+   "taxid": "33011"
+  },
+  {
+   "accession": "FJ785716.1",
+   "isolate_group": "Cutibacterium granulosum|D-34",
+   "label": "Cutibacterium granulosum",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bbd29bcdfc50f5e05c8e1e91eeb8c2b",
+   "strain_parsed": "D-34",
+   "strand": "+",
+   "taxid": "33011"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33011.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33011",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

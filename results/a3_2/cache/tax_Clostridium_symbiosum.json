@@ -1,0 +1,107 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.253219
+  ],
+  [
+   "infant_gut",
+   0.140968
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Clostridium] symbiosum",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Clostridium] symbiosum"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "1512"
+   ],
+   "term": "Clostridium symbiosum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Otoolea",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Otoolea",
+    "rank": "genus",
+    "taxid": "2941495"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacteroides symbiosus\" Stevens 1956",
+    "Clostridium symbiosum (Stevens 1956) Kaneuchi et al. 1976 (Approved Lists 1980)",
+    "ATCC 14940",
+    "ATCC:14940",
+    "DSM 934",
+    "DSM:934",
+    "JCM 1297",
+    "JCM:1297",
+    "Clostridium_Q symbiosum",
+    "Otoolea symbiosa",
+    "s__Clostridium_Q symbiosum",
+    "s__Otoolea symbiosa"
+   ],
+   "Synonym": [
+    "Bacteroides symbiosus",
+    "Clostridium symbiosum"
+   ]
+  },
+  "parent_taxid": "2941495",
+  "rank": "species",
+  "scientific_name": "[Clostridium] symbiosum",
+  "taxid": "1512"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1512"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

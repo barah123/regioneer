@@ -1,0 +1,305 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "[Ruminococcus] torques",
+ "n_declared": 14,
+ "n_failed_batches": 0,
+ "n_fetched": 14,
+ "n_listed": 14,
+ "n_pdb_excluded": 0,
+ "n_seq": 14,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Mediterraneibacter torques",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978103.1",
+   "isolate_group": "[Ruminococcus] torques|CLA-SR-H010",
+   "label": "[Ruminococcus] torques",
+   "length": 1267,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1267,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "466d1f85bc515343f687b6d352a45933",
+   "strain_parsed": "CLA-SR-H010",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "PP977915.1",
+   "isolate_group": "[Ruminococcus] torques|CLA-AA-H261",
+   "label": "[Ruminococcus] torques",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb33cc60c4ec56c0bc189c10679ba8fa",
+   "strain_parsed": "CLA-AA-H261",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "PP977838.1",
+   "isolate_group": "[Ruminococcus] torques|CLA-AA-H182",
+   "label": "[Ruminococcus] torques",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb33cc60c4ec56c0bc189c10679ba8fa",
+   "strain_parsed": "CLA-AA-H182",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "PQ223295.1",
+   "isolate_group": "[Ruminococcus] torques|D11-N-0-85",
+   "label": "[Ruminococcus] torques",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9d1b5fc76159cf810740167d361ea47",
+   "strain_parsed": "D11-N-0-85",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "PQ223277.1",
+   "isolate_group": "[Ruminococcus] torques|D11-N-0-49",
+   "label": "[Ruminococcus] torques",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82c431848cfef585c78778069ab8fa77",
+   "strain_parsed": "D11-N-0-49",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "LC770321.1",
+   "isolate_group": "[Ruminococcus] torques|LC770321.1",
+   "label": "[Ruminococcus] torques",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "decdd1a985ea65442ff4aecfa792c2d7",
+   "strain_parsed": null,
+   "taxid": "33039"
+  },
+  {
+   "accession": "LC770320.1",
+   "isolate_group": "[Ruminococcus] torques|LC770320.1",
+   "label": "[Ruminococcus] torques",
+   "length": 1530,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1530,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "42062578784d0e45fc577f90305669f8",
+   "strain_parsed": null,
+   "taxid": "33039"
+  },
+  {
+   "accession": "MW397857.1",
+   "isolate_group": "[Ruminococcus] torques|PC258",
+   "label": "[Ruminococcus] torques",
+   "length": 1212,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1212,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "139c8c71f4369b169df1c75843c68f3a",
+   "strain_parsed": "PC258",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "OK510310.1",
+   "isolate_group": "[Ruminococcus] torques|CLA-AA-H261",
+   "label": "[Ruminococcus] torques",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "14d296d42b49fde72690c30bbfeb3daf",
+   "strain_parsed": "CLA-AA-H261",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "MT903152.1",
+   "isolate_group": "[Ruminococcus] torques|2_YM_YCFA_1.mj",
+   "label": "[Ruminococcus] torques",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67cc13af0bb783164af41f31c57caa59",
+   "strain_parsed": "2_YM_YCFA_1.mj",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "NR_115502.1",
+   "isolate_group": "[Ruminococcus] torques|GIFU 12126",
+   "label": "[Ruminococcus] torques",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "MNSWY",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b59463d5b322fde8c0675ce7943dc1f2",
+   "strain_parsed": "GIFU 12126",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "NR_036777.1",
+   "isolate_group": "[Ruminococcus] torques|VPI B2-51",
+   "label": "[Ruminococcus] torques",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a198da09a07bf1c7866c8e05547ff638",
+   "strain_parsed": "VPI B2-51",
+   "strand": "+",
+   "taxid": "33039"
+  },
+  {
+   "accession": "AB910746.1",
+   "isolate_group": "[Ruminococcus] torques|AB910746.1",
+   "label": "[Ruminococcus] torques",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "49d3a93111429b92755b4b653c9486b2",
+   "strain_parsed": null,
+   "taxid": "33039"
+  },
+  {
+   "accession": "D14137.1",
+   "isolate_group": "[Ruminococcus] torques|D14137.1",
+   "label": "[Ruminococcus] torques",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "MNSWY",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b59463d5b322fde8c0675ce7943dc1f2",
+   "strain_parsed": null,
+   "taxid": "33039"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33039.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33039",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.430572
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Cardiobacterium valvarum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "194702"
+   ],
+   "term": "Cardiobacterium valvarum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Cardiobacteriales; Cardiobacteriaceae; Cardiobacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Gammaproteobacteria",
+    "rank": "class",
+    "taxid": "1236"
+   },
+   {
+    "name": "Cardiobacteriales",
+    "rank": "order",
+    "taxid": "135615"
+   },
+   {
+    "name": "Cardiobacteriaceae",
+    "rank": "family",
+    "taxid": "868"
+   },
+   {
+    "name": "Cardiobacterium",
+    "rank": "genus",
+    "taxid": "2717"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Cardiobacterium valvarum Han et al. 2004 emend. Han and Falsen 2005",
+    "ATCC BAA-694",
+    "ATCC:BAA-694",
+    "ATCC:BAA:694",
+    "CCUG 48245",
+    "CCUG:48245",
+    "DSM 17211",
+    "DSM:17211",
+    "NCTC 13294",
+    "NCTC:13294",
+    "personal::MDA3079",
+    "strain MDA3079",
+    "Cardiobacterium valvitidis"
+   ]
+  },
+  "parent_taxid": "2717",
+  "rank": "species",
+  "scientific_name": "Cardiobacterium valvarum",
+  "taxid": "194702"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "194702"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

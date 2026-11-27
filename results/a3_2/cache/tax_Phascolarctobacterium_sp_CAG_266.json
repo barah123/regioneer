@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.104782
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Phascolarctobacterium sp. CAG:266",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Phascolarctobacterium sp. CAG:266"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262915"
+   ],
+   "reason": "",
+   "term": "Phascolarctobacterium sp. CAG:266"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Acidaminococcales; Acidaminococcaceae; Phascolarctobacterium; unclassified Phascolarctobacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Acidaminococcales",
+    "rank": "order",
+    "taxid": "1843488"
+   },
+   {
+    "name": "Acidaminococcaceae",
+    "rank": "family",
+    "taxid": "909930"
+   },
+   {
+    "name": "Phascolarctobacterium",
+    "rank": "genus",
+    "taxid": "33024"
+   },
+   {
+    "name": "unclassified Phascolarctobacterium",
+    "rank": "no rank",
+    "taxid": "2639160"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Phascolarctobacterium sp. MGS:266"
+   ]
+  },
+  "parent_taxid": "2639160",
+  "rank": "species",
+  "scientific_name": "Phascolarctobacterium sp. CAG:266",
+  "taxid": "1262915"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262915"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

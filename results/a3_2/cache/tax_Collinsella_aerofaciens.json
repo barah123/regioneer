@@ -1,0 +1,106 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.844267
+  ],
+  [
+   "infant_gut",
+   0.339571
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Collinsella aerofaciens",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "74426"
+   ],
+   "term": "Collinsella aerofaciens"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Coriobacteriia; Coriobacteriales; Coriobacteriaceae; Collinsella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Coriobacteriia",
+    "rank": "class",
+    "taxid": "84998"
+   },
+   {
+    "name": "Coriobacteriales",
+    "rank": "order",
+    "taxid": "84999"
+   },
+   {
+    "name": "Coriobacteriaceae",
+    "rank": "family",
+    "taxid": "84107"
+   },
+   {
+    "name": "Collinsella",
+    "rank": "genus",
+    "taxid": "102106"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacteroides aerofaciens\" Eggerth 1935",
+    "\"Pseudobacterium aerofaciens\" (Eggerth 1935) Krasil'nikov 1949",
+    "Eubacterium aerofaciens (Eggerth 1935) Prevot 1938 (Approved Lists 1980)",
+    "ATCC 25986",
+    "ATCC:25986",
+    "CCUG 28087",
+    "CCUG:28087",
+    "DSM 3979",
+    "DSM:3979",
+    "JCM 10188",
+    "JCM:10188",
+    "NCTC 11838",
+    "NCTC:11838",
+    "VPI 1003",
+    "VPI:1003"
+   ],
+   "Synonym": [
+    "Bacteroides aerofaciens",
+    "Collinsella aerofaciens (Eggerth 1935) Kageyama et al. 1999",
+    "Eubacterium aerofaciens",
+    "Pseudobacterium aerofaciens"
+   ]
+  },
+  "parent_taxid": "102106",
+  "rank": "species",
+  "scientific_name": "Collinsella aerofaciens",
+  "taxid": "74426"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "74426"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

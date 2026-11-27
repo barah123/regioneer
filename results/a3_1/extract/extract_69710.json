@@ -1,0 +1,77 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_010365865.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1036586v1",
+   "biosample": "SAMN11253843",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_024181125.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2418112v1",
+   "biosample": "SAMN11253848",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_018336815.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1833681v1",
+   "biosample": "SAMN11253842",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_024181105.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2418110v1",
+   "biosample": "SAMN11253847",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_024181205.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2418120v1",
+   "biosample": "SAMN11253845",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "oral",
+ "label": "Treponema vincentii",
+ "metadata_file": "meta_69710.json",
+ "n_16s": 10,
+ "n_16s_passing_6_4": 10,
+ "n_assemblies_declared": 5,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 5,
+ "n_assemblies_ok": 5,
+ "ncbi_name": "Treponema vincentii",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_69710.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "69710",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

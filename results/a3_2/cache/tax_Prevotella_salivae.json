@@ -1,0 +1,103 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.540257
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella salivae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "228604"
+   ],
+   "term": "Prevotella salivae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Segatella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Segatella",
+    "rank": "genus",
+    "taxid": "2974251"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Segatella salivae\" (Ueki et al. 2007) Hitch et al. 2022",
+    "Prevotella salivae Sakamoto et al. 2004",
+    "Segatella salivae (Sakamoto et al. 2004) Hitch et al. 2023",
+    "DSM 15606",
+    "DSM:15606",
+    "JCM 12084",
+    "JCM:12084",
+    "personal::EPSA11",
+    "strain EPSA11"
+   ],
+   "Synonym": [
+    "Prevotella salivae"
+   ]
+  },
+  "parent_taxid": "2974251",
+  "rank": "species",
+  "scientific_name": "Segatella salivae",
+  "taxid": "228604"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "228604"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

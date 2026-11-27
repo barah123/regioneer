@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.311404
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Paraprevotella xylaniphila",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "454155"
+   ],
+   "term": "Paraprevotella xylaniphila"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Paraprevotella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Paraprevotella",
+    "rank": "genus",
+    "taxid": "577309"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Bacteroidales bacterium YIT 11841"
+   ],
+   "Name": [
+    "Paraprevotella xylaniphila Morotomi et al. 2009",
+    "DSM 19681",
+    "DSM:19681",
+    "JCM 14860",
+    "JCM:14860",
+    "YIT 11841",
+    "YIT:11841"
+   ]
+  },
+  "parent_taxid": "577309",
+  "rank": "species",
+  "scientific_name": "Paraprevotella xylaniphila",
+  "taxid": "454155"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "454155"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

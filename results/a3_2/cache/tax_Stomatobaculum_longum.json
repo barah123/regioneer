@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.529755
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Stomatobaculum longum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "796942"
+   ],
+   "term": "Stomatobaculum longum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Stomatobaculum",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Stomatobaculum",
+    "rank": "genus",
+    "taxid": "1213720"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Lachnospiraceae bacterium ACC2"
+   ],
+   "Name": [
+    "Stomatobaculum longum Sizova et al. 2013",
+    "BEI HM-480",
+    "BEI-HM-480",
+    "BEI:HM-480",
+    "BEI:HM-480",
+    "BEIHM-480",
+    "DSM 24645",
+    "DSM:24645",
+    "personal::ACC2",
+    "strain ACC2",
+    "strain HM-480",
+    "Moryella longum",
+    "s__Moryella longum"
+   ]
+  },
+  "parent_taxid": "1213720",
+  "rank": "species",
+  "scientific_name": "Stomatobaculum longum",
+  "taxid": "796942"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "796942"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

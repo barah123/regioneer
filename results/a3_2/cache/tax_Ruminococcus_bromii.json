@@ -1,0 +1,90 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.646045
+  ],
+  [
+   "infant_gut",
+   0.192116
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Ruminococcus bromii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "40518"
+   ],
+   "term": "Ruminococcus bromii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Ruminococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Ruminococcus",
+    "rank": "genus",
+    "taxid": "1263"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Ruminococcus bromii Moore et al. 1972",
+    "ATCC 27255",
+    "ATCC:27255",
+    "Ruminococcoides bromii",
+    "s__Ruminococcoides bromii"
+   ]
+  },
+  "parent_taxid": "1263",
+  "rank": "species",
+  "scientific_name": "Ruminococcus bromii",
+  "taxid": "40518"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "40518"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,286 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Blautia wexlerae",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Blautia wexlerae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ906592.1",
+   "isolate_group": "Blautia wexlerae|KGMB02561",
+   "label": "Blautia wexlerae",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bcf275615d49da8ab1516f680272a4a",
+   "strain_parsed": "KGMB02561",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "PQ236980.1",
+   "isolate_group": "Blautia wexlerae|C8-N-0s-20",
+   "label": "Blautia wexlerae",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c8ace4025307126d776c0a940a73d8c",
+   "strain_parsed": "C8-N-0s-20",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "PQ225814.1",
+   "isolate_group": "Blautia wexlerae|C2-N-0-1-32",
+   "label": "Blautia wexlerae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "89c6bf369f43038418271c314c7070aa",
+   "strain_parsed": "C2-N-0-1-32",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "PP101273.1",
+   "isolate_group": "Blautia wexlerae|BBH 022",
+   "label": "Blautia wexlerae",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f76ca4a8c6e6e99df908900c9941e6b9",
+   "strain_parsed": "BBH 022",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "OP727745.1",
+   "isolate_group": "Blautia wexlerae|CPBR26",
+   "label": "Blautia wexlerae",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b67f8dc24db1823611abb1aac256107e",
+   "strain_parsed": "CPBR26",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "OP727744.1",
+   "isolate_group": "Blautia wexlerae|CPBR25",
+   "label": "Blautia wexlerae",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a485dfa501d5c68a8e45fc0cd660d69b",
+   "strain_parsed": "CPBR25",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "MT903160.1",
+   "isolate_group": "Blautia wexlerae|H1",
+   "label": "Blautia wexlerae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "343f940a664e6a96498349f179e735b0",
+   "strain_parsed": "H1",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "LC515554.1",
+   "isolate_group": "Blautia wexlerae|LC515554.1",
+   "label": "Blautia wexlerae",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9d8722a076a0e6440b724d1596c611e1",
+   "strain_parsed": null,
+   "taxid": "418240"
+  },
+  {
+   "accession": "NR_044054.1",
+   "isolate_group": "Blautia wexlerae|NR_044054.1",
+   "label": "Blautia wexlerae",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7977c4c044e132b4d4c8991ce7c2ef8c",
+   "strain_parsed": null,
+   "taxid": "418240"
+  },
+  {
+   "accession": "KF374936.1",
+   "isolate_group": "Blautia wexlerae|AUH-JLD17",
+   "label": "Blautia wexlerae",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0694e82148827275a2aed08034c75c1",
+   "strain_parsed": "AUH-JLD17",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "LC037229.1",
+   "isolate_group": "Blautia wexlerae|LC037229.1",
+   "label": "Blautia wexlerae",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "389c1f25c1378fb4a6736388e30dfdb4",
+   "strain_parsed": null,
+   "taxid": "418240"
+  },
+  {
+   "accession": "KF374935.1",
+   "isolate_group": "Blautia wexlerae|AUH-JLD56",
+   "label": "Blautia wexlerae",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7505b97ea8f0716413eff8bf8faa6798",
+   "strain_parsed": "AUH-JLD56",
+   "strand": "+",
+   "taxid": "418240"
+  },
+  {
+   "accession": "EF036467.1",
+   "isolate_group": "Blautia wexlerae|WAL 14507",
+   "label": "Blautia wexlerae",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7977c4c044e132b4d4c8991ce7c2ef8c",
+   "strain_parsed": "WAL 14507",
+   "strand": "+",
+   "taxid": "418240"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_418240.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "418240",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

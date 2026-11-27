@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.252361
+  ],
+  [
+   "infant_gut",
+   0.166916
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Hungatella hathewayi",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "154046"
+   ],
+   "term": "Hungatella hathewayi"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Hungatella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Hungatella",
+    "rank": "genus",
+    "taxid": "1649459"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Hungatella hathewayi (Steer et al. 2002) Kaur et al. 2014",
+    "CCUG 43506",
+    "CCUG:43506",
+    "DSM 13479",
+    "DSM:13479",
+    "MTCC 10951",
+    "MTCC:10951",
+    "personal::1313",
+    "strain 1313",
+    "Lachnoclostridium hathewayi"
+   ],
+   "Synonym": [
+    "Clostridium hathewayi Steer et al. 2002"
+   ]
+  },
+  "parent_taxid": "1649459",
+  "rank": "species",
+  "scientific_name": "Hungatella hathewayi",
+  "taxid": "154046"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "154046"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,92 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.522754
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Solobacterium moorei",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "102148"
+   ],
+   "term": "Solobacterium moorei"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; Solobacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Erysipelotrichaceae",
+    "rank": "family",
+    "taxid": "128827"
+   },
+   {
+    "name": "Solobacterium",
+    "rank": "genus",
+    "taxid": "123375"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Solobacterium moorei Kageyama and Benno 2000",
+    "CIP 106864",
+    "CIP:106864",
+    "DSM 22971",
+    "DSM:22971",
+    "JCM 10645",
+    "JCM:10645",
+    "personal::RCA59-74",
+    "strain RCA59-74",
+    "Bulleidia moorei",
+    "unclassified Clostridium group RCA59"
+   ]
+  },
+  "parent_taxid": "123375",
+  "rank": "species",
+  "scientific_name": "Solobacterium moorei",
+  "taxid": "102148"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "102148"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

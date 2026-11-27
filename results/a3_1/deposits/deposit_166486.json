@@ -1,0 +1,286 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Roseburia intestinalis",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Roseburia intestinalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ746707.1",
+   "isolate_group": "Roseburia intestinalis|RC6",
+   "label": "Roseburia intestinalis",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc0b57c533e0fa9ef805aea0e0091f41",
+   "strain_parsed": "RC6",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "PP977892.1",
+   "isolate_group": "Roseburia intestinalis|CLA-AA-H238",
+   "label": "Roseburia intestinalis",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e4724aa1321039654d516b7318c62cd",
+   "strain_parsed": "CLA-AA-H238",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "PQ225801.1",
+   "isolate_group": "Roseburia intestinalis|C1-N-0-9",
+   "label": "Roseburia intestinalis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e24a9b3d0684f4724c05d221ae66362",
+   "strain_parsed": "C1-N-0-9",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "OR879977.1",
+   "isolate_group": "Roseburia intestinalis|BBH 031",
+   "label": "Roseburia intestinalis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c2477e3529e17b22b7854aa3e794667",
+   "strain_parsed": "BBH 031",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "MW398065.1",
+   "isolate_group": "Roseburia intestinalis|PC335",
+   "label": "Roseburia intestinalis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d56b3f7ba2652f9f532914549714926f",
+   "strain_parsed": "PC335",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "MW398052.1",
+   "isolate_group": "Roseburia intestinalis|PC352",
+   "label": "Roseburia intestinalis",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "928631e7b609e1c3684c4ca819b8851a",
+   "strain_parsed": "PC352",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "ON705226.1",
+   "isolate_group": "Roseburia intestinalis|CA-50",
+   "label": "Roseburia intestinalis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c2cf5eef0bf3df9cdb3ab5cfccea8d7",
+   "strain_parsed": "CA-50",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "OK510330.1",
+   "isolate_group": "Roseburia intestinalis|CLA-AA-H238",
+   "label": "Roseburia intestinalis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88e0d08a484063efc541c82ae1a32587",
+   "strain_parsed": "CLA-AA-H238",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "LC515583.1",
+   "isolate_group": "Roseburia intestinalis|LC515583.1",
+   "label": "Roseburia intestinalis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5e09c3c27b1d972edf98506af7b09a97",
+   "strain_parsed": null,
+   "taxid": "166486"
+  },
+  {
+   "accession": "NR_117758.1",
+   "isolate_group": "Roseburia intestinalis|DSM 14610",
+   "label": "Roseburia intestinalis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "KMR",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "73f0963d0ea5e0dee85746d1971b4822",
+   "strain_parsed": "DSM 14610",
+   "strand": "+",
+   "taxid": "166486"
+  },
+  {
+   "accession": "NR_027557.1",
+   "isolate_group": "Roseburia intestinalis|NR_027557.1",
+   "label": "Roseburia intestinalis",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b987b9adbac7ee9583af93bff248cda2",
+   "strain_parsed": null,
+   "taxid": "166486"
+  },
+  {
+   "accession": "AB661435.1",
+   "isolate_group": "Roseburia intestinalis|AB661435.1",
+   "label": "Roseburia intestinalis",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5d769753591e64cb4862027e7a5fa47d",
+   "strain_parsed": null,
+   "taxid": "166486"
+  },
+  {
+   "accession": "HM007565.1",
+   "isolate_group": "Roseburia intestinalis|DSM 14610",
+   "label": "Roseburia intestinalis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "KMR",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "73f0963d0ea5e0dee85746d1971b4822",
+   "strain_parsed": "DSM 14610",
+   "strand": "+",
+   "taxid": "166486"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_166486.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "166486",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

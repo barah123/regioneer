@@ -1,0 +1,107 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.342244
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Coprobacter fastidiosus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1099853"
+   ],
+   "term": "Coprobacter fastidiosus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Barnesiellaceae; Coprobacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Barnesiellaceae",
+    "rank": "family",
+    "taxid": "2005519"
+   },
+   {
+    "name": "Coprobacter",
+    "rank": "genus",
+    "taxid": "1348911"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Barnesiella sp. NSB1"
+   ],
+   "Name": [
+    "Coprobacter fastidiosus Shkoporov et al. 2013",
+    "DSM 26242",
+    "DSM:26242",
+    "JCM 33896",
+    "JCM-33896",
+    "JCM33896",
+    "JCM:33896",
+    "JCM:33896",
+    "VKM B-2743",
+    "VKM:B-2743",
+    "VKM:B:2743",
+    "personal::NSB1",
+    "strain NSB1"
+   ]
+  },
+  "parent_taxid": "1348911",
+  "rank": "species",
+  "scientific_name": "Coprobacter fastidiosus",
+  "taxid": "1099853"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1099853"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

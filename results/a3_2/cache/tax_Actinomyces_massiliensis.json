@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.38273
+  ],
+  [
+   "skin",
+   0.150794
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Actinomyces massiliensis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "461393"
+   ],
+   "term": "Actinomyces massiliensis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Actinomycetales; Actinomycetaceae; Actinomyces",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Actinomycetales",
+    "rank": "order",
+    "taxid": "2037"
+   },
+   {
+    "name": "Actinomycetaceae",
+    "rank": "family",
+    "taxid": "2049"
+   },
+   {
+    "name": "Actinomyces",
+    "rank": "genus",
+    "taxid": "1654"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Actinomyces massiliensis Renvoise et al. 2009 emend. Nouioui et al. 2018",
+    "CCUG 53522",
+    "CCUG:53522",
+    "CSUR P18",
+    "CSUR:P18",
+    "DSM 23047",
+    "DSM:23047",
+    "JCM 16130",
+    "JCM:16130",
+    "personal::4401292",
+    "strain 4401292"
+   ]
+  },
+  "parent_taxid": "1654",
+  "rank": "species",
+  "scientific_name": "Actinomyces massiliensis",
+  "taxid": "461393"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "461393"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

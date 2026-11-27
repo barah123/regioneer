@@ -1,0 +1,108 @@
+{
+ "habitats": "adult_gut",
+ "label": "Adlercreutzia caecimuris",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Adlercreutzia caecimuris",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_115868.1",
+   "isolate_group": "Adlercreutzia caecimuris|NR_115868.1",
+   "label": "Adlercreutzia caecimuris",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2e4f7d7b48cbeaf79af420e6e8287b8b",
+   "strain_parsed": null,
+   "taxid": "671266"
+  },
+  {
+   "accession": "MK929086.1",
+   "isolate_group": "Adlercreutzia caecimuris|NM80_B27",
+   "label": "Adlercreutzia caecimuris",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e0e16d5a05177aeccf93ef9795013e7",
+   "strain_parsed": "NM80_B27",
+   "strand": "+",
+   "taxid": "671266"
+  },
+  {
+   "accession": "MK287669.1",
+   "isolate_group": "Adlercreutzia caecimuris|1XD42-21",
+   "label": "Adlercreutzia caecimuris",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef2be338c13fa4a1fcdb79ae7973a92a",
+   "strain_parsed": "1XD42-21",
+   "strand": "+",
+   "taxid": "671266"
+  },
+  {
+   "accession": "DQ789120.1",
+   "isolate_group": "Adlercreutzia caecimuris|B7",
+   "label": "Adlercreutzia caecimuris",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e4f7d7b48cbeaf79af420e6e8287b8b",
+   "strain_parsed": "B7",
+   "strand": "+",
+   "taxid": "671266"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_671266.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "671266",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

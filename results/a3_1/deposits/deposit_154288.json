@@ -1,0 +1,227 @@
+{
+ "habitats": "adult_gut",
+ "label": "Turicibacter sanguinis",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Turicibacter sanguinis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OK626626.1",
+   "isolate_group": "Turicibacter sanguinis|MOL36120",
+   "label": "Turicibacter sanguinis",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74f0186853ac7cdf8238ed9b04b8da6e",
+   "strain_parsed": "MOL36120",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "OK626609.1",
+   "isolate_group": "Turicibacter sanguinis|MOL320",
+   "label": "Turicibacter sanguinis",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0bcf971afc046d0008e1c35279521ba",
+   "strain_parsed": "MOL320",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "OK325710.1",
+   "isolate_group": "Turicibacter sanguinis|B1-Q-100",
+   "label": "Turicibacter sanguinis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c82f153181f810b91b97a3980a49162c",
+   "strain_parsed": "B1-Q-100",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "MT903174.1",
+   "isolate_group": "Turicibacter sanguinis|p6-43-X-ATC-9-D5",
+   "label": "Turicibacter sanguinis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7bac8b5ebaf9bb13c37173d8d5c261f",
+   "strain_parsed": "p6-43-X-ATC-9-D5",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "LC515561.1",
+   "isolate_group": "Turicibacter sanguinis|LC515561.1",
+   "label": "Turicibacter sanguinis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8850fe47d1f529ba159413afdc0bec7d",
+   "strain_parsed": null,
+   "taxid": "154288"
+  },
+  {
+   "accession": "NR_028816.1",
+   "isolate_group": "Turicibacter sanguinis|MOL361",
+   "label": "Turicibacter sanguinis",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98c90b3e76e7b0a0e8463f1f96360f88",
+   "strain_parsed": "MOL361",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "KR422351.1",
+   "isolate_group": "Turicibacter sanguinis|ZCY83",
+   "label": "Turicibacter sanguinis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fd3726aec76f779f983c95be688730d",
+   "strain_parsed": "ZCY83",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "HQ646364.1",
+   "isolate_group": "Turicibacter sanguinis|111732/2010",
+   "label": "Turicibacter sanguinis",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ddcb73311618036e5fb76d39ba5c1ba",
+   "strain_parsed": "111732/2010",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "HQ428099.1",
+   "isolate_group": "Turicibacter sanguinis|PC909",
+   "label": "Turicibacter sanguinis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39eab8eaa9fa57f5989f766e4c072f01",
+   "strain_parsed": "PC909",
+   "strand": "+",
+   "taxid": "154288"
+  },
+  {
+   "accession": "AF349724.1",
+   "isolate_group": "Turicibacter sanguinis|AF349724.1",
+   "label": "Turicibacter sanguinis",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "98c90b3e76e7b0a0e8463f1f96360f88",
+   "strain_parsed": null,
+   "taxid": "154288"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_154288.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "154288",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,87 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.355893
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Catonella morbi",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "43997"
+   ],
+   "term": "Catonella morbi"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Catonella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Catonella",
+    "rank": "genus",
+    "taxid": "43996"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Catonella morbi Moore and Moore 1994",
+    "ATCC 51271",
+    "ATCC:51271",
+    "CCUG 33640",
+    "CCUG:33640",
+    "VPI D154F-12"
+   ]
+  },
+  "parent_taxid": "43996",
+  "rank": "species",
+  "scientific_name": "Catonella morbi",
+  "taxid": "43997"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "43997"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

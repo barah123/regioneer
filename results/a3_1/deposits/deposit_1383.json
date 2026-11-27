@@ -1,0 +1,344 @@
+{
+ "habitats": "oral",
+ "label": "Lancefieldella rimae",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Lancefieldella rimae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_113038.1",
+   "isolate_group": "Lancefieldella rimae|JCM 10299",
+   "label": "Lancefieldella rimae",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e592ee2dca2775dc905991a8cd151d8",
+   "strain_parsed": "JCM 10299",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "NR_036819.1",
+   "isolate_group": "Lancefieldella rimae|ATCC 49626",
+   "label": "Lancefieldella rimae",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a18809697bdbfc76dcb872b33800458",
+   "strain_parsed": "ATCC 49626",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MW658840.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3794 (= JS650)",
+   "label": "Lancefieldella rimae",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1477eda9aa21fa24706687969ecb3364",
+   "strain_parsed": "KCOM 3794 (= JS650)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MW599774.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3810 (=ChDC P032-Pg4)",
+   "label": "Lancefieldella rimae",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb7841627cd0691ed3ae07fde23eead2",
+   "strain_parsed": "KCOM 3810 (=ChDC P032-Pg4)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MW581904.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3736 (= JS600)",
+   "label": "Lancefieldella rimae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "758ca7f7bb43cd84a9e94f3f714f9cb5",
+   "strain_parsed": "KCOM 3736 (= JS600)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MW581860.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3729 (= JS593)",
+   "label": "Lancefieldella rimae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24dc3781ed16a1e5a62e8fe1f56cac03",
+   "strain_parsed": "KCOM 3729 (= JS593)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MW555437.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3635 (=ChDC P025-Pg3)",
+   "label": "Lancefieldella rimae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5fc13da1818d459b79bfcded2bfbf9f2",
+   "strain_parsed": "KCOM 3635 (=ChDC P025-Pg3)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MW548702.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3614 (=JS510)",
+   "label": "Lancefieldella rimae",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "181934a96fb6c156ccd367d5bdafa2da",
+   "strain_parsed": "KCOM 3614 (=JS510)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MW433776.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3469 (=ChDC P016-3)",
+   "label": "Lancefieldella rimae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "664a9c8b9c171634522a3bf7e00e114b",
+   "strain_parsed": "KCOM 3469 (=ChDC P016-3)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MT498625.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3347 (=ChDC P008-3)",
+   "label": "Lancefieldella rimae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6649c9149c2a2e4ad0ac9ad03dfa8694",
+   "strain_parsed": "KCOM 3347 (=ChDC P008-3)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "MT463711.1",
+   "isolate_group": "Lancefieldella rimae|KCOM 3277 (=ChDC P001-Tf2)",
+   "label": "Lancefieldella rimae",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4f79204da94e4497b28b6cc7a65e9a8",
+   "strain_parsed": "KCOM 3277 (=ChDC P001-Tf2)",
+   "strand": "+",
+   "taxid": "1383"
+  },
+  {
+   "accession": "AB540986.1",
+   "isolate_group": "Lancefieldella rimae|AB540986.1",
+   "label": "Lancefieldella rimae",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2e592ee2dca2775dc905991a8cd151d8",
+   "strain_parsed": null,
+   "taxid": "1383"
+  },
+  {
+   "accession": "GU425778.1",
+   "isolate_group": "Lancefieldella rimae|GU425778.1",
+   "label": "Lancefieldella rimae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1f4641e1f2fd5992b0e1b76d055d3cd8",
+   "strain_parsed": null,
+   "taxid": "1383"
+  },
+  {
+   "accession": "GU425777.1",
+   "isolate_group": "Lancefieldella rimae|GU425777.1",
+   "label": "Lancefieldella rimae",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "95d5ca683705c101180d0225806c5aec",
+   "strain_parsed": null,
+   "taxid": "1383"
+  },
+  {
+   "accession": "AF292371.1",
+   "isolate_group": "Lancefieldella rimae|AF292371.1",
+   "label": "Lancefieldella rimae",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3a18809697bdbfc76dcb872b33800458",
+   "strain_parsed": null,
+   "taxid": "1383"
+  },
+  {
+   "accession": "EU828366.1",
+   "isolate_group": "Lancefieldella rimae|EU828366.1",
+   "label": "Lancefieldella rimae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e9016912d9aaccc6154b5ec214d3eeb3",
+   "strain_parsed": null,
+   "taxid": "1383"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1383.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1383",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

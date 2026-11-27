@@ -1,0 +1,25 @@
+Package: regioneer
+Title: Can These Organisms Be Told Apart, And If Not, Why
+Version: 0.0.0.9000
+Authors@R: person("Phil", "Appiah", email = "p.appiah@gwmail.gwu.edu", role = c("aut", "cre"))
+Description: Given a target species, a declared or habitat-supplied neighbour panel, and a set
+    of assays the user can actually run, Regioneer reports whether those organisms can be told
+    apart at each assay, and refuses with a stated reason when the reference data is too thin
+    to say. It is not a region recommender. See DECISIONS.md in the project root for the
+    frozen decisions this package implements.
+License: file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: R (>= 4.1)
+Imports:
+    cli,
+    data.table,
+    jsonlite,
+    yaml
+Suggests:
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+VignetteBuilder: knitr
+Config/roxygen2/version: 8.0.0

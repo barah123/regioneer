@@ -1,0 +1,167 @@
+{
+ "habitats": "adult_gut",
+ "label": "Holdemanella biformis",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Holdemanella biformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ236676.1",
+   "isolate_group": "Holdemanella biformis|C4-N-0s-37",
+   "label": "Holdemanella biformis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd8d2dd86d46a0ad1e859a3922e7773a",
+   "strain_parsed": "C4-N-0s-37",
+   "strand": "+",
+   "taxid": "1735"
+  },
+  {
+   "accession": "PQ236674.1",
+   "isolate_group": "Holdemanella biformis|C4-N-0s-36",
+   "label": "Holdemanella biformis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a6c4b7ec52dbd4ca8afea4367674e2c",
+   "strain_parsed": "C4-N-0s-36",
+   "strand": "+",
+   "taxid": "1735"
+  },
+  {
+   "accession": "PQ236670.1",
+   "isolate_group": "Holdemanella biformis|C4-N-0s-49",
+   "label": "Holdemanella biformis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a6c4b7ec52dbd4ca8afea4367674e2c",
+   "strain_parsed": "C4-N-0s-49",
+   "strand": "+",
+   "taxid": "1735"
+  },
+  {
+   "accession": "MT903126.1",
+   "isolate_group": "Holdemanella biformis|13-RY-D5-38",
+   "label": "Holdemanella biformis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "efac8e4b3f5799e491dbfb88eb9a3d7c",
+   "strain_parsed": "13-RY-D5-38",
+   "strand": "+",
+   "taxid": "1735"
+  },
+  {
+   "accession": "LC515609.1",
+   "isolate_group": "Holdemanella biformis|LC515609.1",
+   "label": "Holdemanella biformis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5431f4b6b30fcf3615d937cad6f6729d",
+   "strain_parsed": null,
+   "taxid": "1735"
+  },
+  {
+   "accession": "NR_044731.2",
+   "isolate_group": "Holdemanella biformis|DSM 3989",
+   "label": "Holdemanella biformis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a71f1368da73d8d691067f64e19eb520",
+   "strain_parsed": "DSM 3989",
+   "strand": "+",
+   "taxid": "1735"
+  },
+  {
+   "accession": "M59230.2",
+   "isolate_group": "Holdemanella biformis|M59230.2",
+   "label": "Holdemanella biformis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a71f1368da73d8d691067f64e19eb520",
+   "strain_parsed": null,
+   "taxid": "1735"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1735.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1735",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

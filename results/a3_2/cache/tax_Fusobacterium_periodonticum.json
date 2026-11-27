@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.712952
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Fusobacterium periodonticum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "860"
+   ],
+   "term": "Fusobacterium periodonticum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Fusobacteriati; Fusobacteriota; Fusobacteriia; Fusobacteriales; Fusobacteriaceae; Fusobacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Fusobacteriati",
+    "rank": "kingdom",
+    "taxid": "3384189"
+   },
+   {
+    "name": "Fusobacteriota",
+    "rank": "phylum",
+    "taxid": "32066"
+   },
+   {
+    "name": "Fusobacteriia",
+    "rank": "class",
+    "taxid": "203490"
+   },
+   {
+    "name": "Fusobacteriales",
+    "rank": "order",
+    "taxid": "203491"
+   },
+   {
+    "name": "Fusobacteriaceae",
+    "rank": "family",
+    "taxid": "203492"
+   },
+   {
+    "name": "Fusobacterium",
+    "rank": "genus",
+    "taxid": "848"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "Fusibacterium periodonticum"
+   ],
+   "Name": [
+    "Fusobacterium periodonticum Slots et al. 1984",
+    "ATCC 33693",
+    "ATCC:33693",
+    "CCUG 14345",
+    "CCUG:14345",
+    "DSM 19545",
+    "DSM:19545",
+    "JCM 12991",
+    "JCM:12991",
+    "personal::EK1-15",
+    "strain EK1-15"
+   ]
+  },
+  "parent_taxid": "848",
+  "rank": "species",
+  "scientific_name": "Fusobacterium periodonticum",
+  "taxid": "860"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "860"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

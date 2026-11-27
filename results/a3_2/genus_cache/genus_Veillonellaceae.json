@@ -1,0 +1,35 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "class": "Negativicutes",
+   "division": "Bacteria",
+   "order": "Veillonellales",
+   "phylum": "Bacillota",
+   "rank": "family",
+   "scientific_name": "Veillonellaceae",
+   "taxid": "31977"
+  }
+ ],
+ "family": null,
+ "genus": "Veillonellaceae",
+ "n_prokaryotic_candidates": 1,
+ "note": "resolved to rank family, not genus - no genus standing",
+ "order": null,
+ "phylum": null,
+ "rank": "family",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Veillonellaceae",
+ "superseded": {
+  "family": null,
+  "note": "resolved to rank family, not genus",
+  "phylum": "Bacillota",
+  "rank": "family",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "31977"
+ },
+ "taxid": "31977"
+}

@@ -1,0 +1,93 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.555426
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Oribacterium sinus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "237576"
+   ],
+   "term": "Oribacterium sinus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Oribacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Oribacterium",
+    "rank": "genus",
+    "taxid": "265975"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Lachnospiraceae bacterium AIP 354.02"
+   ],
+   "Name": [
+    "Oribacterium sinus Carlier et al. 2004",
+    "CCUG 48084",
+    "CCUG:48084",
+    "CIP 107991",
+    "CIP:107991",
+    "DSM 17245",
+    "DSM:17245",
+    "personal::AIP 354.02",
+    "strain AIP 354.02"
+   ]
+  },
+  "parent_taxid": "265975",
+  "rank": "species",
+  "scientific_name": "Oribacterium sinus",
+  "taxid": "237576"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "237576"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

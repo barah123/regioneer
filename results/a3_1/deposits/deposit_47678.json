@@ -1,0 +1,788 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bacteroides caccae",
+ "n_declared": 38,
+ "n_failed_batches": 0,
+ "n_fetched": 38,
+ "n_listed": 38,
+ "n_pdb_excluded": 0,
+ "n_seq": 38,
+ "n_seq_passing_6_4_evaluated_dimensions": 35,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 37,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Bacteroides caccae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ557363.1",
+   "isolate_group": "Bacteroides caccae|32459",
+   "label": "Bacteroides caccae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7117af57c8a9b26043d44215bf7161c8",
+   "strain_parsed": "32459",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV954609.1",
+   "isolate_group": "Bacteroides caccae|27957",
+   "label": "Bacteroides caccae",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d9ba15b675f1e06af6746a76e6f4f3a",
+   "strain_parsed": "27957",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV954253.1",
+   "isolate_group": "Bacteroides caccae|28221",
+   "label": "Bacteroides caccae",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d6c73938091843b03fd0a4fa013cf71",
+   "strain_parsed": "28221",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV954132.1",
+   "isolate_group": "Bacteroides caccae|28091",
+   "label": "Bacteroides caccae",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f7cd0e679adadf9fa0e6fed676f04f0",
+   "strain_parsed": "28091",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV954131.1",
+   "isolate_group": "Bacteroides caccae|28090",
+   "label": "Bacteroides caccae",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fef783cef78f87c1cd51bdd7e704763",
+   "strain_parsed": "28090",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV954105.1",
+   "isolate_group": "Bacteroides caccae|28007",
+   "label": "Bacteroides caccae",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac1ed04a768d410fa28ea5bf28064c89",
+   "strain_parsed": "28007",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV954104.1",
+   "isolate_group": "Bacteroides caccae|28006",
+   "label": "Bacteroides caccae",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "83e06f704b78ef32b350559b69a65987",
+   "strain_parsed": "28006",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV954059.1",
+   "isolate_group": "Bacteroides caccae|27836",
+   "label": "Bacteroides caccae",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3b08599aee73ad093197b54e900e805",
+   "strain_parsed": "27836",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV953791.1",
+   "isolate_group": "Bacteroides caccae|27547",
+   "label": "Bacteroides caccae",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6813d7d252484e8b1b85088bd6f3519b",
+   "strain_parsed": "27547",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV953758.1",
+   "isolate_group": "Bacteroides caccae|27511",
+   "label": "Bacteroides caccae",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ef16064204b422eee44f66f906d250f",
+   "strain_parsed": "27511",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PV276726.1",
+   "isolate_group": "Bacteroides caccae|27336",
+   "label": "Bacteroides caccae",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "204668bd23e5600108f4d71fbe910a8e",
+   "strain_parsed": "27336",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PP978099.1",
+   "isolate_group": "Bacteroides caccae|CLA-SR-H005",
+   "label": "Bacteroides caccae",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "144038e6209ee20271c91511db57e836",
+   "strain_parsed": "CLA-SR-H005",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PP978073.1",
+   "isolate_group": "Bacteroides caccae|CLA-KB-H116",
+   "label": "Bacteroides caccae",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45dc927f5b730670a37374d5a3f0a888",
+   "strain_parsed": "CLA-KB-H116",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PQ222777.1",
+   "isolate_group": "Bacteroides caccae|D17-N-17-17",
+   "label": "Bacteroides caccae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8ecacdd1ad17941ef6041658045db29",
+   "strain_parsed": "D17-N-17-17",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PQ222776.1",
+   "isolate_group": "Bacteroides caccae|D17-N-12-32",
+   "label": "Bacteroides caccae",
+   "length": 1219,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1219,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb77c306d453e9c95c65c2bc86af8e14",
+   "strain_parsed": "D17-N-12-32",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PQ222775.1",
+   "isolate_group": "Bacteroides caccae|D17-N-0-13",
+   "label": "Bacteroides caccae",
+   "length": 1219,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1219,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb77c306d453e9c95c65c2bc86af8e14",
+   "strain_parsed": "D17-N-0-13",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PQ222774.1",
+   "isolate_group": "Bacteroides caccae|D17-N-20-24",
+   "label": "Bacteroides caccae",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "72f81a6a0e37c3c7370d8bf57b43fcf0",
+   "strain_parsed": "D17-N-20-24",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PQ222546.1",
+   "isolate_group": "Bacteroides caccae|D14-N-2-40",
+   "label": "Bacteroides caccae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "543e179b05cae5b4c96de718e0184829",
+   "strain_parsed": "D14-N-2-40",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PQ222545.1",
+   "isolate_group": "Bacteroides caccae|D14-N-0-13",
+   "label": "Bacteroides caccae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7117af57c8a9b26043d44215bf7161c8",
+   "strain_parsed": "D14-N-0-13",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "PP512793.1",
+   "isolate_group": "Bacteroides caccae|14-1222",
+   "label": "Bacteroides caccae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ead8573f788772674f1aebed8d9c8d43",
+   "strain_parsed": "14-1222",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945920.1",
+   "isolate_group": "Bacteroides caccae|V4831",
+   "label": "Bacteroides caccae",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea5d75a40115283eaaf99e68d684c3c4",
+   "strain_parsed": "V4831",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945919.1",
+   "isolate_group": "Bacteroides caccae|V4826",
+   "label": "Bacteroides caccae",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36e06ceb362e01c9bab23fa1a0f8bc3c",
+   "strain_parsed": "V4826",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945886.1",
+   "isolate_group": "Bacteroides caccae|V4815",
+   "label": "Bacteroides caccae",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "40cd759f6a282943fcf148430ef29a10",
+   "strain_parsed": "V4815",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945859.1",
+   "isolate_group": "Bacteroides caccae|V4745",
+   "label": "Bacteroides caccae",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f2e61544dd0d97db9dd52281ada40ee",
+   "strain_parsed": "V4745",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945847.1",
+   "isolate_group": "Bacteroides caccae|V4741",
+   "label": "Bacteroides caccae",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a3b59e1dd86313cc34bb6c1b2088641",
+   "strain_parsed": "V4741",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945846.1",
+   "isolate_group": "Bacteroides caccae|V4740",
+   "label": "Bacteroides caccae",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c393a6ebe1710af41a6351528c1931f",
+   "strain_parsed": "V4740",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945845.1",
+   "isolate_group": "Bacteroides caccae|V4739",
+   "label": "Bacteroides caccae",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49d8cd4e69b17318c684de484296e9be",
+   "strain_parsed": "V4739",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OR945817.1",
+   "isolate_group": "Bacteroides caccae|V4689",
+   "label": "Bacteroides caccae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8ead063c4ab89a854f0b6f563acc11f",
+   "strain_parsed": "V4689",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "OP512560.1",
+   "isolate_group": "Bacteroides caccae|CLD22004",
+   "label": "Bacteroides caccae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fea130348b363c4ababb4d5d7017a2fd",
+   "strain_parsed": "CLD22004",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "MW126765.1",
+   "isolate_group": "Bacteroides caccae|10779",
+   "label": "Bacteroides caccae",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c58c4a3e1fc8cdfbae8c6335519ad61",
+   "strain_parsed": "10779",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "MT902963.1",
+   "isolate_group": "Bacteroides caccae|9-P-D5-96",
+   "label": "Bacteroides caccae",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c37c53bd96162eb1931c0d82745f18d3",
+   "strain_parsed": "9-P-D5-96",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "MT539041.1",
+   "isolate_group": "Bacteroides caccae|8704",
+   "label": "Bacteroides caccae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7969f82483e4507eaef79186b933aceb",
+   "strain_parsed": "8704",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "MN326670.1",
+   "isolate_group": "Bacteroides caccae|ATCC 43185",
+   "label": "Bacteroides caccae",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e972f6e28ca83efc80a6dd216b57bf0f",
+   "strain_parsed": "ATCC 43185",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "MK743932.1",
+   "isolate_group": "Bacteroides caccae|DM-BC2",
+   "label": "Bacteroides caccae",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e471ace896b57c34191321a8b6f0a5d",
+   "strain_parsed": "DM-BC2",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "NR_112932.1",
+   "isolate_group": "Bacteroides caccae|JCM 9498",
+   "label": "Bacteroides caccae",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bb4ab73f35c9e686f2ec071085725b8",
+   "strain_parsed": "JCM 9498",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "NR_026242.1",
+   "isolate_group": "Bacteroides caccae|ATCC 43185",
+   "label": "Bacteroides caccae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe01b1c5d93f672f978c005f53711577",
+   "strain_parsed": "ATCC 43185",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "MH282438.1",
+   "isolate_group": "Bacteroides caccae|6A29",
+   "label": "Bacteroides caccae",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0695381bd97613eeda149e274dcf975e",
+   "strain_parsed": "6A29",
+   "strand": "+",
+   "taxid": "47678"
+  },
+  {
+   "accession": "AB510697.1",
+   "isolate_group": "Bacteroides caccae|AB510697.1",
+   "label": "Bacteroides caccae",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0bb4ab73f35c9e686f2ec071085725b8",
+   "strain_parsed": null,
+   "taxid": "47678"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_47678.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "47678",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

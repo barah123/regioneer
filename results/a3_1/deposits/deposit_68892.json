@@ -1,0 +1,887 @@
+{
+ "habitats": "adult_gut;infant_gut;oral;skin",
+ "label": "Streptococcus infantis",
+ "n_declared": 43,
+ "n_failed_batches": 0,
+ "n_fetched": 43,
+ "n_listed": 43,
+ "n_pdb_excluded": 0,
+ "n_seq": 43,
+ "n_seq_passing_6_4_evaluated_dimensions": 40,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 41,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Streptococcus infantis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX419694.1",
+   "isolate_group": "Streptococcus infantis|30090",
+   "label": "Streptococcus infantis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e036afbb6e3c84c0f54413ac668bb41",
+   "strain_parsed": "30090",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "PV270707.1",
+   "isolate_group": "Streptococcus infantis|26430",
+   "label": "Streptococcus infantis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a801c65b8548bc0809b65a0d8d819db9",
+   "strain_parsed": "26430",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "PV270668.1",
+   "isolate_group": "Streptococcus infantis|26377",
+   "label": "Streptococcus infantis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31adfd5d4446073d53417749a87d779e",
+   "strain_parsed": "26377",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "PQ779423.1",
+   "isolate_group": "Streptococcus infantis|25780",
+   "label": "Streptococcus infantis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f912372705b252524f03b31ea96f5d2",
+   "strain_parsed": "25780",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "PQ222922.1",
+   "isolate_group": "Streptococcus infantis|D2-A-0-12",
+   "label": "Streptococcus infantis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7995274fb4e5cff229c64eca6e027096",
+   "strain_parsed": "D2-A-0-12",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "PP564896.1",
+   "isolate_group": "Streptococcus infantis|PKU608",
+   "label": "Streptococcus infantis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ede1dbab59a9e7efb859536c08b8098",
+   "strain_parsed": "PKU608",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "OR501323.1",
+   "isolate_group": "Streptococcus infantis|V107",
+   "label": "Streptococcus infantis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8806dfd6fc2b7cd8db7ab07b1708465",
+   "strain_parsed": "V107",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "OQ713695.1",
+   "isolate_group": "Streptococcus infantis|BM16",
+   "label": "Streptococcus infantis",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6608b90cc9a7bd5211c4b575b6cd9176",
+   "strain_parsed": "BM16",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "OP045595.1",
+   "isolate_group": "Streptococcus infantis|ECMIU4",
+   "label": "Streptococcus infantis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2a782186755b15ce83b546b715f6de0",
+   "strain_parsed": "ECMIU4",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "OM679325.1",
+   "isolate_group": "Streptococcus infantis|TMPC 20532",
+   "label": "Streptococcus infantis",
+   "length": 1233,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1233,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82237e179d79ace256429fc99aecc239",
+   "strain_parsed": "TMPC 20532",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "OM265418.1",
+   "isolate_group": "Streptococcus infantis|TMPC 20252",
+   "label": "Streptococcus infantis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93eb50d91efb8a3336f95fa2bb75e98c",
+   "strain_parsed": "TMPC 20252",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "OM265416.1",
+   "isolate_group": "Streptococcus infantis|TMPC 20211",
+   "label": "Streptococcus infantis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49090b30a41b637b8dfdd61514375066",
+   "strain_parsed": "TMPC 20211",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MW548692.1",
+   "isolate_group": "Streptococcus infantis|KCOM 3604 (=ChDC ETd5)",
+   "label": "Streptococcus infantis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e24e353ecae552ff7fbb225982ee918",
+   "strain_parsed": "KCOM 3604 (=ChDC ETd5)",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MW548664.1",
+   "isolate_group": "Streptococcus infantis|KCOM 3599 (=ChDC EPg3)",
+   "label": "Streptococcus infantis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb9d3bd8f0514cbb39f515147237a328",
+   "strain_parsed": "KCOM 3599 (=ChDC EPg3)",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MW454135.1",
+   "isolate_group": "Streptococcus infantis|SDCM 4801",
+   "label": "Streptococcus infantis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "119b1a52192eacf9015076d303df4d6c",
+   "strain_parsed": "SDCM 4801",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT535870.1",
+   "isolate_group": "Streptococcus infantis|PL427",
+   "label": "Streptococcus infantis",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad365159efc581ea4e4ef7da6cc29db8",
+   "strain_parsed": "PL427",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT807702.1",
+   "isolate_group": "Streptococcus infantis|56.4T",
+   "label": "Streptococcus infantis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89c49b40c8e86ada70ccc4d1c1d62c1b",
+   "strain_parsed": "56.4T",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT807608.1",
+   "isolate_group": "Streptococcus infantis|21.1T",
+   "label": "Streptococcus infantis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbd65556cc9118ec16eac6edd2e7bf83",
+   "strain_parsed": "21.1T",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT807455.1",
+   "isolate_group": "Streptococcus infantis|442.4",
+   "label": "Streptococcus infantis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46087cb15e1f309d38df4fd099a7773d",
+   "strain_parsed": "442.4",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT807407.1",
+   "isolate_group": "Streptococcus infantis|412.1",
+   "label": "Streptococcus infantis",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e669289d76d29538f6d9d3df6181e5c",
+   "strain_parsed": "412.1",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MK330531.1",
+   "isolate_group": "Streptococcus infantis|3800_09",
+   "label": "Streptococcus infantis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e067840a312358e4df7fa8a178b26045",
+   "strain_parsed": "3800_09",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT789176.1",
+   "isolate_group": "Streptococcus infantis|IN_882",
+   "label": "Streptococcus infantis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1234ad878a149c3ee6b896073b613c56",
+   "strain_parsed": "IN_882",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT626073.1",
+   "isolate_group": "Streptococcus infantis|1795",
+   "label": "Streptococcus infantis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc63a2588fdb2350091cde9cf040f5ef",
+   "strain_parsed": "1795",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT544621.1",
+   "isolate_group": "Streptococcus infantis|4032",
+   "label": "Streptococcus infantis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76ecf7ca14107cd8950e57424b46d4cf",
+   "strain_parsed": "4032",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT512132.1",
+   "isolate_group": "Streptococcus infantis|5033",
+   "label": "Streptococcus infantis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ca11af495bfb7a3529909d48e061929",
+   "strain_parsed": "5033",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT512092.1",
+   "isolate_group": "Streptococcus infantis|4980",
+   "label": "Streptococcus infantis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6966f757a581ed7c6393a80c7f9964db",
+   "strain_parsed": "4980",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT498469.1",
+   "isolate_group": "Streptococcus infantis|KCOM 2332 (= ChDC PV-F29)",
+   "label": "Streptococcus infantis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2e6a5dc53517005cbd062aa659d4ebb",
+   "strain_parsed": "KCOM 2332 (= ChDC PV-F29)",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT482687.1",
+   "isolate_group": "Streptococcus infantis|KCOM 2296 (= ChDC F54)",
+   "label": "Streptococcus infantis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f7be7defaed315b6ec9bca1abea48ea",
+   "strain_parsed": "KCOM 2296 (= ChDC F54)",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT275670.1",
+   "isolate_group": "Streptococcus infantis|KCOM 1711 (= ChDC B424)",
+   "label": "Streptococcus infantis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9b447a4c6820d1efeeb63aec5ce7a89",
+   "strain_parsed": "KCOM 1711 (= ChDC B424)",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MT275669.1",
+   "isolate_group": "Streptococcus infantis|KCOM 1710 (= ChDC B423)",
+   "label": "Streptococcus infantis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bb2913b72bf3fc89aa5506be898fa06",
+   "strain_parsed": "KCOM 1710 (= ChDC B423)",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "MN577304.1",
+   "isolate_group": "Streptococcus infantis|LPB0309",
+   "label": "Streptococcus infantis",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e9baa6474e2cd82533a35045d25690c",
+   "strain_parsed": "LPB0309",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "NR_116206.1",
+   "isolate_group": "Streptococcus infantis|CCUG 39817",
+   "label": "Streptococcus infantis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "30bc0478d28d83225a8f630e998ca0f3",
+   "strain_parsed": "CCUG 39817",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "NR_112026.1",
+   "isolate_group": "Streptococcus infantis|GTC 849",
+   "label": "Streptococcus infantis",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4101221b397379bee6728f3a37d7f3c",
+   "strain_parsed": "GTC 849",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "NR_042928.1",
+   "isolate_group": "Streptococcus infantis|NR_042928.1",
+   "label": "Streptococcus infantis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "97976e2ef9113ab2ea26bbfd277fa06d",
+   "strain_parsed": null,
+   "taxid": "68892"
+  },
+  {
+   "accession": "KY218827.1",
+   "isolate_group": "Streptococcus infantis|IF5SW-B3",
+   "label": "Streptococcus infantis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6697b19ddc3e3e550cb503d0d8a7d55",
+   "strain_parsed": "IF5SW-B3",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "LC096227.1",
+   "isolate_group": "Streptococcus infantis|LC096227.1",
+   "label": "Streptococcus infantis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bdb01a84872e3cc5d6410c28b5105a63",
+   "strain_parsed": null,
+   "taxid": "68892"
+  },
+  {
+   "accession": "KC817230.1",
+   "isolate_group": "Streptococcus infantis|C592",
+   "label": "Streptococcus infantis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7135a44ebc1430c19f0bc99cd1711b9b",
+   "strain_parsed": "C592",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "KC589354.1",
+   "isolate_group": "Streptococcus infantis|ChDC B194",
+   "label": "Streptococcus infantis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad182b1d74b18aa5eba42fe9a97dd01a",
+   "strain_parsed": "ChDC B194",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "EU156759.1",
+   "isolate_group": "Streptococcus infantis|CCUG 39817",
+   "label": "Streptococcus infantis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "30bc0478d28d83225a8f630e998ca0f3",
+   "strain_parsed": "CCUG 39817",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "GU561389.1",
+   "isolate_group": "Streptococcus infantis|TTO2B",
+   "label": "Streptococcus infantis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29a5ea3735361356584f6bea05d21ced",
+   "strain_parsed": "TTO2B",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "GU561388.1",
+   "isolate_group": "Streptococcus infantis|TonEJ5",
+   "label": "Streptococcus infantis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bd6983a69f1509d3ede2d88c487c2a3",
+   "strain_parsed": "TonEJ5",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "FJ823146.1",
+   "isolate_group": "Streptococcus infantis|ToTI",
+   "label": "Streptococcus infantis",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2bfb33f367f5919523e0949ca048476",
+   "strain_parsed": "ToTI",
+   "strand": "+",
+   "taxid": "68892"
+  },
+  {
+   "accession": "GU907520.1",
+   "isolate_group": "Streptococcus infantis|C50",
+   "label": "Streptococcus infantis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82c003b700b7fb1f4951c294e30bb6bf",
+   "strain_parsed": "C50",
+   "strand": "+",
+   "taxid": "68892"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_68892.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "68892",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

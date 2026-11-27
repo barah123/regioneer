@@ -1,0 +1,108 @@
+{
+ "habitats": "oral",
+ "label": "Haemophilus paraphrohaemolyticus",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 2,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Pseudohaemophilus paraphrohaemolyticus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_044753.1",
+   "isolate_group": "Haemophilus paraphrohaemolyticus|NR_044753.1",
+   "label": "Haemophilus paraphrohaemolyticus",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0745be1405e0037f8dcbb8c0b09a9ce5",
+   "strain_parsed": null,
+   "taxid": "736"
+  },
+  {
+   "accession": "NR_118142.1",
+   "isolate_group": "Haemophilus paraphrohaemolyticus|NCTC 10670",
+   "label": "Haemophilus paraphrohaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "762ec42c4a905398e55f63efb7240ed0",
+   "strain_parsed": "NCTC 10670",
+   "strand": "+",
+   "taxid": "736"
+  },
+  {
+   "accession": "M75076.1",
+   "isolate_group": "Haemophilus paraphrohaemolyticus|NCTC 10670",
+   "label": "Haemophilus paraphrohaemolyticus",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0745be1405e0037f8dcbb8c0b09a9ce5",
+   "strain_parsed": "NCTC 10670",
+   "strand": "+",
+   "taxid": "736"
+  },
+  {
+   "accession": "JF506640.1",
+   "isolate_group": "Haemophilus paraphrohaemolyticus|NCTC 10670",
+   "label": "Haemophilus paraphrohaemolyticus",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "762ec42c4a905398e55f63efb7240ed0",
+   "strain_parsed": "NCTC 10670",
+   "strand": "+",
+   "taxid": "736"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_736.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "736",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

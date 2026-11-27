@@ -1,0 +1,88 @@
+{
+ "habitats": "adult_gut",
+ "label": "Enterocloster asparagiformis",
+ "n_declared": 3,
+ "n_failed_batches": 0,
+ "n_fetched": 3,
+ "n_listed": 3,
+ "n_pdb_excluded": 0,
+ "n_seq": 3,
+ "n_seq_passing_6_4_evaluated_dimensions": 1,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Enterocloster asparagiformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP280819.1",
+   "isolate_group": "Enterocloster asparagiformis|PP280819.1",
+   "label": "Enterocloster asparagiformis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9f3b4578fa992aeab7339d1f23a4d24c",
+   "strain_parsed": null,
+   "taxid": "333367"
+  },
+  {
+   "accession": "PQ225846.1",
+   "isolate_group": "Enterocloster asparagiformis|C2-BN-8-61",
+   "label": "Enterocloster asparagiformis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9599875cb5e8d9ac82391c0bde09def",
+   "strain_parsed": "C2-BN-8-61",
+   "strand": "+",
+   "taxid": "333367"
+  },
+  {
+   "accession": "NR_042200.1",
+   "isolate_group": "Enterocloster asparagiformis|N6",
+   "label": "Enterocloster asparagiformis",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b03459a18b515290ac0413d692ffa320",
+   "strain_parsed": "N6",
+   "strand": "+",
+   "taxid": "333367"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_333367.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "333367",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

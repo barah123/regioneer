@@ -1,0 +1,86 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "vaginal_PROVISIONAL",
+   0.3125
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Ureaplasma parvum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "134821"
+   ],
+   "term": "Ureaplasma parvum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Mycoplasmatota; Mycoplasmoidales; Mycoplasmoidaceae; Ureaplasma",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Mycoplasmatota",
+    "rank": "phylum",
+    "taxid": "544448"
+   },
+   {
+    "name": "Mycoplasmoidales",
+    "rank": "order",
+    "taxid": "2790996"
+   },
+   {
+    "name": "Mycoplasmoidaceae",
+    "rank": "family",
+    "taxid": "2790998"
+   },
+   {
+    "name": "Ureaplasma",
+    "rank": "genus",
+    "taxid": "2129"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Ureaplasma parvum Robertson et al. 2002",
+    "ATCC 27815",
+    "ATCC:27815",
+    "NCTC 11736",
+    "NCTC:11736",
+    "personal::27",
+    "strain 27"
+   ],
+   "Synonym": [
+    "Ureaplasma urealyticum biovar 1"
+   ]
+  },
+  "parent_taxid": "2129",
+  "rank": "species",
+  "scientific_name": "Ureaplasma parvum",
+  "taxid": "134821"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "134821"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

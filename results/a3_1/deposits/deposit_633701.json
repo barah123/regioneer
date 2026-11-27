@@ -1,0 +1,127 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella saccharolytica",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Hoylesella saccharolytica",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_116832.1",
+   "isolate_group": "Prevotella saccharolytica|D033B-12-2",
+   "label": "Prevotella saccharolytica",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b68c55fc920515962bd78207b12b008",
+   "strain_parsed": "D033B-12-2",
+   "strand": "+",
+   "taxid": "633701"
+  },
+  {
+   "accession": "NR_113320.1",
+   "isolate_group": "Prevotella saccharolytica|NR_113320.1",
+   "label": "Prevotella saccharolytica",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9688d65c786aa7c46980cfc0dcbfb76b",
+   "strain_parsed": null,
+   "taxid": "633701"
+  },
+  {
+   "accession": "AB616135.1",
+   "isolate_group": "Prevotella saccharolytica|AB616135.1",
+   "label": "Prevotella saccharolytica",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9688d65c786aa7c46980cfc0dcbfb76b",
+   "strain_parsed": null,
+   "taxid": "633701"
+  },
+  {
+   "accession": "FJ825150.1",
+   "isolate_group": "Prevotella saccharolytica|D080A-01",
+   "label": "Prevotella saccharolytica",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93d07a4c9321cadecb74c1c54c12fc8a",
+   "strain_parsed": "D080A-01",
+   "strand": "+",
+   "taxid": "633701"
+  },
+  {
+   "accession": "FJ825149.1",
+   "isolate_group": "Prevotella saccharolytica|D033B-12-2",
+   "label": "Prevotella saccharolytica",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b68c55fc920515962bd78207b12b008",
+   "strain_parsed": "D033B-12-2",
+   "strand": "+",
+   "taxid": "633701"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_633701.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "633701",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

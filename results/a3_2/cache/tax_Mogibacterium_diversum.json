@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.112017
+  ],
+  [
+   "oral",
+   0.478413
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Mogibacterium diversum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "114527"
+   ],
+   "term": "Mogibacterium diversum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Anaerovoracaceae; Mogibacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Anaerovoracaceae",
+    "rank": "family",
+    "taxid": "543314"
+   },
+   {
+    "name": "Mogibacterium",
+    "rank": "genus",
+    "taxid": "86331"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Mogibacterium diversum Nakazawa et al. 2002",
+    "ATCC 700923",
+    "ATCC:700923",
+    "CCUG 47132",
+    "CCUG:47132",
+    "JCM 11205",
+    "JCM:11205",
+    "personal::HM-7",
+    "strain HM-7"
+   ]
+  },
+  "parent_taxid": "86331",
+  "rank": "species",
+  "scientific_name": "Mogibacterium diversum",
+  "taxid": "114527"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "114527"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

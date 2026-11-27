@@ -1,0 +1,120 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.602636
+  ],
+  [
+   "infant_gut",
+   0.480788
+  ],
+  [
+   "oral",
+   0.749125
+  ],
+  [
+   "skin",
+   0.248016
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus parasanguinis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1318"
+   ],
+   "term": "Streptococcus parasanguinis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus; Streptococcus parasanguinis group",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   },
+   {
+    "name": "Streptococcus parasanguinis group",
+    "rank": "species group",
+    "taxid": "3706788"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus parasanguinis corrig. Whiley et al. 1990",
+    "Streptococcus parasanguis Whiley et al. 1990",
+    "ATCC 15912",
+    "ATCC:15912",
+    "BCCM/LMG:14537",
+    "CCUG 30417",
+    "CCUG:30417",
+    "CIP 13046",
+    "CIP:13046",
+    "DSM 6778",
+    "DSM:6778",
+    "KCTC 15406",
+    "KCTC:15406",
+    "LMG 14537",
+    "LMG:14537",
+    "NCTC 12854",
+    "NCTC:12854",
+    "personal::55898",
+    "strain 55898"
+   ],
+   "Synonym": [
+    "Streptococcus parasanguis"
+   ]
+  },
+  "parent_taxid": "3706788",
+  "rank": "species",
+  "scientific_name": "Streptococcus parasanguinis",
+  "taxid": "1318"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1318"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,148 @@
+{
+ "habitats": "oral",
+ "label": "Kingella oralis",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 2,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Kingella oralis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW527143.1",
+   "isolate_group": "Kingella oralis|KCOM 3535 (=JS447)",
+   "label": "Kingella oralis",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "086fbecae9dc5a6cea53f25e2764b0a1",
+   "strain_parsed": "KCOM 3535 (=JS447)",
+   "strand": "+",
+   "taxid": "505"
+  },
+  {
+   "accession": "NR_025891.1",
+   "isolate_group": "Kingella oralis|UB-38",
+   "label": "Kingella oralis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdaf02e4dc9150174dbebcf26c36016f",
+   "strain_parsed": "UB-38",
+   "strand": "+",
+   "taxid": "505"
+  },
+  {
+   "accession": "KM225757.1",
+   "isolate_group": "Kingella oralis|S6",
+   "label": "Kingella oralis",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60ed5705271498d807c43e5b2eb783fb",
+   "strain_parsed": "S6",
+   "strand": "+",
+   "taxid": "505"
+  },
+  {
+   "accession": "FJ823141.1",
+   "isolate_group": "Kingella oralis|TeTP",
+   "label": "Kingella oralis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb1252bfa569306d5c9844f582ea53e7",
+   "strain_parsed": "TeTP",
+   "strand": "+",
+   "taxid": "505"
+  },
+  {
+   "accession": "GU561427.1",
+   "isolate_group": "Kingella oralis|GEJ13i",
+   "label": "Kingella oralis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e60076d44f7eaa410112f41796fe8df",
+   "strain_parsed": "GEJ13i",
+   "strand": "+",
+   "taxid": "505"
+  },
+  {
+   "accession": "L06164.1",
+   "isolate_group": "Kingella oralis|L06164.1",
+   "label": "Kingella oralis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bdaf02e4dc9150174dbebcf26c36016f",
+   "strain_parsed": null,
+   "taxid": "505"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_505.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "505",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

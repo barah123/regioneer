@@ -1,0 +1,90 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.46091
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Peptostreptococcus stomatis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "341694"
+   ],
+   "term": "Peptostreptococcus stomatis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Peptostreptococcaceae; Peptostreptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Peptostreptococcaceae",
+    "rank": "family",
+    "taxid": "186804"
+   },
+   {
+    "name": "Peptostreptococcus",
+    "rank": "genus",
+    "taxid": "1257"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Peptostreptococcus stomatis Downes and Wade 2006",
+    "CCUG 51858",
+    "CCUG:51858",
+    "DSM 17678",
+    "DSM:17678",
+    "JCM 15636",
+    "JCM:15636",
+    "personal::W2278",
+    "strain W2278"
+   ]
+  },
+  "parent_taxid": "1257",
+  "rank": "species",
+  "scientific_name": "Peptostreptococcus stomatis",
+  "taxid": "341694"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "341694"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

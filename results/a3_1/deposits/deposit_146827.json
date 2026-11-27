@@ -1,0 +1,189 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium simulans",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Corynebacterium simulans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ444094.1",
+   "isolate_group": "Corynebacterium simulans|4FB13",
+   "label": "Corynebacterium simulans",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a9f2fcab7b2a29d66726571f39987cc",
+   "strain_parsed": "4FB13",
+   "strand": "+",
+   "taxid": "146827"
+  },
+  {
+   "accession": "OR398756.1",
+   "isolate_group": "Corynebacterium simulans|F19",
+   "label": "Corynebacterium simulans",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6be7b03da5560b1d3a655fab2ebf67c",
+   "strain_parsed": "F19",
+   "strand": "+",
+   "taxid": "146827"
+  },
+  {
+   "accession": "OK271678.1",
+   "isolate_group": "Corynebacterium simulans|BA-H-1",
+   "label": "Corynebacterium simulans",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae1dca42502986cb6198b2f076e8aa11",
+   "strain_parsed": "BA-H-1",
+   "strand": "+",
+   "taxid": "146827"
+  },
+  {
+   "accession": "MH127780.1",
+   "isolate_group": "Corynebacterium simulans|EB328",
+   "label": "Corynebacterium simulans",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81f5247f609fdb10621ff80efad10707",
+   "strain_parsed": "EB328",
+   "strand": "+",
+   "taxid": "146827"
+  },
+  {
+   "accession": "NR_025309.1",
+   "isolate_group": "Corynebacterium simulans|UCL553",
+   "label": "Corynebacterium simulans",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0ebdcb71460cf62384e158b09acccbf",
+   "strain_parsed": "UCL553",
+   "strand": "+",
+   "taxid": "146827"
+  },
+  {
+   "accession": "FJ200390.1",
+   "isolate_group": "Corynebacterium simulans|3316BRRJ",
+   "label": "Corynebacterium simulans",
+   "length": 1335,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1335,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb62a372d35ed41ce2fe5da0cbd5badc",
+   "strain_parsed": "3316BRRJ",
+   "strand": "+",
+   "taxid": "146827"
+  },
+  {
+   "accession": "AF537604.1",
+   "isolate_group": "Corynebacterium simulans|00-0186",
+   "label": "Corynebacterium simulans",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f4feeff6b70b1cc16c0ef6d739e3c9d",
+   "strain_parsed": "00-0186",
+   "strand": "+",
+   "taxid": "146827"
+  },
+  {
+   "accession": "AF537603.1",
+   "isolate_group": "Corynebacterium simulans|81-0613",
+   "label": "Corynebacterium simulans",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "269f2434c057aa809a692392ec97456e",
+   "strain_parsed": "81-0613",
+   "strand": "+",
+   "taxid": "146827"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_146827.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "146827",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

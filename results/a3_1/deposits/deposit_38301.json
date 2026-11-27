@@ -1,0 +1,169 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium minutissimum",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 2,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Corynebacterium minutissimum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR617095.1",
+   "isolate_group": "Corynebacterium minutissimum|DKRE7",
+   "label": "Corynebacterium minutissimum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "78237d59d628d8b7c11e1c21eece8e55",
+   "strain_parsed": "DKRE7",
+   "strand": "+",
+   "taxid": "38301"
+  },
+  {
+   "accession": "MT071732.1",
+   "isolate_group": "Corynebacterium minutissimum|SN6(T)",
+   "label": "Corynebacterium minutissimum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1eeca8c22e664b24074a074ad3d6f2e0",
+   "strain_parsed": "SN6(T)",
+   "strand": "+",
+   "taxid": "38301"
+  },
+  {
+   "accession": "NR_119182.1",
+   "isolate_group": "Corynebacterium minutissimum|NCTC 10288",
+   "label": "Corynebacterium minutissimum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6111d525c7901b64e8c1f834054207e",
+   "strain_parsed": "NCTC 10288",
+   "strand": "+",
+   "taxid": "38301"
+  },
+  {
+   "accession": "NR_119139.1",
+   "isolate_group": "Corynebacterium minutissimum|NCTC 10288",
+   "label": "Corynebacterium minutissimum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f973286b477738a4c347a9bfbaa76826",
+   "strain_parsed": "NCTC 10288",
+   "strand": "+",
+   "taxid": "38301"
+  },
+  {
+   "accession": "NR_037124.1",
+   "isolate_group": "Corynebacterium minutissimum|NCTC 10288",
+   "label": "Corynebacterium minutissimum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8edd0609312518c08059f5260cea6f6c",
+   "strain_parsed": "NCTC 10288",
+   "strand": "+",
+   "taxid": "38301"
+  },
+  {
+   "accession": "MH021680.1",
+   "isolate_group": "Corynebacterium minutissimum|YU12C3 MCC 3151",
+   "label": "Corynebacterium minutissimum",
+   "length": 1247,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1247,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "53f07e50239e9854f020fa91b2131cca",
+   "strain_parsed": "YU12C3 MCC 3151",
+   "strand": "+",
+   "taxid": "38301"
+  },
+  {
+   "accession": "KF424706.1",
+   "isolate_group": "Corynebacterium minutissimum|XH209",
+   "label": "Corynebacterium minutissimum",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e7a4b939809938909b495e0bee199ad",
+   "strain_parsed": "XH209",
+   "strand": "+",
+   "taxid": "38301"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_38301.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "38301",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

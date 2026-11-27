@@ -1,0 +1,99 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.711785
+  ],
+  [
+   "skin",
+   0.180556
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Lautropia mirabilis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "47671"
+   ],
+   "term": "Lautropia mirabilis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Burkholderiales; Burkholderiaceae; Lautropia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Burkholderiales",
+    "rank": "order",
+    "taxid": "80840"
+   },
+   {
+    "name": "Burkholderiaceae",
+    "rank": "family",
+    "taxid": "119060"
+   },
+   {
+    "name": "Lautropia",
+    "rank": "genus",
+    "taxid": "47670"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Lautropia mirabilis Gerner-Smidt et al. 1995",
+    "ATCC 51599",
+    "ATCC:51599",
+    "CCUG 34794",
+    "CCUG:34794",
+    "CIP 106317",
+    "CIP:106317",
+    "DSM 11362",
+    "DSM:11362",
+    "NCTC 12852",
+    "NCTC:12852",
+    "personal::AB2188",
+    "strain AB2188",
+    "Algicoccus sp945876565"
+   ]
+  },
+  "parent_taxid": "47670",
+  "rank": "species",
+  "scientific_name": "Lautropia mirabilis",
+  "taxid": "47671"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "47671"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

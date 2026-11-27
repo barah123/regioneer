@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.848743
+  ],
+  [
+   "infant_gut",
+   0.198852
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Dorea longicatena",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "88431"
+   ],
+   "term": "Dorea longicatena"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Dorea",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Dorea",
+    "rank": "genus",
+    "taxid": "189330"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Eubacterium sp. III-35"
+   ],
+   "Name": [
+    "Dorea longicatena Taras et al. 2002",
+    "CCUG 45247",
+    "CCUG:45247",
+    "DSM 13814",
+    "DSM:13814",
+    "JCM 11232",
+    "JCM:11232",
+    "personal::111-35",
+    "strain 111-35"
+   ]
+  },
+  "parent_taxid": "189330",
+  "rank": "species",
+  "scientific_name": "Dorea longicatena",
+  "taxid": "88431"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "88431"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,623 @@
+{
+ "habitats": "oral",
+ "label": "Eikenella corrodens",
+ "n_declared": 30,
+ "n_failed_batches": 0,
+ "n_fetched": 30,
+ "n_listed": 30,
+ "n_pdb_excluded": 0,
+ "n_seq": 30,
+ "n_seq_passing_6_4_evaluated_dimensions": 21,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 24,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 6,
+ "ncbi_name": "Eikenella corrodens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ656480.1",
+   "isolate_group": "Eikenella corrodens|Ab. 247 BN",
+   "label": "Eikenella corrodens",
+   "length": 1293,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1293,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1d85d4990edf9a57a2f897d5e512ee3",
+   "strain_parsed": "Ab. 247 BN",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "OR501905.1",
+   "isolate_group": "Eikenella corrodens|ZB1984",
+   "label": "Eikenella corrodens",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac85c663b48bb09ee5122ae433b5e6a8",
+   "strain_parsed": "ZB1984",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "KU663108.1",
+   "isolate_group": "Eikenella corrodens|NML140207",
+   "label": "Eikenella corrodens",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9be413847abddb5ea3d8f827ce9bbb76",
+   "strain_parsed": "NML140207",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "KU663107.1",
+   "isolate_group": "Eikenella corrodens|NML130388",
+   "label": "Eikenella corrodens",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fbdb303320e5c8e547ac154e9871113",
+   "strain_parsed": "NML130388",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "KU663106.1",
+   "isolate_group": "Eikenella corrodens|NML120819",
+   "label": "Eikenella corrodens",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57a2d640e178f63247e4004d22002d0e",
+   "strain_parsed": "NML120819",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "KU663105.1",
+   "isolate_group": "Eikenella corrodens|NML04-0072",
+   "label": "Eikenella corrodens",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec98c3e82ed6784a049366203d0786b7",
+   "strain_parsed": "NML04-0072",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "KU663104.1",
+   "isolate_group": "Eikenella corrodens|NML01-0328",
+   "label": "Eikenella corrodens",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f14d218e9813d45aeadffa0b3b66e7f0",
+   "strain_parsed": "NML01-0328",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "KU663103.1",
+   "isolate_group": "Eikenella corrodens|NML01-0040",
+   "label": "Eikenella corrodens",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67309662243435cdc9761aff66cd1971",
+   "strain_parsed": "NML01-0040",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "MT605438.1",
+   "isolate_group": "Eikenella corrodens|KCOM 3444 (=JS412)",
+   "label": "Eikenella corrodens",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1389dd30036e5165fc81f27b822451b4",
+   "strain_parsed": "KCOM 3444 (=JS412)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "MT436766.1",
+   "isolate_group": "Eikenella corrodens|KCOM 3194 (=JS301)",
+   "label": "Eikenella corrodens",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d4ae5a55332eec499bd62327e1f9875",
+   "strain_parsed": "KCOM 3194 (=JS301)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "MT318574.1",
+   "isolate_group": "Eikenella corrodens|KCOM 3140 (=JS247)",
+   "label": "Eikenella corrodens",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e60a1119e7163ac95fcc4565679565c1",
+   "strain_parsed": "KCOM 3140 (=JS247)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "MT299733.1",
+   "isolate_group": "Eikenella corrodens|KCOM 3111 (=JS218)",
+   "label": "Eikenella corrodens",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea2b6277fcd007d0518c30053da651d8",
+   "strain_parsed": "KCOM 3111 (=JS218)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "MT299732.1",
+   "isolate_group": "Eikenella corrodens|KCOM 3110 (=JS217)",
+   "label": "Eikenella corrodens",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e822af200d965034d0b32eb221db4d69",
+   "strain_parsed": "KCOM 3110 (=JS217)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "MT280221.1",
+   "isolate_group": "Eikenella corrodens|KCOM 3094 (=JS201)",
+   "label": "Eikenella corrodens",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59062ff3ae1409512f625b0a76150cbd",
+   "strain_parsed": "KCOM 3094 (=JS201)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "MT271964.1",
+   "isolate_group": "Eikenella corrodens|KCOM 3064 (=JS182)",
+   "label": "Eikenella corrodens",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "383a1de8c9757b12fbe74f95b16d68e8",
+   "strain_parsed": "KCOM 3064 (=JS182)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "NR_118696.1",
+   "isolate_group": "Eikenella corrodens|ATCC 23834",
+   "label": "Eikenella corrodens",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce68358f803b0e74586750eb7f32e050",
+   "strain_parsed": "ATCC 23834",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "NR_104685.1",
+   "isolate_group": "Eikenella corrodens|JCM 12952",
+   "label": "Eikenella corrodens",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b029a177af0d60c5a04ad35d3768827",
+   "strain_parsed": "JCM 12952",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "LC383819.1",
+   "isolate_group": "Eikenella corrodens|LC383819.1",
+   "label": "Eikenella corrodens",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "46a7b917b73e06f0bd23190eb8ec9d08",
+   "strain_parsed": null,
+   "taxid": "539"
+  },
+  {
+   "accession": "LC383818.1",
+   "isolate_group": "Eikenella corrodens|LC383818.1",
+   "label": "Eikenella corrodens",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "22286ce63ec9b244f1d872629e3e05ed",
+   "strain_parsed": null,
+   "taxid": "539"
+  },
+  {
+   "accession": "LC383817.1",
+   "isolate_group": "Eikenella corrodens|LC383817.1",
+   "label": "Eikenella corrodens",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0bea6b4f9508b8b3574ba5da83cafe90",
+   "strain_parsed": null,
+   "taxid": "539"
+  },
+  {
+   "accession": "KF933769.1",
+   "isolate_group": "Eikenella corrodens|ChDC B230",
+   "label": "Eikenella corrodens",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd45ba6d09b934ed7a481af9ec343c5c",
+   "strain_parsed": "ChDC B230",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "AB525415.1",
+   "isolate_group": "Eikenella corrodens|AB525415.1",
+   "label": "Eikenella corrodens",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2b029a177af0d60c5a04ad35d3768827",
+   "strain_parsed": null,
+   "taxid": "539"
+  },
+  {
+   "accession": "JN713283.1",
+   "isolate_group": "Eikenella corrodens|JN713283.1",
+   "label": "Eikenella corrodens",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e8bf5ec12aa321d43d7254f006bad85b",
+   "strain_parsed": null,
+   "taxid": "539"
+  },
+  {
+   "accession": "GU561426.1",
+   "isolate_group": "Eikenella corrodens|GHG7",
+   "label": "Eikenella corrodens",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f3e40ced425bf2908d97d8893f3aa3e",
+   "strain_parsed": "GHG7",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "M22515.1",
+   "isolate_group": "Eikenella corrodens|FDC 1073)",
+   "label": "Eikenella corrodens",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ec5fe5ab352fff6ee2bfbfdc461392e",
+   "strain_parsed": "FDC 1073)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "M22514.1",
+   "isolate_group": "Eikenella corrodens|FDC 558)",
+   "label": "Eikenella corrodens",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9350edd8c7c280d7d1d145076b88c13",
+   "strain_parsed": "FDC 558)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "M22513.1",
+   "isolate_group": "Eikenella corrodens|FDC 373)",
+   "label": "Eikenella corrodens",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "68f518855824365c19e2c1c5b53f49f1",
+   "strain_parsed": "FDC 373)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "M22512.1",
+   "isolate_group": "Eikenella corrodens|ATCC 23834)",
+   "label": "Eikenella corrodens",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f80c6c279c1fc3a63dc39673a64bb146",
+   "strain_parsed": "ATCC 23834)",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "GQ422740.1",
+   "isolate_group": "Eikenella corrodens|Moore D25",
+   "label": "Eikenella corrodens",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81afce6f34da64705a72415efcfcb8ba",
+   "strain_parsed": "Moore D25",
+   "strand": "+",
+   "taxid": "539"
+  },
+  {
+   "accession": "AF320620.1",
+   "isolate_group": "Eikenella corrodens|AF320620.1",
+   "label": "Eikenella corrodens",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "43959a8e907d3035483f0c0a09e70448",
+   "strain_parsed": null,
+   "taxid": "539"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_539.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "539",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

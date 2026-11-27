@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.158124
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Allisonella histaminiformans",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Allisonella histaminiformans"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "209880"
+   ],
+   "reason": "",
+   "term": "Allisonella histaminiformans"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Veillonellales; Veillonellaceae; Dialister",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Veillonellales",
+    "rank": "order",
+    "taxid": "1843489"
+   },
+   {
+    "name": "Veillonellaceae",
+    "rank": "family",
+    "taxid": "31977"
+   },
+   {
+    "name": "Dialister",
+    "rank": "genus",
+    "taxid": "39948"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Dialister histaminiformans (Garner et al. 2003) Heng et al. 2025",
+    "ATCC BAA-610",
+    "ATCC:BAA-610",
+    "ATCC:BAA:610",
+    "CCUG 48567",
+    "CCUG:48567",
+    "DSM 15230",
+    "DSM:15230",
+    "personal::MR2",
+    "strain MR2"
+   ],
+   "Synonym": [
+    "Allisonella histaminiformans Garner et al. 2003"
+   ]
+  },
+  "parent_taxid": "39948",
+  "rank": "species",
+  "scientific_name": "Dialister histaminiformans",
+  "taxid": "209880"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "209880"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

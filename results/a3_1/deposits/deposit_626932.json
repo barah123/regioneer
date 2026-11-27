@@ -1,0 +1,147 @@
+{
+ "habitats": "adult_gut",
+ "label": "Alistipes indistinctus",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Alistipes indistinctus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977992.1",
+   "isolate_group": "Alistipes indistinctus|CLA-DW-H2",
+   "label": "Alistipes indistinctus",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b975e2295ed1a42221eeb8390a68ec43",
+   "strain_parsed": "CLA-DW-H2",
+   "strand": "+",
+   "taxid": "626932"
+  },
+  {
+   "accession": "ON329155.1",
+   "isolate_group": "Alistipes indistinctus|SW5",
+   "label": "Alistipes indistinctus",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5514bd43dece535aff5d2462d4579be7",
+   "strain_parsed": "SW5",
+   "strand": "+",
+   "taxid": "626932"
+  },
+  {
+   "accession": "MT902999.1",
+   "isolate_group": "Alistipes indistinctus|4GAM-DE-D20-49",
+   "label": "Alistipes indistinctus",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35e800abfb5eed47c924bf4ba9e9787e",
+   "strain_parsed": "4GAM-DE-D20-49",
+   "strand": "+",
+   "taxid": "626932"
+  },
+  {
+   "accession": "NR_112896.1",
+   "isolate_group": "Alistipes indistinctus|NR_112896.1",
+   "label": "Alistipes indistinctus",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cc5cc9bf5cd4dd54cb203c3e5673a795",
+   "strain_parsed": null,
+   "taxid": "626932"
+  },
+  {
+   "accession": "NR_113271.1",
+   "isolate_group": "Alistipes indistinctus|JCM 16068",
+   "label": "Alistipes indistinctus",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "586d9eb43f60f5b410a2fcaa7130c83c",
+   "strain_parsed": "JCM 16068",
+   "strand": "+",
+   "taxid": "626932"
+  },
+  {
+   "accession": "AB600999.1",
+   "isolate_group": "Alistipes indistinctus|AB600999.1",
+   "label": "Alistipes indistinctus",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "586d9eb43f60f5b410a2fcaa7130c83c",
+   "strain_parsed": null,
+   "taxid": "626932"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_626932.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "626932",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

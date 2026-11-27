@@ -1,0 +1,304 @@
+{
+ "habitats": "oral",
+ "label": "Actinomyces viscosus",
+ "n_declared": 14,
+ "n_failed_batches": 0,
+ "n_fetched": 14,
+ "n_listed": 14,
+ "n_pdb_excluded": 0,
+ "n_seq": 14,
+ "n_seq_passing_6_4_evaluated_dimensions": 12,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Actinomyces viscosus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ556837.1",
+   "isolate_group": "Actinomyces viscosus|coml1383",
+   "label": "Actinomyces viscosus",
+   "length": 1318,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1318,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edaa73680bba481c5525052402880d18",
+   "strain_parsed": "coml1383",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "OR133761.1",
+   "isolate_group": "Actinomyces viscosus|NCTC 10951",
+   "label": "Actinomyces viscosus",
+   "length": 1547,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1547,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee4c8b20dcdd06f4425c906944f7e660",
+   "strain_parsed": "NCTC 10951",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "OQ947790.1",
+   "isolate_group": "Actinomyces viscosus|Sdc_ortho19",
+   "label": "Actinomyces viscosus",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb553bce739823b85bda0e181f4e839c",
+   "strain_parsed": "Sdc_ortho19",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "MN587958.1",
+   "isolate_group": "Actinomyces viscosus|DP1",
+   "label": "Actinomyces viscosus",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0d1e4259e037ee9df53a66be29a72a5",
+   "strain_parsed": "DP1",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "NR_113030.1",
+   "isolate_group": "Actinomyces viscosus|JCM 8353",
+   "label": "Actinomyces viscosus",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b99c90ff592ef65a136ee04c1ae7a30e",
+   "strain_parsed": "JCM 8353",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "NR_026228.1",
+   "isolate_group": "Actinomyces viscosus|NCTC 10951",
+   "label": "Actinomyces viscosus",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b23ef28f64adfd508ff3c1c2f7724a49",
+   "strain_parsed": "NCTC 10951",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "MH197011.1",
+   "isolate_group": "Actinomyces viscosus|MSP01",
+   "label": "Actinomyces viscosus",
+   "length": 1276,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1276,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6343314da1f348fe767ee8af6894ee3c",
+   "strain_parsed": "MSP01",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "LC037217.1",
+   "isolate_group": "Actinomyces viscosus|LC037217.1",
+   "label": "Actinomyces viscosus",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b99c90ff592ef65a136ee04c1ae7a30e",
+   "strain_parsed": null,
+   "taxid": "1656"
+  },
+  {
+   "accession": "AB621359.1",
+   "isolate_group": "Actinomyces viscosus|AB621359.1",
+   "label": "Actinomyces viscosus",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1fa4daed6e6e2a916a87be1d281ab854",
+   "strain_parsed": null,
+   "taxid": "1656"
+  },
+  {
+   "accession": "AB538436.1",
+   "isolate_group": "Actinomyces viscosus|AB538436.1",
+   "label": "Actinomyces viscosus",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b99c90ff592ef65a136ee04c1ae7a30e",
+   "strain_parsed": null,
+   "taxid": "1656"
+  },
+  {
+   "accession": "FJ823139.1",
+   "isolate_group": "Actinomyces viscosus|TeTC",
+   "label": "Actinomyces viscosus",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ca2a67e1c1c3146a726f1b37b85ea69",
+   "strain_parsed": "TeTC",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "GU561308.1",
+   "isolate_group": "Actinomyces viscosus|SG19",
+   "label": "Actinomyces viscosus",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0311f3f2fc0d86082a97237b7aa262da",
+   "strain_parsed": "SG19",
+   "strand": "+",
+   "taxid": "1656"
+  },
+  {
+   "accession": "AF543286.1",
+   "isolate_group": "Actinomyces viscosus|AF543286.1",
+   "label": "Actinomyces viscosus",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cbe6ff85fa5ff8786309cb0049acfcad",
+   "strain_parsed": null,
+   "taxid": "1656"
+  },
+  {
+   "accession": "M33908.1",
+   "isolate_group": "Actinomyces viscosus|M33908.1",
+   "label": "Actinomyces viscosus",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8e71d255b15548510fab66e28d2cd57a",
+   "strain_parsed": null,
+   "taxid": "1656"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1656.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1656",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

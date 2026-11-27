@@ -1,0 +1,105 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.147885
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella stercorea",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "363265"
+   ],
+   "term": "Prevotella stercorea"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Leyella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Leyella",
+    "rank": "genus",
+    "taxid": "2974265"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Prevotella sp. CB35"
+   ],
+   "Name": [
+    "Prevotella stercorea Hayashi et al. 2007",
+    "DSM 18206",
+    "DSM:18206",
+    "JCM 13469",
+    "JCM:13469",
+    "personal::CB35",
+    "strain CB35"
+   ],
+   "Synonym": [
+    "Leyella stercorea (Hayashi et al. 2007) Hitch et al. 2023",
+    "Prevotella stercorea"
+   ]
+  },
+  "parent_taxid": "2974265",
+  "rank": "species",
+  "scientific_name": "Leyella stercorea",
+  "taxid": "363265"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "363265"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

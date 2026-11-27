@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.112201
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Anaerotignum lactatifermentans",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "160404"
+   ],
+   "term": "Anaerotignum lactatifermentans"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Anaerotignaceae; Anaerotignum",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Anaerotignaceae",
+    "rank": "family",
+    "taxid": "3118652"
+   },
+   {
+    "name": "Anaerotignum",
+    "rank": "genus",
+    "taxid": "2039240"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Anaerotignum lactatifermentans (van der Wielen et al. 2002) Ueki et al. 2017",
+    "Clostridium lactatifermentans van der Wielen et al. 2002",
+    "BCCM/LMG:20954",
+    "DSM 14214",
+    "DSM:14214",
+    "LMG 20954",
+    "LMG:20954",
+    "personal::G17",
+    "strain G17",
+    "Clostridium lactifermentum"
+   ],
+   "Synonym": [
+    "Clostridium lactatifermentans"
+   ]
+  },
+  "parent_taxid": "2039240",
+  "rank": "species",
+  "scientific_name": "Anaerotignum lactatifermentans",
+  "taxid": "160404"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "160404"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

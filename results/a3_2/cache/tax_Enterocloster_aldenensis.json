@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.117719
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Enterocloster aldenensis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "358742"
+   ],
+   "term": "Enterocloster aldenensis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Enterocloster",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Enterocloster",
+    "rank": "genus",
+    "taxid": "2719313"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium aldenense Warren et al. 2007",
+    "Enterocloster aldenensis corrig. (Warren et al. 2007) Haas and Blanchard 2020",
+    "Enterocloster aldensis (sic) (Warren et al. 2007) Haas and Blanchard 2020",
+    "ATCC BAA-1318",
+    "ATCC:BAA-1318",
+    "ATCC:BAA:1318",
+    "CCUG 52204",
+    "CCUG:52204",
+    "DSM 19262",
+    "DSM:19262",
+    "personal::RMA 9741",
+    "strain RMA 9741"
+   ],
+   "Synonym": [
+    "Clostridium aldenense"
+   ]
+  },
+  "parent_taxid": "2719313",
+  "rank": "species",
+  "scientific_name": "Enterocloster aldenensis",
+  "taxid": "358742"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "358742"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

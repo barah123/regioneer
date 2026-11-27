@@ -1,0 +1,188 @@
+{
+ "habitats": "adult_gut",
+ "label": "Enterocloster aldenensis",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Enterocloster aldenensis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX460600.1",
+   "isolate_group": "Enterocloster aldenensis|12-7fu",
+   "label": "Enterocloster aldenensis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d032fc178efaadd4f816c0bb2720406",
+   "strain_parsed": "12-7fu",
+   "strand": "+",
+   "taxid": "358742"
+  },
+  {
+   "accession": "PP512931.1",
+   "isolate_group": "Enterocloster aldenensis|61-73",
+   "label": "Enterocloster aldenensis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a3124e357d81eb2270a487a8b700f85",
+   "strain_parsed": "61-73",
+   "strand": "+",
+   "taxid": "358742"
+  },
+  {
+   "accession": "PP234987.1",
+   "isolate_group": "Enterocloster aldenensis|Granada",
+   "label": "Enterocloster aldenensis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea32fd0264762ad625ca65d0ad5cc67e",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "358742"
+  },
+  {
+   "accession": "NR_043680.1",
+   "isolate_group": "Enterocloster aldenensis|RMA 9741",
+   "label": "Enterocloster aldenensis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8abad4b794209224e1fde374dbdc726",
+   "strain_parsed": "RMA 9741",
+   "strand": "+",
+   "taxid": "358742"
+  },
+  {
+   "accession": "MT903080.1",
+   "isolate_group": "Enterocloster aldenensis|4ZN-AT-D50-69",
+   "label": "Enterocloster aldenensis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "acf9beff7939e605846c2bf76b1d8b3b",
+   "strain_parsed": "4ZN-AT-D50-69",
+   "strand": "+",
+   "taxid": "358742"
+  },
+  {
+   "accession": "LC515574.1",
+   "isolate_group": "Enterocloster aldenensis|LC515574.1",
+   "label": "Enterocloster aldenensis",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7d8f20c73a0e28fe79ffc3a3192a7bbe",
+   "strain_parsed": null,
+   "taxid": "358742"
+  },
+  {
+   "accession": "KP944172.1",
+   "isolate_group": "Enterocloster aldenensis|W16015C2",
+   "label": "Enterocloster aldenensis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0517a25f1d9972d7b3b57b1dfbf3bcf",
+   "strain_parsed": "W16015C2",
+   "strand": "+",
+   "taxid": "358742"
+  },
+  {
+   "accession": "DQ279736.1",
+   "isolate_group": "Enterocloster aldenensis|RMA 9741",
+   "label": "Enterocloster aldenensis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8abad4b794209224e1fde374dbdc726",
+   "strain_parsed": "RMA 9741",
+   "strand": "+",
+   "taxid": "358742"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_358742.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "358742",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

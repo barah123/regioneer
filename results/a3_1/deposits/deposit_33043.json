@@ -1,0 +1,168 @@
+{
+ "habitats": "adult_gut",
+ "label": "Coprococcus eutactus",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Coprococcus eutactus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP101275.1",
+   "isolate_group": "Coprococcus eutactus|BBH 027",
+   "label": "Coprococcus eutactus",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bf5ffe179c854fb5761bd613fcc1ed6",
+   "strain_parsed": "BBH 027",
+   "strand": "+",
+   "taxid": "33043"
+  },
+  {
+   "accession": "ON815075.1",
+   "isolate_group": "Coprococcus eutactus|PC223",
+   "label": "Coprococcus eutactus",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0883ea85b7e282d7765621fbf3679aca",
+   "strain_parsed": "PC223",
+   "strand": "+",
+   "taxid": "33043"
+  },
+  {
+   "accession": "MT903130.1",
+   "isolate_group": "Coprococcus eutactus|1AT-D10-24",
+   "label": "Coprococcus eutactus",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e47ff11d749be9853e60e8c0739a7cee",
+   "strain_parsed": "1AT-D10-24",
+   "strand": "+",
+   "taxid": "33043"
+  },
+  {
+   "accession": "NR_115510.1",
+   "isolate_group": "Coprococcus eutactus|GIFU 7852",
+   "label": "Coprococcus eutactus",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f7b045f78fb79fcf0e45dd074019153",
+   "strain_parsed": "GIFU 7852",
+   "strand": "+",
+   "taxid": "33043"
+  },
+  {
+   "accession": "NR_044049.1",
+   "isolate_group": "Coprococcus eutactus|ATCC 27759",
+   "label": "Coprococcus eutactus",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3929525107d17930f263a1117f6fd12d",
+   "strain_parsed": "ATCC 27759",
+   "strand": "+",
+   "taxid": "33043"
+  },
+  {
+   "accession": "D14148.1",
+   "isolate_group": "Coprococcus eutactus|D14148.1",
+   "label": "Coprococcus eutactus",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3f7b045f78fb79fcf0e45dd074019153",
+   "strain_parsed": null,
+   "taxid": "33043"
+  },
+  {
+   "accession": "EF031543.1",
+   "isolate_group": "Coprococcus eutactus|ATCC 27759",
+   "label": "Coprococcus eutactus",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3929525107d17930f263a1117f6fd12d",
+   "strain_parsed": "ATCC 27759",
+   "strand": "+",
+   "taxid": "33043"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33043.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33043",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

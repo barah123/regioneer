@@ -1,0 +1,99 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.224037
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Campylobacter mucosalis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "202"
+   ],
+   "term": "Campylobacter mucosalis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Campylobacterota; Epsilonproteobacteria; Campylobacterales; Campylobacteraceae; Campylobacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Campylobacterota",
+    "rank": "phylum",
+    "taxid": "29547"
+   },
+   {
+    "name": "Epsilonproteobacteria",
+    "rank": "class",
+    "taxid": "3031852"
+   },
+   {
+    "name": "Campylobacterales",
+    "rank": "order",
+    "taxid": "213849"
+   },
+   {
+    "name": "Campylobacteraceae",
+    "rank": "family",
+    "taxid": "72294"
+   },
+   {
+    "name": "Campylobacter",
+    "rank": "genus",
+    "taxid": "194"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Campylobacter mucosalis (Lawson et al. 1981) Roop et al. 1985",
+    "Campylobacter sputorum subsp. mucosalis (ex Lawson and Rowland 1974) Lawson et al. 1981",
+    "ATCC 43264",
+    "ATCC:43264",
+    "CCUG 6822",
+    "CCUG:6822",
+    "CIP 103750",
+    "CIP:103750",
+    "DSM 21682",
+    "DSM:21682",
+    "NCTC 11000",
+    "NCTC:11000",
+    "personal::FS253/72",
+    "strain FS253/72"
+   ],
+   "Synonym": [
+    "Campylobacter sputorum mucosalis",
+    "Campylobacter sputorum subsp. mucosalis"
+   ]
+  },
+  "parent_taxid": "194",
+  "rank": "species",
+  "scientific_name": "Campylobacter mucosalis",
+  "taxid": "202"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "202"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

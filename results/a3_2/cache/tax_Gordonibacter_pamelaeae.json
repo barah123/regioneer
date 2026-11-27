@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.62054
+  ],
+  [
+   "infant_gut",
+   0.303393
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Gordonibacter pamelaeae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "471189"
+   ],
+   "term": "Gordonibacter pamelaeae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Coriobacteriia; Eggerthellales; Eggerthellaceae; Gordonibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Coriobacteriia",
+    "rank": "class",
+    "taxid": "84998"
+   },
+   {
+    "name": "Eggerthellales",
+    "rank": "order",
+    "taxid": "1643822"
+   },
+   {
+    "name": "Eggerthellaceae",
+    "rank": "family",
+    "taxid": "1643826"
+   },
+   {
+    "name": "Gordonibacter",
+    "rank": "genus",
+    "taxid": "644652"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Gordonibacter pamelaeae Wurdemann et al. 2009 emend. Jin et al. 2014",
+    "Gordonibacter pamelaeae Wu\u0308rdemann et al. 2009 emend. Jin et al. 2014",
+    "CCUG 55131",
+    "CCUG:55131",
+    "DSM 19378",
+    "DSM:19378",
+    "JCM 16334",
+    "JCM:16334",
+    "personal::7-10-1-b",
+    "strain 7-10-1-b"
+   ]
+  },
+  "parent_taxid": "644652",
+  "rank": "species",
+  "scientific_name": "Gordonibacter pamelaeae",
+  "taxid": "471189"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "471189"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

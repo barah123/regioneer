@@ -1,0 +1,347 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella baroniae",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Segatella baroniae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW578674.1",
+   "isolate_group": "Prevotella baroniae|KCOM 3703 (= JS567)",
+   "label": "Prevotella baroniae",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53f4f5b012269822b2b5cef6bc9084dd",
+   "strain_parsed": "KCOM 3703 (= JS567)",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "NR_043224.1",
+   "isolate_group": "Prevotella baroniae|E9.33",
+   "label": "Prevotella baroniae",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcfcb1003f081ce39f82d9eab8f68f29",
+   "strain_parsed": "E9.33",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "NR_116860.1",
+   "isolate_group": "Prevotella baroniae|DSM 16972",
+   "label": "Prevotella baroniae",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcfcb1003f081ce39f82d9eab8f68f29",
+   "strain_parsed": "DSM 16972",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "NR_113094.1",
+   "isolate_group": "Prevotella baroniae|JCM 13447",
+   "label": "Prevotella baroniae",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd968b61ab7881ec90a92b5a479719f7",
+   "strain_parsed": "JCM 13447",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "AB547671.1",
+   "isolate_group": "Prevotella baroniae|AB547671.1",
+   "label": "Prevotella baroniae",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dd968b61ab7881ec90a92b5a479719f7",
+   "strain_parsed": null,
+   "taxid": "305719"
+  },
+  {
+   "accession": "JN867290.1",
+   "isolate_group": "Prevotella baroniae|SEQ215",
+   "label": "Prevotella baroniae",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "MRSWY",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d35bb2a7a5541c4bc7f267dda081956",
+   "strain_parsed": "SEQ215",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "JN867289.1",
+   "isolate_group": "Prevotella baroniae|SEQ214",
+   "label": "Prevotella baroniae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c19cf166f3e43f517e96813998c16d1f",
+   "strain_parsed": "SEQ214",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940882.1",
+   "isolate_group": "Prevotella baroniae|DSM 16972",
+   "label": "Prevotella baroniae",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcfcb1003f081ce39f82d9eab8f68f29",
+   "strain_parsed": "DSM 16972",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940881.1",
+   "isolate_group": "Prevotella baroniae|LBP 19",
+   "label": "Prevotella baroniae",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06c50473938e871de923d4f7aa0dba36",
+   "strain_parsed": "LBP 19",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940880.1",
+   "isolate_group": "Prevotella baroniae|LBP 9",
+   "label": "Prevotella baroniae",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbd92171a9386251b6d2493dc04fc879",
+   "strain_parsed": "LBP 9",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940879.1",
+   "isolate_group": "Prevotella baroniae|LBN 475",
+   "label": "Prevotella baroniae",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9deb42d49476bab77a808c46839039c",
+   "strain_parsed": "LBN 475",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940878.1",
+   "isolate_group": "Prevotella baroniae|LBN 466",
+   "label": "Prevotella baroniae",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "939c0bf2192ea1d459dbd7c0bf4c925b",
+   "strain_parsed": "LBN 466",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940877.1",
+   "isolate_group": "Prevotella baroniae|LBN 432",
+   "label": "Prevotella baroniae",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52a4967327cb30c301554ebc3340e63d",
+   "strain_parsed": "LBN 432",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940876.1",
+   "isolate_group": "Prevotella baroniae|LBN 430",
+   "label": "Prevotella baroniae",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cecbca3e814dfb8e6c10adbe46ebd149",
+   "strain_parsed": "LBN 430",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "FJ940875.1",
+   "isolate_group": "Prevotella baroniae|LBN 427",
+   "label": "Prevotella baroniae",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fbf80be438460bae87468ccbd6f70207",
+   "strain_parsed": "LBN 427",
+   "strand": "+",
+   "taxid": "305719"
+  },
+  {
+   "accession": "AY840553.1",
+   "isolate_group": "Prevotella baroniae|AY840553.1",
+   "label": "Prevotella baroniae",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dcfcb1003f081ce39f82d9eab8f68f29",
+   "strain_parsed": null,
+   "taxid": "305719"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_305719.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "305719",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

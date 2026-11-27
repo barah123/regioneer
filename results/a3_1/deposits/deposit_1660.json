@@ -1,0 +1,1387 @@
+{
+ "habitats": "adult_gut;infant_gut;oral;skin",
+ "label": "Schaalia odontolytica",
+ "n_declared": 68,
+ "n_failed_batches": 0,
+ "n_fetched": 68,
+ "n_listed": 68,
+ "n_pdb_excluded": 0,
+ "n_seq": 68,
+ "n_seq_passing_6_4_evaluated_dimensions": 57,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 66,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Schaalia odontolytica",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ865191.1",
+   "isolate_group": "Schaalia odontolytica|SO8489",
+   "label": "Schaalia odontolytica",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2ac9e69f88d5081bc1aacf0687e1d4d",
+   "strain_parsed": "SO8489",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "PP957100.1",
+   "isolate_group": "Schaalia odontolytica|V7098",
+   "label": "Schaalia odontolytica",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48713e08a428fbe85f690d0892c803c5",
+   "strain_parsed": "V7098",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "PP957099.1",
+   "isolate_group": "Schaalia odontolytica|V7097",
+   "label": "Schaalia odontolytica",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3441dd27c5f772453bb51c6e4f1f550a",
+   "strain_parsed": "V7097",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "PP957098.1",
+   "isolate_group": "Schaalia odontolytica|V7096",
+   "label": "Schaalia odontolytica",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1fd6bf9e145e41e1bcdfeb9563770d3",
+   "strain_parsed": "V7096",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "PP957097.1",
+   "isolate_group": "Schaalia odontolytica|V7095",
+   "label": "Schaalia odontolytica",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c92b3062ac3e2f3aff1b1597b488f453",
+   "strain_parsed": "V7095",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "PP957094.1",
+   "isolate_group": "Schaalia odontolytica|V7092",
+   "label": "Schaalia odontolytica",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e552db40fdec98b2c9dfa2d2f62537b",
+   "strain_parsed": "V7092",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "OR584110.1",
+   "isolate_group": "Schaalia odontolytica|X331",
+   "label": "Schaalia odontolytica",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7efd77563a1825263e00db23ea198f33",
+   "strain_parsed": "X331",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "OR133760.1",
+   "isolate_group": "Schaalia odontolytica|NY1",
+   "label": "Schaalia odontolytica",
+   "length": 1548,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1548,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ef494cb9c87355362656041f387228f",
+   "strain_parsed": "NY1",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "OR133758.1",
+   "isolate_group": "Schaalia odontolytica|NCTC 9935",
+   "label": "Schaalia odontolytica",
+   "length": 1548,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1548,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ef494cb9c87355362656041f387228f",
+   "strain_parsed": "NCTC 9935",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "OQ947868.1",
+   "isolate_group": "Schaalia odontolytica|Sdc_ortho31",
+   "label": "Schaalia odontolytica",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e79d7df80e73cdfe456166ec32a639ab",
+   "strain_parsed": "Sdc_ortho31",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "OP968029.1",
+   "isolate_group": "Schaalia odontolytica|5",
+   "label": "Schaalia odontolytica",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4369a697a0f4f8d6fae55bb4ce26902f",
+   "strain_parsed": "5",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "OM366055.1",
+   "isolate_group": "Schaalia odontolytica|XH001",
+   "label": "Schaalia odontolytica",
+   "length": 1551,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1551,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3f6d6fba0d00ef20fe182f563c8e392",
+   "strain_parsed": "XH001",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW730608.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 4018 (=ChDC P050-Tf4)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cebd3feea619136e70cb87bcac86ba4f",
+   "strain_parsed": "KCOM 4018 (=ChDC P050-Tf4)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW548662.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3597 (=ChDC EPg1)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42dd1cd4233d18c89aaa6ce6b88b9044",
+   "strain_parsed": "KCOM 3597 (=ChDC EPg1)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW485747.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3511 (=ChDC P021-1)",
+   "label": "Schaalia odontolytica",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87ff8c3ab02f9c4d65e340b62c2eee82",
+   "strain_parsed": "KCOM 3511 (=ChDC P021-1)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW474856.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3505 (=ChDC P020-2)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14920eb322ad9b95c4b03707ef75302b",
+   "strain_parsed": "KCOM 3505 (=ChDC P020-2)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW450394.1",
+   "isolate_group": "Schaalia odontolytica|13707",
+   "label": "Schaalia odontolytica",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1c0f64bb1692150a5cda5ca3e7ef0df",
+   "strain_parsed": "13707",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW450393.1",
+   "isolate_group": "Schaalia odontolytica|13706",
+   "label": "Schaalia odontolytica",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cad06e4bad44105760a003873d810439",
+   "strain_parsed": "13706",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW365354.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 2696 (= ChDC KB34)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da4ea2049d111e92bb95f2a569d3a2e2",
+   "strain_parsed": "KCOM 2696 (= ChDC KB34)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW365349.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 2694 (= ChDC KB32)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6754667fc1a6a60bb8f7b9f022326d8f",
+   "strain_parsed": "KCOM 2694 (= ChDC KB32)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MW365347.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 2690 (= ChDC KB27)",
+   "label": "Schaalia odontolytica",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db2c1ae8012a909be7de2dc1b4bbc62f",
+   "strain_parsed": "KCOM 2690 (= ChDC KB27)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT807779.1",
+   "isolate_group": "Schaalia odontolytica|93.4T",
+   "label": "Schaalia odontolytica",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "db875c562efc17392cb4c44cde224127",
+   "strain_parsed": "93.4T",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT795740.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 2673 (= ChDC KB7)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd36a1e974442af77f3a928433c20028",
+   "strain_parsed": "KCOM 2673 (= ChDC KB7)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT613541.1",
+   "isolate_group": "Schaalia odontolytica|3183",
+   "label": "Schaalia odontolytica",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c8e0cc7061dc4a31c1d6e499d31524e",
+   "strain_parsed": "3183",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT585633.1",
+   "isolate_group": "Schaalia odontolytica|993",
+   "label": "Schaalia odontolytica",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f45d8aeb7cecf855d726c90af565e88f",
+   "strain_parsed": "993",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT549307.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3443 (=JS411)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10553e0c667b3392bb21cc24d6bcd3f1",
+   "strain_parsed": "KCOM 3443 (=JS411)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT534031.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3424 (=JS392)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d7a1b479e8b510b54472e3fa5d818f0",
+   "strain_parsed": "KCOM 3424 (=JS392)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT525223.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3414 (=JS382)",
+   "label": "Schaalia odontolytica",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47126bc80f98e74c3572cad032cfab11",
+   "strain_parsed": "KCOM 3414 (=JS382)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT505662.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3383 (=ChDC P011-1)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "755b8f6da445e837ad790c7ae3b5903f",
+   "strain_parsed": "KCOM 3383 (=ChDC P011-1)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT498451.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3337 (=ChDC P007-1)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c25e8ed6868eada88da14e7492635c4",
+   "strain_parsed": "KCOM 3337 (=ChDC P007-1)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT482652.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3329 (=ChDC P006-Pg1)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc484b561af5b179fc669230a55b919c",
+   "strain_parsed": "KCOM 3329 (=ChDC P006-Pg1)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT463514.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3272 (=ChDC P002-Pg1)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfced36c53fbea030ea456a118abc3af",
+   "strain_parsed": "KCOM 3272 (=ChDC P002-Pg1)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT463498.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3271 (=ChDC P001-Pg5)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bbc8feda378c7461a21aeaf31fe8018",
+   "strain_parsed": "KCOM 3271 (=ChDC P001-Pg5)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT459258.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 2147 (= ChDC B798)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c63325ed0f9094897bfdb97d26b5792",
+   "strain_parsed": "KCOM 2147 (= ChDC B798)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT453896.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 2091 (= ChDC B720)",
+   "label": "Schaalia odontolytica",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2412c9ac15bfe054292fbb2b9e8a207",
+   "strain_parsed": "KCOM 2091 (= ChDC B720)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT328685.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1983 (= ChDC B67)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bc62386f39e98b9452f29400b99757a",
+   "strain_parsed": "KCOM 1983 (= ChDC B67)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT318512.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1817 (= ChDC B514)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9f88bf82a97585bc1f5dc0ca39647c8",
+   "strain_parsed": "KCOM 1817 (= ChDC B514)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT318468.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1806 (= ChDC B483)",
+   "label": "Schaalia odontolytica",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69aee5ef21e466585c51fe79f3dee053",
+   "strain_parsed": "KCOM 1806 (= ChDC B483)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT318466.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1803 (= ChDC B480)",
+   "label": "Schaalia odontolytica",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d550208b8ea6b05ab1d89b9c1663ce69",
+   "strain_parsed": "KCOM 1803 (= ChDC B480)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT312858.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3133 (=JS240)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99ab17de99f810e8450f396c3f36905d",
+   "strain_parsed": "KCOM 3133 (=JS240)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT312831.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3122 (=JS229)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a76aaacfd53ce3ce07ba66da0edbbbb",
+   "strain_parsed": "KCOM 3122 (=JS229)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT299747.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3118 (=JS225)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c956a3c75af689189e6363da5d8425ef",
+   "strain_parsed": "KCOM 3118 (=JS225)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT299745.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3115 (=JS222)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d362109c5afb9eca5e8843cf8fe7dd7",
+   "strain_parsed": "KCOM 3115 (=JS222)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT299721.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3105 (=JS212)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54e1d3088217bb10c874ac67552c099a",
+   "strain_parsed": "KCOM 3105 (=JS212)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT275735.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3086 (=ChDC 59Pg)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e34b7ef50053a6c14da3e5a52699f34b",
+   "strain_parsed": "KCOM 3086 (=ChDC 59Pg)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT275666.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1707 (= ChDC B420)",
+   "label": "Schaalia odontolytica",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20bde6d9b11dde612e05c746ceca829d",
+   "strain_parsed": "KCOM 1707 (= ChDC B420)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT271993.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3081 (=JS198)",
+   "label": "Schaalia odontolytica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "306426284cd7b8422d7c2797d2a64528",
+   "strain_parsed": "KCOM 3081 (=JS198)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT271965.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3065 (=JS183)",
+   "label": "Schaalia odontolytica",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6de95269d93d13c98198472598670a6c",
+   "strain_parsed": "KCOM 3065 (=JS183)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT269496.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 3042 (=ChDC 3Tf1)",
+   "label": "Schaalia odontolytica",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "902368dc4cc111a6bb76e1c5cd4139b0",
+   "strain_parsed": "KCOM 3042 (=ChDC 3Tf1)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT261843.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1486 (= ChDC B659)",
+   "label": "Schaalia odontolytica",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4637f8b699766c5c30aca2ff28fb3f6b",
+   "strain_parsed": "KCOM 1486 (= ChDC B659)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT261840.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1485 (= ChDC B658)",
+   "label": "Schaalia odontolytica",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d4f1ad6cca72abffc4f9887e4ece402c",
+   "strain_parsed": "KCOM 1485 (= ChDC B658)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT261817.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1473 (= ChDC B646)",
+   "label": "Schaalia odontolytica",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2645b12e6094d57255cf62f1372b0d3d",
+   "strain_parsed": "KCOM 1473 (= ChDC B646)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT256277.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1433 (= ChDC B310)",
+   "label": "Schaalia odontolytica",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7c75f638be9890a3aac7e4fb42ee5dd",
+   "strain_parsed": "KCOM 1433 (= ChDC B310)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MT256264.1",
+   "isolate_group": "Schaalia odontolytica|KCOM 1399 (= ChDC B250)",
+   "label": "Schaalia odontolytica",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "508e4681af3612998650ad550ce65f58",
+   "strain_parsed": "KCOM 1399 (= ChDC B250)",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MN372122.1",
+   "isolate_group": "Schaalia odontolytica|MX-1",
+   "label": "Schaalia odontolytica",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9ffd02d081444bd68ff704ead22111f",
+   "strain_parsed": "MX-1",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "KF733677.1",
+   "isolate_group": "Schaalia odontolytica|ChDC B351",
+   "label": "Schaalia odontolytica",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26e0106682c543c250e30c0727b43413",
+   "strain_parsed": "ChDC B351",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MN988861.1",
+   "isolate_group": "Schaalia odontolytica|GS1A",
+   "label": "Schaalia odontolytica",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdb542f42c27568082c1c7ccba4ebf9c",
+   "strain_parsed": "GS1A",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "NR_119102.1",
+   "isolate_group": "Schaalia odontolytica|NCTC 9935",
+   "label": "Schaalia odontolytica",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a19016aca2efb738ae9c4e7660561ab",
+   "strain_parsed": "NCTC 9935",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "NR_114395.1",
+   "isolate_group": "Schaalia odontolytica|JCM 14871",
+   "label": "Schaalia odontolytica",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3c4a6259aad3cf101e77a1b335146c7",
+   "strain_parsed": "JCM 14871",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "NR_041983.1",
+   "isolate_group": "Schaalia odontolytica|CCUG 20536",
+   "label": "Schaalia odontolytica",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7efd77563a1825263e00db23ea198f33",
+   "strain_parsed": "CCUG 20536",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "MG597264.1",
+   "isolate_group": "Schaalia odontolytica|OCN12",
+   "label": "Schaalia odontolytica",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fda0d5cc1f8e5fe89ef28a3d7427b3f",
+   "strain_parsed": "OCN12",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "AB818950.1",
+   "isolate_group": "Schaalia odontolytica|AB818950.1",
+   "label": "Schaalia odontolytica",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a3c4a6259aad3cf101e77a1b335146c7",
+   "strain_parsed": null,
+   "taxid": "1660"
+  },
+  {
+   "accession": "JF803601.1",
+   "isolate_group": "Schaalia odontolytica|C909",
+   "label": "Schaalia odontolytica",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3126fa2ff828cb803b911ffd8a95ba82",
+   "strain_parsed": "C909",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "GU561318.1",
+   "isolate_group": "Schaalia odontolytica|TonEJ13",
+   "label": "Schaalia odontolytica",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "399c1213c25c9e531e09f566b6a472a6",
+   "strain_parsed": "TonEJ13",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "GU561317.1",
+   "isolate_group": "Schaalia odontolytica|GHTE7",
+   "label": "Schaalia odontolytica",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "231869e753c42e9b95319805b00c8d16",
+   "strain_parsed": "GHTE7",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "GU561316.1",
+   "isolate_group": "Schaalia odontolytica|GRG1",
+   "label": "Schaalia odontolytica",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e21363011d2dd2bdb2e3b6c2728ea4e2",
+   "strain_parsed": "GRG1",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "GQ131411.1",
+   "isolate_group": "Schaalia odontolytica|F0309",
+   "label": "Schaalia odontolytica",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b1e330f87035c184d4d9c1aa75e66b8",
+   "strain_parsed": "F0309",
+   "strand": "+",
+   "taxid": "1660"
+  },
+  {
+   "accession": "M33910.1",
+   "isolate_group": "Schaalia odontolytica|M33910.1",
+   "label": "Schaalia odontolytica",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dd32b9a9bdb2bc1f9505116cfc712833",
+   "strain_parsed": null,
+   "taxid": "1660"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1660.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1660",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

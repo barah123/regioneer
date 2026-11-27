@@ -1,0 +1,147 @@
+{
+ "habitats": "adult_gut",
+ "label": "[Clostridium] spiroforme",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Thomasclavelia spiroformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MN913866.1",
+   "isolate_group": "[Clostridium] spiroforme|PCK222",
+   "label": "[Clostridium] spiroforme",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8aff05b44ede17c5096fccaa7b8fd8f",
+   "strain_parsed": "PCK222",
+   "strand": "+",
+   "taxid": "29348"
+  },
+  {
+   "accession": "MN913792.1",
+   "isolate_group": "[Clostridium] spiroforme|PCK022",
+   "label": "[Clostridium] spiroforme",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c99c10241b917535821891fcec7e0180",
+   "strain_parsed": "PCK022",
+   "strand": "+",
+   "taxid": "29348"
+  },
+  {
+   "accession": "NR_119030.1",
+   "isolate_group": "[Clostridium] spiroforme|NR_119030.1",
+   "label": "[Clostridium] spiroforme",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "B",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2a0d34401f6adeb52b82f1acde083ffb",
+   "strain_parsed": null,
+   "taxid": "29348"
+  },
+  {
+   "accession": "NR_114393.1",
+   "isolate_group": "[Clostridium] spiroforme|JCM 1432",
+   "label": "[Clostridium] spiroforme",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21dfebabf9f102c2dd8abf29ecd010c9",
+   "strain_parsed": "JCM 1432",
+   "strand": "+",
+   "taxid": "29348"
+  },
+  {
+   "accession": "NR_027592.1",
+   "isolate_group": "[Clostridium] spiroforme|DSM 1552",
+   "label": "[Clostridium] spiroforme",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5984c1912fb91d7670713aedea809ac8",
+   "strain_parsed": "DSM 1552",
+   "strand": "+",
+   "taxid": "29348"
+  },
+  {
+   "accession": "AB818948.1",
+   "isolate_group": "[Clostridium] spiroforme|AB818948.1",
+   "label": "[Clostridium] spiroforme",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "21dfebabf9f102c2dd8abf29ecd010c9",
+   "strain_parsed": null,
+   "taxid": "29348"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_29348.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "29348",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

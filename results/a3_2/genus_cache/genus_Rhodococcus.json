@@ -1,0 +1,46 @@
+{
+ "ambiguous": true,
+ "candidates": [
+  {
+   "class": "Cyanophyceae",
+   "division": "Bacteria",
+   "family": "Chroococcidiopsidaceae",
+   "order": "Chroococcidiopsidales",
+   "phylum": "Cyanobacteriota",
+   "rank": "genus",
+   "scientific_name": "Gloeocapsa",
+   "taxid": "102231"
+  },
+  {
+   "class": "Actinomycetes",
+   "division": "Bacteria",
+   "family": "Nocardiaceae",
+   "order": "Mycobacteriales",
+   "phylum": "Actinomycetota",
+   "rank": "genus",
+   "scientific_name": "Rhodococcus",
+   "taxid": "1827"
+  }
+ ],
+ "family": null,
+ "genus": "Rhodococcus",
+ "n_prokaryotic_candidates": 2,
+ "note": "2 prokaryotic genus records under this name: 102231(Gloeocapsa/Chroococcidiopsidaceae), 1827(Rhodococcus/Nocardiaceae)",
+ "order": null,
+ "phylum": null,
+ "rank": null,
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": null,
+ "superseded": {
+  "family": "Chroococcidiopsidaceae",
+  "note": "",
+  "phylum": "Cyanobacteriota",
+  "rank": "genus",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "102231"
+ },
+ "taxid": null
+}

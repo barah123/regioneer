@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.53783
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Clostridium] leptum",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Clostridium] leptum"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "1535"
+   ],
+   "term": "Clostridium leptum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Oscillospiraceae incertae sedis",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Oscillospiraceae incertae sedis",
+    "rank": "no rank",
+    "taxid": "552397"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Clostridium leptum TSDC17.2-1.1",
+    "Clostridium leptum TSDC17.2-2.1",
+    "Clostridium leptum TSDC19.2-1.1"
+   ],
+   "Name": [
+    "Clostridium leptum Moore et al. 1976 (Approved Lists 1980)",
+    "ATCC 29065",
+    "ATCC:29065",
+    "CCUG 48287",
+    "CCUG:48287",
+    "DSM 753",
+    "DSM:753"
+   ],
+   "Synonym": [
+    "Clostridium leptum"
+   ]
+  },
+  "parent_taxid": "552397",
+  "rank": "species",
+  "scientific_name": "[Clostridium] leptum",
+  "taxid": "1535"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1535"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

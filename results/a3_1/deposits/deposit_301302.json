@@ -1,0 +1,246 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Roseburia faecis",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Roseburia faecis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977823.1",
+   "isolate_group": "Roseburia faecis|CLA-AA-H164",
+   "label": "Roseburia faecis",
+   "length": 1292,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1292,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21d7637924c1709e04e85303f3468285",
+   "strain_parsed": "CLA-AA-H164",
+   "strand": "+",
+   "taxid": "301302"
+  },
+  {
+   "accession": "OR879983.1",
+   "isolate_group": "Roseburia faecis|R22-12-24",
+   "label": "Roseburia faecis",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e846ff7531d58e34e2f4caf1f336e62",
+   "strain_parsed": "R22-12-24",
+   "strand": "+",
+   "taxid": "301302"
+  },
+  {
+   "accession": "OR267411.1",
+   "isolate_group": "Roseburia faecis|BBH 024",
+   "label": "Roseburia faecis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cf721c6d163e49ceac1af9cc3c8544e",
+   "strain_parsed": "BBH 024",
+   "strand": "+",
+   "taxid": "301302"
+  },
+  {
+   "accession": "OK510291.1",
+   "isolate_group": "Roseburia faecis|H4-YC7",
+   "label": "Roseburia faecis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8fe95bafeeda5438ca3fe9b72ab6b80e",
+   "strain_parsed": "H4-YC7",
+   "strand": "+",
+   "taxid": "301302"
+  },
+  {
+   "accession": "MT903138.1",
+   "isolate_group": "Roseburia faecis|p7-40-X-ATD-G-D5",
+   "label": "Roseburia faecis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa917f8b90eb1416524ebc14aa733d8e",
+   "strain_parsed": "p7-40-X-ATD-G-D5",
+   "strand": "+",
+   "taxid": "301302"
+  },
+  {
+   "accession": "LC515618.1",
+   "isolate_group": "Roseburia faecis|LC515618.1",
+   "label": "Roseburia faecis",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f2a372bd92fd6f154849ec8c531f7ad9",
+   "strain_parsed": null,
+   "taxid": "301302"
+  },
+  {
+   "accession": "NR_042832.1",
+   "isolate_group": "Roseburia faecis|M72/1",
+   "label": "Roseburia faecis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e777e704ca72822138854777defe97f",
+   "strain_parsed": "M72/1",
+   "strand": "+",
+   "taxid": "301302"
+  },
+  {
+   "accession": "AY305310.1",
+   "isolate_group": "Roseburia faecis|AY305310.1",
+   "label": "Roseburia faecis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4e777e704ca72822138854777defe97f",
+   "strain_parsed": null,
+   "taxid": "301302"
+  },
+  {
+   "accession": "AB661433.1",
+   "isolate_group": "Roseburia faecis|AB661433.1",
+   "label": "Roseburia faecis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2466dbdf18480c6a6a0f9cfe73e31798",
+   "strain_parsed": null,
+   "taxid": "301302"
+  },
+  {
+   "accession": "AY804150.1",
+   "isolate_group": "Roseburia faecis|M88/1",
+   "label": "Roseburia faecis",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1900ec61b90e14d0d7ae6e110734d1b1",
+   "strain_parsed": "M88/1",
+   "strand": "+",
+   "taxid": "301302"
+  },
+  {
+   "accession": "AY804149.1",
+   "isolate_group": "Roseburia faecis|M6/1",
+   "label": "Roseburia faecis",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b2e0a56a2a293473be7e058f15ec7ec",
+   "strain_parsed": "M6/1",
+   "strand": "+",
+   "taxid": "301302"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_301302.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "301302",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

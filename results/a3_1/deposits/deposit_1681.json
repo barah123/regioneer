@@ -1,0 +1,3759 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bifidobacterium bifidum",
+ "n_declared": 187,
+ "n_failed_batches": 0,
+ "n_fetched": 187,
+ "n_listed": 187,
+ "n_pdb_excluded": 0,
+ "n_seq": 187,
+ "n_seq_passing_6_4_evaluated_dimensions": 181,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 177,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Bifidobacterium bifidum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB226891.1",
+   "isolate_group": "Bifidobacterium bifidum|TH02870",
+   "label": "Bifidobacterium bifidum",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e712200937920fe2dd61b286dae88388",
+   "strain_parsed": "TH02870",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ852527.1",
+   "isolate_group": "Bifidobacterium bifidum|PGA005",
+   "label": "Bifidobacterium bifidum",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2eafe41c88b2b997e1598e90ed334f1",
+   "strain_parsed": "PGA005",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ852519.1",
+   "isolate_group": "Bifidobacterium bifidum|PGA005",
+   "label": "Bifidobacterium bifidum",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3aaf885978e64b4e049160cacfdfd3b1",
+   "strain_parsed": "PGA005",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ730478.1",
+   "isolate_group": "Bifidobacterium bifidum|25169",
+   "label": "Bifidobacterium bifidum",
+   "length": 1290,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1290,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "083dfb4fa6844d92047c4641bb8e6249",
+   "strain_parsed": "25169",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267067.1",
+   "isolate_group": "Bifidobacterium bifidum|CR1/WMF/3",
+   "label": "Bifidobacterium bifidum",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d3bee89067028d4e7f946c072913b68",
+   "strain_parsed": "CR1/WMF/3",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267066.1",
+   "isolate_group": "Bifidobacterium bifidum|DAS",
+   "label": "Bifidobacterium bifidum",
+   "length": 1298,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1298,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72db642ce6bc7f38173caa53207580e9",
+   "strain_parsed": "DAS",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267065.1",
+   "isolate_group": "Bifidobacterium bifidum|CR3/3/T3",
+   "label": "Bifidobacterium bifidum",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba93cb1781dbdb26a6097eb58b7e5fdd",
+   "strain_parsed": "CR3/3/T3",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267064.1",
+   "isolate_group": "Bifidobacterium bifidum|CR2/3/BHMF4",
+   "label": "Bifidobacterium bifidum",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc0b1e8ac1b5eb04cd9fc24729cb3835",
+   "strain_parsed": "CR2/3/BHMF4",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267063.1",
+   "isolate_group": "Bifidobacterium bifidum|CR3/2/W3",
+   "label": "Bifidobacterium bifidum",
+   "length": 1304,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1304,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24fc2d0dcb0b0ef73083ecc59dc95117",
+   "strain_parsed": "CR3/2/W3",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267062.1",
+   "isolate_group": "Bifidobacterium bifidum|CR2/1/BHMF8",
+   "label": "Bifidobacterium bifidum",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "153a6d94b59f85cea4a48e50f4062980",
+   "strain_parsed": "CR2/1/BHMF8",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267061.1",
+   "isolate_group": "Bifidobacterium bifidum|CR2/5/TPMF2",
+   "label": "Bifidobacterium bifidum",
+   "length": 1312,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1312,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75d24fed724a50b37cc59ca5cff2421e",
+   "strain_parsed": "CR2/5/TPMF2",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267060.1",
+   "isolate_group": "Bifidobacterium bifidum|UC1/3/MRS3",
+   "label": "Bifidobacterium bifidum",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b4ac37df232f839659b7653bf89a50a",
+   "strain_parsed": "UC1/3/MRS3",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267059.1",
+   "isolate_group": "Bifidobacterium bifidum|EVAV2",
+   "label": "Bifidobacterium bifidum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98d3cf0716be7e6c0f6b9cfd4231a97d",
+   "strain_parsed": "EVAV2",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267058.1",
+   "isolate_group": "Bifidobacterium bifidum|CR3/BHMF/6",
+   "label": "Bifidobacterium bifidum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c01956b1e5ba09d561e330560430fc3",
+   "strain_parsed": "CR3/BHMF/6",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ267057.1",
+   "isolate_group": "Bifidobacterium bifidum|CR3/2/T5",
+   "label": "Bifidobacterium bifidum",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba93cb1781dbdb26a6097eb58b7e5fdd",
+   "strain_parsed": "CR3/2/T5",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PZ091450.1",
+   "isolate_group": "Bifidobacterium bifidum|AUXGBO1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8d8281ff11daa3f5b80127523d56cb9",
+   "strain_parsed": "AUXGBO1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PX806229.1",
+   "isolate_group": "Bifidobacterium bifidum|BB-G90",
+   "label": "Bifidobacterium bifidum",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "028ac72e7e63954e26585a0819afb27e",
+   "strain_parsed": "BB-G90",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PX720923.1",
+   "isolate_group": "Bifidobacterium bifidum|UBBB-55",
+   "label": "Bifidobacterium bifidum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "379fa1bcd9d41ad8105421e5d4c965cb",
+   "strain_parsed": "UBBB-55",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PX700586.1",
+   "isolate_group": "Bifidobacterium bifidum|TH25",
+   "label": "Bifidobacterium bifidum",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b1e41345a0115f2223c6a2d5d22499f",
+   "strain_parsed": "TH25",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PX619158.1",
+   "isolate_group": "Bifidobacterium bifidum|DR4",
+   "label": "Bifidobacterium bifidum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe4de0b527921803ac1a6b8b6c7bca01",
+   "strain_parsed": "DR4",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PX591136.1",
+   "isolate_group": "Bifidobacterium bifidum|R4",
+   "label": "Bifidobacterium bifidum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a88122df968ef1d1f54f0d7676aa56d0",
+   "strain_parsed": "R4",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PX480720.1",
+   "isolate_group": "Bifidobacterium bifidum|AG221-R1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9eaa55505f85a47d3fefbbcea96b6515",
+   "strain_parsed": "AG221-R1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PX474696.1",
+   "isolate_group": "Bifidobacterium bifidum|BB-6",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "BB-6",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PV765525.1",
+   "isolate_group": "Bifidobacterium bifidum|BBI-1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b89ced078c8a8329e3fff5dc1e84133f",
+   "strain_parsed": "BBI-1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PV248661.1",
+   "isolate_group": "Bifidobacterium bifidum|BF-P-324",
+   "label": "Bifidobacterium bifidum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0d68ac576d4c6f21591d11be3431c8c",
+   "strain_parsed": "BF-P-324",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PP977852.1",
+   "isolate_group": "Bifidobacterium bifidum|CLA-AA-H198",
+   "label": "Bifidobacterium bifidum",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "028ac72e7e63954e26585a0819afb27e",
+   "strain_parsed": "CLA-AA-H198",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ896570.1",
+   "isolate_group": "Bifidobacterium bifidum|BF-P-321",
+   "label": "Bifidobacterium bifidum",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b9e39030b331fdca2f7b8782edd6b91",
+   "strain_parsed": "BF-P-321",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ432885.1",
+   "isolate_group": "Bifidobacterium bifidum|MK20",
+   "label": "Bifidobacterium bifidum",
+   "length": 1270,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1270,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48d10cc35aae6be6d06d84465f7298bd",
+   "strain_parsed": "MK20",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ242711.1",
+   "isolate_group": "Bifidobacterium bifidum|C7-N-0s-36",
+   "label": "Bifidobacterium bifidum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90f7f166b4c7e3658f3ff6254d34dd29",
+   "strain_parsed": "C7-N-0s-36",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236890.1",
+   "isolate_group": "Bifidobacterium bifidum|C6-N-0s-80",
+   "label": "Bifidobacterium bifidum",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d9033b66b69540dedd718910fe3c931",
+   "strain_parsed": "C6-N-0s-80",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236887.1",
+   "isolate_group": "Bifidobacterium bifidum|C6-N-0s-70",
+   "label": "Bifidobacterium bifidum",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7abf87bbce180501ca5542ea273c7263",
+   "strain_parsed": "C6-N-0s-70",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236885.1",
+   "isolate_group": "Bifidobacterium bifidum|C6-N-0s-69",
+   "label": "Bifidobacterium bifidum",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d9033b66b69540dedd718910fe3c931",
+   "strain_parsed": "C6-N-0s-69",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236828.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0s-40",
+   "label": "Bifidobacterium bifidum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "485559b1e88fbdd8db73f2fcbd7e5be7",
+   "strain_parsed": "C5-N-0s-40",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236813.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0s-11",
+   "label": "Bifidobacterium bifidum",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f7978c9e4361891cd362a18bfd5f509",
+   "strain_parsed": "C5-N-0s-11",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236807.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-48",
+   "label": "Bifidobacterium bifidum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a10bf45b958ca402ccd4c4da5582bfc",
+   "strain_parsed": "C5-N-0-1-48",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236806.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-71",
+   "label": "Bifidobacterium bifidum",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e03393540f99429197ce91e206f9ed3",
+   "strain_parsed": "C5-N-0-1-71",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236805.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-95",
+   "label": "Bifidobacterium bifidum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5954af2d0e1183b7557c5e854c7de76f",
+   "strain_parsed": "C5-N-0-1-95",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236803.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-79",
+   "label": "Bifidobacterium bifidum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba1ed36625f9bc5d4dc1608896d20446",
+   "strain_parsed": "C5-N-0-1-79",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236802.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-14",
+   "label": "Bifidobacterium bifidum",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8d86912ca92211fcb2293c07944df25",
+   "strain_parsed": "C5-N-0-1-14",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236800.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-93",
+   "label": "Bifidobacterium bifidum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a4aa96b32e4cc7670434b169bff39bb",
+   "strain_parsed": "C5-N-0-1-93",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236799.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-77",
+   "label": "Bifidobacterium bifidum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "31f177cd303889a89b15a4323432cf85",
+   "strain_parsed": "C5-N-0-1-77",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236797.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-4",
+   "label": "Bifidobacterium bifidum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "KMRS",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2058f959f831489f13b7db0a5158917c",
+   "strain_parsed": "C5-N-0-1-4",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236796.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-27",
+   "label": "Bifidobacterium bifidum",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2248923e3de5a8743b6c5215c310ad71",
+   "strain_parsed": "C5-N-0-1-27",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236795.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-90",
+   "label": "Bifidobacterium bifidum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a26bbbdf6f3c0703a8d5c8b72ba1939f",
+   "strain_parsed": "C5-N-0-1-90",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236793.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-74",
+   "label": "Bifidobacterium bifidum",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b376afdbc7511e37c93b3b0af84509ab",
+   "strain_parsed": "C5-N-0-1-74",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236791.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-17",
+   "label": "Bifidobacterium bifidum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1fc15140ea4c4a635349d032bb22380",
+   "strain_parsed": "C5-N-0-1-17",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ236789.1",
+   "isolate_group": "Bifidobacterium bifidum|C5-N-0-1-1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8c294525920e908aab6735fe55b6dea",
+   "strain_parsed": "C5-N-0-1-1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ225905.1",
+   "isolate_group": "Bifidobacterium bifidum|C3-N-0-1-79",
+   "label": "Bifidobacterium bifidum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6aa2187b254a03a8712740bac8983163",
+   "strain_parsed": "C3-N-0-1-79",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ225888.1",
+   "isolate_group": "Bifidobacterium bifidum|C3-N-0-2-33",
+   "label": "Bifidobacterium bifidum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6aa2187b254a03a8712740bac8983163",
+   "strain_parsed": "C3-N-0-2-33",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ225887.1",
+   "isolate_group": "Bifidobacterium bifidum|C3-N-0-2-32",
+   "label": "Bifidobacterium bifidum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c5e86c59f20859d19fb3d99efc8517a",
+   "strain_parsed": "C3-N-0-2-32",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PQ097504.1",
+   "isolate_group": "Bifidobacterium bifidum|M03",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb5c30729bf327bd88f5914c45d2efb7",
+   "strain_parsed": "M03",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PP963464.1",
+   "isolate_group": "Bifidobacterium bifidum|V7816",
+   "label": "Bifidobacterium bifidum",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5731baceae45b6aa353aecfaa45a293",
+   "strain_parsed": "V7816",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PP783528.1",
+   "isolate_group": "Bifidobacterium bifidum|BfH1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebdf913aa063ee80c742899d99f9bf48",
+   "strain_parsed": "BfH1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "PP593458.1",
+   "isolate_group": "Bifidobacterium bifidum|L-BI-BI-02-001",
+   "label": "Bifidobacterium bifidum",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c4f5265b57890524fb10e9351446710",
+   "strain_parsed": "L-BI-BI-02-001",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "AB437356.1",
+   "isolate_group": "Bifidobacterium bifidum|AB437356.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0f2332763b46f6800aab60fcfe28ca94",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT071594.1",
+   "isolate_group": "Bifidobacterium bifidum|FL-228.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad7b1a37812e92fee1676ba59b21acfe",
+   "strain_parsed": "FL-228.1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OR564152.1",
+   "isolate_group": "Bifidobacterium bifidum|DS0908",
+   "label": "Bifidobacterium bifidum",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5ff88677e5914a98572af165a9f1ff0",
+   "strain_parsed": "DS0908",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OR363209.1",
+   "isolate_group": "Bifidobacterium bifidum|LMX5",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "LMX5",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OR066792.1",
+   "isolate_group": "Bifidobacterium bifidum|BSBB1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1224,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1224,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98c7393f46c42863d11d3221a730b161",
+   "strain_parsed": "BSBB1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OQ713708.1",
+   "isolate_group": "Bifidobacterium bifidum|FB8",
+   "label": "Bifidobacterium bifidum",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68a406289cb2ae1372dca62618fe099b",
+   "strain_parsed": "FB8",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OQ713707.1",
+   "isolate_group": "Bifidobacterium bifidum|FB7",
+   "label": "Bifidobacterium bifidum",
+   "length": 1246,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1246,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af4afd712cdfa6012bc60dfa7cee5217",
+   "strain_parsed": "FB7",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OQ713704.1",
+   "isolate_group": "Bifidobacterium bifidum|FB4",
+   "label": "Bifidobacterium bifidum",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68a406289cb2ae1372dca62618fe099b",
+   "strain_parsed": "FB4",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OQ519879.1",
+   "isolate_group": "Bifidobacterium bifidum|1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda626d7ba50658cbc1b91030757c9ff",
+   "strain_parsed": "1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OQ427619.1",
+   "isolate_group": "Bifidobacterium bifidum|GN-2",
+   "label": "Bifidobacterium bifidum",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0aa050315dbde64900c4787d379f48b",
+   "strain_parsed": "GN-2",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OP341324.1",
+   "isolate_group": "Bifidobacterium bifidum|KABB",
+   "label": "Bifidobacterium bifidum",
+   "length": 1231,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1231,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81352ee69870320b316df2e97b5213db",
+   "strain_parsed": "KABB",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OP218380.1",
+   "isolate_group": "Bifidobacterium bifidum|M03",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb5c30729bf327bd88f5914c45d2efb7",
+   "strain_parsed": "M03",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OP077286.1",
+   "isolate_group": "Bifidobacterium bifidum|MG4779",
+   "label": "Bifidobacterium bifidum",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7efc289978735b9373be0bb4606665b1",
+   "strain_parsed": "MG4779",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OK510362.1",
+   "isolate_group": "Bifidobacterium bifidum|CLA-AA-H198",
+   "label": "Bifidobacterium bifidum",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fb389c80d10c8fa3a5d510eb741702a",
+   "strain_parsed": "CLA-AA-H198",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OK272233.1",
+   "isolate_group": "Bifidobacterium bifidum|Y1-C-113",
+   "label": "Bifidobacterium bifidum",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4301977c896fad8b544e678b817647d4",
+   "strain_parsed": "Y1-C-113",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "OK272213.1",
+   "isolate_group": "Bifidobacterium bifidum|Y1-B-114",
+   "label": "Bifidobacterium bifidum",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de8fd5f69c8582c75fb7b457f9b714b7",
+   "strain_parsed": "Y1-B-114",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MZ596306.1",
+   "isolate_group": "Bifidobacterium bifidum|BF 304.98",
+   "label": "Bifidobacterium bifidum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "536202956dd33e5b52e9af340b4e71b5",
+   "strain_parsed": "BF 304.98",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MW757268.1",
+   "isolate_group": "Bifidobacterium bifidum|CKDB001",
+   "label": "Bifidobacterium bifidum",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4c6e8fe8531d7fb89ff32d0105bc183",
+   "strain_parsed": "CKDB001",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MW527190.1",
+   "isolate_group": "Bifidobacterium bifidum|17360",
+   "label": "Bifidobacterium bifidum",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63d25b0f2120cfe1023fdc1ce9c7335b",
+   "strain_parsed": "17360",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MW287381.1",
+   "isolate_group": "Bifidobacterium bifidum|JK11",
+   "label": "Bifidobacterium bifidum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd080583571c778015cbf91f3a50fcde",
+   "strain_parsed": "JK11",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT902941.1",
+   "isolate_group": "Bifidobacterium bifidum|1_YM_DZP_D3_92.mj",
+   "label": "Bifidobacterium bifidum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bc15e2be45c42fe65ba0b4693f7f511",
+   "strain_parsed": "1_YM_DZP_D3_92.mj",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT613516.1",
+   "isolate_group": "Bifidobacterium bifidum|3140",
+   "label": "Bifidobacterium bifidum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fc277bb5a6c9da9ce41f56d530292b1",
+   "strain_parsed": "3140",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT613500.1",
+   "isolate_group": "Bifidobacterium bifidum|3118",
+   "label": "Bifidobacterium bifidum",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fe3db815a7f98927ef97740aad25ca2",
+   "strain_parsed": "3118",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT613455.1",
+   "isolate_group": "Bifidobacterium bifidum|3038",
+   "label": "Bifidobacterium bifidum",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8aaa9ac097c49683730b6654e421b4b8",
+   "strain_parsed": "3038",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT613454.1",
+   "isolate_group": "Bifidobacterium bifidum|3037",
+   "label": "Bifidobacterium bifidum",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35f41531ea2f16741a43f609275697f0",
+   "strain_parsed": "3037",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611896.1",
+   "isolate_group": "Bifidobacterium bifidum|2959",
+   "label": "Bifidobacterium bifidum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca82f6765c0592c65843b004c43e9ba5",
+   "strain_parsed": "2959",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611895.1",
+   "isolate_group": "Bifidobacterium bifidum|2958",
+   "label": "Bifidobacterium bifidum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb1b9792ce70ebb7c92d61001bcd7fea",
+   "strain_parsed": "2958",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611863.1",
+   "isolate_group": "Bifidobacterium bifidum|2905",
+   "label": "Bifidobacterium bifidum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30b61b44b21f838ae8e0fedd94ad9763",
+   "strain_parsed": "2905",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611808.1",
+   "isolate_group": "Bifidobacterium bifidum|2837",
+   "label": "Bifidobacterium bifidum",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9977e06a59fb0be1aa539dc473e9a5b3",
+   "strain_parsed": "2837",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611799.1",
+   "isolate_group": "Bifidobacterium bifidum|2803",
+   "label": "Bifidobacterium bifidum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32f5ec3fae42634f49828b21573e5768",
+   "strain_parsed": "2803",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611797.1",
+   "isolate_group": "Bifidobacterium bifidum|2800",
+   "label": "Bifidobacterium bifidum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3cfc6d95b3b11061793d9597bf7bd48",
+   "strain_parsed": "2800",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611744.1",
+   "isolate_group": "Bifidobacterium bifidum|2733",
+   "label": "Bifidobacterium bifidum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8bd482376682e512ee85765c21048a9",
+   "strain_parsed": "2733",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611696.1",
+   "isolate_group": "Bifidobacterium bifidum|2677",
+   "label": "Bifidobacterium bifidum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d64af8f71ffd19e41e25f310a998c5fb",
+   "strain_parsed": "2677",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611659.1",
+   "isolate_group": "Bifidobacterium bifidum|2637",
+   "label": "Bifidobacterium bifidum",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "067f35fc9e6480e8eb362a93e01d4904",
+   "strain_parsed": "2637",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611633.1",
+   "isolate_group": "Bifidobacterium bifidum|2610",
+   "label": "Bifidobacterium bifidum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3dd201a995a8faf6f1e1fe9bfc4d032",
+   "strain_parsed": "2610",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611626.1",
+   "isolate_group": "Bifidobacterium bifidum|2602",
+   "label": "Bifidobacterium bifidum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbb337c22f177d57df7f28b322db7118",
+   "strain_parsed": "2602",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611624.1",
+   "isolate_group": "Bifidobacterium bifidum|2600",
+   "label": "Bifidobacterium bifidum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d17eea0e27616c15ec5e983abc9028f3",
+   "strain_parsed": "2600",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611623.1",
+   "isolate_group": "Bifidobacterium bifidum|2599",
+   "label": "Bifidobacterium bifidum",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9e25e234b363362544148171a4cce78",
+   "strain_parsed": "2599",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611590.1",
+   "isolate_group": "Bifidobacterium bifidum|2559",
+   "label": "Bifidobacterium bifidum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7541e1205fdc2a4352ef3a0361eed54",
+   "strain_parsed": "2559",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611589.1",
+   "isolate_group": "Bifidobacterium bifidum|2558",
+   "label": "Bifidobacterium bifidum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5309d4e8b28ddf1c1f55d0dea42f7db",
+   "strain_parsed": "2558",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611588.1",
+   "isolate_group": "Bifidobacterium bifidum|2557",
+   "label": "Bifidobacterium bifidum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb86c4de4f946ef386ca677889d2965a",
+   "strain_parsed": "2557",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT611587.1",
+   "isolate_group": "Bifidobacterium bifidum|2556",
+   "label": "Bifidobacterium bifidum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "584bafebb1cbcb396c23509029f6ca19",
+   "strain_parsed": "2556",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604869.1",
+   "isolate_group": "Bifidobacterium bifidum|2445",
+   "label": "Bifidobacterium bifidum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4582e9f103138563267c44fb1a564fe9",
+   "strain_parsed": "2445",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604854.1",
+   "isolate_group": "Bifidobacterium bifidum|2426",
+   "label": "Bifidobacterium bifidum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77465fd948140be859e16c40bce4054d",
+   "strain_parsed": "2426",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604845.1",
+   "isolate_group": "Bifidobacterium bifidum|2404",
+   "label": "Bifidobacterium bifidum",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89ea72be27eea56e6e230fbb3c2c5a6d",
+   "strain_parsed": "2404",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604844.1",
+   "isolate_group": "Bifidobacterium bifidum|2403",
+   "label": "Bifidobacterium bifidum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e01ee6277079d16cc108452c902c6b8d",
+   "strain_parsed": "2403",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604817.1",
+   "isolate_group": "Bifidobacterium bifidum|2365",
+   "label": "Bifidobacterium bifidum",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8812c07f5dc21b354da02eff9a7dc47d",
+   "strain_parsed": "2365",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604816.1",
+   "isolate_group": "Bifidobacterium bifidum|2364",
+   "label": "Bifidobacterium bifidum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa058894a2936471abd73ba71ba4e1ee",
+   "strain_parsed": "2364",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604815.1",
+   "isolate_group": "Bifidobacterium bifidum|2363",
+   "label": "Bifidobacterium bifidum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8fe9c784671c68af9af2518a6bf5fe7",
+   "strain_parsed": "2363",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604666.1",
+   "isolate_group": "Bifidobacterium bifidum|2122",
+   "label": "Bifidobacterium bifidum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "efb308d00aafa879fc5b5f6888a77623",
+   "strain_parsed": "2122",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604665.1",
+   "isolate_group": "Bifidobacterium bifidum|2120",
+   "label": "Bifidobacterium bifidum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fad9b95755f9e621c79e0b665cd8cdb",
+   "strain_parsed": "2120",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604595.1",
+   "isolate_group": "Bifidobacterium bifidum|2002",
+   "label": "Bifidobacterium bifidum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2dba08294e92ece88de4a75a2d37ce19",
+   "strain_parsed": "2002",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT604594.1",
+   "isolate_group": "Bifidobacterium bifidum|2001",
+   "label": "Bifidobacterium bifidum",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa970eb58fe26cb474102d9aade8ca26",
+   "strain_parsed": "2001",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT597801.1",
+   "isolate_group": "Bifidobacterium bifidum|2000",
+   "label": "Bifidobacterium bifidum",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c4b1d30aa42245c5db807f5645c9536",
+   "strain_parsed": "2000",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT597532.1",
+   "isolate_group": "Bifidobacterium bifidum|1653",
+   "label": "Bifidobacterium bifidum",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4be659f6f64f826709d90915c6e42b55",
+   "strain_parsed": "1653",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT597508.1",
+   "isolate_group": "Bifidobacterium bifidum|1614",
+   "label": "Bifidobacterium bifidum",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36187176f5f3e74507548308c23f2c45",
+   "strain_parsed": "1614",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT597507.1",
+   "isolate_group": "Bifidobacterium bifidum|1613",
+   "label": "Bifidobacterium bifidum",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "157c913c91aead337c94216d27b6d897",
+   "strain_parsed": "1613",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT597506.1",
+   "isolate_group": "Bifidobacterium bifidum|1611",
+   "label": "Bifidobacterium bifidum",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdcf1878c2a35b44aaf2a017ff9e4447",
+   "strain_parsed": "1611",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT573658.1",
+   "isolate_group": "Bifidobacterium bifidum|1195",
+   "label": "Bifidobacterium bifidum",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80218b69d4effbba956f1b5b5b58712c",
+   "strain_parsed": "1195",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT573652.1",
+   "isolate_group": "Bifidobacterium bifidum|1189",
+   "label": "Bifidobacterium bifidum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca3c4b1ccb610afe82fbe5c5819e4eb7",
+   "strain_parsed": "1189",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT573622.1",
+   "isolate_group": "Bifidobacterium bifidum|1141",
+   "label": "Bifidobacterium bifidum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e2798809e1172ab9eec7697b65024c5",
+   "strain_parsed": "1141",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MK910741.1",
+   "isolate_group": "Bifidobacterium bifidum|Bif 21",
+   "label": "Bifidobacterium bifidum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34c6d08c73e09fc78fe474df65e02b33",
+   "strain_parsed": "Bif 21",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MT464126.1",
+   "isolate_group": "Bifidobacterium bifidum|7558",
+   "label": "Bifidobacterium bifidum",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29f1c13700fa224e80ae7859cddaba10",
+   "strain_parsed": "7558",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MK850105.1",
+   "isolate_group": "Bifidobacterium bifidum|Bif24",
+   "label": "Bifidobacterium bifidum",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0acf4ecc2c8e5fa5150f2e83aa08ff4",
+   "strain_parsed": "Bif24",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MK850104.1",
+   "isolate_group": "Bifidobacterium bifidum|Bif23",
+   "label": "Bifidobacterium bifidum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1912504a57fe2cedfe560e8d12cdf62c",
+   "strain_parsed": "Bif23",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MK850103.1",
+   "isolate_group": "Bifidobacterium bifidum|Bif22",
+   "label": "Bifidobacterium bifidum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59788863884ce89e733c6769f4ed4669",
+   "strain_parsed": "Bif22",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "LC515573.1",
+   "isolate_group": "Bifidobacterium bifidum|LC515573.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7d6a4c633d4eadff72a49127cae267f2",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443600.1",
+   "isolate_group": "Bifidobacterium bifidum|20",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "20",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443599.1",
+   "isolate_group": "Bifidobacterium bifidum|19",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "19",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443598.1",
+   "isolate_group": "Bifidobacterium bifidum|18",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "18",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443597.1",
+   "isolate_group": "Bifidobacterium bifidum|17",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "17",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443596.1",
+   "isolate_group": "Bifidobacterium bifidum|16",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "16",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443595.1",
+   "isolate_group": "Bifidobacterium bifidum|15",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "15",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443594.1",
+   "isolate_group": "Bifidobacterium bifidum|14",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "14",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443593.1",
+   "isolate_group": "Bifidobacterium bifidum|13",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "13",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443592.1",
+   "isolate_group": "Bifidobacterium bifidum|12",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "12",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443591.1",
+   "isolate_group": "Bifidobacterium bifidum|11",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "11",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443590.1",
+   "isolate_group": "Bifidobacterium bifidum|10",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "10",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443589.1",
+   "isolate_group": "Bifidobacterium bifidum|9",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "9",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443588.1",
+   "isolate_group": "Bifidobacterium bifidum|8",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "8",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443587.1",
+   "isolate_group": "Bifidobacterium bifidum|7",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "7",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443586.1",
+   "isolate_group": "Bifidobacterium bifidum|6",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "6",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443585.1",
+   "isolate_group": "Bifidobacterium bifidum|5",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "5",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443584.1",
+   "isolate_group": "Bifidobacterium bifidum|4",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "4",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443583.1",
+   "isolate_group": "Bifidobacterium bifidum|3",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443582.1",
+   "isolate_group": "Bifidobacterium bifidum|2",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "2",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN443581.1",
+   "isolate_group": "Bifidobacterium bifidum|1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MN055710.1",
+   "isolate_group": "Bifidobacterium bifidum|MG731",
+   "label": "Bifidobacterium bifidum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7ced5f8279a529a42ab1633340259d4",
+   "strain_parsed": "MG731",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MK962473.1",
+   "isolate_group": "Bifidobacterium bifidum|FC13297",
+   "label": "Bifidobacterium bifidum",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95f42ad9c2aba883907c838042563960",
+   "strain_parsed": "FC13297",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "NR_118793.1",
+   "isolate_group": "Bifidobacterium bifidum|KCTC 3202",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "KCTC 3202",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "NR_117764.1",
+   "isolate_group": "Bifidobacterium bifidum|NR_117764.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a2eafe41c88b2b997e1598e90ed334f1",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "NR_117505.1",
+   "isolate_group": "Bifidobacterium bifidum|KCTC 3202",
+   "label": "Bifidobacterium bifidum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ef7aeccbf191f14de9e52d24a6a0901",
+   "strain_parsed": "KCTC 3202",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "NR_113873.1",
+   "isolate_group": "Bifidobacterium bifidum|NBRC 100015",
+   "label": "Bifidobacterium bifidum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "536202956dd33e5b52e9af340b4e71b5",
+   "strain_parsed": "NBRC 100015",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "NR_044771.1",
+   "isolate_group": "Bifidobacterium bifidum|KCTC 3202",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "KCTC 3202",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MK561775.1",
+   "isolate_group": "Bifidobacterium bifidum|S34.5",
+   "label": "Bifidobacterium bifidum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "872c2b07545aa56e0d639bd493601021",
+   "strain_parsed": "S34.5",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MK561772.1",
+   "isolate_group": "Bifidobacterium bifidum|A14.2",
+   "label": "Bifidobacterium bifidum",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04fdea78ce5784428bc4a8e484f56676",
+   "strain_parsed": "A14.2",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH828366.1",
+   "isolate_group": "Bifidobacterium bifidum|S6",
+   "label": "Bifidobacterium bifidum",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9eca393bf4ace2d3e7b90852e8c4d9f1",
+   "strain_parsed": "S6",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH719054.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55095",
+   "label": "Bifidobacterium bifidum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "536202956dd33e5b52e9af340b4e71b5",
+   "strain_parsed": "HBUAS55095",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH719040.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55081",
+   "label": "Bifidobacterium bifidum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "447c23be9969a15ff4b13d15f76addbc",
+   "strain_parsed": "HBUAS55081",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH685162.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55046",
+   "label": "Bifidobacterium bifidum",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8f5889be43a68dcda68bd8c7f58354a",
+   "strain_parsed": "HBUAS55046",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH685152.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55036",
+   "label": "Bifidobacterium bifidum",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8df4f4f64c24c3e5b7db4143162e686",
+   "strain_parsed": "HBUAS55036",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH685134.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55018",
+   "label": "Bifidobacterium bifidum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff18078489e0c7831b217d6f45ba1f39",
+   "strain_parsed": "HBUAS55018",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH685119.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55003",
+   "label": "Bifidobacterium bifidum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d3ae0068db1bb9cc4802c40f7a5b054",
+   "strain_parsed": "HBUAS55003",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH681647.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55058",
+   "label": "Bifidobacterium bifidum",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "349dbf837ae9d7ebd0a1c6874ba0df3f",
+   "strain_parsed": "HBUAS55058",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "MH681640.1",
+   "isolate_group": "Bifidobacterium bifidum|HBUAS55051",
+   "label": "Bifidobacterium bifidum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f769a3fc7f7f78ca88bf7305a2302966",
+   "strain_parsed": "HBUAS55051",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KY996465.1",
+   "isolate_group": "Bifidobacterium bifidum|VB-V33N",
+   "label": "Bifidobacterium bifidum",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c541e72512543e654ab722305cbf91ed",
+   "strain_parsed": "VB-V33N",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KY705018.1",
+   "isolate_group": "Bifidobacterium bifidum|VB-MA1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34dfb075922866bf99528ab50b5f705b",
+   "strain_parsed": "VB-MA1",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KY448275.1",
+   "isolate_group": "Bifidobacterium bifidum|CFR96b",
+   "label": "Bifidobacterium bifidum",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bf09e4308822aededdd162a5f0c7831",
+   "strain_parsed": "CFR96b",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KU593497.1",
+   "isolate_group": "Bifidobacterium bifidum|BXH2-3",
+   "label": "Bifidobacterium bifidum",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f92e4076f17fb5fa5d845823e63ecdfc",
+   "strain_parsed": "BXH2-3",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KT221544.1",
+   "isolate_group": "Bifidobacterium bifidum|8.7",
+   "label": "Bifidobacterium bifidum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ec443e1cbc5c6a187dc23cd3c3146fc",
+   "strain_parsed": "8.7",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KU141365.1",
+   "isolate_group": "Bifidobacterium bifidum|1579",
+   "label": "Bifidobacterium bifidum",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f5c96f4260a78dfddb037f30216278a",
+   "strain_parsed": "1579",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "LC071804.1",
+   "isolate_group": "Bifidobacterium bifidum|LC071804.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bd70125c6a7953977ce3ac1c6cc0a708",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "KJ412981.1",
+   "isolate_group": "Bifidobacterium bifidum|PV28-2a",
+   "label": "Bifidobacterium bifidum",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ba9085ab76f059a11da2227e387eb4b",
+   "strain_parsed": "PV28-2a",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "U25951.1",
+   "isolate_group": "Bifidobacterium bifidum|KCTC 3202",
+   "label": "Bifidobacterium bifidum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0af2236147463a7aa85cb63af82fe3d2",
+   "strain_parsed": "KCTC 3202",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KJ833593.1",
+   "isolate_group": "Bifidobacterium bifidum|CICC6071",
+   "label": "Bifidobacterium bifidum",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "732fd7aec94fc4c03a365e045b92710d",
+   "strain_parsed": "CICC6071",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "AB932544.1",
+   "isolate_group": "Bifidobacterium bifidum|AB932544.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "698ebbfc1f9ce9e15fec6d3282ea256b",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "AB932541.1",
+   "isolate_group": "Bifidobacterium bifidum|AB932541.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "de10ee38647eb970129aa76bd6cb9692",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "AB932539.1",
+   "isolate_group": "Bifidobacterium bifidum|AB932539.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ba2533cfb5834557a4b2c0ad87a7cf40",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "AB932538.1",
+   "isolate_group": "Bifidobacterium bifidum|AB932538.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bfa58c243453a1de1008fbea2c8c6ae3",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "KJ160509.1",
+   "isolate_group": "Bifidobacterium bifidum|CM MSU 468",
+   "label": "Bifidobacterium bifidum",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "858420f0468c6f7fc04442d31b5a4723",
+   "strain_parsed": "CM MSU 468",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KC427984.1",
+   "isolate_group": "Bifidobacterium bifidum|XL5",
+   "label": "Bifidobacterium bifidum",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e062f5d1890ae3fb11713d78b7609c22",
+   "strain_parsed": "XL5",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "KC160495.1",
+   "isolate_group": "Bifidobacterium bifidum|C152",
+   "label": "Bifidobacterium bifidum",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e74e9183987abfedc0dc0272581a955f",
+   "strain_parsed": "C152",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "HM007578.1",
+   "isolate_group": "Bifidobacterium bifidum|HM007578.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a2eafe41c88b2b997e1598e90ed334f1",
+   "strain_parsed": null,
+   "taxid": "1681"
+  },
+  {
+   "accession": "GU936674.1",
+   "isolate_group": "Bifidobacterium bifidum|R0071",
+   "label": "Bifidobacterium bifidum",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af301537f66affab611abd388881fc55",
+   "strain_parsed": "R0071",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "HM590860.1",
+   "isolate_group": "Bifidobacterium bifidum|CECT 7366",
+   "label": "Bifidobacterium bifidum",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e66cafa395ea9c5b35ff160c64a2283",
+   "strain_parsed": "CECT 7366",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "HQ259744.1",
+   "isolate_group": "Bifidobacterium bifidum|LCR9",
+   "label": "Bifidobacterium bifidum",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "46df6580cb46df3ff7f001076107a6db",
+   "strain_parsed": "LCR9",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "HQ259742.1",
+   "isolate_group": "Bifidobacterium bifidum|LCR7",
+   "label": "Bifidobacterium bifidum",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4232a1fad236c6a2c194fd0b2ddae220",
+   "strain_parsed": "LCR7",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "HQ259720.1",
+   "isolate_group": "Bifidobacterium bifidum|LCR11",
+   "label": "Bifidobacterium bifidum",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c913a84a2d7d8eea264fb04b38ea920a",
+   "strain_parsed": "LCR11",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "GU361813.1",
+   "isolate_group": "Bifidobacterium bifidum|KCTC 3202",
+   "label": "Bifidobacterium bifidum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ef7aeccbf191f14de9e52d24a6a0901",
+   "strain_parsed": "KCTC 3202",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "EF589113.1",
+   "isolate_group": "Bifidobacterium bifidum|IDCC 4201",
+   "label": "Bifidobacterium bifidum",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "164004b1243aab902bdd346b4ececa72",
+   "strain_parsed": "IDCC 4201",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "EF370998.1",
+   "isolate_group": "Bifidobacterium bifidum|THT-010101",
+   "label": "Bifidobacterium bifidum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aeba977ba09924b917b615a6c659bab0",
+   "strain_parsed": "THT-010101",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "EF190988.1",
+   "isolate_group": "Bifidobacterium bifidum|klds.02.0608",
+   "label": "Bifidobacterium bifidum",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f3d7c293d53b572e36c9edb0f8c9724",
+   "strain_parsed": "klds.02.0608",
+   "strand": "+",
+   "taxid": "1681"
+  },
+  {
+   "accession": "AY694148.1",
+   "isolate_group": "Bifidobacterium bifidum|AY694148.1",
+   "label": "Bifidobacterium bifidum",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cd22dabdd9f11a7e72c255951a535219",
+   "strain_parsed": null,
+   "taxid": "1681"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1681.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1681",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

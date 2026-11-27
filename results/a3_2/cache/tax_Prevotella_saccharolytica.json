@@ -1,0 +1,107 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.23804
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella saccharolytica",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "633701"
+   ],
+   "term": "Prevotella saccharolytica"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Hoylesella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Hoylesella",
+    "rank": "genus",
+    "taxid": "2974257"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Hoylesella saccharolytica\" (Downes et al. 2010) Hitch et al. 2022",
+    "Hoylesella saccharolytica (Downes et al. 2010) Hitch et al. 2023",
+    "Prevotella saccharolytica Downes et al. 2010",
+    "CCUG 57944",
+    "CCUG:57944",
+    "DSM 22473",
+    "DSM:22473",
+    "JCM 17484",
+    "JCM:17484",
+    "personal::D033B-12-2",
+    "strain D033B-12-2"
+   ],
+   "Synonym": [
+    "Prevotella genomosp. T1",
+    "Prevotella genomospecies T1",
+    "Prevotella saccharolytica"
+   ]
+  },
+  "parent_taxid": "2974257",
+  "rank": "species",
+  "scientific_name": "Hoylesella saccharolytica",
+  "taxid": "633701"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "633701"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

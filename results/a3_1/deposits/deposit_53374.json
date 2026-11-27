@@ -1,0 +1,168 @@
+{
+ "habitats": "skin",
+ "label": "Corynebacterium coyleae",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Corynebacterium coyleae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR975935.1",
+   "isolate_group": "Corynebacterium coyleae|501BR",
+   "label": "Corynebacterium coyleae",
+   "length": 1219,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1219,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "de908616391ed75b4f432a9a29a2722b",
+   "strain_parsed": "501BR",
+   "strand": "+",
+   "taxid": "53374"
+  },
+  {
+   "accession": "NR_044905.1",
+   "isolate_group": "Corynebacterium coyleae|DSM 44184",
+   "label": "Corynebacterium coyleae",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e217e04fde3f321af49f614c48a11fc6",
+   "strain_parsed": "DSM 44184",
+   "strand": "+",
+   "taxid": "53374"
+  },
+  {
+   "accession": "MK131307.1",
+   "isolate_group": "Corynebacterium coyleae|30P.4S1",
+   "label": "Corynebacterium coyleae",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "06d6472027c5d4766a04be0ce6d28116",
+   "strain_parsed": "30P.4S1",
+   "strand": "+",
+   "taxid": "53374"
+  },
+  {
+   "accession": "KU726625.1",
+   "isolate_group": "Corynebacterium coyleae|DNF00034",
+   "label": "Corynebacterium coyleae",
+   "length": 1255,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1255,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5720fd7a31df754e24c6618fdf709db",
+   "strain_parsed": "DNF00034",
+   "strand": "+",
+   "taxid": "53374"
+  },
+  {
+   "accession": "AF537592.1",
+   "isolate_group": "Corynebacterium coyleae|97-0171",
+   "label": "Corynebacterium coyleae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0cab0ff2d68410a4e9406086d7c7eadc",
+   "strain_parsed": "97-0171",
+   "strand": "+",
+   "taxid": "53374"
+  },
+  {
+   "accession": "EU434595.1",
+   "isolate_group": "Corynebacterium coyleae|e40",
+   "label": "Corynebacterium coyleae",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53bdffde9c35f05f578a408ba4e554ec",
+   "strain_parsed": "e40",
+   "strand": "+",
+   "taxid": "53374"
+  },
+  {
+   "accession": "AB234868.1",
+   "isolate_group": "Corynebacterium coyleae|AB234868.1",
+   "label": "Corynebacterium coyleae",
+   "length": 1237,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1237,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ab7a643802ffddfb2c6d6f4bbe35d874",
+   "strain_parsed": null,
+   "taxid": "53374"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_53374.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "53374",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

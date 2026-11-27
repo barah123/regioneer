@@ -1,0 +1,185 @@
+{
+ "habitats": "adult_gut",
+ "label": "Catenibacterium mitsuokai",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Catenibacterium mitsuokai",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_200006.1",
+   "isolate_group": "Catenibacterium mitsuokai|CMD8551",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e62aa3fd04a2f01b3f5c168c44cc2c71",
+   "strain_parsed": "CMD8551",
+   "strand": "+",
+   "taxid": "100886"
+  },
+  {
+   "accession": "NR_027526.1",
+   "isolate_group": "Catenibacterium mitsuokai|JCM 10609",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cf85b24ddeb50ef6894977ca542fd7e",
+   "strain_parsed": "JCM 10609",
+   "strand": "+",
+   "taxid": "100886"
+  },
+  {
+   "accession": "PP999749.1",
+   "isolate_group": "Catenibacterium mitsuokai|CMD8551",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e62aa3fd04a2f01b3f5c168c44cc2c71",
+   "strain_parsed": "CMD8551",
+   "strand": "+",
+   "taxid": "100886"
+  },
+  {
+   "accession": "MT903168.1",
+   "isolate_group": "Catenibacterium mitsuokai|RP-D5-43",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64cadbdc1f8b3a61b8370c8856cacc9c",
+   "strain_parsed": "RP-D5-43",
+   "strand": "+",
+   "taxid": "100886"
+  },
+  {
+   "accession": "AB910738.1",
+   "isolate_group": "Catenibacterium mitsuokai|AB910738.1",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3e3e802882e80c04cbe8338e648cf938",
+   "strain_parsed": null,
+   "taxid": "100886"
+  },
+  {
+   "accession": "AB643467.1",
+   "isolate_group": "Catenibacterium mitsuokai|AB643467.1",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d21028fc638256dee0ed6eedddbb653f",
+   "strain_parsed": null,
+   "taxid": "100886"
+  },
+  {
+   "accession": "AB643466.1",
+   "isolate_group": "Catenibacterium mitsuokai|AB643466.1",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1f69c363dd0b7b6cd6dc9f3a201fcd89",
+   "strain_parsed": null,
+   "taxid": "100886"
+  },
+  {
+   "accession": "AB643465.1",
+   "isolate_group": "Catenibacterium mitsuokai|AB643465.1",
+   "label": "Catenibacterium mitsuokai",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "643015768b639e50c3776b0630fa760b",
+   "strain_parsed": null,
+   "taxid": "100886"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_100886.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "100886",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

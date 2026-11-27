@@ -1,0 +1,846 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "[Clostridium] innocuum",
+ "n_declared": 41,
+ "n_failed_batches": 0,
+ "n_fetched": 41,
+ "n_listed": 41,
+ "n_pdb_excluded": 0,
+ "n_seq": 41,
+ "n_seq_passing_6_4_evaluated_dimensions": 33,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 38,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "[Clostridium] innocuum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX419888.1",
+   "isolate_group": "[Clostridium] innocuum|28104",
+   "label": "[Clostridium] innocuum",
+   "length": 1340,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1340,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bd6358e42233dfe55e269f920e9d926",
+   "strain_parsed": "28104",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PX419886.1",
+   "isolate_group": "[Clostridium] innocuum|27622",
+   "label": "[Clostridium] innocuum",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03cdeec2022522633b4d88d83cce922f",
+   "strain_parsed": "27622",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV960327.1",
+   "isolate_group": "[Clostridium] innocuum|27736",
+   "label": "[Clostridium] innocuum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d390084fa0d1aafd8ee59ddf05412d83",
+   "strain_parsed": "27736",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV960312.1",
+   "isolate_group": "[Clostridium] innocuum|27526",
+   "label": "[Clostridium] innocuum",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5df9fe0c1caebf6c20f514d51d776d0",
+   "strain_parsed": "27526",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954649.1",
+   "isolate_group": "[Clostridium] innocuum|28022",
+   "label": "[Clostridium] innocuum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e243c734d0bbff3fb6a607d2bde0d371",
+   "strain_parsed": "28022",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954648.1",
+   "isolate_group": "[Clostridium] innocuum|28021",
+   "label": "[Clostridium] innocuum",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75a5073b9a216ee14b6598763f5f15b1",
+   "strain_parsed": "28021",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954646.1",
+   "isolate_group": "[Clostridium] innocuum|28015",
+   "label": "[Clostridium] innocuum",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "155956f08351d6d472077982a9d6f6d4",
+   "strain_parsed": "28015",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954388.1",
+   "isolate_group": "[Clostridium] innocuum|27629",
+   "label": "[Clostridium] innocuum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0047f2beb9e9642123ef1811361b9cd7",
+   "strain_parsed": "27629",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954326.1",
+   "isolate_group": "[Clostridium] innocuum|27555",
+   "label": "[Clostridium] innocuum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c34048f855690448e7bf772820a0f8f3",
+   "strain_parsed": "27555",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954325.1",
+   "isolate_group": "[Clostridium] innocuum|27531",
+   "label": "[Clostridium] innocuum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c34048f855690448e7bf772820a0f8f3",
+   "strain_parsed": "27531",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954323.1",
+   "isolate_group": "[Clostridium] innocuum|27455",
+   "label": "[Clostridium] innocuum",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c34048f855690448e7bf772820a0f8f3",
+   "strain_parsed": "27455",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954149.1",
+   "isolate_group": "[Clostridium] innocuum|28110",
+   "label": "[Clostridium] innocuum",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c73dace39f63578e4234ff1c9fd8b0ef",
+   "strain_parsed": "28110",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954114.1",
+   "isolate_group": "[Clostridium] innocuum|28018",
+   "label": "[Clostridium] innocuum",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd9e4fb848ca8ec152c9347a54d7d2db",
+   "strain_parsed": "28018",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954113.1",
+   "isolate_group": "[Clostridium] innocuum|28017",
+   "label": "[Clostridium] innocuum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "511e4734e51960b8f3148659a98bee74",
+   "strain_parsed": "28017",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PV954101.1",
+   "isolate_group": "[Clostridium] innocuum|27996",
+   "label": "[Clostridium] innocuum",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e90693bca11722257cef72c4332f7ed7",
+   "strain_parsed": "27996",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PQ236565.1",
+   "isolate_group": "[Clostridium] innocuum|C4-N-0-4-48",
+   "label": "[Clostridium] innocuum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e77d92d19c91ab91ede5ed7064c4b59a",
+   "strain_parsed": "C4-N-0-4-48",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PQ236554.1",
+   "isolate_group": "[Clostridium] innocuum|C4-N-0-4-23",
+   "label": "[Clostridium] innocuum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d134f269c0f77e3a3c363d7d637b019",
+   "strain_parsed": "C4-N-0-4-23",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PQ223297.1",
+   "isolate_group": "[Clostridium] innocuum|D11-N-30-10",
+   "label": "[Clostridium] innocuum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4a684ca3352b18c7184b602a9f5d787c",
+   "strain_parsed": "D11-N-30-10",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PQ223219.1",
+   "isolate_group": "[Clostridium] innocuum|D9-N-15-8",
+   "label": "[Clostridium] innocuum",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef909e3e91ce67abb7dffb92ac97d4ab",
+   "strain_parsed": "D9-N-15-8",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PQ222952.1",
+   "isolate_group": "[Clostridium] innocuum|D4-N-10-58",
+   "label": "[Clostridium] innocuum",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09436f8945c271735a4aefbaf460511f",
+   "strain_parsed": "D4-N-10-58",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "PP512816.1",
+   "isolate_group": "[Clostridium] innocuum|5-285",
+   "label": "[Clostridium] innocuum",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7bff30f92dac024070a5b90e604b5ec9",
+   "strain_parsed": "5-285",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "OR946079.1",
+   "isolate_group": "[Clostridium] innocuum|V4873",
+   "label": "[Clostridium] innocuum",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68acdda5cb9d6640a37177f391f5da1a",
+   "strain_parsed": "V4873",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "MW398061.1",
+   "isolate_group": "[Clostridium] innocuum|PC303",
+   "label": "[Clostridium] innocuum",
+   "length": 1342,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1342,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "006b89a0449390c9a29f55aa32db5b91",
+   "strain_parsed": "PC303",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "OP185269.1",
+   "isolate_group": "[Clostridium] innocuum|GB8-7",
+   "label": "[Clostridium] innocuum",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7bff30f92dac024070a5b90e604b5ec9",
+   "strain_parsed": "GB8-7",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "OK510318.1",
+   "isolate_group": "[Clostridium] innocuum|CLA-AA-H251",
+   "label": "[Clostridium] innocuum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3b2d303908ae83713abb4effbfa931c",
+   "strain_parsed": "CLA-AA-H251",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "MT903089.1",
+   "isolate_group": "[Clostridium] innocuum|4ZN-AT-D50-86",
+   "label": "[Clostridium] innocuum",
+   "length": 1300,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1300,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed9ebafee16f66d31eb1d71f556ec884",
+   "strain_parsed": "4ZN-AT-D50-86",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "MN055920.1",
+   "isolate_group": "[Clostridium] innocuum|ClaCZ133",
+   "label": "[Clostridium] innocuum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "11686cd6e24529f732954f00ee2e178f",
+   "strain_parsed": "ClaCZ133",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "MN913776.1",
+   "isolate_group": "[Clostridium] innocuum|PCK004",
+   "label": "[Clostridium] innocuum",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "KRWY",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8492615f10284e78a01abfe6ccbf75e",
+   "strain_parsed": "PCK004",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "MN537452.1",
+   "isolate_group": "[Clostridium] innocuum|DSM 100998",
+   "label": "[Clostridium] innocuum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e3a4ee321d1421ac902643f8bf438b1",
+   "strain_parsed": "DSM 100998",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "LC469756.1",
+   "isolate_group": "[Clostridium] innocuum|LC469756.1",
+   "label": "[Clostridium] innocuum",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e787e0b49b9249a52a3082d73313ca05",
+   "strain_parsed": null,
+   "taxid": "1522"
+  },
+  {
+   "accession": "LC469754.1",
+   "isolate_group": "[Clostridium] innocuum|LC469754.1",
+   "label": "[Clostridium] innocuum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9c518e74b207c76a5691488728109d4f",
+   "strain_parsed": null,
+   "taxid": "1522"
+  },
+  {
+   "accession": "NR_029164.1",
+   "isolate_group": "[Clostridium] innocuum|B-3",
+   "label": "[Clostridium] innocuum",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "abb86de573d6659399921f206a9e3866",
+   "strain_parsed": "B-3",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "KR364751.1",
+   "isolate_group": "[Clostridium] innocuum|I46",
+   "label": "[Clostridium] innocuum",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0843c2eea1c2e347c867315e85c6c58e",
+   "strain_parsed": "I46",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "GQ456207.2",
+   "isolate_group": "[Clostridium] innocuum|A-C3-1",
+   "label": "[Clostridium] innocuum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff2d6eb6e513981bddcc466457101be2",
+   "strain_parsed": "A-C3-1",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "AB971793.1",
+   "isolate_group": "[Clostridium] innocuum|AB971793.1",
+   "label": "[Clostridium] innocuum",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7bb076b481d422e1070b03eb808e8fa6",
+   "strain_parsed": null,
+   "taxid": "1522"
+  },
+  {
+   "accession": "M23732.2",
+   "isolate_group": "[Clostridium] innocuum|B-3",
+   "label": "[Clostridium] innocuum",
+   "length": 1543,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1543,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c93842a45e88b77ea489f1209d41157c",
+   "strain_parsed": "B-3",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "GU968167.1",
+   "isolate_group": "[Clostridium] innocuum|13",
+   "label": "[Clostridium] innocuum",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d460286b1338340a65798b731698e543",
+   "strain_parsed": "13",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "HQ259734.1",
+   "isolate_group": "[Clostridium] innocuum|LCR25",
+   "label": "[Clostridium] innocuum",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfa32b3289dd936f0a02b2dec1f70e06",
+   "strain_parsed": "LCR25",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "HM008265.1",
+   "isolate_group": "[Clostridium] innocuum|607145/2009",
+   "label": "[Clostridium] innocuum",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e07c6e95fced83efa3cb3e9f265f91a3",
+   "strain_parsed": "607145/2009",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "GU811875.1",
+   "isolate_group": "[Clostridium] innocuum|SWP03",
+   "label": "[Clostridium] innocuum",
+   "length": 1292,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1292,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c331c921940ff7d3bd6b9a724105f538",
+   "strain_parsed": "SWP03",
+   "strand": "+",
+   "taxid": "1522"
+  },
+  {
+   "accession": "DQ440561.1",
+   "isolate_group": "[Clostridium] innocuum|Ulm 12",
+   "label": "[Clostridium] innocuum",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a096e3da7b55e04f12d383c312bcc20",
+   "strain_parsed": "Ulm 12",
+   "strand": "+",
+   "taxid": "1522"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1522.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1522",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

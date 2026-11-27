@@ -1,0 +1,96 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.844022
+  ],
+  [
+   "infant_gut",
+   0.206337
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Anaerobutyricum hallii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "39488"
+   ],
+   "term": "Anaerobutyricum hallii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Anaerobutyricum",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Anaerobutyricum",
+    "rank": "genus",
+    "taxid": "2569097"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Anaerobutyricum hallii (Holdeman and Moore 1974) Shetty et al. 2018",
+    "Eubacterium hallii Holdeman and Moore 1974 (Approved Lists 1980)",
+    "ATCC 27751",
+    "ATCC:27751",
+    "DSM 3353",
+    "DSM:3353",
+    "VPI B4-27",
+    "Eubacterium halii"
+   ],
+   "Synonym": [
+    "Eubacterium hallii"
+   ]
+  },
+  "parent_taxid": "2569097",
+  "rank": "species",
+  "scientific_name": "Anaerobutyricum hallii",
+  "taxid": "39488"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39488"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

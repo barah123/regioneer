@@ -1,0 +1,2088 @@
+{
+ "habitats": "adult_gut;oral;skin",
+ "label": "Actinomyces oris",
+ "n_declared": 103,
+ "n_failed_batches": 0,
+ "n_fetched": 103,
+ "n_listed": 103,
+ "n_pdb_excluded": 0,
+ "n_seq": 103,
+ "n_seq_passing_6_4_evaluated_dimensions": 99,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 102,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Actinomyces oris",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ138017.1",
+   "isolate_group": "Actinomyces oris|ATC01",
+   "label": "Actinomyces oris",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "598b7794f027b580430ac8b14744284c",
+   "strain_parsed": "ATC01",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "PP593817.1",
+   "isolate_group": "Actinomyces oris|NFEL_999",
+   "label": "Actinomyces oris",
+   "length": 1544,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1544,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7eb939ff9a309b23a07ee3f7b290e4f1",
+   "strain_parsed": "NFEL_999",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "PP564897.1",
+   "isolate_group": "Actinomyces oris|PKU889",
+   "label": "Actinomyces oris",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "621f70953c64058d318ccbebcf3312a0",
+   "strain_parsed": "PKU889",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "OQ981480.1",
+   "isolate_group": "Actinomyces oris|WVU626",
+   "label": "Actinomyces oris",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d07aaeddee3e2ddedc1e6eeb99529efa",
+   "strain_parsed": "WVU626",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "OQ981477.1",
+   "isolate_group": "Actinomyces oris|C16",
+   "label": "Actinomyces oris",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82d35d083db69227b788f2515856cb51",
+   "strain_parsed": "C16",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "OQ981478.1",
+   "isolate_group": "Actinomyces oris|VPIIA/6",
+   "label": "Actinomyces oris",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0121d2be4aa513a67ec444a8fa55e412",
+   "strain_parsed": "VPIIA/6",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "OR133759.1",
+   "isolate_group": "Actinomyces oris|T14V",
+   "label": "Actinomyces oris",
+   "length": 1314,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1314,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f92825888215ed2e19d2e7606263a481",
+   "strain_parsed": "T14V",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "OQ981479.1",
+   "isolate_group": "Actinomyces oris|WVU371",
+   "label": "Actinomyces oris",
+   "length": 1539,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1539,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cce8df1303a593988159d384fb5a1f35",
+   "strain_parsed": "WVU371",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "OQ947791.1",
+   "isolate_group": "Actinomyces oris|Sdc_ortho20",
+   "label": "Actinomyces oris",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd07c0ee7c5068f620d0cb8e563e32d2",
+   "strain_parsed": "Sdc_ortho20",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421320.1",
+   "isolate_group": "Actinomyces oris|S64C",
+   "label": "Actinomyces oris",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae444770b8f0d88c4ae77417585806f6",
+   "strain_parsed": "S64C",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421319.1",
+   "isolate_group": "Actinomyces oris|R21091",
+   "label": "Actinomyces oris",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30ea973e24cc3bcd9833e79877cdbae6",
+   "strain_parsed": "R21091",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421318.1",
+   "isolate_group": "Actinomyces oris|P6N",
+   "label": "Actinomyces oris",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e95e331279f7363d02cb54026dc4e44e",
+   "strain_parsed": "P6N",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421317.1",
+   "isolate_group": "Actinomyces oris|CCUG 33920",
+   "label": "Actinomyces oris",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c92f26a1899fdba239e9deeffe03c7ae",
+   "strain_parsed": "CCUG 33920",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421316.1",
+   "isolate_group": "Actinomyces oris|S24V",
+   "label": "Actinomyces oris",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "70c9ba9db1a1a11e7b65a4ca257c26a9",
+   "strain_parsed": "S24V",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421315.1",
+   "isolate_group": "Actinomyces oris|R11372",
+   "label": "Actinomyces oris",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09d8604f1853f26bb92ef478a7fdcd01",
+   "strain_parsed": "R11372",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421314.1",
+   "isolate_group": "Actinomyces oris|A19A1",
+   "label": "Actinomyces oris",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e758156e146229ba88a25e569f3ba2fc",
+   "strain_parsed": "A19A1",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421313.1",
+   "isolate_group": "Actinomyces oris|WE8B-23",
+   "label": "Actinomyces oris",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "230cc52f12098cd6e7b17d35c8fd935a",
+   "strain_parsed": "WE8B-23",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421312.1",
+   "isolate_group": "Actinomyces oris|M48-1B1",
+   "label": "Actinomyces oris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d983c6459152b146c811641d86f00940",
+   "strain_parsed": "M48-1B1",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421311.1",
+   "isolate_group": "Actinomyces oris|CCUG 34286",
+   "label": "Actinomyces oris",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a62be1ee06663cc3ce6a1c65dbc03ec",
+   "strain_parsed": "CCUG 34286",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421310.1",
+   "isolate_group": "Actinomyces oris|F28B1",
+   "label": "Actinomyces oris",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "245bb5a8eb5a1d7c293040d4ec774447",
+   "strain_parsed": "F28B1",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421309.1",
+   "isolate_group": "Actinomyces oris|MMRCO6-1",
+   "label": "Actinomyces oris",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f70fe50c7577652a0c5ae2a1f871a58a",
+   "strain_parsed": "MMRCO6-1",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GQ421308.1",
+   "isolate_group": "Actinomyces oris|ATCC 27044",
+   "label": "Actinomyces oris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cb0490c4362ebdc01abdac4614e707e",
+   "strain_parsed": "ATCC 27044",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "OQ396357.1",
+   "isolate_group": "Actinomyces oris|CEMTC_4115",
+   "label": "Actinomyces oris",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04280db7d0a82ebc9558f5651cbc30c4",
+   "strain_parsed": "CEMTC_4115",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "ON055641.1",
+   "isolate_group": "Actinomyces oris|RMB046",
+   "label": "Actinomyces oris",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abd32d67d917971d15354b1cbf819054",
+   "strain_parsed": "RMB046",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW730616.1",
+   "isolate_group": "Actinomyces oris|KCOM 4020(=ChDC P050-Tf6)",
+   "label": "Actinomyces oris",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "484dbc7bbc5b9a9050a55c498e9d98af",
+   "strain_parsed": "KCOM 4020(=ChDC P050-Tf6)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW714916.1",
+   "isolate_group": "Actinomyces oris|KCOM 3948 (=ChDC P040-Tf2)",
+   "label": "Actinomyces oris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfcb6c4120feb34e9e45a44924ca5866",
+   "strain_parsed": "KCOM 3948 (=ChDC P040-Tf2)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW699536.1",
+   "isolate_group": "Actinomyces oris|KCOM 3934 (=ChDC P038-Pg5)",
+   "label": "Actinomyces oris",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df0667b66bc83202cdc5341380541b34",
+   "strain_parsed": "KCOM 3934 (=ChDC P038-Pg5)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW647701.1",
+   "isolate_group": "Actinomyces oris|KCOM 3754 (= JS610)",
+   "label": "Actinomyces oris",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "982e8be8d3f8efad46019aee214e6034",
+   "strain_parsed": "KCOM 3754 (= JS610)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW617285.1",
+   "isolate_group": "Actinomyces oris|KCOM 3664 (=ChDC P026-Pg1)",
+   "label": "Actinomyces oris",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6dbb6b019370705fe6e414e6459f0ff",
+   "strain_parsed": "KCOM 3664 (=ChDC P026-Pg1)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW599787.1",
+   "isolate_group": "Actinomyces oris|KCOM 3814 (=ChDC P032-Pg7)",
+   "label": "Actinomyces oris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67c6acfc41ce4bd35d0674edf49be844",
+   "strain_parsed": "KCOM 3814 (=ChDC P032-Pg7)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW581859.1",
+   "isolate_group": "Actinomyces oris|KCOM 3726 (= JS590)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54469304dc36a217db31b11715da2b8d",
+   "strain_parsed": "KCOM 3726 (= JS590)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW570811.1",
+   "isolate_group": "Actinomyces oris|KCOM 3676 (= JS540)",
+   "label": "Actinomyces oris",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "556436c4428d184c5428080407476457",
+   "strain_parsed": "KCOM 3676 (= JS540)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW563763.1",
+   "isolate_group": "Actinomyces oris|KCOM 3656 (=JS534)",
+   "label": "Actinomyces oris",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "409a08402049901f1e065fd4f05a1042",
+   "strain_parsed": "KCOM 3656 (=JS534)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW563760.1",
+   "isolate_group": "Actinomyces oris|KCOM 3654 (=JS532)",
+   "label": "Actinomyces oris",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8393ab047d1bfb281fad4a38b7828fd",
+   "strain_parsed": "KCOM 3654 (=JS532)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW548716.1",
+   "isolate_group": "Actinomyces oris|KCOM 2903 (= JS84)",
+   "label": "Actinomyces oris",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef16b079856ca90ff0f1ce85412cf5e4",
+   "strain_parsed": "KCOM 2903 (= JS84)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW548488.1",
+   "isolate_group": "Actinomyces oris|KCOM 3590 (=JS496)",
+   "label": "Actinomyces oris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c295979185d00090dbc2a7d6bb7ce8c",
+   "strain_parsed": "KCOM 3590 (=JS496)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW527149.1",
+   "isolate_group": "Actinomyces oris|KCOM 3539 (=JS451)",
+   "label": "Actinomyces oris",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94813552d5f4e9ec56ed66ae5ad79a15",
+   "strain_parsed": "KCOM 3539 (=JS451)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW433656.1",
+   "isolate_group": "Actinomyces oris|KCOM 3456 (=JS424)",
+   "label": "Actinomyces oris",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06a85c1fbd1dca8768491df846d590a1",
+   "strain_parsed": "KCOM 3456 (=JS424)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW418034.1",
+   "isolate_group": "Actinomyces oris|KCOM 2881 (= JS62)",
+   "label": "Actinomyces oris",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0848637d787664b31380351840c175ae",
+   "strain_parsed": "KCOM 2881 (= JS62)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW412574.1",
+   "isolate_group": "Actinomyces oris|KCOM 2868 (= JS49)",
+   "label": "Actinomyces oris",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ded05ba3b98d27552c12436c2f99b5b0",
+   "strain_parsed": "KCOM 2868 (= JS49)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW412511.1",
+   "isolate_group": "Actinomyces oris|KCOM 2850 (= JS31)",
+   "label": "Actinomyces oris",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "287b6f9b13a7d7974c5282aa2fc4a034",
+   "strain_parsed": "KCOM 2850 (= JS31)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW404609.1",
+   "isolate_group": "Actinomyces oris|KCOM 2752 (= ChDC B838)",
+   "label": "Actinomyces oris",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b54c1b72f929d13b3a7727932614adb7",
+   "strain_parsed": "KCOM 2752 (= ChDC B838)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW404584.1",
+   "isolate_group": "Actinomyces oris|KCOM 2737 (= ChDC B823)",
+   "label": "Actinomyces oris",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "502022f448f1456aaec7ae8b7ee1606c",
+   "strain_parsed": "KCOM 2737 (= ChDC B823)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW404396.1",
+   "isolate_group": "Actinomyces oris|KCOM 2719 (= ChDC KB61)",
+   "label": "Actinomyces oris",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88527e6a29261b98955f965b932e24b9",
+   "strain_parsed": "KCOM 2719 (= ChDC KB61)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW392536.1",
+   "isolate_group": "Actinomyces oris|KCOM 2705 (= ChDC KB43)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e084beb7a0000ed2e4467a138b3dad9",
+   "strain_parsed": "KCOM 2705 (= ChDC KB43)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW392534.1",
+   "isolate_group": "Actinomyces oris|KCOM 2709 (= ChDC KB47)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2737537083585fefab66af2daf6b353e",
+   "strain_parsed": "KCOM 2709 (= ChDC KB47)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW391711.1",
+   "isolate_group": "Actinomyces oris|KCOM 2706 (= ChDC KB44)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0956335c5e4cee6b6ea12bfff4633199",
+   "strain_parsed": "KCOM 2706 (= ChDC KB44)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW365348.1",
+   "isolate_group": "Actinomyces oris|KCOM 2693 (= ChDC KB31)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b023986c27444fd499a7bbd5767cfaa",
+   "strain_parsed": "KCOM 2693 (= ChDC KB31)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW365345.1",
+   "isolate_group": "Actinomyces oris|KCOM 2689 (= ChDC KB26)",
+   "label": "Actinomyces oris",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8778db93bf6fa1d8fc42348310f23927",
+   "strain_parsed": "KCOM 2689 (= ChDC KB26)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW365342.1",
+   "isolate_group": "Actinomyces oris|KCOM 2687 (= ChDC KB24)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93dcd89c41d758e4c085a9a828350f66",
+   "strain_parsed": "KCOM 2687 (= ChDC KB24)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW349796.1",
+   "isolate_group": "Actinomyces oris|KCOM 2684 (= ChDC KB21)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e084beb7a0000ed2e4467a138b3dad9",
+   "strain_parsed": "KCOM 2684 (= ChDC KB21)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MW349791.1",
+   "isolate_group": "Actinomyces oris|KCOM 2683 (= ChDC KB20)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0646e93a66a4934b9407eaf44426b455",
+   "strain_parsed": "KCOM 2683 (= ChDC KB20)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT815545.1",
+   "isolate_group": "Actinomyces oris|4261",
+   "label": "Actinomyces oris",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb68295c2d65b9e11b53f22e0c74ffff",
+   "strain_parsed": "4261",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT544810.1",
+   "isolate_group": "Actinomyces oris|4257",
+   "label": "Actinomyces oris",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2267b539da2bd2f03deec4c62c9b2b87",
+   "strain_parsed": "4257",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT514269.1",
+   "isolate_group": "Actinomyces oris|KCOM 3390 (=ChDC P012-2)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30815ccf5e09492b19ff26c478728052",
+   "strain_parsed": "KCOM 3390 (=ChDC P012-2)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT482649.1",
+   "isolate_group": "Actinomyces oris|KCOM 2281 (= ChDC F39)",
+   "label": "Actinomyces oris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7db2a781f2cd0c03794a8c30584b00b6",
+   "strain_parsed": "KCOM 2281 (= ChDC F39)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT482647.1",
+   "isolate_group": "Actinomyces oris|KCOM 2280 (= ChDC F38)",
+   "label": "Actinomyces oris",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d00a1f6020c98b69acc694bb6561ed8f",
+   "strain_parsed": "KCOM 2280 (= ChDC F38)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT472001.1",
+   "isolate_group": "Actinomyces oris|KCOM 2231 (= ChDC C39)",
+   "label": "Actinomyces oris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6518dcc736ad3a9841efd7e8127c86e",
+   "strain_parsed": "KCOM 2231 (= ChDC C39)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT465310.1",
+   "isolate_group": "Actinomyces oris|KCOM 2074",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2737537083585fefab66af2daf6b353e",
+   "strain_parsed": "KCOM 2074",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT463716.1",
+   "isolate_group": "Actinomyces oris|KCOM 3279 (=ChDC P001-Tf4)",
+   "label": "Actinomyces oris",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67de7e3328acffc649aba15d2973a09e",
+   "strain_parsed": "KCOM 3279 (=ChDC P001-Tf4)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT463708.1",
+   "isolate_group": "Actinomyces oris|KCOM 2217 (= ChDC C25)",
+   "label": "Actinomyces oris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "368f7d58980929f78f3b0b8368084157",
+   "strain_parsed": "KCOM 2217 (= ChDC C25)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT463393.1",
+   "isolate_group": "Actinomyces oris|KCOM 3247 (JS353)",
+   "label": "Actinomyces oris",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef71f11cb87deb6a25c4411005c1ba5f",
+   "strain_parsed": "KCOM 3247 (JS353)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT459260.1",
+   "isolate_group": "Actinomyces oris|KCOM 2148 (= ChDC B799)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62896dce7806b648d96d5203bb81c844",
+   "strain_parsed": "KCOM 2148 (= ChDC B799)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT459261.1",
+   "isolate_group": "Actinomyces oris|KCOM 2149 (= ChDC B800)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30815ccf5e09492b19ff26c478728052",
+   "strain_parsed": "KCOM 2149 (= ChDC B800)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT459257.1",
+   "isolate_group": "Actinomyces oris|KCOM 2144 (= ChDC B795)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e52ee30e8e48914c85d3a8202cf192c8",
+   "strain_parsed": "KCOM 2144 (= ChDC B795)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT459248.1",
+   "isolate_group": "Actinomyces oris|KCOM 2132 (= ChDC B783)",
+   "label": "Actinomyces oris",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f55b794bca49b2eb18851271ab28fca",
+   "strain_parsed": "KCOM 2132 (= ChDC B783)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT459225.1",
+   "isolate_group": "Actinomyces oris|KCOM 3227 (=JS334)",
+   "label": "Actinomyces oris",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06e5b14bc4d899c279bb04f323762205",
+   "strain_parsed": "KCOM 3227 (=JS334)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT449079.1",
+   "isolate_group": "Actinomyces oris|KCOM 2086 (= ChDC B538)",
+   "label": "Actinomyces oris",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88a146380b5d9ff57e46cba26cc66a44",
+   "strain_parsed": "KCOM 2086 (= ChDC B538)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT449073.1",
+   "isolate_group": "Actinomyces oris|KCOM 2079 (= ChDC B531)",
+   "label": "Actinomyces oris",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c344a73a13a74b5d948eca751348ada8",
+   "strain_parsed": "KCOM 2079 (= ChDC B531)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT449016.1",
+   "isolate_group": "Actinomyces oris|KCOM 2077 (= ChDC B529)",
+   "label": "Actinomyces oris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2af3b5d338c422ffddf77b6382c8b68",
+   "strain_parsed": "KCOM 2077 (= ChDC B529)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT449015.1",
+   "isolate_group": "Actinomyces oris|KCOM 2076 (= ChDC B528)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbd23da30dd989650ed24ce85958914f",
+   "strain_parsed": "KCOM 2076 (= ChDC B528)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT449000.1",
+   "isolate_group": "Actinomyces oris|KCOM 2075 (= ChDC B527)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8cf317c96a0b966dda3a36468526b067",
+   "strain_parsed": "KCOM 2075 (= ChDC B527)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT448994.1",
+   "isolate_group": "Actinomyces oris|KCOM 2065 (= ChDC B503)",
+   "label": "Actinomyces oris",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e8bb0e1b48d1164938774ebeae82c4d",
+   "strain_parsed": "KCOM 2065 (= ChDC B503)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT448993.1",
+   "isolate_group": "Actinomyces oris|KCOM 2062 (= ChDC B500)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2737537083585fefab66af2daf6b353e",
+   "strain_parsed": "KCOM 2062 (= ChDC B500)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT448991.1",
+   "isolate_group": "Actinomyces oris|KCOM 2060 (= ChDC B498)",
+   "label": "Actinomyces oris",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4d0228269045fab747949f081dfd3f0",
+   "strain_parsed": "KCOM 2060 (= ChDC B498)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT445172.1",
+   "isolate_group": "Actinomyces oris|KCOM 2056 (= ChDC B494)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "591c604c38403266cc4aa1b8d62af213",
+   "strain_parsed": "KCOM 2056 (= ChDC B494)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT445161.1",
+   "isolate_group": "Actinomyces oris|KCOM 2039 (= ChDC B123)",
+   "label": "Actinomyces oris",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8f36225be2dbd5100f11887d8379997",
+   "strain_parsed": "KCOM 2039 (= ChDC B123)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT436857.1",
+   "isolate_group": "Actinomyces oris|KCOM 2021 (= ChDC B105)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfc8b5307c6219c73e6eaa3cc1d0a255",
+   "strain_parsed": "KCOM 2021 (= ChDC B105)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT433824.1",
+   "isolate_group": "Actinomyces oris|KCOM 1996 (= ChDC B80)",
+   "label": "Actinomyces oris",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28fe93b8c71654277177c74d05e14c12",
+   "strain_parsed": "KCOM 1996 (= ChDC B80)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT433823.1",
+   "isolate_group": "Actinomyces oris|KCOM 1997 (= ChDC B81)",
+   "label": "Actinomyces oris",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef2f5f15c6a47b4ee5a48ccc588c6303",
+   "strain_parsed": "KCOM 1997 (= ChDC B81)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT328671.1",
+   "isolate_group": "Actinomyces oris|KCOM 1979 (= ChDC B63)",
+   "label": "Actinomyces oris",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ada3290502d48f938669535f7bdcac0c",
+   "strain_parsed": "KCOM 1979 (= ChDC B63)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT328664.1",
+   "isolate_group": "Actinomyces oris|KCOM 1969 (= ChDC B53)",
+   "label": "Actinomyces oris",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72481bdc35f78ec4c54d39fcc8b3cc0a",
+   "strain_parsed": "KCOM 1969 (= ChDC B53)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT318584.1",
+   "isolate_group": "Actinomyces oris|KCOM 1925 (= ChDC B3)",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "decef92911096be7b6b3932f64e0f5a1",
+   "strain_parsed": "KCOM 1925 (= ChDC B3)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT269330.1",
+   "isolate_group": "Actinomyces oris|KCOM 1550 (= ChDC B735)",
+   "label": "Actinomyces oris",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fa9440684d5e1c60dc9447eb17df94b",
+   "strain_parsed": "KCOM 1550 (= ChDC B735)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT261847.1",
+   "isolate_group": "Actinomyces oris|KCOM 1517 (= ChDC B690)",
+   "label": "Actinomyces oris",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "00f66bf43768d85da6bc447af539e4fd",
+   "strain_parsed": "KCOM 1517 (= ChDC B690)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT261816.1",
+   "isolate_group": "Actinomyces oris|KCOM 1471 (= ChDC B644)",
+   "label": "Actinomyces oris",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25a42e070b452a897212972ad10c5dc8",
+   "strain_parsed": "KCOM 1471 (= ChDC B644)",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT242517.1",
+   "isolate_group": "Actinomyces oris|KCOM 2979",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7a1002c205c2b7c4ccac6b54619db09",
+   "strain_parsed": "KCOM 2979",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT242493.1",
+   "isolate_group": "Actinomyces oris|KCOM 2965",
+   "label": "Actinomyces oris",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fb4f0f01fffe9326efc446d60704f6f",
+   "strain_parsed": "KCOM 2965",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT239541.1",
+   "isolate_group": "Actinomyces oris|KCOM 2958",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f6e2f243a3489592518e11fd7b24819",
+   "strain_parsed": "KCOM 2958",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT239531.1",
+   "isolate_group": "Actinomyces oris|KCOM 2953",
+   "label": "Actinomyces oris",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a6662be079bad6050887c121deec0cb",
+   "strain_parsed": "KCOM 2953",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MT233306.1",
+   "isolate_group": "Actinomyces oris|KCOM 1005",
+   "label": "Actinomyces oris",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c896b1e59c8b0afc3ae107b0981fe0d4",
+   "strain_parsed": "KCOM 1005",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "KF733708.1",
+   "isolate_group": "Actinomyces oris|ChDC B391",
+   "label": "Actinomyces oris",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "174c3980b7cc2c46c65d8e03d60cc4ef",
+   "strain_parsed": "ChDC B391",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "NR_104896.1",
+   "isolate_group": "Actinomyces oris|WVU 474",
+   "label": "Actinomyces oris",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c38f560a3e26e90453fbb1391d0d9a8b",
+   "strain_parsed": "WVU 474",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "NR_117358.1",
+   "isolate_group": "Actinomyces oris|ATCC 27044",
+   "label": "Actinomyces oris",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cb0490c4362ebdc01abdac4614e707e",
+   "strain_parsed": "ATCC 27044",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "NR_113060.1",
+   "isolate_group": "Actinomyces oris|JCM 16131",
+   "label": "Actinomyces oris",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa9dd64ac604adbffd515875897e4d58",
+   "strain_parsed": "JCM 16131",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MH930450.1",
+   "isolate_group": "Actinomyces oris|LPB0231",
+   "label": "Actinomyces oris",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a79564faea35ff006f2ff29440baf25b",
+   "strain_parsed": "LPB0231",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MF578807.1",
+   "isolate_group": "Actinomyces oris|K50",
+   "label": "Actinomyces oris",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "598b7794f027b580430ac8b14744284c",
+   "strain_parsed": "K50",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "MF578800.1",
+   "isolate_group": "Actinomyces oris|K40",
+   "label": "Actinomyces oris",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "858763b43f1112453b6549aa361b4a10",
+   "strain_parsed": "K40",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "AB545935.1",
+   "isolate_group": "Actinomyces oris|AB545935.1",
+   "label": "Actinomyces oris",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "aa9dd64ac604adbffd515875897e4d58",
+   "strain_parsed": null,
+   "taxid": "544580"
+  },
+  {
+   "accession": "JF776392.1",
+   "isolate_group": "Actinomyces oris|F11C1",
+   "label": "Actinomyces oris",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b38d49d72aadcc46dd63f85b6ae8c119",
+   "strain_parsed": "F11C1",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GU561324.1",
+   "isolate_group": "Actinomyces oris|MG9",
+   "label": "Actinomyces oris",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0457d7426f13d8535bb0dec01b2845bf",
+   "strain_parsed": "MG9",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GU561323.1",
+   "isolate_group": "Actinomyces oris|TeJ4",
+   "label": "Actinomyces oris",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4b8f4260bed497100bc55cdb092554a",
+   "strain_parsed": "TeJ4",
+   "strand": "+",
+   "taxid": "544580"
+  },
+  {
+   "accession": "GU561322.1",
+   "isolate_group": "Actinomyces oris|ST14",
+   "label": "Actinomyces oris",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "099f4d3b40735305a3a35c51da575ce5",
+   "strain_parsed": "ST14",
+   "strand": "+",
+   "taxid": "544580"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_544580.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "544580",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

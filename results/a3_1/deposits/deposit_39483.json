@@ -1,0 +1,184 @@
+{
+ "habitats": "adult_gut",
+ "label": "Faecalitalea cylindroides",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Faecalitalea cylindroides",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_118672.1",
+   "isolate_group": "Faecalitalea cylindroides|ATCC 27803",
+   "label": "Faecalitalea cylindroides",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "67070121bb0b17b8abfe91d348b7d2ab",
+   "strain_parsed": "ATCC 27803",
+   "strand": "+",
+   "taxid": "39483"
+  },
+  {
+   "accession": "MT903171.1",
+   "isolate_group": "Faecalitalea cylindroides|ban3_BLK_dy_D2_29",
+   "label": "Faecalitalea cylindroides",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a486b71c26fc1cc0481b5c343234688",
+   "strain_parsed": "ban3_BLK_dy_D2_29",
+   "strand": "+",
+   "taxid": "39483"
+  },
+  {
+   "accession": "NR_113163.1",
+   "isolate_group": "Faecalitalea cylindroides|JCM 10261",
+   "label": "Faecalitalea cylindroides",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "547f2e3afa5aeadb9795fd9580e2c520",
+   "strain_parsed": "JCM 10261",
+   "strand": "+",
+   "taxid": "39483"
+  },
+  {
+   "accession": "LC011044.1",
+   "isolate_group": "Faecalitalea cylindroides|LC011044.1",
+   "label": "Faecalitalea cylindroides",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "547f2e3afa5aeadb9795fd9580e2c520",
+   "strain_parsed": null,
+   "taxid": "39483"
+  },
+  {
+   "accession": "LC011043.1",
+   "isolate_group": "Faecalitalea cylindroides|LC011043.1",
+   "label": "Faecalitalea cylindroides",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "547f2e3afa5aeadb9795fd9580e2c520",
+   "strain_parsed": null,
+   "taxid": "39483"
+  },
+  {
+   "accession": "AB558487.1",
+   "isolate_group": "Faecalitalea cylindroides|AB558487.1",
+   "label": "Faecalitalea cylindroides",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "547f2e3afa5aeadb9795fd9580e2c520",
+   "strain_parsed": null,
+   "taxid": "39483"
+  },
+  {
+   "accession": "L34617.2",
+   "isolate_group": "Faecalitalea cylindroides|L34617.2",
+   "label": "Faecalitalea cylindroides",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "67070121bb0b17b8abfe91d348b7d2ab",
+   "strain_parsed": null,
+   "taxid": "39483"
+  },
+  {
+   "accession": "L34616.1",
+   "isolate_group": "Faecalitalea cylindroides|L34616.1",
+   "label": "Faecalitalea cylindroides",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c9c6184e614e2da4f6282181d790ed66",
+   "strain_parsed": null,
+   "taxid": "39483"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_39483.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "39483",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

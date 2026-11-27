@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.125383
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Dorea sp. CAG:317",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Dorea sp. CAG:317"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262873"
+   ],
+   "reason": "",
+   "term": "Dorea sp. CAG:317"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Dorea; unclassified Dorea",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Dorea",
+    "rank": "genus",
+    "taxid": "189330"
+   },
+   {
+    "name": "unclassified Dorea",
+    "rank": "no rank",
+    "taxid": "2627917"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Dorea sp. MGS:317"
+   ]
+  },
+  "parent_taxid": "2627917",
+  "rank": "species",
+  "scientific_name": "Dorea sp. CAG:317",
+  "taxid": "1262873"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262873"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

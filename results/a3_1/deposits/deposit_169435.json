@@ -1,0 +1,248 @@
+{
+ "habitats": "adult_gut",
+ "label": "Anaerotruncus colihominis",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Anaerotruncus colihominis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ498821.1",
+   "isolate_group": "Anaerotruncus colihominis|AAU-3",
+   "label": "Anaerotruncus colihominis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c5b40237e241fbf0282c7315d1105f7",
+   "strain_parsed": "AAU-3",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "PQ763961.1",
+   "isolate_group": "Anaerotruncus colihominis|WAL 14565",
+   "label": "Anaerotruncus colihominis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0aea1ecf3783be9bebc3916f8adfbca",
+   "strain_parsed": "WAL 14565",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "PP512878.1",
+   "isolate_group": "Anaerotruncus colihominis|64-12",
+   "label": "Anaerotruncus colihominis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "819da8fbc568beb9c9bac641bca4f10d",
+   "strain_parsed": "64-12",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "PP512877.1",
+   "isolate_group": "Anaerotruncus colihominis|43-8",
+   "label": "Anaerotruncus colihominis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b080ff0787edf7b13f0cad8dba5b7204",
+   "strain_parsed": "43-8",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "MT903139.1",
+   "isolate_group": "Anaerotruncus colihominis|GNSAT_D7_73",
+   "label": "Anaerotruncus colihominis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0eea4c52225972d60421cea3c56e4062",
+   "strain_parsed": "GNSAT_D7_73",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "LC515596.1",
+   "isolate_group": "Anaerotruncus colihominis|LC515596.1",
+   "label": "Anaerotruncus colihominis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "01d94b45369e9ed3d8db02939862e463",
+   "strain_parsed": null,
+   "taxid": "169435"
+  },
+  {
+   "accession": "MN913802.1",
+   "isolate_group": "Anaerotruncus colihominis|PCK035",
+   "label": "Anaerotruncus colihominis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b344e70153a23a5b25dab17fe3cfebd",
+   "strain_parsed": "PCK035",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "NR_027558.1",
+   "isolate_group": "Anaerotruncus colihominis|WAL 14565",
+   "label": "Anaerotruncus colihominis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0aea1ecf3783be9bebc3916f8adfbca",
+   "strain_parsed": "WAL 14565",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "MK287727.1",
+   "isolate_group": "Anaerotruncus colihominis|WYJ25-X69",
+   "label": "Anaerotruncus colihominis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f9b687a1143cd4f196dea8887da3f4f",
+   "strain_parsed": "WYJ25-X69",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "KR364734.1",
+   "isolate_group": "Anaerotruncus colihominis|JM4-15",
+   "label": "Anaerotruncus colihominis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42d001375046f5397502d58a025fabc2",
+   "strain_parsed": "JM4-15",
+   "strand": "+",
+   "taxid": "169435"
+  },
+  {
+   "accession": "DQ002932.1",
+   "isolate_group": "Anaerotruncus colihominis|HKU19",
+   "label": "Anaerotruncus colihominis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dc422c1c01ebd75648afb1cc5d9f9ed",
+   "strain_parsed": "HKU19",
+   "strand": "+",
+   "taxid": "169435"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_169435.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "169435",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

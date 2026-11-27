@@ -1,0 +1,29 @@
+{
+ "files": {
+  "exclusion_log": "exclusion_log.tsv",
+  "manifest": "reference_manifest.tsv",
+  "qc_excluded": "qc_excluded_sequences.tsv",
+  "shared_taxa": "shared_taxa.tsv",
+  "store": "reference_store.tsv.gz"
+ },
+ "generated": "2026-11-25T16:37:50",
+ "n_excluded_species": 174,
+ "n_manifest_rows_assemblies": 17596,
+ "n_panel_labels_with_reference": 311,
+ "n_sequences_excluded_by_6_4": 456,
+ "n_shared_taxids": 2,
+ "n_store_rows_label_sequences": 114271,
+ "n_taxids_cached": 483,
+ "n_taxids_expected": 483,
+ "n_taxids_outstanding": 0,
+ "partial": false,
+ "status_counts": {
+  "no_complete_genomes": 174,
+  "ok": 309
+ },
+ "unit": {
+  "exclusion_log": "one species",
+  "manifest": "one assembly",
+  "store": "one (panel label, 16S copy) pair"
+ }
+}

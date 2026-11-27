@@ -1,0 +1,36 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "class": "Actinomycetes",
+   "division": "Bacteria",
+   "family": "Mycobacteriaceae",
+   "order": "Mycobacteriales",
+   "phylum": "Actinomycetota",
+   "rank": "subgenus",
+   "scientific_name": "Mycobacterium (subgen. Mycolicibacterium)",
+   "taxid": "1866885"
+  }
+ ],
+ "family": null,
+ "genus": "Mycolicibacterium",
+ "n_prokaryotic_candidates": 1,
+ "note": "resolved to rank subgenus, not genus - no genus standing",
+ "order": null,
+ "phylum": null,
+ "rank": "subgenus",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Mycobacterium (subgen. Mycolicibacterium)",
+ "superseded": {
+  "family": "Mycobacteriaceae",
+  "note": "resolved to rank subgenus, not genus",
+  "phylum": "Actinomycetota",
+  "rank": "subgenus",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "1866885"
+ },
+ "taxid": "1866885"
+}

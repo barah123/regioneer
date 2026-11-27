@@ -1,0 +1,66 @@
+{
+ "habitats": "oral",
+ "label": "[Eubacterium] sulci",
+ "n_declared": 2,
+ "n_failed_batches": 0,
+ "n_fetched": 2,
+ "n_listed": 2,
+ "n_pdb_excluded": 0,
+ "n_seq": 2,
+ "n_seq_passing_6_4_evaluated_dimensions": 0,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 0,
+ "n_strand_unresolved": 0,
+ "n_unparsed_strain": 2,
+ "ncbi_name": "[Eubacterium] sulci",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_025289.1",
+   "isolate_group": "[Eubacterium] sulci|NR_025289.1",
+   "label": "[Eubacterium] sulci",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6efceb9957ee25e57aabd9c616f2d444",
+   "strain_parsed": null,
+   "taxid": "143393"
+  },
+  {
+   "accession": "AJ006963.1",
+   "isolate_group": "[Eubacterium] sulci|AJ006963.1",
+   "label": "[Eubacterium] sulci",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6efceb9957ee25e57aabd9c616f2d444",
+   "strain_parsed": null,
+   "taxid": "143393"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_143393.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "143393",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

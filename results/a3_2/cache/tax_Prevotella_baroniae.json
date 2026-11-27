@@ -1,0 +1,115 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.163361
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella baroniae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Prevotella baroniae"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "305719"
+   ],
+   "reason": "",
+   "term": "Prevotella baroniae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Segatella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Segatella",
+    "rank": "genus",
+    "taxid": "2974251"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "Prevotella genomosp. E4"
+   ],
+   "Name": [
+    "CCUG 50418",
+    "CCUG:50418",
+    "DSM 16972",
+    "DSM:16972",
+    "JCM 13447",
+    "JCM:13447",
+    "personal::E9.33",
+    "strain E9.33"
+   ],
+   "Synonym": [
+    "Prevotella baroniae Downes et al. 2005",
+    "Prevotella genomospecies E4",
+    "Segatella baroniae (Downes et al. 2005) Hitch et al. 2023"
+   ]
+  },
+  "parent_taxid": "2974251",
+  "rank": "species",
+  "scientific_name": "Segatella baroniae",
+  "taxid": "305719"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "305719"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

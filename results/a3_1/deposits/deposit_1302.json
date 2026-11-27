@@ -1,0 +1,2560 @@
+{
+ "habitats": "adult_gut;oral;skin",
+ "label": "Streptococcus gordonii",
+ "n_declared": 127,
+ "n_failed_batches": 0,
+ "n_fetched": 127,
+ "n_listed": 127,
+ "n_pdb_excluded": 0,
+ "n_seq": 127,
+ "n_seq_passing_6_4_evaluated_dimensions": 116,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 118,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 9,
+ "ncbi_name": "Streptococcus gordonii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX419680.1",
+   "isolate_group": "Streptococcus gordonii|30076",
+   "label": "Streptococcus gordonii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d56ee1c93325a3874897ea126f49181e",
+   "strain_parsed": "30076",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PX419636.1",
+   "isolate_group": "Streptococcus gordonii|30032",
+   "label": "Streptococcus gordonii",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01172efae421804e66488b4ac4701dd7",
+   "strain_parsed": "30032",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PX419578.1",
+   "isolate_group": "Streptococcus gordonii|29974",
+   "label": "Streptococcus gordonii",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ad29cf62535435b3983040a00896373",
+   "strain_parsed": "29974",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PX419551.1",
+   "isolate_group": "Streptococcus gordonii|29947",
+   "label": "Streptococcus gordonii",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fdb03bda21d0bbe142bb79c2e2620ad",
+   "strain_parsed": "29947",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PX419549.1",
+   "isolate_group": "Streptococcus gordonii|29945",
+   "label": "Streptococcus gordonii",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fdb03bda21d0bbe142bb79c2e2620ad",
+   "strain_parsed": "29945",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PV765550.1",
+   "isolate_group": "Streptococcus gordonii|BEB8",
+   "label": "Streptococcus gordonii",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04d017b4b5b6b22196169fa144fc306a",
+   "strain_parsed": "BEB8",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PV270666.1",
+   "isolate_group": "Streptococcus gordonii|26375",
+   "label": "Streptococcus gordonii",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5c958e725688a36ddccd3c8a0594010",
+   "strain_parsed": "26375",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PV269957.1",
+   "isolate_group": "Streptococcus gordonii|26699",
+   "label": "Streptococcus gordonii",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "726f48ef7b4e8bec4e6083df2384864c",
+   "strain_parsed": "26699",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PV269891.1",
+   "isolate_group": "Streptococcus gordonii|25821",
+   "label": "Streptococcus gordonii",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64b313211bbe1d2be2527affbd99e39a",
+   "strain_parsed": "25821",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PQ236778.1",
+   "isolate_group": "Streptococcus gordonii|C5-A-0-96",
+   "label": "Streptococcus gordonii",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "320b41b8a4daac3b324268b24c0b474f",
+   "strain_parsed": "C5-A-0-96",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PP825762.1",
+   "isolate_group": "Streptococcus gordonii|MP20-3",
+   "label": "Streptococcus gordonii",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d080d13e90bb9c9d247a1ecf9ae38947",
+   "strain_parsed": "MP20-3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PP825705.1",
+   "isolate_group": "Streptococcus gordonii|HP25-3",
+   "label": "Streptococcus gordonii",
+   "length": 1295,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1295,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8ccd86893548750c08c7c15300580c2",
+   "strain_parsed": "HP25-3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PP825458.1",
+   "isolate_group": "Streptococcus gordonii|HP23-3",
+   "label": "Streptococcus gordonii",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "752694559c7b3789574b08d260fe2ced",
+   "strain_parsed": "HP23-3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PP825380.1",
+   "isolate_group": "Streptococcus gordonii|HP20-1",
+   "label": "Streptococcus gordonii",
+   "length": 1279,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1279,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30063639bfc13b338e2dc3cabcf46b86",
+   "strain_parsed": "HP20-1",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "PP819019.1",
+   "isolate_group": "Streptococcus gordonii|HP16-3",
+   "label": "Streptococcus gordonii",
+   "length": 1259,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1259,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "484e6e170efbc9ea0ad94b3b72b47043",
+   "strain_parsed": "HP16-3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OR501338.1",
+   "isolate_group": "Streptococcus gordonii|ATCC 35105",
+   "label": "Streptococcus gordonii",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "662d63434aac8e58b1ce4e50bfd97a07",
+   "strain_parsed": "ATCC 35105",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OR501318.1",
+   "isolate_group": "Streptococcus gordonii|V102",
+   "label": "Streptococcus gordonii",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09c6b75f46df55167b0ec5fb726fae90",
+   "strain_parsed": "V102",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OR501309.1",
+   "isolate_group": "Streptococcus gordonii|V92",
+   "label": "Streptococcus gordonii",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d4aeb21dfff555891fa39a9f76f7ccd",
+   "strain_parsed": "V92",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OR501233.1",
+   "isolate_group": "Streptococcus gordonii|V12",
+   "label": "Streptococcus gordonii",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee50d4c6b28caaa4ee317d439d1d99bd",
+   "strain_parsed": "V12",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OQ947775.1",
+   "isolate_group": "Streptococcus gordonii|Sdc_ortho13",
+   "label": "Streptococcus gordonii",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b46bd4c401c20c42ad9310d6931a603b",
+   "strain_parsed": "Sdc_ortho13",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OQ625895.1",
+   "isolate_group": "Streptococcus gordonii|CW",
+   "label": "Streptococcus gordonii",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e2d9ba1f78421ba2a13ff6abf0391be",
+   "strain_parsed": "CW",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OQ455784.1",
+   "isolate_group": "Streptococcus gordonii|7a",
+   "label": "Streptococcus gordonii",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e98c9375c4a50b42c7ce82237d37688",
+   "strain_parsed": "7a",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "ON055609.1",
+   "isolate_group": "Streptococcus gordonii|RMB014",
+   "label": "Streptococcus gordonii",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fd1b2cfef2e13793febdc397cc5aacb",
+   "strain_parsed": "RMB014",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "OM368586.1",
+   "isolate_group": "Streptococcus gordonii|FC6540",
+   "label": "Streptococcus gordonii",
+   "length": 1532,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1532,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "755ae01553ce27deaef3e1cd0a663847",
+   "strain_parsed": "FC6540",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW617357.1",
+   "isolate_group": "Streptococcus gordonii|ChDC P032-Aa3",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbc4c6f03db8e53832a1204159bceb2d",
+   "strain_parsed": "ChDC P032-Aa3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW599806.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3827 (=ChDC P033-SAa)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e53c533e5957703ef5b6f6c687dca96e",
+   "strain_parsed": "KCOM 3827 (=ChDC P033-SAa)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW599745.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3807 (=ChDC P032-Pg2)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9e0d306c8ba1c12e33212bd1fba5829",
+   "strain_parsed": "KCOM 3807 (=ChDC P032-Pg2)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW585083.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3803 (=ChDC P031-Aa1)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "433f5e12e92df289b8bcc0cd52239d02",
+   "strain_parsed": "KCOM 3803 (=ChDC P031-Aa1)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW581916.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3746 (=ChDC P030-Aa1)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6cc8b4fa8eeccf3e10db8c29fdf3a01",
+   "strain_parsed": "KCOM 3746 (=ChDC P030-Aa1)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW555309.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3628 (=ChDC P024-Aa)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95e1226ad996837ecabafc5805115ef0",
+   "strain_parsed": "KCOM 3628 (=ChDC P024-Aa)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW555225.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2920 (= JS97)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e203265100f6128789d4aaca2039ec9c",
+   "strain_parsed": "KCOM 2920 (= JS97)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW548456.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3589 (=JS495)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0496acb794afd3e086e11427afc2eadc",
+   "strain_parsed": "KCOM 3589 (=JS495)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW449611.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2895 (= JS76)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d92c41d39f55457b5503414bb3c73dd3",
+   "strain_parsed": "KCOM 2895 (= JS76)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW433658.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3458 (=JS426)",
+   "label": "Streptococcus gordonii",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f356536f5b35bf6c3755b0451f73338c",
+   "strain_parsed": "KCOM 3458 (=JS426)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW412573.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2867 (= JS48)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd3975c6602d5b98f82451e04579ba49",
+   "strain_parsed": "KCOM 2867 (= JS48)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW407034.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2824 (= ChDC KB100)",
+   "label": "Streptococcus gordonii",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52695175dacec4a5aab624e01209d8bf",
+   "strain_parsed": "KCOM 2824 (= ChDC KB100)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MW407020.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2817 (= ChDC KB93)",
+   "label": "Streptococcus gordonii",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e00e780fd577f3c4b7a94897579e6922",
+   "strain_parsed": "KCOM 2817 (= ChDC KB93)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807879.1",
+   "isolate_group": "Streptococcus gordonii|127.3T",
+   "label": "Streptococcus gordonii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "853bb295801fb110a89f684260a3fbb0",
+   "strain_parsed": "127.3T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807853.1",
+   "isolate_group": "Streptococcus gordonii|118.4T",
+   "label": "Streptococcus gordonii",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1861c101f8dcf20e7b77f0f5291f3b95",
+   "strain_parsed": "118.4T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807852.1",
+   "isolate_group": "Streptococcus gordonii|118.3T",
+   "label": "Streptococcus gordonii",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e348271233d1551193eda49deb3e8cb9",
+   "strain_parsed": "118.3T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807851.1",
+   "isolate_group": "Streptococcus gordonii|118.2T",
+   "label": "Streptococcus gordonii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cddec4ab81b3898aec79b735669baa22",
+   "strain_parsed": "118.2T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807850.1",
+   "isolate_group": "Streptococcus gordonii|118.1T",
+   "label": "Streptococcus gordonii",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3492c761587f1df0ecae3d8e2819f37e",
+   "strain_parsed": "118.1T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807836.1",
+   "isolate_group": "Streptococcus gordonii|112.4T",
+   "label": "Streptococcus gordonii",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "533a488c1958fbbbaf385737c329d970",
+   "strain_parsed": "112.4T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807833.1",
+   "isolate_group": "Streptococcus gordonii|112.1T",
+   "label": "Streptococcus gordonii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c4ab1dff1f68ceba2118ea9df3b9c58",
+   "strain_parsed": "112.1T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807809.1",
+   "isolate_group": "Streptococcus gordonii|106.2T",
+   "label": "Streptococcus gordonii",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f2445c96ed28cb84b4d341b88d212db",
+   "strain_parsed": "106.2T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807778.1",
+   "isolate_group": "Streptococcus gordonii|93.3T",
+   "label": "Streptococcus gordonii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bd4b9de2d445e85dd3e4c5b516ead7d",
+   "strain_parsed": "93.3T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807777.1",
+   "isolate_group": "Streptococcus gordonii|93.2T",
+   "label": "Streptococcus gordonii",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db70d922d59c23b5bc0cab58755a33b5",
+   "strain_parsed": "93.2T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807776.1",
+   "isolate_group": "Streptococcus gordonii|93.1T",
+   "label": "Streptococcus gordonii",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5574a8890937b3a476a9e14eb28f395d",
+   "strain_parsed": "93.1T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807775.1",
+   "isolate_group": "Streptococcus gordonii|92.4T",
+   "label": "Streptococcus gordonii",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e433ed7b20d5383a53a6c9786b7c73e0",
+   "strain_parsed": "92.4T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807766.1",
+   "isolate_group": "Streptococcus gordonii|88.2T",
+   "label": "Streptococcus gordonii",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "758e3df59c7a40b369fa5cedc100107c",
+   "strain_parsed": "88.2T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807765.1",
+   "isolate_group": "Streptococcus gordonii|88.1T",
+   "label": "Streptococcus gordonii",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74fa7c10628e81c0c1a7834f1978acef",
+   "strain_parsed": "88.1T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807764.1",
+   "isolate_group": "Streptococcus gordonii|87.4T",
+   "label": "Streptococcus gordonii",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4cdbe7242425fd98f34f8b28769af36",
+   "strain_parsed": "87.4T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807705.1",
+   "isolate_group": "Streptococcus gordonii|58.1T",
+   "label": "Streptococcus gordonii",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb6044d9dabd90e8d5335f5599f7a330",
+   "strain_parsed": "58.1T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807704.1",
+   "isolate_group": "Streptococcus gordonii|57.2T",
+   "label": "Streptococcus gordonii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2916ed29a422581768741629480413ac",
+   "strain_parsed": "57.2T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807682.1",
+   "isolate_group": "Streptococcus gordonii|44.4T",
+   "label": "Streptococcus gordonii",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a24ee5cd52a63e92ba8eeaa3a6e91651",
+   "strain_parsed": "44.4T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807681.1",
+   "isolate_group": "Streptococcus gordonii|44.3T",
+   "label": "Streptococcus gordonii",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f3e07bd3400400f06dd2976fa15dc45",
+   "strain_parsed": "44.3T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807665.1",
+   "isolate_group": "Streptococcus gordonii|38.1T",
+   "label": "Streptococcus gordonii",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14ad4c77c22be436a6926ab13ce005ba",
+   "strain_parsed": "38.1T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807664.1",
+   "isolate_group": "Streptococcus gordonii|37.4T",
+   "label": "Streptococcus gordonii",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96c1d2526be4c42ee8fe8a8b25a4bb69",
+   "strain_parsed": "37.4T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807589.1",
+   "isolate_group": "Streptococcus gordonii|17.4T",
+   "label": "Streptococcus gordonii",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f01be2060e2d138abad443c87f7991b",
+   "strain_parsed": "17.4T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807588.1",
+   "isolate_group": "Streptococcus gordonii|17.3T",
+   "label": "Streptococcus gordonii",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb2124a067efcceba49df94a7207bc57",
+   "strain_parsed": "17.3T",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807502.1",
+   "isolate_group": "Streptococcus gordonii|469.1",
+   "label": "Streptococcus gordonii",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1765bc44db5c05f822e0f3ddd90435bf",
+   "strain_parsed": "469.1",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807449.1",
+   "isolate_group": "Streptococcus gordonii|435.2",
+   "label": "Streptococcus gordonii",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9ca29f60d93f961d65fd248fba4b545",
+   "strain_parsed": "435.2",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807384.1",
+   "isolate_group": "Streptococcus gordonii|387.6",
+   "label": "Streptococcus gordonii",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4519fbf47931163c797ba6549d7a925c",
+   "strain_parsed": "387.6",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807277.1",
+   "isolate_group": "Streptococcus gordonii|324.1",
+   "label": "Streptococcus gordonii",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "387474f97d3523f22ce4212524b82828",
+   "strain_parsed": "324.1",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807225.1",
+   "isolate_group": "Streptococcus gordonii|300.1",
+   "label": "Streptococcus gordonii",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71d20746dc8f2efecf71a7808052debb",
+   "strain_parsed": "300.1",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807224.1",
+   "isolate_group": "Streptococcus gordonii|299.2",
+   "label": "Streptococcus gordonii",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b601f315da06876072d9981aed960e8d",
+   "strain_parsed": "299.2",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807219.1",
+   "isolate_group": "Streptococcus gordonii|298.1",
+   "label": "Streptococcus gordonii",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4dd5837eddf9e700803d6034d29b2bc4",
+   "strain_parsed": "298.1",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807205.1",
+   "isolate_group": "Streptococcus gordonii|290.3",
+   "label": "Streptococcus gordonii",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58207df9c029ac54eac03ad2d884c3cf",
+   "strain_parsed": "290.3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT807203.1",
+   "isolate_group": "Streptococcus gordonii|290.1",
+   "label": "Streptococcus gordonii",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dad69dd33c731b8f536db30084468158",
+   "strain_parsed": "290.1",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MK330529.1",
+   "isolate_group": "Streptococcus gordonii|381_08",
+   "label": "Streptococcus gordonii",
+   "length": 1288,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1288,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3ec32968ec7f050753b30cf4290f9c2",
+   "strain_parsed": "381_08",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT597603.1",
+   "isolate_group": "Streptococcus gordonii|1750",
+   "label": "Streptococcus gordonii",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63db3448dcefb3c073525e0b0efef937",
+   "strain_parsed": "1750",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT512124.1",
+   "isolate_group": "Streptococcus gordonii|5023",
+   "label": "Streptococcus gordonii",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58ea96985969699b2b8a8895fc28e8fc",
+   "strain_parsed": "5023",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT512113.1",
+   "isolate_group": "Streptococcus gordonii|5011",
+   "label": "Streptococcus gordonii",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ed1e55d93155211efcb29e1cbb2aeea",
+   "strain_parsed": "5011",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT510270.1",
+   "isolate_group": "Streptococcus gordonii|5386",
+   "label": "Streptococcus gordonii",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8b9ab8101471d43b28b37bb1434f00a",
+   "strain_parsed": "5386",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT498468.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3343 (=ChDC P007-Tf1)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ca3c586f05b76a81cf5cb9d2ed3e509",
+   "strain_parsed": "KCOM 3343 (=ChDC P007-Tf1)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT463737.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3285 (=ChDC P001-Aa2)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa510673f65b8232eb160d7ee6cbe085",
+   "strain_parsed": "KCOM 3285 (=ChDC P001-Aa2)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT463707.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2218 (= ChDC C26)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1da236b621e052490da0aa71827d6acd",
+   "strain_parsed": "KCOM 2218 (= ChDC C26)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT459368.1",
+   "isolate_group": "Streptococcus gordonii|5007",
+   "label": "Streptococcus gordonii",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f11694d6bec67648a56c6cea492fcf7",
+   "strain_parsed": "5007",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT459204.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2106 (= ChDC B757)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5022af1a612f8c1496eb310a1e3f2746",
+   "strain_parsed": "KCOM 2106 (= ChDC B757)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT445171.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 2055 (= ChDC B493)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b1c89496558e0d8ae5efcb4dd2d67a1",
+   "strain_parsed": "KCOM 2055 (= ChDC B493)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT328658.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 1967 (= ChDC B51)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0482bbdbc068c6c0da02ae587597f33b",
+   "strain_parsed": "KCOM 1967 (= ChDC B51)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT312845.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3129 (=JS236)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93fbdc028ce9243d2a130ffb6161ae6b",
+   "strain_parsed": "KCOM 3129 (=JS236)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT299716.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 1788 (= ChDC B469)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbc4c6f03db8e53832a1204159bceb2d",
+   "strain_parsed": "KCOM 1788 (= ChDC B469)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT280224.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 1767 (= ChDC B448)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53a3f1d77145ca5c8d39e749b596c448",
+   "strain_parsed": "KCOM 1767 (= ChDC B448)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MT275732.1",
+   "isolate_group": "Streptococcus gordonii|KCOM 3083 (=JS200)",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecf22013179239302fb8bb86bc953ea4",
+   "strain_parsed": "KCOM 3083 (=JS200)",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MN372109.1",
+   "isolate_group": "Streptococcus gordonii|E-5",
+   "label": "Streptococcus gordonii",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "RSW",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "382327f3f79e51e26ef7ddb654880644",
+   "strain_parsed": "E-5",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KF733683.1",
+   "isolate_group": "Streptococcus gordonii|ChDC B359",
+   "label": "Streptococcus gordonii",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4792feab79f7643b509bf6438e934fe",
+   "strain_parsed": "ChDC B359",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MN960074.1",
+   "isolate_group": "Streptococcus gordonii|LML4",
+   "label": "Streptococcus gordonii",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b3bf2c51702ffb1cfb4b1d2e5a1470f",
+   "strain_parsed": "LML4",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "NR_116205.1",
+   "isolate_group": "Streptococcus gordonii|ATCC 10558",
+   "label": "Streptococcus gordonii",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5515d2e8bb6f53257ea3b252ece83078",
+   "strain_parsed": "ATCC 10558",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "NR_115561.1",
+   "isolate_group": "Streptococcus gordonii|NCTC7865",
+   "label": "Streptococcus gordonii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3230be8dab91bcd1bdb15c038f01d4c1",
+   "strain_parsed": "NCTC7865",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "NR_115242.1",
+   "isolate_group": "Streptococcus gordonii|ATCC 10558",
+   "label": "Streptococcus gordonii",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e53c533e5957703ef5b6f6c687dca96e",
+   "strain_parsed": "ATCC 10558",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "NR_028666.1",
+   "isolate_group": "Streptococcus gordonii|SK3",
+   "label": "Streptococcus gordonii",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a121660df70b890b0dcb7c88871fb16c",
+   "strain_parsed": "SK3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MK270133.1",
+   "isolate_group": "Streptococcus gordonii|NG1",
+   "label": "Streptococcus gordonii",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ecd8c017e919c7647a63526191877ae",
+   "strain_parsed": "NG1",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MH930442.1",
+   "isolate_group": "Streptococcus gordonii|LPB0221",
+   "label": "Streptococcus gordonii",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3271ff54a79246c2b442d3a0030881bb",
+   "strain_parsed": "LPB0221",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MF578802.1",
+   "isolate_group": "Streptococcus gordonii|K44",
+   "label": "Streptococcus gordonii",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a1313d4708d079b560907632ca8045f",
+   "strain_parsed": "K44",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MF578795.1",
+   "isolate_group": "Streptococcus gordonii|K33",
+   "label": "Streptococcus gordonii",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6101688a97e48af00136d585c330945a",
+   "strain_parsed": "K33",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MF578789.1",
+   "isolate_group": "Streptococcus gordonii|K27",
+   "label": "Streptococcus gordonii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3e0ad506ceab2de2fa35d9ce09346c6",
+   "strain_parsed": "K27",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MF578783.1",
+   "isolate_group": "Streptococcus gordonii|K19",
+   "label": "Streptococcus gordonii",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e05fbf8a002b051f110a26bb4e75834",
+   "strain_parsed": "K19",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "MF578781.1",
+   "isolate_group": "Streptococcus gordonii|K17",
+   "label": "Streptococcus gordonii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e2855e081547813782f1e94f13c1235",
+   "strain_parsed": "K17",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "LC258133.1",
+   "isolate_group": "Streptococcus gordonii|LC258133.1",
+   "label": "Streptococcus gordonii",
+   "length": 1498,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1498,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "937c92f7e999c828f1e4de4f79a6e1bd",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "KX661127.1",
+   "isolate_group": "Streptococcus gordonii|PUA085",
+   "label": "Streptococcus gordonii",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "281472ce9bfaa8ec529367b5885d7afb",
+   "strain_parsed": "PUA085",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KX661126.1",
+   "isolate_group": "Streptococcus gordonii|PUA084",
+   "label": "Streptococcus gordonii",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "281472ce9bfaa8ec529367b5885d7afb",
+   "strain_parsed": "PUA084",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KX661102.1",
+   "isolate_group": "Streptococcus gordonii|PUA060",
+   "label": "Streptococcus gordonii",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b4fea72408e0633ed37809e6965c12e",
+   "strain_parsed": "PUA060",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KX661090.1",
+   "isolate_group": "Streptococcus gordonii|PUA048",
+   "label": "Streptococcus gordonii",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe5e17e8dbb47802ebff88347c2481d6",
+   "strain_parsed": "PUA048",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "AY225338.1",
+   "isolate_group": "Streptococcus gordonii|AY225338.1",
+   "label": "Streptococcus gordonii",
+   "length": 1557,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1557,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "74dd5342fb85d74c263b4d51b6fb28f5",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "KT898824.1",
+   "isolate_group": "Streptococcus gordonii|SS294",
+   "label": "Streptococcus gordonii",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08747e852737d047fa7ebd7bcd13b84e",
+   "strain_parsed": "SS294",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KP975178.1",
+   "isolate_group": "Streptococcus gordonii|H15",
+   "label": "Streptococcus gordonii",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce136e9aea1749d203053a9c0f60496a",
+   "strain_parsed": "H15",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC817283.1",
+   "isolate_group": "Streptococcus gordonii|M537",
+   "label": "Streptococcus gordonii",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91be43ce68d439e8f9a80b6a15b1e0dd",
+   "strain_parsed": "M537",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC628760.1",
+   "isolate_group": "Streptococcus gordonii|D16",
+   "label": "Streptococcus gordonii",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f40a781a6bc66f6ef50828dadd9f3b71",
+   "strain_parsed": "D16",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC628753.1",
+   "isolate_group": "Streptococcus gordonii|D8",
+   "label": "Streptococcus gordonii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "131472e2deabd09f5054e6f7fb8e157e",
+   "strain_parsed": "D8",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC628750.1",
+   "isolate_group": "Streptococcus gordonii|D4",
+   "label": "Streptococcus gordonii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71e1074f19c2a3f4b7b2b66026f99f4c",
+   "strain_parsed": "D4",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC589353.1",
+   "isolate_group": "Streptococcus gordonii|ChDC B567",
+   "label": "Streptococcus gordonii",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e9b8eb2ec99b06e58e39f02ddfa723f",
+   "strain_parsed": "ChDC B567",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC589352.1",
+   "isolate_group": "Streptococcus gordonii|ChDC B602",
+   "label": "Streptococcus gordonii",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "850435a21c303b50c7a90ff905f3dc11",
+   "strain_parsed": "ChDC B602",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC589351.1",
+   "isolate_group": "Streptococcus gordonii|ChDC B679",
+   "label": "Streptococcus gordonii",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db73ec0310e8df2ba0b4e9200c978ae3",
+   "strain_parsed": "ChDC B679",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "KC589350.1",
+   "isolate_group": "Streptococcus gordonii|ChDC B180",
+   "label": "Streptococcus gordonii",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de5a36310175f769672e23556787d2b2",
+   "strain_parsed": "ChDC B180",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "JQ726528.1",
+   "isolate_group": "Streptococcus gordonii|XJ-RY-4",
+   "label": "Streptococcus gordonii",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5c83152865aa93015df1a203ac00821",
+   "strain_parsed": "XJ-RY-4",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "AY281089.1",
+   "isolate_group": "Streptococcus gordonii|AY281089.1",
+   "label": "Streptococcus gordonii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0778a574764d186311719a072635ad51",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "AY281088.1",
+   "isolate_group": "Streptococcus gordonii|AY281088.1",
+   "label": "Streptococcus gordonii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6fe8496aad199d5cf141c521b8addf88",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "EU156758.1",
+   "isolate_group": "Streptococcus gordonii|ATCC 10558",
+   "label": "Streptococcus gordonii",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5515d2e8bb6f53257ea3b252ece83078",
+   "strain_parsed": "ATCC 10558",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "GU561385.1",
+   "isolate_group": "Streptococcus gordonii|MTE3",
+   "label": "Streptococcus gordonii",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed1084dbab9bf2a5f52f3ced101eef28",
+   "strain_parsed": "MTE3",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "GU561384.1",
+   "isolate_group": "Streptococcus gordonii|ST2",
+   "label": "Streptococcus gordonii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15369978bf3f8512524fa2fc4fa6660d",
+   "strain_parsed": "ST2",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "GU907519.1",
+   "isolate_group": "Streptococcus gordonii|C163",
+   "label": "Streptococcus gordonii",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c08b62da1f7ad65a98518803a43f0ed",
+   "strain_parsed": "C163",
+   "strand": "+",
+   "taxid": "1302"
+  },
+  {
+   "accession": "AB355604.1",
+   "isolate_group": "Streptococcus gordonii|AB355604.1",
+   "label": "Streptococcus gordonii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c077b8b6e497a3d2ea71bd53a31512bf",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "AB355603.1",
+   "isolate_group": "Streptococcus gordonii|AB355603.1",
+   "label": "Streptococcus gordonii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c077b8b6e497a3d2ea71bd53a31512bf",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "AB355602.1",
+   "isolate_group": "Streptococcus gordonii|AB355602.1",
+   "label": "Streptococcus gordonii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9673cd4070ede478d0263856f8a12cd5",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "AB355601.1",
+   "isolate_group": "Streptococcus gordonii|AB355601.1",
+   "label": "Streptococcus gordonii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b29c2787a4b73ecf4cce155634cf3498",
+   "strain_parsed": null,
+   "taxid": "1302"
+  },
+  {
+   "accession": "AF003931.1",
+   "isolate_group": "Streptococcus gordonii|AF003931.1",
+   "label": "Streptococcus gordonii",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a121660df70b890b0dcb7c88871fb16c",
+   "strain_parsed": null,
+   "taxid": "1302"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1302.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1302",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

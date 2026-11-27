@@ -1,0 +1,129 @@
+{
+ "habitats": "skin",
+ "label": "Paracoccus salipaludis",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Paracoccus salipaludis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV988484.1",
+   "isolate_group": "Paracoccus salipaludis|S10_24",
+   "label": "Paracoccus salipaludis",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16a27c1c9565e920e4f8903d173a1602",
+   "strain_parsed": "S10_24",
+   "strand": "+",
+   "taxid": "2032623"
+  },
+  {
+   "accession": "OR616812.1",
+   "isolate_group": "Paracoccus salipaludis|SHB60",
+   "label": "Paracoccus salipaludis",
+   "length": 1304,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1304,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8169ea3ac47840a532b66fb19648f118",
+   "strain_parsed": "SHB60",
+   "strand": "+",
+   "taxid": "2032623"
+  },
+  {
+   "accession": "NR_179754.1",
+   "isolate_group": "Paracoccus salipaludis|WN007",
+   "label": "Paracoccus salipaludis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c98699c4d1f02628f7930fa9e00173b8",
+   "strain_parsed": "WN007",
+   "strand": "+",
+   "taxid": "2032623"
+  },
+  {
+   "accession": "MN602458.1",
+   "isolate_group": "Paracoccus salipaludis|7J1-06",
+   "label": "Paracoccus salipaludis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1346e372914963b0393aa77fb10254a2",
+   "strain_parsed": "7J1-06",
+   "strand": "+",
+   "taxid": "2032623"
+  },
+  {
+   "accession": "MF782381.1",
+   "isolate_group": "Paracoccus salipaludis|WN007",
+   "label": "Paracoccus salipaludis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c98699c4d1f02628f7930fa9e00173b8",
+   "strain_parsed": "WN007",
+   "strand": "+",
+   "taxid": "2032623"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_2032623.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "2032623",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

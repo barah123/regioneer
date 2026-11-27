@@ -1,0 +1,112 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.299019
+  ],
+  [
+   "infant_gut",
+   0.228792
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Clostridium] innocuum",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Clostridium] innocuum"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "1522"
+   ],
+   "term": "Clostridium innocuum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Clostridiaceae; Clostridium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Clostridiaceae",
+    "rank": "family",
+    "taxid": "31979"
+   },
+   {
+    "name": "Clostridium",
+    "rank": "genus",
+    "taxid": "1485"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium innocuum Smith and King 1962 (Approved Lists 1980)",
+    "ATCC 14501",
+    "ATCC:14501",
+    "BCRC 14517",
+    "BCRC:14517",
+    "CCRC 14517",
+    "CCRC:14517",
+    "CCUG 36763",
+    "CCUG:36763",
+    "DSM 1286",
+    "DSM:1286",
+    "JCM 1292",
+    "JCM:1292",
+    "NCIB 10674",
+    "NCIMB 10674",
+    "NCIMB:10674",
+    "NCMB 10674",
+    "Clostridium inocuum"
+   ],
+   "Synonym": [
+    "Clostridium innocuum"
+   ]
+  },
+  "parent_taxid": "1485",
+  "rank": "species",
+  "scientific_name": "[Clostridium] innocuum",
+  "taxid": "1522"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1522"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

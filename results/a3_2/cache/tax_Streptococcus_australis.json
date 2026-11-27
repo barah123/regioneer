@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.124647
+  ],
+  [
+   "oral",
+   0.543757
+  ],
+  [
+   "skin",
+   0.107143
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus australis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "113107"
+   ],
+   "term": "Streptococcus australis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus australis Willcox et al. 2001",
+    "ATCC 700641",
+    "ATCC:700641",
+    "CCUG 45919",
+    "CCUG:45919",
+    "CIP 107167",
+    "CIP:107167",
+    "DSM 15627",
+    "DSM:15627",
+    "NCTC 13166",
+    "NCTC:13166",
+    "personal::AI-1",
+    "strain AI-1"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus australis",
+  "taxid": "113107"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "113107"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

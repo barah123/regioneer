@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.105018
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Peptoanaerobacter stomatis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "796937"
+   ],
+   "term": "Peptoanaerobacter stomatis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Filifactoraceae; Peptoanaerobacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Filifactoraceae",
+    "rank": "family",
+    "taxid": "3118655"
+   },
+   {
+    "name": "Peptoanaerobacter",
+    "rank": "genus",
+    "taxid": "1913599"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Peptostreptococcaceae bacterium ACC19a",
+    "Peptostreptococcaceae bacterium CM2",
+    "Peptostreptococcaceae bacterium CM5",
+    "Peptostreptococcaceae bacterium OBRC8"
+   ],
+   "Name": [
+    "Peptoanaerobacter stomatis Sizova et al. 2016",
+    "ATCC BAA-2665",
+    "ATCC:BAA-2665",
+    "ATCC:BAA:2665",
+    "DSM 28705",
+    "DSM:28705",
+    "HM-483",
+    "HM:483",
+    "personal::ACC19a",
+    "strain ACC19a",
+    "Eubacteriaceae bacterium ACC19a",
+    "Eubacteriaceae bacterium CM2",
+    "Eubacteriaceae bacterium CM5",
+    "Eubacteriaceae bacterium OBRC8"
+   ]
+  },
+  "parent_taxid": "1913599",
+  "rank": "species",
+  "scientific_name": "Peptoanaerobacter stomatis",
+  "taxid": "796937"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "796937"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

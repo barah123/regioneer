@@ -1,0 +1,248 @@
+{
+ "habitats": "oral;skin",
+ "label": "Actinomyces johnsonii",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Actinomyces johnsonii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR133755.1",
+   "isolate_group": "Actinomyces johnsonii|VPI 963",
+   "label": "Actinomyces johnsonii",
+   "length": 1567,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1567,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be5ecc55293e5c1a6c5961946f58b81a",
+   "strain_parsed": "VPI 963",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "OQ345986.1",
+   "isolate_group": "Actinomyces johnsonii|T4",
+   "label": "Actinomyces johnsonii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9630a4901f71bfbaf1a15f05a0879d86",
+   "strain_parsed": "T4",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "MW541887.1",
+   "isolate_group": "Actinomyces johnsonii|KCOM 3582 (=JS488)",
+   "label": "Actinomyces johnsonii",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c367aaa5f0f1a101cd172eb6c8eea24",
+   "strain_parsed": "KCOM 3582 (=JS488)",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "MW527134.1",
+   "isolate_group": "Actinomyces johnsonii|KCOM 3529 (=JS441)",
+   "label": "Actinomyces johnsonii",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3c2f0b3ee92bff0b661003df9aa21cd",
+   "strain_parsed": "KCOM 3529 (=JS441)",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "MT549302.1",
+   "isolate_group": "Actinomyces johnsonii|KCOM 3438 (=JS406)",
+   "label": "Actinomyces johnsonii",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb05718c0b4db16d048f6215f673275e",
+   "strain_parsed": "KCOM 3438 (=JS406)",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "MT459270.1",
+   "isolate_group": "Actinomyces johnsonii|KCOM 3232 (=JS339)",
+   "label": "Actinomyces johnsonii",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4220dd90e50101bc3905d08409dc18e",
+   "strain_parsed": "KCOM 3232 (=JS339)",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "MT328662.1",
+   "isolate_group": "Actinomyces johnsonii|KCOM 1970 (= ChDC B54)",
+   "label": "Actinomyces johnsonii",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a391f5786ee7b9ee5983485d1a73d87",
+   "strain_parsed": "KCOM 1970 (= ChDC B54)",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "NR_104895.1",
+   "isolate_group": "Actinomyces johnsonii|VPI D135D-26",
+   "label": "Actinomyces johnsonii",
+   "length": 1534,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1534,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f85cf0c2f725116b942ffdc7baee02e3",
+   "strain_parsed": "VPI D135D-26",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "NR_113058.1",
+   "isolate_group": "Actinomyces johnsonii|JCM 16129",
+   "label": "Actinomyces johnsonii",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "15604448ffacc6c34ee3031e530514a3",
+   "strain_parsed": "JCM 16129",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "KX298724.1",
+   "isolate_group": "Actinomyces johnsonii|RSAA17",
+   "label": "Actinomyces johnsonii",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0528e6edc95828e0e0dae42a5a2a938",
+   "strain_parsed": "RSAA17",
+   "strand": "+",
+   "taxid": "544581"
+  },
+  {
+   "accession": "AB545933.1",
+   "isolate_group": "Actinomyces johnsonii|AB545933.1",
+   "label": "Actinomyces johnsonii",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "15604448ffacc6c34ee3031e530514a3",
+   "strain_parsed": null,
+   "taxid": "544581"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_544581.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "544581",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

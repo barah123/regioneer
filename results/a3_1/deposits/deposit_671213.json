@@ -1,0 +1,68 @@
+{
+ "habitats": "oral",
+ "label": "Leptotrichia sp. oral taxon 225",
+ "n_declared": 2,
+ "n_failed_batches": 0,
+ "n_fetched": 2,
+ "n_listed": 2,
+ "n_pdb_excluded": 0,
+ "n_seq": 2,
+ "n_seq_passing_6_4_evaluated_dimensions": 1,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 1,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Leptotrichia sp. oral taxon 225",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "GQ422731.1",
+   "isolate_group": "Leptotrichia sp. oral taxon 225|FEA2",
+   "label": "Leptotrichia sp. oral taxon 225",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "77fc748fa8aa10fbb17e23f2eeaa32b3",
+   "strain_parsed": "FEA2",
+   "strand": "+",
+   "taxid": "671213"
+  },
+  {
+   "accession": "GQ422732.1",
+   "isolate_group": "Leptotrichia sp. oral taxon 225|GQ422732.1",
+   "label": "Leptotrichia sp. oral taxon 225",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2776f2714b6e6cb1039558351c11b56f",
+   "strain_parsed": null,
+   "taxid": "671213"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_671213.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "671213",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

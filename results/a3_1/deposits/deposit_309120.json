@@ -1,0 +1,408 @@
+{
+ "habitats": "vaginal_PROVISIONAL",
+ "label": "Dialister micraerophilus",
+ "n_declared": 19,
+ "n_failed_batches": 0,
+ "n_fetched": 19,
+ "n_listed": 19,
+ "n_pdb_excluded": 0,
+ "n_seq": 19,
+ "n_seq_passing_6_4_evaluated_dimensions": 18,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 18,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Dialister micraerophilus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW567137.1",
+   "isolate_group": "Dialister micraerophilus|c15Ua_14_AN",
+   "label": "Dialister micraerophilus",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95cddab17dd5df6615ac0e6e1909021e",
+   "strain_parsed": "c15Ua_14_AN",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "MW566798.1",
+   "isolate_group": "Dialister micraerophilus|c11Ua_28_AN",
+   "label": "Dialister micraerophilus",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f90772fd50138f0b31345fd96c6548b",
+   "strain_parsed": "c11Ua_28_AN",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "NR_041895.1",
+   "isolate_group": "Dialister micraerophilus|ADV 04.01",
+   "label": "Dialister micraerophilus",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73c4f219599be23c6cc3591935956e06",
+   "strain_parsed": "ADV 04.01",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "NR_113356.1",
+   "isolate_group": "Dialister micraerophilus|JCM 17567",
+   "label": "Dialister micraerophilus",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24191e540a704297823222977126dab9",
+   "strain_parsed": "JCM 17567",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "KU726687.1",
+   "isolate_group": "Dialister micraerophilus|DNF00843",
+   "label": "Dialister micraerophilus",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa067d3840f708735f844b88e543b6eb",
+   "strain_parsed": "DNF00843",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AB626633.1",
+   "isolate_group": "Dialister micraerophilus|AB626633.1",
+   "label": "Dialister micraerophilus",
+   "length": 1528,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1528,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "24191e540a704297823222977126dab9",
+   "strain_parsed": null,
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850118.1",
+   "isolate_group": "Dialister micraerophilus|ADV 1417.04",
+   "label": "Dialister micraerophilus",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a60216b4db3a7b9120d154325867dd6",
+   "strain_parsed": "ADV 1417.04",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850117.1",
+   "isolate_group": "Dialister micraerophilus|ADV 5347.03",
+   "label": "Dialister micraerophilus",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "655464b1ec89c672fddd940348c0f90f",
+   "strain_parsed": "ADV 5347.03",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850116.1",
+   "isolate_group": "Dialister micraerophilus|ADV 5155.03",
+   "label": "Dialister micraerophilus",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3e0eefb5fc5ad787c204d32524ca2e3",
+   "strain_parsed": "ADV 5155.03",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850115.1",
+   "isolate_group": "Dialister micraerophilus|ADV 4163.03",
+   "label": "Dialister micraerophilus",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ce3c94600bf3c8dbb7eaeb774fe6cd9",
+   "strain_parsed": "ADV 4163.03",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850114.1",
+   "isolate_group": "Dialister micraerophilus|ADV 7057.03",
+   "label": "Dialister micraerophilus",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2887bc6fc250dfec4b5b4d0bda720398",
+   "strain_parsed": "ADV 7057.03",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850113.1",
+   "isolate_group": "Dialister micraerophilus|ADV 5290.03",
+   "label": "Dialister micraerophilus",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b6f1eb85583de79095aa173db0bf272",
+   "strain_parsed": "ADV 5290.03",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850112.1",
+   "isolate_group": "Dialister micraerophilus|ADV 1413.03",
+   "label": "Dialister micraerophilus",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38150e439632bd2a6f924350e04d005b",
+   "strain_parsed": "ADV 1413.03",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850111.1",
+   "isolate_group": "Dialister micraerophilus|ADV 4318.03",
+   "label": "Dialister micraerophilus",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fffbf7eac1884171e1ce09596b75c395",
+   "strain_parsed": "ADV 4318.03",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850110.1",
+   "isolate_group": "Dialister micraerophilus|ADV 3269.02",
+   "label": "Dialister micraerophilus",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99c8313e32aaaf0a7836a3f7b6348fee",
+   "strain_parsed": "ADV 3269.02",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850109.1",
+   "isolate_group": "Dialister micraerophilus|ADV 2470.02",
+   "label": "Dialister micraerophilus",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c17a60211cb79231ad364e1ce238bfff",
+   "strain_parsed": "ADV 2470.02",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850108.1",
+   "isolate_group": "Dialister micraerophilus|ADV 1368.02",
+   "label": "Dialister micraerophilus",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10d2b69b8f3b538ebe274e63200eda5a",
+   "strain_parsed": "ADV 1368.02",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AY850107.1",
+   "isolate_group": "Dialister micraerophilus|ADV 253.01",
+   "label": "Dialister micraerophilus",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47dc7bd2db8dec5ce953e323286df7e3",
+   "strain_parsed": "ADV 253.01",
+   "strand": "+",
+   "taxid": "309120"
+  },
+  {
+   "accession": "AF473837.2",
+   "isolate_group": "Dialister micraerophilus|ADV 04.01",
+   "label": "Dialister micraerophilus",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73c4f219599be23c6cc3591935956e06",
+   "strain_parsed": "ADV 04.01",
+   "strand": "+",
+   "taxid": "309120"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_309120.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "309120",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

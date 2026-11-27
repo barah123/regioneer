@@ -1,0 +1,109 @@
+{
+ "habitats": "adult_gut",
+ "label": "Desulfovibrionaceae bacterium",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Desulfovibrionaceae bacterium",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP597227.1",
+   "isolate_group": "Desulfovibrionaceae bacterium|PAARW100",
+   "label": "Desulfovibrionaceae bacterium",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "975250c849f02d9e67e31a2c9bab0e56",
+   "strain_parsed": "PAARW100",
+   "strand": "+",
+   "taxid": "2049043"
+  },
+  {
+   "accession": "OK510321.1",
+   "isolate_group": "Desulfovibrionaceae bacterium|CLA-AA-H248",
+   "label": "Desulfovibrionaceae bacterium",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1492ebda35994067aa998ae24534d59",
+   "strain_parsed": "CLA-AA-H248",
+   "strand": "+",
+   "taxid": "2049043"
+  },
+  {
+   "accession": "MN055947.1",
+   "isolate_group": "Desulfovibrionaceae bacterium|ClaCZ104",
+   "label": "Desulfovibrionaceae bacterium",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a249f0a5a92e78d8ee0e72686765d364",
+   "strain_parsed": "ClaCZ104",
+   "strand": "+",
+   "taxid": "2049043"
+  },
+  {
+   "accession": "MK411267.1",
+   "isolate_group": "Desulfovibrionaceae bacterium|Desulf-zrk",
+   "label": "Desulfovibrionaceae bacterium",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a12c6da21bae05cdf2e11206185653c",
+   "strain_parsed": "Desulf-zrk",
+   "strand": "+",
+   "taxid": "2049043"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_2049043.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "2049043",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

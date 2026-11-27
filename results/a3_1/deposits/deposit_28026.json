@@ -1,0 +1,5224 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Bifidobacterium pseudocatenulatum",
+ "n_declared": 260,
+ "n_failed_batches": 0,
+ "n_fetched": 260,
+ "n_listed": 260,
+ "n_pdb_excluded": 0,
+ "n_seq": 260,
+ "n_seq_passing_6_4_evaluated_dimensions": 253,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 255,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Bifidobacterium pseudocatenulatum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ925084.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|M21A1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28a1ed89a06b3aed9f8efae3006438db",
+   "strain_parsed": "M21A1",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PZ925083.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|21A6",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7b0b447cbb68cd7d72e890901eb46ae",
+   "strain_parsed": "21A6",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PZ925082.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|06A6",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6131db02066a2cf1a3e8b5ec928ece0c",
+   "strain_parsed": "06A6",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PZ925081.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|M5A2",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d9cd12d14a1256da85fe679bff00ac6",
+   "strain_parsed": "M5A2",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PZ925080.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|M18A1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a4d5d627ea252412369595f81b71bc6",
+   "strain_parsed": "M18A1",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PX136197.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|J0006-1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1285,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1285,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f44f89789908715315afaea76e12da1e",
+   "strain_parsed": "J0006-1",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PZ746952.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|21A2",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ef6ec67e78f4b6df5fdbc2a5f7e3e7e",
+   "strain_parsed": "21A2",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PZ730479.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|25170",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27266b80a55530843c38a52c36e2c100",
+   "strain_parsed": "25170",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PZ326224.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|BP2",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3837a0a7a21059410449b2414d562f10",
+   "strain_parsed": "BP2",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PV270248.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|25580",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1237,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1237,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3146a8b2b8b65bbf4fd892a5342b92c",
+   "strain_parsed": "25580",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242709.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0s-20",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3f8f80a145a63b283a6445c70289b90",
+   "strain_parsed": "C7-N-0s-20",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242703.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-1-93",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74aef9a29b99bc1641d7ce0fb2d85e86",
+   "strain_parsed": "C7-N-0-1-93",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242700.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-2-86",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66746eaa33bad289633af4871862028d",
+   "strain_parsed": "C7-N-0-2-86",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242699.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-BN-2-1-86",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c553fdf5e0d87503879f3eaedbbebc9",
+   "strain_parsed": "C7-BN-2-1-86",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242694.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-2-66",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99f9154e04a11b3de399bf47909024c4",
+   "strain_parsed": "C7-N-0-2-66",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242693.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-BN-2-2-57",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22efff56ea1c02d41e4b8844a6e668f0",
+   "strain_parsed": "C7-BN-2-2-57",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242692.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-1-53",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a06813aa598e99208a4413a4eb018ba",
+   "strain_parsed": "C7-N-0-1-53",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242686.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-1-49",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "670ef6ffba8c5a2b28e38581b079647f",
+   "strain_parsed": "C7-N-0-1-49",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242685.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-2-45",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4aebec7489d29f9fe64b3cda93526988",
+   "strain_parsed": "C7-N-0-2-45",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242684.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-GN-2-44",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5df281ed06a142c2e417e215b5efdafb",
+   "strain_parsed": "C7-GN-2-44",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242682.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-BN-2-1-39",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "05ecfdecc9957261aeecd1c480e980b3",
+   "strain_parsed": "C7-BN-2-1-39",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242680.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-2-36",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "705ce515ebc866ee040aedbd153aea49",
+   "strain_parsed": "C7-N-0-2-36",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242676.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-1-22",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f3744bd6fabe365ee00180e750e9b95",
+   "strain_parsed": "C7-N-0-1-22",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ242673.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C7-N-0-2-11",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "639cf22931edbd1f0984148d9f1c6975",
+   "strain_parsed": "C7-N-0-2-11",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236985.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-N-0s-7",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0b7cc447a9b86beb27fa6ede5d3254f",
+   "strain_parsed": "C8-N-0s-7",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236978.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-N-0s-82",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e81ec0589e37740773016063b8833fc",
+   "strain_parsed": "C8-N-0s-82",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236964.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-GN-3-61",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb4876081544ef9a9d17e36147f897cd",
+   "strain_parsed": "C8-GN-3-61",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236963.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-GN-3-13",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bce9fb6c4d14e5d80d4f2fa523335598",
+   "strain_parsed": "C8-GN-3-13",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236957.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-GN-3-49",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05163713fe6a093acf0a23204e27d981",
+   "strain_parsed": "C8-GN-3-49",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236953.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-N-0-1-86",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "44ca04457f2beeb6cd88caf13771bf31",
+   "strain_parsed": "C8-N-0-1-86",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236951.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-N-0-1-64",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b64b0f934f13044db18353d543388229",
+   "strain_parsed": "C8-N-0-1-64",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236948.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C8-N-0-2-50",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb4876081544ef9a9d17e36147f897cd",
+   "strain_parsed": "C8-N-0-2-50",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236822.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C5-N-0s-21",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74aef9a29b99bc1641d7ce0fb2d85e86",
+   "strain_parsed": "C5-N-0s-21",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236790.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C5-N-0-1-89",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "66c46bc29067e53ab06d643f6a9f048f",
+   "strain_parsed": "C5-N-0-1-89",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236787.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C5-BN-3-88",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb4876081544ef9a9d17e36147f897cd",
+   "strain_parsed": "C5-BN-3-88",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ236564.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C4-N-0-4-47",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2f37b3b945defaedaa7837598162edd",
+   "strain_parsed": "C4-N-0-4-47",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ225828.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C2-GN-1-1-41",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "179f1c6de664259685e1c823d9c81cd8",
+   "strain_parsed": "C2-GN-1-1-41",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ225827.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C2-GN-1-2-37",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc2d2fb26a33942689ce9e38d32400fb",
+   "strain_parsed": "C2-GN-1-2-37",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PQ225817.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|C2-N-0-2-62",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "884e80b14ed42ab68f0256f3c348e99f",
+   "strain_parsed": "C2-N-0-2-62",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "PP425200.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|11-1BSM",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1223,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1223,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "357f414ecaba97e26a8bb7e551e18656",
+   "strain_parsed": "11-1BSM",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT071595.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|FL-215",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8b171448e847c0f27e3e532b5605ec8",
+   "strain_parsed": "FL-215",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "OR267410.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|BBH 023",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "adc6306eb614d6e427008252015aeb0d",
+   "strain_parsed": "BBH 023",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "OR240799.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|NWAFU 0005",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4007694d2d4e4357099e447075bf982",
+   "strain_parsed": "NWAFU 0005",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "OR083356.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|BWX",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7baca23cf81257edaee4808c7dc783fa",
+   "strain_parsed": "BWX",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "LC726254.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|LC726254.1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "934ec7d554eb5e6598b070d7aa645d9f",
+   "strain_parsed": null,
+   "taxid": "28026"
+  },
+  {
+   "accession": "ON974787.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|hhe52",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b60d0861ca04433539a38aa8b262ee7a",
+   "strain_parsed": "hhe52",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "OK559575.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|B306",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee00bb1a159a6db9ca73d086fbc5f348",
+   "strain_parsed": "B306",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "OK325760.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|B2-O-101",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31b0830cecac339d669055f1e9aec3be",
+   "strain_parsed": "B2-O-101",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW674241.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|19755",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0dc68445803701a3b5e083410a6d80fe",
+   "strain_parsed": "19755",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW674240.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|19754",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a936569b705a52bbeb4f36a9950a84c6",
+   "strain_parsed": "19754",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW674239.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|19751",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3a8be7e4c57e91d4549b7767464bbb6",
+   "strain_parsed": "19751",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW674238.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|19750",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a842e43ff71259350cf80080772c899f",
+   "strain_parsed": "19750",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW527189.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|17358",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "247fea15d9f59d2b94707689686182b5",
+   "strain_parsed": "17358",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW450483.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|13670",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fdb1c7a1023867d4eb144e30a0ac91d",
+   "strain_parsed": "13670",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW450481.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|13668",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c152e0f537248fbea28999248d221b2",
+   "strain_parsed": "13668",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW445464.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|13050",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5adfb0d7255a047ea147183d86915a9a",
+   "strain_parsed": "13050",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MW073427.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|BfKL4",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0fa2b9ef64bc3ba0b9e1aa8bfaf8c9d",
+   "strain_parsed": "BfKL4",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT902945.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2BLK_dy_D6_64",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5487839f5fb6156d7e09321300d7b166",
+   "strain_parsed": "2BLK_dy_D6_64",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT613575.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|3245",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3f8f80a145a63b283a6445c70289b90",
+   "strain_parsed": "3245",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT613540.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|3175",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36fe3d0061d9cf15dececad339166c7c",
+   "strain_parsed": "3175",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT613514.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|3137",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a84d876844b8a960ff6d0152c264b4da",
+   "strain_parsed": "3137",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT613476.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|3069",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2347da68a15c7a0e76c1ab1f12ca9564",
+   "strain_parsed": "3069",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT613475.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|3068",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b98cf22f6d2dca794cf8e54bfb57144",
+   "strain_parsed": "3068",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT613474.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|3067",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c91ad64cf8c94e9904a32aa064e540bc",
+   "strain_parsed": "3067",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT613470.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|3059",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a1dbb2dbe0baa4f80718621b4c815ec",
+   "strain_parsed": "3059",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611869.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2911",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e531c86df15e38716ace610b776619a",
+   "strain_parsed": "2911",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611803.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2819",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd6acff07b72ad9719ec47353a085cba",
+   "strain_parsed": "2819",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611791.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2784",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cc0fb8eb82895093b21a307c8879ec4",
+   "strain_parsed": "2784",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611752.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2741",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "422ee3bc75d9dc93dbafbb224c3ad332",
+   "strain_parsed": "2741",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611751.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2740",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5665de8cdadc0427b7090099eb6ffbc1",
+   "strain_parsed": "2740",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611750.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2739",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e014cccd4a44ffbb68f4343960c163e5",
+   "strain_parsed": "2739",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611713.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2698",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c795701816c77172e77ffea15618645",
+   "strain_parsed": "2698",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611707.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2689",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5579f289671d39abd73db4d8d42dfd4f",
+   "strain_parsed": "2689",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611654.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2632",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4c4fc711f2449d8e653b3df5f5003c5",
+   "strain_parsed": "2632",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611653.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2631",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dbde820cb96a67c32e6f3133e35577c",
+   "strain_parsed": "2631",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611631.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2608",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3f12804d63926810c1a4a1d10a7ac14",
+   "strain_parsed": "2608",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611629.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2606",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58cf14df1bdf12503f32a4a5105c0bcf",
+   "strain_parsed": "2606",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611628.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2605",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "448215987f1c17c94619ed2f7a11fb61",
+   "strain_parsed": "2605",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611618.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2593",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9db17185de786435214f4249833b921",
+   "strain_parsed": "2593",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611617.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2591",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b1a3aa570d0fa4a3ac2479f37c31e64",
+   "strain_parsed": "2591",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611616.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2590",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51b611dda227f525dbb07e326c6f6bb4",
+   "strain_parsed": "2590",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611615.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2589",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16f930272c57d4b34bbce7ed896b1aaf",
+   "strain_parsed": "2589",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611609.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2581",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "077361e499e1797deff27cf2eb0a95c8",
+   "strain_parsed": "2581",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611608.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2580",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "170614bfed4024bbbd7b631cb7e853ee",
+   "strain_parsed": "2580",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611606.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2577",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e952352dfb231b28e44daa388720ca6c",
+   "strain_parsed": "2577",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611599.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2569",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "007ae999b3043c61d233fe11f8c07697",
+   "strain_parsed": "2569",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611598.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2568",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "840e05b0ce69bc3755af7aa640d0aad2",
+   "strain_parsed": "2568",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611586.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2555",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c18108c5f6b2ed3f7151470f4e37a36f",
+   "strain_parsed": "2555",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611585.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2554",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "547bba285313ef042f000a1f4b3615d8",
+   "strain_parsed": "2554",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611584.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2553",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa6fa240caba40d6c988945d5488417f",
+   "strain_parsed": "2553",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611583.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2552",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebbc7264ffdb1e58d3dd6c32df5944fc",
+   "strain_parsed": "2552",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611582.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2551",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "870e1bba8d8c809bc9fb8d74b6969618",
+   "strain_parsed": "2551",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT611581.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2550",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d7fa39007e829ba1f71e5c0f7be62e0",
+   "strain_parsed": "2550",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604875.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2453",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1783ccd4f3c5683a3e2290bdf93899cc",
+   "strain_parsed": "2453",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604870.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2446",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc3eeb075a5e3308921c94f5e63363c3",
+   "strain_parsed": "2446",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604867.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2443",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b7742e5cf1d38fea8115e6cdf4e18a",
+   "strain_parsed": "2443",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604860.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2435",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4da2e8f1f3bf86f9148c3848f2f67ea",
+   "strain_parsed": "2435",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604859.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2433",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fac967aa99867ac5121bff99bd52ebcc",
+   "strain_parsed": "2433",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604858.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2432",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9dd76acde972c3a732ade567903911e",
+   "strain_parsed": "2432",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604849.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2410",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6caabd93f51ad5ab21394c8a404c4f3a",
+   "strain_parsed": "2410",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604848.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2409",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2a54297ef2aea86cde87757c94fb192",
+   "strain_parsed": "2409",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604847.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2407",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55afb81e4183af50dd25085e6269569f",
+   "strain_parsed": "2407",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604846.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2406",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0575c6897377bc0f3e5f2899ec2f364",
+   "strain_parsed": "2406",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604843.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2402",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cb1ca09d610b4313c1fca82b9ccf0eb",
+   "strain_parsed": "2402",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604842.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2401",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfdbe0639007714bbbfe66fa086b0bf4",
+   "strain_parsed": "2401",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604841.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2400",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5bfcf6ad7f4dbbdb39923c32bc18529b",
+   "strain_parsed": "2400",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604820.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2368",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c276ce853f5c252a5b078511730ba4c",
+   "strain_parsed": "2368",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604819.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2367",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69226f7b4b7387e2a06e5875b1948bc8",
+   "strain_parsed": "2367",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604814.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2362",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f5cd67457cb8fe9185ae581acc3c18d",
+   "strain_parsed": "2362",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604809.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2355",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fcc1521453dcb91c4074a72d4b2cf5a",
+   "strain_parsed": "2355",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604808.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2353",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdf9b64811b0ad42b380528106c6d68f",
+   "strain_parsed": "2353",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604804.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2348",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e533bf86e105e58440fab573d977e20",
+   "strain_parsed": "2348",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604803.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2347",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "895dcfff0eadc106f07672ada942f5c5",
+   "strain_parsed": "2347",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604802.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2346",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50be1a4d197ce669e8d1e63d8330f1ca",
+   "strain_parsed": "2346",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604771.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2306",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78c2982ee56d492fb0f6e3177bff268e",
+   "strain_parsed": "2306",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604770.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2303",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e96904c630bfa27ed2bcafab1f867f2b",
+   "strain_parsed": "2303",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604769.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2302",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2dcd8d4f442c8d451d7a0f0f22e8efd",
+   "strain_parsed": "2302",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604768.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2301",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bda7eaf23a89a8d0256203ce894fb41",
+   "strain_parsed": "2301",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604767.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2300",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae4b2b07917faeca708de60483268ff7",
+   "strain_parsed": "2300",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604766.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2297",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "359d02910046a03228747d617a042f5b",
+   "strain_parsed": "2297",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604765.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2296",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7857262f18e55190cf1602065c4986d",
+   "strain_parsed": "2296",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604763.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2294",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ce141f91677885b50673a62fa597081",
+   "strain_parsed": "2294",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604761.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2287",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87269c6b0afb04c46b7c43ca22945d65",
+   "strain_parsed": "2287",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604759.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2285",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff6af06201708f5f16e013b77efea8f2",
+   "strain_parsed": "2285",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604756.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2282",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47c381b5b025f4ea63a960a81a2d6541",
+   "strain_parsed": "2282",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604750.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2272",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb443d540bfe162d6e287072e011511e",
+   "strain_parsed": "2272",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT604748.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|2270",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "602726fb575f89b8f6e525ac5de1695f",
+   "strain_parsed": "2270",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597764.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1951",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f22ae0c24e264a3b6b038465f8202b7",
+   "strain_parsed": "1951",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597763.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1948",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2c5f0068a922a00604ee48a014a4895",
+   "strain_parsed": "1948",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597608.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1755",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec4c135ae82c4d2b369ddf03bad4d607",
+   "strain_parsed": "1755",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597607.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1754",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8519e352b9537ede41bc99845dac7f38",
+   "strain_parsed": "1754",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597606.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1753",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d72642187fc3b92863a69df7193840c",
+   "strain_parsed": "1753",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597579.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1708",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2874ff9b35279dff7ceb182ec3e2fd91",
+   "strain_parsed": "1708",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597576.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1704",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8792d1c5bd741065bfdc86103a905d60",
+   "strain_parsed": "1704",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597573.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1701",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9eb1c0e775491c7f75a9aabbdf003ec9",
+   "strain_parsed": "1701",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597533.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1655",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27306d311a15ef35834b320e80cbe420",
+   "strain_parsed": "1655",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597515.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1628",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bb9fd25a378fc164b5278ef4e159b11",
+   "strain_parsed": "1628",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT597514.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1627",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "528887fd7921b525d84f5d1a60fce065",
+   "strain_parsed": "1627",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT584663.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1200",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bcc206d5b3bba222e1a07c9cbd2d7a01",
+   "strain_parsed": "1200",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573868.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1495",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62959ed6e30222180b492c4c839f101d",
+   "strain_parsed": "1495",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573867.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1494",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41a5a9e6d83565d6a2acd4d528fd2e7c",
+   "strain_parsed": "1494",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573838.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1433",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d4393d5245aa5ef8cab6827359cacf6",
+   "strain_parsed": "1433",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573837.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1431",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f198c2102a694fb23b7f65ac344db07",
+   "strain_parsed": "1431",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573836.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1430",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06b66aeba655ca27c21535935ef87225",
+   "strain_parsed": "1430",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573747.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1318",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "723844dad74588f2a0be03e6412742bb",
+   "strain_parsed": "1318",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573746.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1317",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13f7e7139e0fd206f7fb4d16aeccf77c",
+   "strain_parsed": "1317",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573745.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1316",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dc80726755d5a64b076f687b0dfbd91",
+   "strain_parsed": "1316",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573665.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1205",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a53fb146d6ffeb081ef3f42283ed7797",
+   "strain_parsed": "1205",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573664.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1204",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f27494b63dd9d3f3819239f5241bd84",
+   "strain_parsed": "1204",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573663.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1203",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "710429cfc7aa687bf1bb370045e72f6e",
+   "strain_parsed": "1203",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573662.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1202",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d997644ea03079fee07936d7b59a804a",
+   "strain_parsed": "1202",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573661.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1201",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd414fb8565c24af41648afbe6ebad91",
+   "strain_parsed": "1201",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573660.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1199",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "710429cfc7aa687bf1bb370045e72f6e",
+   "strain_parsed": "1199",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573651.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1186",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "822e2f41a89d5d4c83d2f8c6786b4a89",
+   "strain_parsed": "1186",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573650.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1185",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4438a47927511c21d9254828e5e60c89",
+   "strain_parsed": "1185",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573648.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1183",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce73b4a34de2ea5ecbf0d081f46214bd",
+   "strain_parsed": "1183",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573646.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1181",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb463f192281ad4291db4504158a3125",
+   "strain_parsed": "1181",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573645.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1180",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca40db56b8671bcdbe5a317ef84b4509",
+   "strain_parsed": "1180",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573644.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1179",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "356cd29345d4c8d4c45aa5541b379cbd",
+   "strain_parsed": "1179",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573638.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1172",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d9841d2b96d7c1f85d8f3649405d01a",
+   "strain_parsed": "1172",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT573637.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|1171",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d682180f3246a97c0a25dd221e8560b",
+   "strain_parsed": "1171",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT464307.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|8414",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8c450b40e8564f4626c6fa94708e569",
+   "strain_parsed": "8414",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT464134.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|7570",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9721a63ad51c77444d83f06263864fe7",
+   "strain_parsed": "7570",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT464128.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|7560",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da7ee7f6adbe661b3c93f614a0463b8e",
+   "strain_parsed": "7560",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459386.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5072",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc64551aaafe2b5cea2622fcd95d2075",
+   "strain_parsed": "5072",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459385.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5068",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6fd6fa1689984d16632da3e22b35f67",
+   "strain_parsed": "5068",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459384.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5067",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "30b92af1aa4970184bd61d7a8e6c15e6",
+   "strain_parsed": "5067",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459376.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5052",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9df88bb9bfaec47da46a604d1628066",
+   "strain_parsed": "5052",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459375.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5050",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97790ee3ced8622494d4dbcb77232764",
+   "strain_parsed": "5050",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459374.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5049",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74104ce7bb332fbcd47266af3d2963a5",
+   "strain_parsed": "5049",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459373.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5048",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d2dc4528d0212de7420dff84dc922c3",
+   "strain_parsed": "5048",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459372.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5047",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43f213817cb0c2854c8925591101d181",
+   "strain_parsed": "5047",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459371.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5046",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3bf395d772e8a2cbe7a6b250968795f",
+   "strain_parsed": "5046",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT459370.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|5045",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4371e15a81c32ac38d1564ab9f200c7",
+   "strain_parsed": "5045",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MK850094.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|Bif4",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "988fdff64467bdec5226e4fa3665d33c",
+   "strain_parsed": "Bif4",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MK850093.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|Bif3",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2be5f2469adc3210c29abe233e4664e6",
+   "strain_parsed": "Bif3",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MT268982.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|ADE4",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1289,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1289,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "16e0265a529ac8719f5a1f929406f407",
+   "strain_parsed": "ADE4",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "LC515620.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|LC515620.1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7f543bfaed181245fe19bea2da4a2cbb",
+   "strain_parsed": null,
+   "taxid": "28026"
+  },
+  {
+   "accession": "MN736390.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|N123",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "64500c9e030d1403f91c46cd64951a3f",
+   "strain_parsed": "N123",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MN736382.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|N107",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4bc54b27cd975ac0fede9455a130ca6",
+   "strain_parsed": "N107",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MN736362.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|N57",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a16c7fb344780dab4d295d23ced0cd84",
+   "strain_parsed": "N57",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MN736361.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|N56",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52f49462338a82bf6bf0ef16f57f437e",
+   "strain_parsed": "N56",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MN736341.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|N13",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcaf85c09072826a2f12732ce92c4380",
+   "strain_parsed": "N13",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "NR_037117.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|B1279",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c12981c09ae1b0daa5e222d7aa409f9",
+   "strain_parsed": "B1279",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MK045819.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|NWAFU0003",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92d456594fc30371e30811aee0db20a7",
+   "strain_parsed": "NWAFU0003",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH828368.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|12",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b63a2844a47fc5573adb5a171e2957f",
+   "strain_parsed": "12",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH719073.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55114",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c87db172150428226211ff25b608fd7",
+   "strain_parsed": "HBUAS55114",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH719051.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55092",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "860de5af74976b67f4221f27c314c83f",
+   "strain_parsed": "HBUAS55092",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH719036.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55076",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a0c763b04efdf862cbe996464123fde",
+   "strain_parsed": "HBUAS55076",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH719034.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55074",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d95e7a5383011fa0df5c3c86202dee75",
+   "strain_parsed": "HBUAS55074",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685166.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55050",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2ae9dcb4a2a50bf500b9a54a35d5944",
+   "strain_parsed": "HBUAS55050",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685164.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55048",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3572465539eaeee9eeb539893414b1d9",
+   "strain_parsed": "HBUAS55048",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685160.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55044",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74b3a8cbdebad189d9195cfe48a847c0",
+   "strain_parsed": "HBUAS55044",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685155.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55039",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c86b0f35d57edd6d3a3d6df9f621d131",
+   "strain_parsed": "HBUAS55039",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685154.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55038",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc94da5b0e6e36f3a276a740542e7fca",
+   "strain_parsed": "HBUAS55038",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685145.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55029",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de721a3a2f0331d206636c91ff7551e7",
+   "strain_parsed": "HBUAS55029",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685144.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55028",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d15b2dc37329832d78320050068f8a6a",
+   "strain_parsed": "HBUAS55028",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685139.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55023",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9599ca07d971f3b982347f856c483061",
+   "strain_parsed": "HBUAS55023",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685137.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55021",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e80990c159ed1aaa4a3c1e8f82f8969",
+   "strain_parsed": "HBUAS55021",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685131.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55015",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c86b0f35d57edd6d3a3d6df9f621d131",
+   "strain_parsed": "HBUAS55015",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685124.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55008",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1e38adf715c16e0e0a251390eec3927",
+   "strain_parsed": "HBUAS55008",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH685117.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55001",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "688ef00638eb9b68b3e89e5c18ac047c",
+   "strain_parsed": "HBUAS55001",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH681650.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55061",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ecfec433dd9e0270b55b6c1cfeeac93",
+   "strain_parsed": "HBUAS55061",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH681649.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55060",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c86b0f35d57edd6d3a3d6df9f621d131",
+   "strain_parsed": "HBUAS55060",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH681648.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55059",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c86b0f35d57edd6d3a3d6df9f621d131",
+   "strain_parsed": "HBUAS55059",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH681646.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55057",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c86b0f35d57edd6d3a3d6df9f621d131",
+   "strain_parsed": "HBUAS55057",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "MH681645.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|HBUAS55056",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72ed07fa18d7a45d329c7905851ed7c8",
+   "strain_parsed": "HBUAS55056",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KY705022.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|VB-MA7",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bc1b1b7c687babe6ecbd5e7dd22f651",
+   "strain_parsed": "VB-MA7",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KX570945.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|DSQL-1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a6b69e960fbaef1bffecbef10d9d803",
+   "strain_parsed": "DSQL-1",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KX096604.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|W112",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "691dd8109c7fad0107dcb2d490f8b0a4",
+   "strain_parsed": "W112",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KX674010.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|RCM_83-4",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a80810412d632b8db823c6e9f0b51a92",
+   "strain_parsed": "RCM_83-4",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KX674008.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|BHI_83-3",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6fbd3c6009d65dcca754405b4e4c932",
+   "strain_parsed": "BHI_83-3",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KX673991.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|RCM_83-1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47455b9de18ed9e0f2481359341e95f5",
+   "strain_parsed": "RCM_83-1",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KX673986.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|RCM_83-3",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c83b52e7061eed5ac487c361fa7c52eb",
+   "strain_parsed": "RCM_83-3",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KX673984.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|RCM_95-2",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "44c88caa1ce67492b5394216fc8550b5",
+   "strain_parsed": "RCM_95-2",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KU593500.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|BXH2-10",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "403ac731bd97c76c87632cd6dc56da6d",
+   "strain_parsed": "BXH2-10",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KU593499.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|BDR1-9",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d25faed5dd9951045fa5d1faf8e7f5ff",
+   "strain_parsed": "BDR1-9",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KU593494.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|DR2-3",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3553f51c2338a8740d13e886feb579b6",
+   "strain_parsed": "DR2-3",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KU593492.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|DR2-7",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9cabc3ff8372c8e0be8181637e39694c",
+   "strain_parsed": "DR2-7",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805710.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB092",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1546,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1546,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07e925660165bce551793a710bd8c3bf",
+   "strain_parsed": "IMAUFB092",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805708.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB090",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af693aebc2fab33c16e6212c898f448d",
+   "strain_parsed": "IMAUFB090",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805705.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB087",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d65a3f8ba7393cc8c10cdd016cc789f",
+   "strain_parsed": "IMAUFB087",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805704.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB086",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1544,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1544,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3be88aae2f03fe6ecd8a38c9f638d8a",
+   "strain_parsed": "IMAUFB086",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805703.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB085",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1547,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1547,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bf910d54537dc637bbbbab986db032d",
+   "strain_parsed": "IMAUFB085",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805702.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB084",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3648943c02c4c41ccb063b3d39691c66",
+   "strain_parsed": "IMAUFB084",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805700.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB082",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1548,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1548,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a0bc875bbc057190fbbcc68af3f7256",
+   "strain_parsed": "IMAUFB082",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805699.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB081",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1548,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1548,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca09f2d9fe3e12d69fd2fa09f5bbe3c1",
+   "strain_parsed": "IMAUFB081",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805695.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB077",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1545,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1545,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4791bbbb840a7f554b071b0fdc098850",
+   "strain_parsed": "IMAUFB077",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805694.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB076",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1548,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1548,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af40deab34c38f69f4ecdd321ad58f0e",
+   "strain_parsed": "IMAUFB076",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805693.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB075",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1547,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1547,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a05503647e7692888cb5f326321fe3c",
+   "strain_parsed": "IMAUFB075",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805691.2",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB073",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1546,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1546,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7396d3fc8795bc1c39f19b0b84e87f50",
+   "strain_parsed": "IMAUFB073",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "LC071796.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|LC071796.1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6e0d741aa3be55fbce4de15a40b4216d",
+   "strain_parsed": null,
+   "taxid": "28026"
+  },
+  {
+   "accession": "KJ803955.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8398",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec45ea80b2c46a4bdea563ac953d52ba",
+   "strain_parsed": "CCFM8398",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KJ803954.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8397",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "037c2f5eedb10286b5afa1322e97ca32",
+   "strain_parsed": "CCFM8397",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KJ803953.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8396",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec45ea80b2c46a4bdea563ac953d52ba",
+   "strain_parsed": "CCFM8396",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KJ803952.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8395",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec45ea80b2c46a4bdea563ac953d52ba",
+   "strain_parsed": "CCFM8395",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159609.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8408",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "638adcf4d4f5b7659cb6c47e170548c5",
+   "strain_parsed": "CCFM8408",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159608.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8407",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec45ea80b2c46a4bdea563ac953d52ba",
+   "strain_parsed": "CCFM8407",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159607.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8406",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66afcd27fe9b273a7a8340d22b95f868",
+   "strain_parsed": "CCFM8406",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159606.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8405",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "037c2f5eedb10286b5afa1322e97ca32",
+   "strain_parsed": "CCFM8405",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159605.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8404",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec45ea80b2c46a4bdea563ac953d52ba",
+   "strain_parsed": "CCFM8404",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159604.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8403",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51ef8951bcab858bb805c49361bd904b",
+   "strain_parsed": "CCFM8403",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159603.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8402",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec45ea80b2c46a4bdea563ac953d52ba",
+   "strain_parsed": "CCFM8402",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KP159602.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|CCFM8401",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd154fc77e9db822859f7c04d307f6c0",
+   "strain_parsed": "CCFM8401",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "AB932550.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|AB932550.1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6c241f9670b4189a68d502ebae861276",
+   "strain_parsed": null,
+   "taxid": "28026"
+  },
+  {
+   "accession": "KC160498.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|G53",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9437813702a4093ca8a1238dc7aa740f",
+   "strain_parsed": "G53",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KC160494.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|G47",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3edec2b9a57ca49aa635f31c969db74d",
+   "strain_parsed": "G47",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "KC160492.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|F49",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23136ae006cc51c1b5e5c70ff206722e",
+   "strain_parsed": "F49",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805707.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB089",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af4446d0d903ab1566c0038af12c236c",
+   "strain_parsed": "IMAUFB089",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805706.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB088",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1a300a284b22d8e4ccd2f1259f3d819",
+   "strain_parsed": "IMAUFB088",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805701.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB083",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1562,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1562,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa7ae9253cfea6a7d0bc4f2df0d18cbe",
+   "strain_parsed": "IMAUFB083",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805698.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB080",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9346753671e6d0b2f70dd5b768133e6",
+   "strain_parsed": "IMAUFB080",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805697.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB079",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0212a2a6f157f76a83e84d8cca648c35",
+   "strain_parsed": "IMAUFB079",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805696.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB078",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "75a47d30f0cf7b025f50370648b45d14",
+   "strain_parsed": "IMAUFB078",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805690.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB072",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5dd86f0b268052ffc68227709d9886ad",
+   "strain_parsed": "IMAUFB072",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ805689.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|IMAUFB071",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1569,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1569,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfdcbaebaf2abf13a42660d05490fac3",
+   "strain_parsed": "IMAUFB071",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "JQ002526.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|9 VI B",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "431a3b6da9f2410c1e9b358b3e1c8d1e",
+   "strain_parsed": "9 VI B",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "HQ259738.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|LCR3",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57b1f0c31a069e88c51d9ac2958fa1ed",
+   "strain_parsed": "LCR3",
+   "strand": "+",
+   "taxid": "28026"
+  },
+  {
+   "accession": "AF333390.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|AF333390.1",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f231cd49feab281819aed73ca753e7b4",
+   "strain_parsed": null,
+   "taxid": "28026"
+  },
+  {
+   "accession": "GU361827.1",
+   "isolate_group": "Bifidobacterium pseudocatenulatum|KCTC 3223",
+   "label": "Bifidobacterium pseudocatenulatum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "207646760108ed9ce408ba17587e65a2",
+   "strain_parsed": "KCTC 3223",
+   "strand": "+",
+   "taxid": "28026"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28026.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28026",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

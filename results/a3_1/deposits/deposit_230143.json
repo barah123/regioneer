@@ -1,0 +1,248 @@
+{
+ "habitats": "oral",
+ "label": "Scardovia wiggsiae",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Scardovia wiggsiae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW714947.1",
+   "isolate_group": "Scardovia wiggsiae|KCOM 3953 (=ChDC P041-Tf3)",
+   "label": "Scardovia wiggsiae",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cefed0cfa7bede16ca84eb28243f34b0",
+   "strain_parsed": "KCOM 3953 (=ChDC P041-Tf3)",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "MT472000.1",
+   "isolate_group": "Scardovia wiggsiae|KCOM 3295 (=ChDC P002-Td3)",
+   "label": "Scardovia wiggsiae",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fdba7ab4ef00fb326b47ab5b03d943e",
+   "strain_parsed": "KCOM 3295 (=ChDC P002-Td3)",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "NR_115189.1",
+   "isolate_group": "Scardovia wiggsiae|C1A_55",
+   "label": "Scardovia wiggsiae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19e4921d7ffbf42950f2e7938a964f52",
+   "strain_parsed": "C1A_55",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "GQ914993.1",
+   "isolate_group": "Scardovia wiggsiae|2008322",
+   "label": "Scardovia wiggsiae",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af4ac0cfa4cd2b049f3e236f4c8fe0c6",
+   "strain_parsed": "2008322",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "GQ892826.1",
+   "isolate_group": "Scardovia wiggsiae|29D03",
+   "label": "Scardovia wiggsiae",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d52bc6ff69de07b3b80346c3b8868dcb",
+   "strain_parsed": "29D03",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "GQ892825.1",
+   "isolate_group": "Scardovia wiggsiae|04C01",
+   "label": "Scardovia wiggsiae",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af4ac0cfa4cd2b049f3e236f4c8fe0c6",
+   "strain_parsed": "04C01",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "GQ892824.1",
+   "isolate_group": "Scardovia wiggsiae|T01-04",
+   "label": "Scardovia wiggsiae",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "572025a018b3c1f96eed651621dce0d9",
+   "strain_parsed": "T01-04",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "GQ892823.1",
+   "isolate_group": "Scardovia wiggsiae|C04-09",
+   "label": "Scardovia wiggsiae",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "572025a018b3c1f96eed651621dce0d9",
+   "strain_parsed": "C04-09",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "AY880045.1",
+   "isolate_group": "Scardovia wiggsiae|AY880045.1",
+   "label": "Scardovia wiggsiae",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e946013b8b48cd5273798a7cad7c6b22",
+   "strain_parsed": null,
+   "taxid": "230143"
+  },
+  {
+   "accession": "HM596282.1",
+   "isolate_group": "Scardovia wiggsiae|F0424",
+   "label": "Scardovia wiggsiae",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a349406b03dcdf0689850a63ab60508",
+   "strain_parsed": "F0424",
+   "strand": "+",
+   "taxid": "230143"
+  },
+  {
+   "accession": "AY278626.2",
+   "isolate_group": "Scardovia wiggsiae|C1A_55",
+   "label": "Scardovia wiggsiae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19e4921d7ffbf42950f2e7938a964f52",
+   "strain_parsed": "C1A_55",
+   "strand": "+",
+   "taxid": "230143"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_230143.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "230143",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

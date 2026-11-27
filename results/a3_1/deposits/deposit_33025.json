@@ -1,0 +1,167 @@
+{
+ "habitats": "adult_gut",
+ "label": "Phascolarctobacterium faecium",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Phascolarctobacterium faecium",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977919.1",
+   "isolate_group": "Phascolarctobacterium faecium|CLA-AA-H267",
+   "label": "Phascolarctobacterium faecium",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ebfe4b3f087b71724a977ca207216af2",
+   "strain_parsed": "CLA-AA-H267",
+   "strand": "+",
+   "taxid": "33025"
+  },
+  {
+   "accession": "PP977891.1",
+   "isolate_group": "Phascolarctobacterium faecium|CLA-AA-H237",
+   "label": "Phascolarctobacterium faecium",
+   "length": 1557,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1557,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ac18b2f71592376e900785d576dcc9a",
+   "strain_parsed": "CLA-AA-H237",
+   "strand": "+",
+   "taxid": "33025"
+  },
+  {
+   "accession": "OK510331.1",
+   "isolate_group": "Phascolarctobacterium faecium|CLA-AA-H237",
+   "label": "Phascolarctobacterium faecium",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0527cb09bc62c20d11a2248bd68dbcad",
+   "strain_parsed": "CLA-AA-H237",
+   "strand": "+",
+   "taxid": "33025"
+  },
+  {
+   "accession": "MT903176.1",
+   "isolate_group": "Phascolarctobacterium faecium|1-DE-D30-67",
+   "label": "Phascolarctobacterium faecium",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb210490c6ec73c7ac0f2923aff975b0",
+   "strain_parsed": "1-DE-D30-67",
+   "strand": "+",
+   "taxid": "33025"
+  },
+  {
+   "accession": "NR_026111.1",
+   "isolate_group": "Phascolarctobacterium faecium|ACM 3679",
+   "label": "Phascolarctobacterium faecium",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7913235fc602d2aeb7df56d0fa02954a",
+   "strain_parsed": "ACM 3679",
+   "strand": "+",
+   "taxid": "33025"
+  },
+  {
+   "accession": "LC071792.1",
+   "isolate_group": "Phascolarctobacterium faecium|LC071792.1",
+   "label": "Phascolarctobacterium faecium",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "aad13a35435ced475a6746128a304527",
+   "strain_parsed": null,
+   "taxid": "33025"
+  },
+  {
+   "accession": "LC071791.1",
+   "isolate_group": "Phascolarctobacterium faecium|LC071791.1",
+   "label": "Phascolarctobacterium faecium",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "26186a894860bf76e134aaa52af8f388",
+   "strain_parsed": null,
+   "taxid": "33025"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33025.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33025",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

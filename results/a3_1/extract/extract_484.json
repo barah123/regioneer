@@ -1,0 +1,55 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_005221285.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM522128v1",
+   "biosample": "SAMN11461057",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_963264865.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "NZ_220527_assembly_030",
+   "biosample": "SAMEA114260487",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_963281055.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "NZ_220527_assembly_024",
+   "biosample": "SAMEA114260481",
+   "n_16s": 4,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "oral;skin",
+ "label": "Neisseria flavescens",
+ "metadata_file": "meta_484.json",
+ "n_16s": 12,
+ "n_16s_passing_6_4": 12,
+ "n_assemblies_declared": 3,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 3,
+ "n_assemblies_ok": 3,
+ "ncbi_name": "Neisseria flavescens",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_484.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "484",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

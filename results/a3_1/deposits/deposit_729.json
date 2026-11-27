@@ -1,0 +1,646 @@
+{
+ "habitats": "adult_gut;infant_gut;oral;skin",
+ "label": "Haemophilus parainfluenzae",
+ "n_declared": 31,
+ "n_failed_batches": 0,
+ "n_fetched": 31,
+ "n_listed": 31,
+ "n_pdb_excluded": 0,
+ "n_seq": 31,
+ "n_seq_passing_6_4_evaluated_dimensions": 20,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 28,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Parahaemophilus parainfluenzae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB283142.1",
+   "isolate_group": "Haemophilus parainfluenzae|CCUG 58157",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1536,
+   "qc": {
+    "ambiguous_bases": "KRS",
+    "chimera_evaluated": false,
+    "length": 1536,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ba6008ac6d7b2ffeae4ab4035c38c07",
+   "strain_parsed": "CCUG 58157",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "OR394241.1",
+   "isolate_group": "Haemophilus parainfluenzae|PR45",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b18e0d73530cc11c98ed0eb57a38ced5",
+   "strain_parsed": "PR45",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "OQ947869.1",
+   "isolate_group": "Haemophilus parainfluenzae|Sdc_ortho32",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e63d35e4c12da66ce7c0f58893b0a217",
+   "strain_parsed": "Sdc_ortho32",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MW647719.1",
+   "isolate_group": "Haemophilus parainfluenzae|KCOM 3763 (= JS619)",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fe99cb92757f7f82362c5791c70db64",
+   "strain_parsed": "KCOM 3763 (= JS619)",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MW600379.1",
+   "isolate_group": "Haemophilus parainfluenzae|KCOM 3828 (=ChDC P033-SAa)",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3219c0bf08831fa148b6b64de40d2ab",
+   "strain_parsed": "KCOM 3828 (=ChDC P033-SAa)",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MW548690.1",
+   "isolate_group": "Haemophilus parainfluenzae|KCOM 3602 (=ChDC ETd3)",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffeabae43906ae3ab4bf5d64aa53549e",
+   "strain_parsed": "KCOM 3602 (=ChDC ETd3)",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MW444896.1",
+   "isolate_group": "Haemophilus parainfluenzae|KCOM 3493 (=ChDC P018-Aa4)",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0e66a0cd18b5e8f1567ad10c9e95c57",
+   "strain_parsed": "KCOM 3493 (=ChDC P018-Aa4)",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MT807293.1",
+   "isolate_group": "Haemophilus parainfluenzae|335.3",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1314,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1314,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fd8a643898b7e8286402658f52e6313",
+   "strain_parsed": "335.3",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MT807215.1",
+   "isolate_group": "Haemophilus parainfluenzae|296.3",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4be5fd7bf21afaf3fda12ac354951c3d",
+   "strain_parsed": "296.3",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MT807214.1",
+   "isolate_group": "Haemophilus parainfluenzae|296.2AE",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be2843a2be1d39f349d139ecd10698fc",
+   "strain_parsed": "296.2AE",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MT509853.1",
+   "isolate_group": "Haemophilus parainfluenzae|KCOM 3393 (=ChDC P012-Td1)",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64addd7419ded4d4c50ea711baaba20b",
+   "strain_parsed": "KCOM 3393 (=ChDC P012-Td1)",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "MT096513.1",
+   "isolate_group": "Haemophilus parainfluenzae|Ch6",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a5a0bf8fb47ce24d2f1add16f8f55e4",
+   "strain_parsed": "Ch6",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "NR_118762.1",
+   "isolate_group": "Haemophilus parainfluenzae|NR_118762.1",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "98d94064e960ec92b601dea97df7e550",
+   "strain_parsed": null,
+   "taxid": "729"
+  },
+  {
+   "accession": "NR_116168.1",
+   "isolate_group": "Haemophilus parainfluenzae|CIP 102513",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b1da632343383e148422994a5f8f368",
+   "strain_parsed": "CIP 102513",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "NR_042878.1",
+   "isolate_group": "Haemophilus parainfluenzae|CCUG 12836",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "feceba60aba93d8b682a926573650dc7",
+   "strain_parsed": "CCUG 12836",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "AY362908.1",
+   "isolate_group": "Haemophilus parainfluenzae|CCUG 12836",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "feceba60aba93d8b682a926573650dc7",
+   "strain_parsed": "CCUG 12836",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "KX096319.1",
+   "isolate_group": "Haemophilus parainfluenzae|KX096319.1",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5c550fcb716e9bb446bce8d8954b3a31",
+   "strain_parsed": null,
+   "taxid": "729"
+  },
+  {
+   "accession": "M75081.1",
+   "isolate_group": "Haemophilus parainfluenzae|M75081.1",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "98d94064e960ec92b601dea97df7e550",
+   "strain_parsed": null,
+   "taxid": "729"
+  },
+  {
+   "accession": "JF506652.1",
+   "isolate_group": "Haemophilus parainfluenzae|HK 2149",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c0289aceecc372890ec72674993b75f",
+   "strain_parsed": "HK 2149",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "JF506651.1",
+   "isolate_group": "Haemophilus parainfluenzae|NCTC 10672",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17a3d53f5ecf2971df10cd71806bcfb9",
+   "strain_parsed": "NCTC 10672",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "JF506650.1",
+   "isolate_group": "Haemophilus parainfluenzae|HK 102",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5ce3ec8865325c8c2cfa028945ac243",
+   "strain_parsed": "HK 102",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "HQ680853.1",
+   "isolate_group": "Haemophilus parainfluenzae|51150",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec20a9cf53dfe55258d301a41567f8ec",
+   "strain_parsed": "51150",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "EU083530.1",
+   "isolate_group": "Haemophilus parainfluenzae|CIP 102513",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b1da632343383e148422994a5f8f368",
+   "strain_parsed": "CIP 102513",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "GU561422.1",
+   "isolate_group": "Haemophilus parainfluenzae|GRG10",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63b7620a1bd6d5a6f31a38c9b3b171ca",
+   "strain_parsed": "GRG10",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "FJ685628.1",
+   "isolate_group": "Haemophilus parainfluenzae|B160041",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1531,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1531,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e075f59446c946cc1690ada9dd465058",
+   "strain_parsed": "B160041",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "FJ685627.1",
+   "isolate_group": "Haemophilus parainfluenzae|I112013",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "KNS",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5f4a1cd0498956ad6aa21120b4b7b440",
+   "strain_parsed": "I112013",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "FJ939587.1",
+   "isolate_group": "Haemophilus parainfluenzae|PN118",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "MRWY",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3992f981cc4e5cc7217311f108184c1e",
+   "strain_parsed": "PN118",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "FJ939586.1",
+   "isolate_group": "Haemophilus parainfluenzae|PN116",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fc3ab9dc36b3aef9800972a4d8e025d",
+   "strain_parsed": "PN116",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "FJ939584.1",
+   "isolate_group": "Haemophilus parainfluenzae|PN100",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "36ab1830d069110a261a924b23877af5",
+   "strain_parsed": "PN100",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "AY365452.1",
+   "isolate_group": "Haemophilus parainfluenzae|212335",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1275,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1275,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "02b7462556067b986d3bc9f583098ff6",
+   "strain_parsed": "212335",
+   "strand": "+",
+   "taxid": "729"
+  },
+  {
+   "accession": "AY365450.1",
+   "isolate_group": "Haemophilus parainfluenzae|225322",
+   "label": "Haemophilus parainfluenzae",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5abda8f876cd007d2ab601a966ccddb8",
+   "strain_parsed": "225322",
+   "strand": "+",
+   "taxid": "729"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_729.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "729",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

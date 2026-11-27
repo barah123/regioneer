@@ -1,0 +1,268 @@
+{
+ "habitats": "oral",
+ "label": "Neisseria cinerea",
+ "n_declared": 12,
+ "n_failed_batches": 0,
+ "n_fetched": 12,
+ "n_listed": 12,
+ "n_pdb_excluded": 0,
+ "n_seq": 12,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Neisseria cinerea",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB266476.1",
+   "isolate_group": "Neisseria cinerea|YC-01",
+   "label": "Neisseria cinerea",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "297b784e9f9dd069e2fe284ca3ad5700",
+   "strain_parsed": "YC-01",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "OQ255727.1",
+   "isolate_group": "Neisseria cinerea|NCT20",
+   "label": "Neisseria cinerea",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60d8b2c9311d194dfa49778cc3497531",
+   "strain_parsed": "NCT20",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "OK103738.1",
+   "isolate_group": "Neisseria cinerea|MHSRU01",
+   "label": "Neisseria cinerea",
+   "length": 1271,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1271,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "983ec33305feef9a58834b20a7d11e73",
+   "strain_parsed": "MHSRU01",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "MF480376.1",
+   "isolate_group": "Neisseria cinerea|208_15",
+   "label": "Neisseria cinerea",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f39af86fef39e56a9deeb8c623df6e12",
+   "strain_parsed": "208_15",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "MF480375.1",
+   "isolate_group": "Neisseria cinerea|202_13",
+   "label": "Neisseria cinerea",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e32391a767c283e86ddc9a612e912b1",
+   "strain_parsed": "202_13",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "MF480373.1",
+   "isolate_group": "Neisseria cinerea|196_03",
+   "label": "Neisseria cinerea",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fe499b3dd0d0de08b387acb5039e7bc",
+   "strain_parsed": "196_03",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "MT318515.1",
+   "isolate_group": "Neisseria cinerea|KCOM 1822 (= ChDC B521)",
+   "label": "Neisseria cinerea",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01af505d6ee8c4acc9bc1500c01fd915",
+   "strain_parsed": "KCOM 1822 (= ChDC B521)",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "NR_121687.1",
+   "isolate_group": "Neisseria cinerea|ATCC 14685",
+   "label": "Neisseria cinerea",
+   "length": 1529,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1529,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4a09a2a8032b52b9183c0a0ecd3424f",
+   "strain_parsed": "ATCC 14685",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "KJ585681.1",
+   "isolate_group": "Neisseria cinerea|VTM4R56",
+   "label": "Neisseria cinerea",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74e1d6405a44e59926359c6e708b884e",
+   "strain_parsed": "VTM4R56",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "KF646791.1",
+   "isolate_group": "Neisseria cinerea|402128/2013",
+   "label": "Neisseria cinerea",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad9d1e4959f2633bad63ffac39813433",
+   "strain_parsed": "402128/2013",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "FJ951437.1",
+   "isolate_group": "Neisseria cinerea|26035404",
+   "label": "Neisseria cinerea",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90df7adcbc25a50088a12f700dd308be",
+   "strain_parsed": "26035404",
+   "strand": "+",
+   "taxid": "483"
+  },
+  {
+   "accession": "AY831725.1",
+   "isolate_group": "Neisseria cinerea|AY831725.1",
+   "label": "Neisseria cinerea",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a90c74013eb324bffe8b1a3ecae146a2",
+   "strain_parsed": null,
+   "taxid": "483"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_483.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "483",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

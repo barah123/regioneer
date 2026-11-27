@@ -1,0 +1,109 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.754139
+  ],
+  [
+   "infant_gut",
+   0.182635
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Ruminococcus] torques",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Ruminococcus] torques"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "33039"
+   ],
+   "term": "Ruminococcus torques"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Mediterraneibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Mediterraneibacter",
+    "rank": "genus",
+    "taxid": "2316020"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Ruminococcus torques TS7.1-1.1",
+    "Ruminococcus torques TS7.1-1.2",
+    "Ruminococcus torques TS7.1-1.3",
+    "Ruminococcus torques TSDC19.2-1.1"
+   ],
+   "Name": [
+    "Ruminococcus torques Holdeman and Moore 1974 (Approved Lists 1980)",
+    "ATCC 27756",
+    "ATCC:27756",
+    "JCM 6553",
+    "JCM:6553",
+    "VPI B2-51",
+    "VPI:B2-51",
+    "Eubacterium torques"
+   ],
+   "Synonym": [
+    "Mediterraneibacter torques (Holdeman and Moore 1974) Togo et al. 2026",
+    "Ruminococcus torques"
+   ]
+  },
+  "parent_taxid": "2316020",
+  "rank": "species",
+  "scientific_name": "Mediterraneibacter torques",
+  "taxid": "33039"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "33039"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

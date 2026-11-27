@@ -1,0 +1,646 @@
+{
+ "habitats": "infant_gut;skin",
+ "label": "Cutibacterium avidum",
+ "n_declared": 31,
+ "n_failed_batches": 0,
+ "n_fetched": 31,
+ "n_listed": 31,
+ "n_pdb_excluded": 0,
+ "n_seq": 31,
+ "n_seq_passing_6_4_evaluated_dimensions": 31,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 28,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Cutibacterium avidum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB266500.1",
+   "isolate_group": "Cutibacterium avidum|LCNY-41",
+   "label": "Cutibacterium avidum",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55416bc146518d4275ef4beeb6ed89ee",
+   "strain_parsed": "LCNY-41",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "PZ619053.1",
+   "isolate_group": "Cutibacterium avidum|36454",
+   "label": "Cutibacterium avidum",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "99fe54ac48813fca354fb60d2653e7e0",
+   "strain_parsed": "36454",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "PZ619051.1",
+   "isolate_group": "Cutibacterium avidum|36452",
+   "label": "Cutibacterium avidum",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d836d7e1c30efde715c376884af4725",
+   "strain_parsed": "36452",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "PZ619050.1",
+   "isolate_group": "Cutibacterium avidum|36451",
+   "label": "Cutibacterium avidum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "824c9bf6e4775c9c154b715bd64a10a8",
+   "strain_parsed": "36451",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "PV225261.1",
+   "isolate_group": "Cutibacterium avidum|T4-481",
+   "label": "Cutibacterium avidum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "723f29d9659e8d566f44f45d0101d550",
+   "strain_parsed": "T4-481",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "OR342403.1",
+   "isolate_group": "Cutibacterium avidum|YSNML15",
+   "label": "Cutibacterium avidum",
+   "length": 1319,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1319,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "523de9a88c333e790cab3b0156705402",
+   "strain_parsed": "YSNML15",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "OL587854.1",
+   "isolate_group": "Cutibacterium avidum|KGMB02810",
+   "label": "Cutibacterium avidum",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9dbdddb199f6b39432377e1ede67067b",
+   "strain_parsed": "KGMB02810",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "OK355362.1",
+   "isolate_group": "Cutibacterium avidum|HMCB2",
+   "label": "Cutibacterium avidum",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3eb46c41003c109ff181fd53eb0824bb",
+   "strain_parsed": "HMCB2",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MT712241.1",
+   "isolate_group": "Cutibacterium avidum|9112",
+   "label": "Cutibacterium avidum",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d4be8b61bffebf0226d9a7d09e5e056",
+   "strain_parsed": "9112",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MT712240.1",
+   "isolate_group": "Cutibacterium avidum|9111",
+   "label": "Cutibacterium avidum",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a73941c48ca7242fcffcbfc594e1c6e1",
+   "strain_parsed": "9111",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MT261833.1",
+   "isolate_group": "Cutibacterium avidum|KCOM 1482 (= ChDC B655)",
+   "label": "Cutibacterium avidum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7945a274f519455b6b4839c75138564",
+   "strain_parsed": "KCOM 1482 (= ChDC B655)",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MT261825.1",
+   "isolate_group": "Cutibacterium avidum|KCOM 1480 (= ChDC B653)",
+   "label": "Cutibacterium avidum",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19f3a15f16b1dfc4ff8be9ca5b35ce0e",
+   "strain_parsed": "KCOM 1480 (= ChDC B653)",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MT261823.1",
+   "isolate_group": "Cutibacterium avidum|KCOM 1479 (= ChDC B652)",
+   "label": "Cutibacterium avidum",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd35071ec77bfe1291562faa61c1bded",
+   "strain_parsed": "KCOM 1479 (= ChDC B652)",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MK465382.1",
+   "isolate_group": "Cutibacterium avidum|41",
+   "label": "Cutibacterium avidum",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5fe56bab82e63a06292ce89e19bec49",
+   "strain_parsed": "41",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MK465381.1",
+   "isolate_group": "Cutibacterium avidum|40",
+   "label": "Cutibacterium avidum",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8baf931061b3b955c1e75600c5c8d4c",
+   "strain_parsed": "40",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MK465380.1",
+   "isolate_group": "Cutibacterium avidum|39",
+   "label": "Cutibacterium avidum",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be4e6b4e8be49d460ee2046f4efca97a",
+   "strain_parsed": "39",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MK618585.1",
+   "isolate_group": "Cutibacterium avidum|825",
+   "label": "Cutibacterium avidum",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edccb060ebdcf4feb8796228f9372d66",
+   "strain_parsed": "825",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "NR_118647.1",
+   "isolate_group": "Cutibacterium avidum|DSM 4901",
+   "label": "Cutibacterium avidum",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d010b131d99077d83b4cbf16bc0c48b",
+   "strain_parsed": "DSM 4901",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "NR_025274.1",
+   "isolate_group": "Cutibacterium avidum|NR_025274.1",
+   "label": "Cutibacterium avidum",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "41e0907444fbe7aef021ce3065b19906",
+   "strain_parsed": null,
+   "taxid": "33010"
+  },
+  {
+   "accession": "MK386899.1",
+   "isolate_group": "Cutibacterium avidum|MM12",
+   "label": "Cutibacterium avidum",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32c258bad486326acb4971bbe58a151a",
+   "strain_parsed": "MM12",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MK386898.1",
+   "isolate_group": "Cutibacterium avidum|MM2",
+   "label": "Cutibacterium avidum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1abeebab0ef59250cbbee92fb60f373b",
+   "strain_parsed": "MM2",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "MK256608.1",
+   "isolate_group": "Cutibacterium avidum|p17",
+   "label": "Cutibacterium avidum",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87a27c85cdf3096b162be0d339be3a81",
+   "strain_parsed": "p17",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "KX646268.1",
+   "isolate_group": "Cutibacterium avidum|S21B2",
+   "label": "Cutibacterium avidum",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a27d874c52c991b13261703a0a00d152",
+   "strain_parsed": "S21B2",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "KX646261.1",
+   "isolate_group": "Cutibacterium avidum|S19-1",
+   "label": "Cutibacterium avidum",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4385f577e6d44c95ebdf5b6ce5116fc9",
+   "strain_parsed": "S19-1",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "KX646258.1",
+   "isolate_group": "Cutibacterium avidum|S17-1",
+   "label": "Cutibacterium avidum",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd668748c767f572b41b11b5c8df2f29",
+   "strain_parsed": "S17-1",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "KX646250.1",
+   "isolate_group": "Cutibacterium avidum|S8-1",
+   "label": "Cutibacterium avidum",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38cc6fccf3385beb9252a1bf099507f0",
+   "strain_parsed": "S8-1",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "LC098768.1",
+   "isolate_group": "Cutibacterium avidum|LC098768.1",
+   "label": "Cutibacterium avidum",
+   "length": 1257,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1257,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dda7d4d41ed946f93e53a75bb3fddd5d",
+   "strain_parsed": null,
+   "taxid": "33010"
+  },
+  {
+   "accession": "KU975425.1",
+   "isolate_group": "Cutibacterium avidum|S3-1",
+   "label": "Cutibacterium avidum",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42845d695c4d1955d98c166b940bcb5c",
+   "strain_parsed": "S3-1",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "KF906606.1",
+   "isolate_group": "Cutibacterium avidum|KF906606.1",
+   "label": "Cutibacterium avidum",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6d010b131d99077d83b4cbf16bc0c48b",
+   "strain_parsed": null,
+   "taxid": "33010"
+  },
+  {
+   "accession": "JX435052.1",
+   "isolate_group": "Cutibacterium avidum|236-10",
+   "label": "Cutibacterium avidum",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53f120dfafe0b0c243af3464896b5c5f",
+   "strain_parsed": "236-10",
+   "strand": "+",
+   "taxid": "33010"
+  },
+  {
+   "accession": "EU888518.1",
+   "isolate_group": "Cutibacterium avidum|ES_MS27c",
+   "label": "Cutibacterium avidum",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1d47ed7ef1244e60c7bfa623600bc7b",
+   "strain_parsed": "ES_MS27c",
+   "strand": "+",
+   "taxid": "33010"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33010.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33010",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

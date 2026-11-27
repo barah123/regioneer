@@ -1,0 +1,75 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.433599
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Firmicutes bacterium CAG:110",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Firmicutes bacterium CAG:110"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1263000"
+   ],
+   "reason": "",
+   "term": "Firmicutes bacterium CAG:110"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; unclassified Bacillota",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "unclassified Bacillota",
+    "rank": "no rank",
+    "taxid": "84086"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Firmicutes bacterium MGS:110"
+   ]
+  },
+  "parent_taxid": "84086",
+  "rank": "species",
+  "scientific_name": "Firmicutes bacterium CAG:110",
+  "taxid": "1263000"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1263000"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,82 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.777498
+  ],
+  [
+   "infant_gut",
+   0.143463
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Gemmiger formicilis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "745368"
+   ],
+   "term": "Gemmiger formicilis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Gemmiger",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Gemmiger",
+    "rank": "genus",
+    "taxid": "204475"
+   }
+  ],
+  "other_names": {},
+  "parent_taxid": "204475",
+  "rank": "species",
+  "scientific_name": "Gemmiger formicilis",
+  "taxid": "745368"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "745368"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

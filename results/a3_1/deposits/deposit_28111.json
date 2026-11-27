@@ -1,0 +1,167 @@
+{
+ "habitats": "adult_gut",
+ "label": "Bacteroides eggerthii",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Bacteroides eggerthii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OQ645445.1",
+   "isolate_group": "Bacteroides eggerthii|91",
+   "label": "Bacteroides eggerthii",
+   "length": 1295,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1295,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4524cc8e9a2ed72208bc60768f358960",
+   "strain_parsed": "91",
+   "strand": "+",
+   "taxid": "28111"
+  },
+  {
+   "accession": "MT902967.1",
+   "isolate_group": "Bacteroides eggerthii|p1-1-X-G-D7",
+   "label": "Bacteroides eggerthii",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3dc5ab97f2ed8cef4e4cac7d5cd6c54",
+   "strain_parsed": "p1-1-X-G-D7",
+   "strand": "+",
+   "taxid": "28111"
+  },
+  {
+   "accession": "MN537524.1",
+   "isolate_group": "Bacteroides eggerthii|DSM 107245",
+   "label": "Bacteroides eggerthii",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a67ff3f9890c711dd804793da9e93dc6",
+   "strain_parsed": "DSM 107245",
+   "strand": "+",
+   "taxid": "28111"
+  },
+  {
+   "accession": "NR_112935.1",
+   "isolate_group": "Bacteroides eggerthii|JCM 12986",
+   "label": "Bacteroides eggerthii",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ad77003715071e1a3a21508b3612f98",
+   "strain_parsed": "JCM 12986",
+   "strand": "+",
+   "taxid": "28111"
+  },
+  {
+   "accession": "NR_040864.1",
+   "isolate_group": "Bacteroides eggerthii|DSM 20697",
+   "label": "Bacteroides eggerthii",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f8d85d0562709f487d9f3c3ab9ecb2f",
+   "strain_parsed": "DSM 20697",
+   "strand": "+",
+   "taxid": "28111"
+  },
+  {
+   "accession": "AB510700.1",
+   "isolate_group": "Bacteroides eggerthii|AB510700.1",
+   "label": "Bacteroides eggerthii",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9ad77003715071e1a3a21508b3612f98",
+   "strain_parsed": null,
+   "taxid": "28111"
+  },
+  {
+   "accession": "L16485.1",
+   "isolate_group": "Bacteroides eggerthii|L16485.1",
+   "label": "Bacteroides eggerthii",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "95a4e2ba9ea69d77d71ae5d2eb46d93e",
+   "strain_parsed": null,
+   "taxid": "28111"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28111.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28111",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

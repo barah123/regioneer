@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.832618
+  ],
+  [
+   "infant_gut",
+   0.163174
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Dorea formicigenerans",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "39486"
+   ],
+   "term": "Dorea formicigenerans"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Dorea",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Dorea",
+    "rank": "genus",
+    "taxid": "189330"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Dorea formicigenerans (Holdeman and Moore 1974) Taras et al. 2002",
+    "Eubacterium formicigenerans Holdeman and Moore 1974 (Approved Lists 1980)",
+    "ATCC 27755",
+    "ATCC:27755",
+    "DSM 3992",
+    "DSM:3992"
+   ],
+   "Synonym": [
+    "Eubacterium formicigenerans"
+   ]
+  },
+  "parent_taxid": "189330",
+  "rank": "species",
+  "scientific_name": "Dorea formicigenerans",
+  "taxid": "39486"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39486"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,107 @@
+{
+ "habitats": "oral",
+ "label": "[Eubacterium] saphenum",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "[Eubacterium] saphenum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT323066.1",
+   "isolate_group": "[Eubacterium] saphenum|KCOM 3158 (=JS265)",
+   "label": "[Eubacterium] saphenum",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b96d3801080156512844c9fc5501a519",
+   "strain_parsed": "KCOM 3158 (=JS265)",
+   "strand": "+",
+   "taxid": "51123"
+  },
+  {
+   "accession": "NR_026031.1",
+   "isolate_group": "[Eubacterium] saphenum|164-47",
+   "label": "[Eubacterium] saphenum",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d318ba53309eb8e2f4d82d401729962",
+   "strain_parsed": "164-47",
+   "strand": "+",
+   "taxid": "51123"
+  },
+  {
+   "accession": "GU427005.1",
+   "isolate_group": "[Eubacterium] saphenum|GU427005.1",
+   "label": "[Eubacterium] saphenum",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4f1a88a0f51bd163bde5430b23bb8e80",
+   "strain_parsed": null,
+   "taxid": "51123"
+  },
+  {
+   "accession": "U65987.1",
+   "isolate_group": "[Eubacterium] saphenum|U65987.1",
+   "label": "[Eubacterium] saphenum",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5d318ba53309eb8e2f4d82d401729962",
+   "strain_parsed": null,
+   "taxid": "51123"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_51123.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "51123",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

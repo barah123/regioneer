@@ -1,0 +1,188 @@
+{
+ "habitats": "adult_gut",
+ "label": "Clostridium disporicum",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Clostridium disporicum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OP727732.1",
+   "isolate_group": "Clostridium disporicum|CPBR39",
+   "label": "Clostridium disporicum",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16d2eb7b9f533538a22aa12a78a46fae",
+   "strain_parsed": "CPBR39",
+   "strand": "+",
+   "taxid": "84024"
+  },
+  {
+   "accession": "OP727731.1",
+   "isolate_group": "Clostridium disporicum|CPBR38",
+   "label": "Clostridium disporicum",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "673dda53c26df737a364532f5e8196ee",
+   "strain_parsed": "CPBR38",
+   "strand": "+",
+   "taxid": "84024"
+  },
+  {
+   "accession": "ON142183.1",
+   "isolate_group": "Clostridium disporicum|DIS2",
+   "label": "Clostridium disporicum",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f86e10c4a3d1a28e21733e8aa62c29b5",
+   "strain_parsed": "DIS2",
+   "strand": "+",
+   "taxid": "84024"
+  },
+  {
+   "accession": "ON142180.1",
+   "isolate_group": "Clostridium disporicum|DIS1",
+   "label": "Clostridium disporicum",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25a90f3881c2d0b56b3d0f7f56f4c303",
+   "strain_parsed": "DIS1",
+   "strand": "+",
+   "taxid": "84024"
+  },
+  {
+   "accession": "MT903088.1",
+   "isolate_group": "Clostridium disporicum|C-FAT-D2-65",
+   "label": "Clostridium disporicum",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "668cab8216d7405287270ca38d73b0b4",
+   "strain_parsed": "C-FAT-D2-65",
+   "strand": "+",
+   "taxid": "84024"
+  },
+  {
+   "accession": "LC515630.1",
+   "isolate_group": "Clostridium disporicum|LC515630.1",
+   "label": "Clostridium disporicum",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "25a90f3881c2d0b56b3d0f7f56f4c303",
+   "strain_parsed": null,
+   "taxid": "84024"
+  },
+  {
+   "accession": "NR_026491.1",
+   "isolate_group": "Clostridium disporicum|DS1",
+   "label": "Clostridium disporicum",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b742af64115bd2a7a98e828f69ad264f",
+   "strain_parsed": "DS1",
+   "strand": "+",
+   "taxid": "84024"
+  },
+  {
+   "accession": "DQ855943.1",
+   "isolate_group": "Clostridium disporicum|NML 05A027",
+   "label": "Clostridium disporicum",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9c7df9afaadd86493f2641b0de06978",
+   "strain_parsed": "NML 05A027",
+   "strand": "+",
+   "taxid": "84024"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_84024.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "84024",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

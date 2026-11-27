@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.12103
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Dialister sp. CAG:357",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Dialister sp. CAG:357"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262869"
+   ],
+   "reason": "",
+   "term": "Dialister sp. CAG:357"
+  }
+ ],
+ "record": {
+  "division": "Environmental samples",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Veillonellales; Veillonellaceae; Dialister; environmental samples",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Veillonellales",
+    "rank": "order",
+    "taxid": "1843489"
+   },
+   {
+    "name": "Veillonellaceae",
+    "rank": "family",
+    "taxid": "31977"
+   },
+   {
+    "name": "Dialister",
+    "rank": "genus",
+    "taxid": "39948"
+   },
+   {
+    "name": "environmental samples",
+    "rank": "no rank",
+    "taxid": "135034"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Dialister sp. MGS:357"
+   ]
+  },
+  "parent_taxid": "135034",
+  "rank": "species",
+  "scientific_name": "Dialister sp. CAG:357",
+  "taxid": "1262869"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262869"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

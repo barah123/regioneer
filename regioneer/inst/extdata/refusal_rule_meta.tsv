@@ -1,0 +1,20 @@
+field	value
+table_version	0.1.0-unfrozen
+freeze_date	OPEN
+freeze_stage	Stage 6 exit, before any Stage 7 activity (D29)
+digest	PENDING
+digest_algorithm	md5
+built	2026-11-24
+built_by	coding agent, at the project lead's instruction
+taxonomy_version_prevalence	MetaPhlAn as shipped in curatedMetagenomicData 3.20.0 (D44)
+taxonomy_version_reference	NCBI taxonomy retrieved 2026-11-24, eHOMD v4.2 for oral (D44)
+frame	frame_full for resolvability, abstention and coverage (D15)
+error_tolerance	0.10 maximum rate of wrong resolvable verdicts (D13)
+ceiling_cut	0.99, so the deficit tolerance is 0.01 (D28)
+rounding	a member meets a threshold of t when its depth is at least ceiling(t) (D41)
+unresolved_depth_form	ALL TEN rows carry fixed depth values, and D49 records that a fixed value is the wrong form; see Q16
+unresolved_genome_tier	rows R06-R10 take 7 from D41's complete-genome value, which D49 does not state; R06 and R08 are applicable=no per D43, so three rows carry a live value
+unresolved_second_tolerance	D13 declares a tolerance for wrong resolvable verdicts only; the wrong not-resolvable branch has none, which is what Q15 asks for
+unresolved_estimator	the calibrated unseen-mass forms in results/unseen_mass_calibrated.md are not adopted, and cannot be chosen until the second tolerance exists
+unresolved_digest	md5 is base R; sha256 would add openssl or digest to Imports, which needs an OPEN_QUESTIONS resolution; see Q17 for why md5 is recommended
+unresolved_application	abstain() cannot apply this table until Q15 resolves; see OPEN_QUESTIONS

@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.411281
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Clostridium sp. CAG:58",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Clostridium sp. CAG:58"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "1262824"
+   ],
+   "reason": "",
+   "term": "Clostridium sp. CAG:58"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Clostridiaceae; Clostridium; unclassified Clostridium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Clostridiaceae",
+    "rank": "family",
+    "taxid": "31979"
+   },
+   {
+    "name": "Clostridium",
+    "rank": "genus",
+    "taxid": "1485"
+   },
+   {
+    "name": "unclassified Clostridium",
+    "rank": "no rank",
+    "taxid": "2614128"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Clostridium sp. MGS:58"
+   ]
+  },
+  "parent_taxid": "2614128",
+  "rank": "species",
+  "scientific_name": "Clostridium sp. CAG:58",
+  "taxid": "1262824"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1262824"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

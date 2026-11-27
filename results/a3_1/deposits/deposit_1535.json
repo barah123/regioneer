@@ -1,0 +1,147 @@
+{
+ "habitats": "adult_gut",
+ "label": "[Clostridium] leptum",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "[Clostridium] leptum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR267412.1",
+   "isolate_group": "[Clostridium] leptum|BBH 026",
+   "label": "[Clostridium] leptum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62f8fcc34b9b621fd3c255bc0dcc177a",
+   "strain_parsed": "BBH 026",
+   "strand": "+",
+   "taxid": "1535"
+  },
+  {
+   "accession": "MT903091.1",
+   "isolate_group": "[Clostridium] leptum|CP-GAM-D15-35",
+   "label": "[Clostridium] leptum",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fabe52978adee74a37b85717848b2f7",
+   "strain_parsed": "CP-GAM-D15-35",
+   "strand": "+",
+   "taxid": "1535"
+  },
+  {
+   "accession": "NR_114789.1",
+   "isolate_group": "[Clostridium] leptum|DSM 753",
+   "label": "[Clostridium] leptum",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1f3285de1992c007c640b76cd3ab1f4",
+   "strain_parsed": "DSM 753",
+   "strand": "+",
+   "taxid": "1535"
+  },
+  {
+   "accession": "KU321269.1",
+   "isolate_group": "[Clostridium] leptum|VTT E-021850",
+   "label": "[Clostridium] leptum",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "170b9dc4ed0029aa4ec5c7d6f005b8d9",
+   "strain_parsed": "VTT E-021850",
+   "strand": "+",
+   "taxid": "1535"
+  },
+  {
+   "accession": "AF262239.1",
+   "isolate_group": "[Clostridium] leptum|AF262239.1",
+   "label": "[Clostridium] leptum",
+   "length": 1537,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1537,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "957a23b10c4bee9aae766458be74c9d3",
+   "strain_parsed": null,
+   "taxid": "1535"
+  },
+  {
+   "accession": "M59095.1",
+   "isolate_group": "[Clostridium] leptum|M59095.1",
+   "label": "[Clostridium] leptum",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c201215711580aca2d54665983caeaff",
+   "strain_parsed": null,
+   "taxid": "1535"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1535.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1535",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

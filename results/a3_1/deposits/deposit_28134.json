@@ -1,0 +1,265 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella oralis",
+ "n_declared": 12,
+ "n_failed_batches": 0,
+ "n_fetched": 12,
+ "n_listed": 12,
+ "n_pdb_excluded": 0,
+ "n_seq": 12,
+ "n_seq_passing_6_4_evaluated_dimensions": 11,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Hoylesella oralis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW555276.1",
+   "isolate_group": "Prevotella oralis|KCOM 3621 (=ChDC P022-Pg3)",
+   "label": "Prevotella oralis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd2c44d4e956efa4ab5ddf18d84b4382",
+   "strain_parsed": "KCOM 3621 (=ChDC P022-Pg3)",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "MW433653.1",
+   "isolate_group": "Prevotella oralis|KCOM 3455 (=JS423)",
+   "label": "Prevotella oralis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db8631db961cabcbacf0f8f8c3bf20e1",
+   "strain_parsed": "KCOM 3455 (=JS423)",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "MW412581.1",
+   "isolate_group": "Prevotella oralis|KCOM 2871 (= JS52)",
+   "label": "Prevotella oralis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "815baad0ff8a69bf7868e55f2129a5e1",
+   "strain_parsed": "KCOM 2871 (= JS52)",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "MT505500.1",
+   "isolate_group": "Prevotella oralis|KCOM 3352 (=ChDC P008-Tf1)",
+   "label": "Prevotella oralis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "358b4f1a4d31b27cae7ff6bfbb752cb2",
+   "strain_parsed": "KCOM 3352 (=ChDC P008-Tf1)",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "NR_113117.1",
+   "isolate_group": "Prevotella oralis|JCM 12251",
+   "label": "Prevotella oralis",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fd68b7467518642883f768d33b5a146",
+   "strain_parsed": "JCM 12251",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "NR_042841.1",
+   "isolate_group": "Prevotella oralis|NR_042841.1",
+   "label": "Prevotella oralis",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f0cfff8fb90de8d352a565de46f9e543",
+   "strain_parsed": null,
+   "taxid": "28134"
+  },
+  {
+   "accession": "KF933766.1",
+   "isolate_group": "Prevotella oralis|ChDC B150",
+   "label": "Prevotella oralis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ec00c783df8fa7a71e7814831a41d44",
+   "strain_parsed": "ChDC B150",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "AB547698.1",
+   "isolate_group": "Prevotella oralis|AB547698.1",
+   "label": "Prevotella oralis",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4fd68b7467518642883f768d33b5a146",
+   "strain_parsed": null,
+   "taxid": "28134"
+  },
+  {
+   "accession": "JN867223.1",
+   "isolate_group": "Prevotella oralis|SEQ054",
+   "label": "Prevotella oralis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac9ea9eb1a893abcde4ff1f77820285d",
+   "strain_parsed": "SEQ054",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "GU561353.1",
+   "isolate_group": "Prevotella oralis|H1_2",
+   "label": "Prevotella oralis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "568d3704a2fef3052a5eaad658c6c817",
+   "strain_parsed": "H1_2",
+   "strand": "+",
+   "taxid": "28134"
+  },
+  {
+   "accession": "AY323522.1",
+   "isolate_group": "Prevotella oralis|AY323522.1",
+   "label": "Prevotella oralis",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f0cfff8fb90de8d352a565de46f9e543",
+   "strain_parsed": null,
+   "taxid": "28134"
+  },
+  {
+   "accession": "L16480.1",
+   "isolate_group": "Prevotella oralis|L16480.1",
+   "label": "Prevotella oralis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2970b3ebdf5b0e2f2dea20cd749c9c51",
+   "strain_parsed": null,
+   "taxid": "28134"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28134.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28134",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

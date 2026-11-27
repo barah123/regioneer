@@ -1,0 +1,225 @@
+{
+ "habitats": "oral",
+ "label": "Filifactor alocis",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Filifactor alocis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW729424.1",
+   "isolate_group": "Filifactor alocis|KCOM 3987 (=ChDC P048-Pg3)",
+   "label": "Filifactor alocis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "279b6d35f0cd748a1f7f9995def1ce1f",
+   "strain_parsed": "KCOM 3987 (=ChDC P048-Pg3)",
+   "strand": "+",
+   "taxid": "143361"
+  },
+  {
+   "accession": "MW541840.1",
+   "isolate_group": "Filifactor alocis|KCOM 3567 (=JS473)",
+   "label": "Filifactor alocis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa0ac0357980ef0917455751829954bf",
+   "strain_parsed": "KCOM 3567 (=JS473)",
+   "strand": "+",
+   "taxid": "143361"
+  },
+  {
+   "accession": "MT322993.1",
+   "isolate_group": "Filifactor alocis|KCOM 3147 (=JS254)",
+   "label": "Filifactor alocis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "40128fbe448993381fb96bda41347c58",
+   "strain_parsed": "KCOM 3147 (=JS254)",
+   "strand": "+",
+   "taxid": "143361"
+  },
+  {
+   "accession": "MT261841.1",
+   "isolate_group": "Filifactor alocis|KCOM 3031 (=ChDC PVNT-B30)",
+   "label": "Filifactor alocis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c58c05ab83d475b7c08713a5b1d68a3b",
+   "strain_parsed": "KCOM 3031 (=ChDC PVNT-B30)",
+   "strand": "+",
+   "taxid": "143361"
+  },
+  {
+   "accession": "NR_114692.1",
+   "isolate_group": "Filifactor alocis|ATCC 35896",
+   "label": "Filifactor alocis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c5b6943bc41bfb04db5f1a31cb3d3d1",
+   "strain_parsed": "ATCC 35896",
+   "strand": "+",
+   "taxid": "143361"
+  },
+  {
+   "accession": "NR_074645.1",
+   "isolate_group": "Filifactor alocis|ATCC 35896",
+   "label": "Filifactor alocis",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54b6d0bc3a5b89523a78001326fb3998",
+   "strain_parsed": "ATCC 35896",
+   "strand": "+",
+   "taxid": "143361"
+  },
+  {
+   "accession": "KM462120.1",
+   "isolate_group": "Filifactor alocis|KM462120.1",
+   "label": "Filifactor alocis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6ee1a84a59287c118b531f511fcdfb55",
+   "strain_parsed": null,
+   "taxid": "143361"
+  },
+  {
+   "accession": "JN713152.1",
+   "isolate_group": "Filifactor alocis|JN713152.1",
+   "label": "Filifactor alocis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8990a020b4f9055996af1d13cacc042e",
+   "strain_parsed": null,
+   "taxid": "143361"
+  },
+  {
+   "accession": "JN713151.1",
+   "isolate_group": "Filifactor alocis|JN713151.1",
+   "label": "Filifactor alocis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b37ef9b037370afcdfcab02bbf3f1aa0",
+   "strain_parsed": null,
+   "taxid": "143361"
+  },
+  {
+   "accession": "AJ006962.1",
+   "isolate_group": "Filifactor alocis|AJ006962.1",
+   "label": "Filifactor alocis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6c5b6943bc41bfb04db5f1a31cb3d3d1",
+   "strain_parsed": null,
+   "taxid": "143361"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_143361.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "143361",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

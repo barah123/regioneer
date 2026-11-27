@@ -1,0 +1,91 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.262722
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Turicibacter sanguinis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "154288"
+   ],
+   "term": "Turicibacter sanguinis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Turicibacteraceae; Turicibacter",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Turicibacteraceae",
+    "rank": "family",
+    "taxid": "2810281"
+   },
+   {
+    "name": "Turicibacter",
+    "rank": "genus",
+    "taxid": "191303"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Gram-positive bacterium MOL361"
+   ],
+   "Name": [
+    "Turicibacter sanguinis Bosshard et al. 2002",
+    "DSM 14220",
+    "DSM:14220",
+    "NCCB 100008",
+    "NCCB:100008",
+    "personal::MOL361",
+    "strain MOL361"
+   ]
+  },
+  "parent_taxid": "191303",
+  "rank": "species",
+  "scientific_name": "Turicibacter sanguinis",
+  "taxid": "154288"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "154288"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

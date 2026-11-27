@@ -1,0 +1,108 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella pallens",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 3,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Prevotella pallens",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_113121.1",
+   "isolate_group": "Prevotella pallens|JCM 11140",
+   "label": "Prevotella pallens",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cbdb958a40579bae20d603c9dfc1740",
+   "strain_parsed": "JCM 11140",
+   "strand": "+",
+   "taxid": "60133"
+  },
+  {
+   "accession": "NR_026417.1",
+   "isolate_group": "Prevotella pallens|10371",
+   "label": "Prevotella pallens",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "806b29cecb754ca27968ca13debce35c",
+   "strain_parsed": "10371",
+   "strand": "+",
+   "taxid": "60133"
+  },
+  {
+   "accession": "AB547703.1",
+   "isolate_group": "Prevotella pallens|AB547703.1",
+   "label": "Prevotella pallens",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6cbdb958a40579bae20d603c9dfc1740",
+   "strain_parsed": null,
+   "taxid": "60133"
+  },
+  {
+   "accession": "GU561354.1",
+   "isolate_group": "Prevotella pallens|PTO15",
+   "label": "Prevotella pallens",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "351bd1780dd2125bc819430f3c865987",
+   "strain_parsed": "PTO15",
+   "strand": "+",
+   "taxid": "60133"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_60133.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "60133",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

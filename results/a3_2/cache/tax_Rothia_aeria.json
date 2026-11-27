@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.690782
+  ],
+  [
+   "skin",
+   0.228175
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Rothia aeria",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "172042"
+   ],
+   "term": "Rothia aeria"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Actinomycetes; Micrococcales; Micrococcaceae; Rothia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Actinomycetes",
+    "rank": "class",
+    "taxid": "1760"
+   },
+   {
+    "name": "Micrococcales",
+    "rank": "order",
+    "taxid": "85006"
+   },
+   {
+    "name": "Micrococcaceae",
+    "rank": "family",
+    "taxid": "1268"
+   },
+   {
+    "name": "Rothia",
+    "rank": "genus",
+    "taxid": "32207"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Rothia sp. RSM482"
+   ],
+   "Name": [
+    "Rothia aeria Li et al. 2004",
+    "DSM 14556",
+    "DSM:14556",
+    "GTC 867",
+    "GTC:867",
+    "JCM 11412",
+    "JCM:11412",
+    "personal::A1-17B",
+    "strain A1-17B",
+    "Rothia aerius"
+   ]
+  },
+  "parent_taxid": "32207",
+  "rank": "species",
+  "scientific_name": "Rothia aeria",
+  "taxid": "172042"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "172042"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

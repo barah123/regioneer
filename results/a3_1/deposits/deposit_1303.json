@@ -1,0 +1,4395 @@
+{
+ "habitats": "adult_gut;oral;skin",
+ "label": "Streptococcus oralis",
+ "n_declared": 219,
+ "n_failed_batches": 0,
+ "n_fetched": 219,
+ "n_listed": 219,
+ "n_pdb_excluded": 0,
+ "n_seq": 219,
+ "n_seq_passing_6_4_evaluated_dimensions": 191,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 205,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 14,
+ "ncbi_name": "Streptococcus oralis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB200041.1",
+   "isolate_group": "Streptococcus oralis|C8",
+   "label": "Streptococcus oralis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a46c24a21e1ec81379bbd541ffc3dfa5",
+   "strain_parsed": "C8",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PZ205745.1",
+   "isolate_group": "Streptococcus oralis|HLJ-2025",
+   "label": "Streptococcus oralis",
+   "length": 1233,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1233,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3763b43c29513f1c4144ee268eaa5773",
+   "strain_parsed": "HLJ-2025",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PX419772.1",
+   "isolate_group": "Streptococcus oralis|30169",
+   "label": "Streptococcus oralis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8aee35a867411d441cb85b19969a2a4e",
+   "strain_parsed": "30169",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PX419724.1",
+   "isolate_group": "Streptococcus oralis|30120",
+   "label": "Streptococcus oralis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae8f70d9113df511c01e23d6728d90c8",
+   "strain_parsed": "30120",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PX419609.1",
+   "isolate_group": "Streptococcus oralis|30005",
+   "label": "Streptococcus oralis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a48aeb25dbf4baaed336a2bae911d665",
+   "strain_parsed": "30005",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PX419607.1",
+   "isolate_group": "Streptococcus oralis|30003",
+   "label": "Streptococcus oralis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17d834de9060a6ecefb64734ead8d331",
+   "strain_parsed": "30003",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PV737725.1",
+   "isolate_group": "Streptococcus oralis|UZ-TK-SM2BA1",
+   "label": "Streptococcus oralis",
+   "length": 1511,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1511,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "798aac98b035da45765f448c509d7c47",
+   "strain_parsed": "UZ-TK-SM2BA1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PV270652.1",
+   "isolate_group": "Streptococcus oralis|26359",
+   "label": "Streptococcus oralis",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8c9f9023214760aecbc3b29b1e24d7a",
+   "strain_parsed": "26359",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PV270556.1",
+   "isolate_group": "Streptococcus oralis|26224",
+   "label": "Streptococcus oralis",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba3c550b7a2def26ee1cf04bd8aeab8c",
+   "strain_parsed": "26224",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PV270535.1",
+   "isolate_group": "Streptococcus oralis|26193",
+   "label": "Streptococcus oralis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "716b5d5b6eead6515140caf7a092bf71",
+   "strain_parsed": "26193",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PV270510.1",
+   "isolate_group": "Streptococcus oralis|26102",
+   "label": "Streptococcus oralis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af73b53a4f837cb0c8d24fd4b55e6243",
+   "strain_parsed": "26102",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PQ805221.1",
+   "isolate_group": "Streptococcus oralis|HO20",
+   "label": "Streptococcus oralis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "151db93c8701f4911dad7e8f161ae8e3",
+   "strain_parsed": "HO20",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PQ779447.1",
+   "isolate_group": "Streptococcus oralis|25833",
+   "label": "Streptococcus oralis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8111ec924f0f9a9e3fe50def641df160",
+   "strain_parsed": "25833",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PQ676080.1",
+   "isolate_group": "Streptococcus oralis|LOGO3a",
+   "label": "Streptococcus oralis",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43f513d86c1c1ed6a440a5cbf886bf28",
+   "strain_parsed": "LOGO3a",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PQ505084.1",
+   "isolate_group": "Streptococcus oralis|GA_Ae.alb04",
+   "label": "Streptococcus oralis",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71631f8f7481b05c3f107e57f63a246b",
+   "strain_parsed": "GA_Ae.alb04",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PQ396468.1",
+   "isolate_group": "Streptococcus oralis|V9089",
+   "label": "Streptococcus oralis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0224a65215cdfb3b178fd7b3034c862",
+   "strain_parsed": "V9089",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP825707.1",
+   "isolate_group": "Streptococcus oralis|HP27-1",
+   "label": "Streptococcus oralis",
+   "length": 1246,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1246,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0182301cb70cc8a97a988f2115c0762b",
+   "strain_parsed": "HP27-1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP825420.1",
+   "isolate_group": "Streptococcus oralis|HP22-1",
+   "label": "Streptococcus oralis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49eb2139e93bbd797f80e22fb73c88dd",
+   "strain_parsed": "HP22-1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP825419.1",
+   "isolate_group": "Streptococcus oralis|HP21-4",
+   "label": "Streptococcus oralis",
+   "length": 1287,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1287,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36bce05cb1297c5443592981dc8ba86c",
+   "strain_parsed": "HP21-4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP825379.1",
+   "isolate_group": "Streptococcus oralis|HP19-3",
+   "label": "Streptococcus oralis",
+   "length": 1271,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1271,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e8412c2a74a0907feb08b655ec38c476",
+   "strain_parsed": "HP19-3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP825358.1",
+   "isolate_group": "Streptococcus oralis|HP17-1",
+   "label": "Streptococcus oralis",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c039088ce46072b096463b2b70dc488",
+   "strain_parsed": "HP17-1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP825133.1",
+   "isolate_group": "Streptococcus oralis|HP16-10",
+   "label": "Streptococcus oralis",
+   "length": 1207,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1207,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b3c03b0ee61a1cb619fb48b959675fc",
+   "strain_parsed": "HP16-10",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP818944.1",
+   "isolate_group": "Streptococcus oralis|HP16-1",
+   "label": "Streptococcus oralis",
+   "length": 1244,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1244,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24ba2c6b3e3b9ab24d9e0714855d6036",
+   "strain_parsed": "HP16-1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP818939.1",
+   "isolate_group": "Streptococcus oralis|HP3-12",
+   "label": "Streptococcus oralis",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a18f914be4c4b574d85c350ca6bf6b3",
+   "strain_parsed": "HP3-12",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP818935.1",
+   "isolate_group": "Streptococcus oralis|HP3-6",
+   "label": "Streptococcus oralis",
+   "length": 1297,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1297,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f08a6f433f40c3d1fd4d50b5f9fa6007",
+   "strain_parsed": "HP3-6",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "PP439966.1",
+   "isolate_group": "Streptococcus oralis|CEMTC_4155",
+   "label": "Streptococcus oralis",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55663bcee4165b5b91fbd6d134e41396",
+   "strain_parsed": "CEMTC_4155",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501326.1",
+   "isolate_group": "Streptococcus oralis|OR501326.1",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5c028f019b0d613fd2094048902adc3e",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501305.1",
+   "isolate_group": "Streptococcus oralis|V87",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "056f82888c0fe0930e880af8630a2048",
+   "strain_parsed": "V87",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501302.1",
+   "isolate_group": "Streptococcus oralis|V84",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe73cd0c27f68607c8c2d1fa06d277cf",
+   "strain_parsed": "V84",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501301.1",
+   "isolate_group": "Streptococcus oralis|V82",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32c4a2ee8e980cfcc9f387f810501e8f",
+   "strain_parsed": "V82",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501298.1",
+   "isolate_group": "Streptococcus oralis|V79",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6bd14f5c272e4ee7f31b77019489932",
+   "strain_parsed": "V79",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501293.1",
+   "isolate_group": "Streptococcus oralis|V74",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe73cd0c27f68607c8c2d1fa06d277cf",
+   "strain_parsed": "V74",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501290.1",
+   "isolate_group": "Streptococcus oralis|V71",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe73cd0c27f68607c8c2d1fa06d277cf",
+   "strain_parsed": "V71",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501276.1",
+   "isolate_group": "Streptococcus oralis|V57",
+   "label": "Streptococcus oralis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d939b49a225c1bdcee7b394f27411a4a",
+   "strain_parsed": "V57",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501274.1",
+   "isolate_group": "Streptococcus oralis|V55",
+   "label": "Streptococcus oralis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c06170d2dc289eb7b72da516376f5fe6",
+   "strain_parsed": "V55",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501262.1",
+   "isolate_group": "Streptococcus oralis|V42",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa818299ebe68420b1923242d7f7244d",
+   "strain_parsed": "V42",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501260.1",
+   "isolate_group": "Streptococcus oralis|V40",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28b50791721eddb974f08d27c5cfb871",
+   "strain_parsed": "V40",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501256.1",
+   "isolate_group": "Streptococcus oralis|V36",
+   "label": "Streptococcus oralis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05beeb52aa0eac593fba5b3181a58479",
+   "strain_parsed": "V36",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501250.1",
+   "isolate_group": "Streptococcus oralis|V30",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93c2425cbce4cda362a51ad223c94d9a",
+   "strain_parsed": "V30",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501247.1",
+   "isolate_group": "Streptococcus oralis|V27",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d61ee9092e45a64c37c7f7bca03dc2e0",
+   "strain_parsed": "V27",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501246.1",
+   "isolate_group": "Streptococcus oralis|V26",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "085e1b35d0facbd0010d407e92fc145b",
+   "strain_parsed": "V26",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501235.1",
+   "isolate_group": "Streptococcus oralis|V15",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a12260c09c63d0834fef3f6730b2062",
+   "strain_parsed": "V15",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501231.1",
+   "isolate_group": "Streptococcus oralis|V10",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8470774e33680e96e33b9f196b8450a9",
+   "strain_parsed": "V10",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OR501226.1",
+   "isolate_group": "Streptococcus oralis|V5",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fb6565c8212b2320e5dc2ae1279eabf",
+   "strain_parsed": "V5",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OQ947865.1",
+   "isolate_group": "Streptococcus oralis|Sdc_ortho28",
+   "label": "Streptococcus oralis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9d6c1a63b71fbd9d6accd4a5450e774",
+   "strain_parsed": "Sdc_ortho28",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OQ947788.1",
+   "isolate_group": "Streptococcus oralis|Sdc_ortho17",
+   "label": "Streptococcus oralis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c50dff5e63a21fb1db2bccd4ed42c6db",
+   "strain_parsed": "Sdc_ortho17",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OQ947773.1",
+   "isolate_group": "Streptococcus oralis|Sdc_ortho11",
+   "label": "Streptococcus oralis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2608bd61853d8dd34ceff8bf0c861987",
+   "strain_parsed": "Sdc_ortho11",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OQ947768.1",
+   "isolate_group": "Streptococcus oralis|Sdc_ortho6",
+   "label": "Streptococcus oralis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee7f013a0f9eda31cd332d895f6ef313",
+   "strain_parsed": "Sdc_ortho6",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "OQ540790.1",
+   "isolate_group": "Streptococcus oralis|DM3",
+   "label": "Streptococcus oralis",
+   "length": 1209,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1209,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "947c890e50811c20db52d26b3138ac0f",
+   "strain_parsed": "DM3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "ON377350.1",
+   "isolate_group": "Streptococcus oralis|HP01",
+   "label": "Streptococcus oralis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fd9a0cd2745ac24e7abd7bceb6bcbcf",
+   "strain_parsed": "HP01",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "ON055619.1",
+   "isolate_group": "Streptococcus oralis|RMB024",
+   "label": "Streptococcus oralis",
+   "length": 1263,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1263,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "451d7aa448a42b58c4fee37d74ad736f",
+   "strain_parsed": "RMB024",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "ON055617.1",
+   "isolate_group": "Streptococcus oralis|RMB022",
+   "label": "Streptococcus oralis",
+   "length": 1292,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1292,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "313f96b245ad29832e42ba1bd5096f87",
+   "strain_parsed": "RMB022",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "ON055616.1",
+   "isolate_group": "Streptococcus oralis|RMB021",
+   "label": "Streptococcus oralis",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec42d7531c795cdcf2303765980dec05",
+   "strain_parsed": "RMB021",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "ON055615.1",
+   "isolate_group": "Streptococcus oralis|RMB020",
+   "label": "Streptococcus oralis",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e742596bb7f62c1054049fc0ba241bd3",
+   "strain_parsed": "RMB020",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "ON055614.1",
+   "isolate_group": "Streptococcus oralis|RMB019",
+   "label": "Streptococcus oralis",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae6ca44b92e5fcaf24540b5e041aedbf",
+   "strain_parsed": "RMB019",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MZ723746.1",
+   "isolate_group": "Streptococcus oralis|MUS26",
+   "label": "Streptococcus oralis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fd554bbfe6ba42a9497bcbc9094eaf8",
+   "strain_parsed": "MUS26",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MW560192.1",
+   "isolate_group": "Streptococcus oralis|SCF06",
+   "label": "Streptococcus oralis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bfbfdcf6be1f0ac1434b51ef28847410",
+   "strain_parsed": "SCF06",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT535874.1",
+   "isolate_group": "Streptococcus oralis|S63",
+   "label": "Streptococcus oralis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71a79a75647c66a010aca3f7ab862e9c",
+   "strain_parsed": "S63",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT535873.1",
+   "isolate_group": "Streptococcus oralis|S16",
+   "label": "Streptococcus oralis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c731479db71d993764026c919f303d7",
+   "strain_parsed": "S16",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT951209.1",
+   "isolate_group": "Streptococcus oralis|AK1",
+   "label": "Streptococcus oralis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25083ff710190e3ede1582fd70c46b95",
+   "strain_parsed": "AK1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT903076.1",
+   "isolate_group": "Streptococcus oralis|1_1MRS_DE_D3_9",
+   "label": "Streptococcus oralis",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4d0a00df2bf90572d8cddb3547d2c6d",
+   "strain_parsed": "1_1MRS_DE_D3_9",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT903066.1",
+   "isolate_group": "Streptococcus oralis|ZN_GAM_D3_65",
+   "label": "Streptococcus oralis",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f4d0a00df2bf90572d8cddb3547d2c6d",
+   "strain_parsed": "ZN_GAM_D3_65",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807900.1",
+   "isolate_group": "Streptococcus oralis|135.4T",
+   "label": "Streptococcus oralis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7732c8779364cd4a8734455ffaaac21f",
+   "strain_parsed": "135.4T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807878.1",
+   "isolate_group": "Streptococcus oralis|126.4T",
+   "label": "Streptococcus oralis",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ec2749bf6e61b1dadc3385d3b5f77d3",
+   "strain_parsed": "126.4T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807873.1",
+   "isolate_group": "Streptococcus oralis|125.1T",
+   "label": "Streptococcus oralis",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "08151c7a327d7be4dce9723d35d1971e",
+   "strain_parsed": "125.1T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807872.1",
+   "isolate_group": "Streptococcus oralis|124.2T",
+   "label": "Streptococcus oralis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "55c42bbdb298b269dbc1963d845af7a8",
+   "strain_parsed": "124.2T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807871.1",
+   "isolate_group": "Streptococcus oralis|124.1T",
+   "label": "Streptococcus oralis",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a67fc774d3c815f296285edfb9c3447",
+   "strain_parsed": "124.1T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807857.1",
+   "isolate_group": "Streptococcus oralis|119.2T",
+   "label": "Streptococcus oralis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1438b3f881211894dafcc79d27a1734a",
+   "strain_parsed": "119.2T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807856.1",
+   "isolate_group": "Streptococcus oralis|119.1T",
+   "label": "Streptococcus oralis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c78ead705583c7869e69968e984bc401",
+   "strain_parsed": "119.1T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807808.1",
+   "isolate_group": "Streptococcus oralis|106.1T",
+   "label": "Streptococcus oralis",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "632e2c97863f2602d61572b758542805",
+   "strain_parsed": "106.1T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807736.1",
+   "isolate_group": "Streptococcus oralis|73.1T",
+   "label": "Streptococcus oralis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7d8295abbdad69587269baacda94403",
+   "strain_parsed": "73.1T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807731.1",
+   "isolate_group": "Streptococcus oralis|70.1T",
+   "label": "Streptococcus oralis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72ce9a9916d7a9e9efa4417cc8f50dc8",
+   "strain_parsed": "70.1T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807730.1",
+   "isolate_group": "Streptococcus oralis|69.2T",
+   "label": "Streptococcus oralis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f561afe3dd198302b283d5ef569432a",
+   "strain_parsed": "69.2T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807728.1",
+   "isolate_group": "Streptococcus oralis|67.2T",
+   "label": "Streptococcus oralis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "810d8968f124d85018e11971645c7993",
+   "strain_parsed": "67.2T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807668.1",
+   "isolate_group": "Streptococcus oralis|38.5T",
+   "label": "Streptococcus oralis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1bca31ba77aadac4814e3c7c3a8b4fe1",
+   "strain_parsed": "38.5T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807649.1",
+   "isolate_group": "Streptococcus oralis|32.2T",
+   "label": "Streptococcus oralis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e6a023de989871a84ce8a2d3118e399",
+   "strain_parsed": "32.2T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807616.1",
+   "isolate_group": "Streptococcus oralis|22.3T",
+   "label": "Streptococcus oralis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20d3cbc34e1fe3ecc44f59cfa282f581",
+   "strain_parsed": "22.3T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807615.1",
+   "isolate_group": "Streptococcus oralis|22.2T",
+   "label": "Streptococcus oralis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e6d8a77d3c9ead883c09ee3a67ad63f",
+   "strain_parsed": "22.2T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807614.1",
+   "isolate_group": "Streptococcus oralis|22.1T",
+   "label": "Streptococcus oralis",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7732c8779364cd4a8734455ffaaac21f",
+   "strain_parsed": "22.1T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807567.1",
+   "isolate_group": "Streptococcus oralis|12.4T",
+   "label": "Streptococcus oralis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4146e6c897d64ab3777de7fa03ac82fc",
+   "strain_parsed": "12.4T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807566.1",
+   "isolate_group": "Streptococcus oralis|12.3T",
+   "label": "Streptococcus oralis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a4af596746fb0f13f98b3279e99847e8",
+   "strain_parsed": "12.3T",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807545.1",
+   "isolate_group": "Streptococcus oralis|489.2",
+   "label": "Streptococcus oralis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60f5915949b9ca66e8087fcbe64473b2",
+   "strain_parsed": "489.2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807544.1",
+   "isolate_group": "Streptococcus oralis|489.1",
+   "label": "Streptococcus oralis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "74f6696be0304aecf07641e7bea58236",
+   "strain_parsed": "489.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807543.1",
+   "isolate_group": "Streptococcus oralis|483.4",
+   "label": "Streptococcus oralis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f11b8dfffc7619744075e4f0f243f20b",
+   "strain_parsed": "483.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807511.1",
+   "isolate_group": "Streptococcus oralis|471.4",
+   "label": "Streptococcus oralis",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13cbfdc6edb9009d63345f74b66003c1",
+   "strain_parsed": "471.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807470.1",
+   "isolate_group": "Streptococcus oralis|453.3",
+   "label": "Streptococcus oralis",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d290f55863ee4927172c3f842c97a89",
+   "strain_parsed": "453.3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807444.1",
+   "isolate_group": "Streptococcus oralis|430.4",
+   "label": "Streptococcus oralis",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c15f85c614da6108eb99490648f1e8c1",
+   "strain_parsed": "430.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807443.1",
+   "isolate_group": "Streptococcus oralis|430.3",
+   "label": "Streptococcus oralis",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97bda80755135dd38147bfd5ca7f1e10",
+   "strain_parsed": "430.3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807440.1",
+   "isolate_group": "Streptococcus oralis|429.3",
+   "label": "Streptococcus oralis",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "359a8a652273cfdca3da9d0dc3ff7d8b",
+   "strain_parsed": "429.3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807429.1",
+   "isolate_group": "Streptococcus oralis|424.2",
+   "label": "Streptococcus oralis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52fe839a14872b2032e3cd66a774067b",
+   "strain_parsed": "424.2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807428.1",
+   "isolate_group": "Streptococcus oralis|424.1",
+   "label": "Streptococcus oralis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52fe839a14872b2032e3cd66a774067b",
+   "strain_parsed": "424.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807427.1",
+   "isolate_group": "Streptococcus oralis|423.6",
+   "label": "Streptococcus oralis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef664674e370298d8b004612090fdf6e",
+   "strain_parsed": "423.6",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807426.1",
+   "isolate_group": "Streptococcus oralis|423.5",
+   "label": "Streptococcus oralis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "813e90ac20efac706386f217f7473800",
+   "strain_parsed": "423.5",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807425.1",
+   "isolate_group": "Streptococcus oralis|423.2M",
+   "label": "Streptococcus oralis",
+   "length": 1236,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1236,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0844e1662384395b3f360c91a5132128",
+   "strain_parsed": "423.2M",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807412.1",
+   "isolate_group": "Streptococcus oralis|412.6",
+   "label": "Streptococcus oralis",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a926ab143d27cd03ddcae8b4ee036e4a",
+   "strain_parsed": "412.6",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807408.1",
+   "isolate_group": "Streptococcus oralis|412.2",
+   "label": "Streptococcus oralis",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7bc55bcd4c2a14f88001c119d5d457f",
+   "strain_parsed": "412.2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807358.1",
+   "isolate_group": "Streptococcus oralis|376.4",
+   "label": "Streptococcus oralis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c7a469242605a8221924ddfe2e92f68",
+   "strain_parsed": "376.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807351.1",
+   "isolate_group": "Streptococcus oralis|375.2",
+   "label": "Streptococcus oralis",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6dbed7f4e35b49ddfe5545ac900ff33",
+   "strain_parsed": "375.2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807343.1",
+   "isolate_group": "Streptococcus oralis|370.1",
+   "label": "Streptococcus oralis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa10102cc16e2c5c582db1984f488087",
+   "strain_parsed": "370.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807342.1",
+   "isolate_group": "Streptococcus oralis|367.4",
+   "label": "Streptococcus oralis",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27ca925ec1ad619ba42e4459c9d52d6d",
+   "strain_parsed": "367.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807329.1",
+   "isolate_group": "Streptococcus oralis|354.2",
+   "label": "Streptococcus oralis",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6745b953a635bb95a417f62fc71f3bb2",
+   "strain_parsed": "354.2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807311.1",
+   "isolate_group": "Streptococcus oralis|346.3",
+   "label": "Streptococcus oralis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1553c41dbc6d8639da7e369403ff427c",
+   "strain_parsed": "346.3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807307.1",
+   "isolate_group": "Streptococcus oralis|342.6",
+   "label": "Streptococcus oralis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28f47dd55cfce80b08aec1d996086ccb",
+   "strain_parsed": "342.6",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807306.1",
+   "isolate_group": "Streptococcus oralis|342.5",
+   "label": "Streptococcus oralis",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c21a8d4541e8ab4c1665c6274e40c64",
+   "strain_parsed": "342.5",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807305.1",
+   "isolate_group": "Streptococcus oralis|342.4",
+   "label": "Streptococcus oralis",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50f912dcde8f4de409d8d4e74394b1ed",
+   "strain_parsed": "342.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807274.1",
+   "isolate_group": "Streptococcus oralis|323.4",
+   "label": "Streptococcus oralis",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84c4121780d7576dc5079d71a7d13ff9",
+   "strain_parsed": "323.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807233.1",
+   "isolate_group": "Streptococcus oralis|305.2",
+   "label": "Streptococcus oralis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e635531ce5b8f41d1db59c8dec59db5",
+   "strain_parsed": "305.2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807198.1",
+   "isolate_group": "Streptococcus oralis|289.2AE",
+   "label": "Streptococcus oralis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f54e2a7975af1b3421429de64db6a816",
+   "strain_parsed": "289.2AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807195.1",
+   "isolate_group": "Streptococcus oralis|289.1",
+   "label": "Streptococcus oralis",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c693c3ea57a53713afeaeac9283599d7",
+   "strain_parsed": "289.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807173.1",
+   "isolate_group": "Streptococcus oralis|282.2AE",
+   "label": "Streptococcus oralis",
+   "length": 1281,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1281,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "040d0873242d2a7d9eb460fc166c30cf",
+   "strain_parsed": "282.2AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807171.1",
+   "isolate_group": "Streptococcus oralis|282.1AE",
+   "label": "Streptococcus oralis",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fea1510b3e56fd0a69fa8e625d66233",
+   "strain_parsed": "282.1AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807170.1",
+   "isolate_group": "Streptococcus oralis|282.1",
+   "label": "Streptococcus oralis",
+   "length": 1322,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1322,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "594ac565bf1887929ca1a775730fd0ac",
+   "strain_parsed": "282.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807169.1",
+   "isolate_group": "Streptococcus oralis|281.4",
+   "label": "Streptococcus oralis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "14373045dd292ed44082bbc22f5bbe3c",
+   "strain_parsed": "281.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807166.1",
+   "isolate_group": "Streptococcus oralis|281.1",
+   "label": "Streptococcus oralis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c5a90bca3d09dd67f864be75dce94c66",
+   "strain_parsed": "281.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807163.1",
+   "isolate_group": "Streptococcus oralis|280.1AE",
+   "label": "Streptococcus oralis",
+   "length": 1308,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1308,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d317810281b601bfedf8356f19786df",
+   "strain_parsed": "280.1AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807156.1",
+   "isolate_group": "Streptococcus oralis|277.5AE",
+   "label": "Streptococcus oralis",
+   "length": 1202,
+   "qc": {
+    "ambiguous_bases": "KMNRWY",
+    "chimera_evaluated": false,
+    "length": 1202,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "59954dd2171464e1963df0f3372daa43",
+   "strain_parsed": "277.5AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807154.1",
+   "isolate_group": "Streptococcus oralis|277.4",
+   "label": "Streptococcus oralis",
+   "length": 1232,
+   "qc": {
+    "ambiguous_bases": "NR",
+    "chimera_evaluated": false,
+    "length": 1232,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f8661e02d90a3fbc4b4d82b4e429c2f",
+   "strain_parsed": "277.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807152.1",
+   "isolate_group": "Streptococcus oralis|277.3",
+   "label": "Streptococcus oralis",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "KN",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0732dc435cfcadb738fbfec6c4aac419",
+   "strain_parsed": "277.3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807149.1",
+   "isolate_group": "Streptococcus oralis|277.1",
+   "label": "Streptococcus oralis",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "NS",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f246b0fc6ac39ffac7672812b4a7318f",
+   "strain_parsed": "277.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807148.1",
+   "isolate_group": "Streptococcus oralis|276.2AE",
+   "label": "Streptococcus oralis",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "KNSW",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "543cf1e21fd86eb3119726b11346a565",
+   "strain_parsed": "276.2AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807146.1",
+   "isolate_group": "Streptococcus oralis|276.1AE",
+   "label": "Streptococcus oralis",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "MNRWY",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ab532b93a17b4482ff88bc3ca7f80eb",
+   "strain_parsed": "276.1AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807135.1",
+   "isolate_group": "Streptococcus oralis|273.1",
+   "label": "Streptococcus oralis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "KRS",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "49e2db95c21a79cb9c0b687db0edde34",
+   "strain_parsed": "273.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807134.1",
+   "isolate_group": "Streptococcus oralis|272.2AE",
+   "label": "Streptococcus oralis",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "be158a3bbf000cd015dd2b9144b18e35",
+   "strain_parsed": "272.2AE",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807127.1",
+   "isolate_group": "Streptococcus oralis|269.3",
+   "label": "Streptococcus oralis",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5570a6b4bb28d46c1d46e5e021e4386e",
+   "strain_parsed": "269.3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807126.1",
+   "isolate_group": "Streptococcus oralis|268.9",
+   "label": "Streptococcus oralis",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "027d7090aa498cabe1ac5d9a0ef9eb32",
+   "strain_parsed": "268.9",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807125.1",
+   "isolate_group": "Streptococcus oralis|268.8",
+   "label": "Streptococcus oralis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d6a1c9565d9babf505ceee577790d71",
+   "strain_parsed": "268.8",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807124.1",
+   "isolate_group": "Streptococcus oralis|268.7",
+   "label": "Streptococcus oralis",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9016259b7088be22e183c0f2aed4c28c",
+   "strain_parsed": "268.7",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT807118.1",
+   "isolate_group": "Streptococcus oralis|268.3",
+   "label": "Streptococcus oralis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b17da5edd38c61c07ec7bea040b6655a",
+   "strain_parsed": "268.3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MK330552.1",
+   "isolate_group": "Streptococcus oralis|ATCC 15914",
+   "label": "Streptococcus oralis",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "860f89168edf8987aba911b9e5da1705",
+   "strain_parsed": "ATCC 15914",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MK330536.1",
+   "isolate_group": "Streptococcus oralis|PL430",
+   "label": "Streptococcus oralis",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "44604a827abce456c93ad8e7c3322e69",
+   "strain_parsed": "PL430",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT664060.1",
+   "isolate_group": "Streptococcus oralis|KCOM 2443 (= ChDC F169)",
+   "label": "Streptococcus oralis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2189c9cfc1d6ded9f0ff3ad2395c9045",
+   "strain_parsed": "KCOM 2443 (= ChDC F169)",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT658570.1",
+   "isolate_group": "Streptococcus oralis|KCOM 2384 (= ChDC PV-F102)",
+   "label": "Streptococcus oralis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c32245b1006e63a9cf30eb51d3ef607",
+   "strain_parsed": "KCOM 2384 (= ChDC PV-F102)",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT611642.1",
+   "isolate_group": "Streptococcus oralis|2620",
+   "label": "Streptococcus oralis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "02904ddd94b45ab29254c88205b76541",
+   "strain_parsed": "2620",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT585532.1",
+   "isolate_group": "Streptococcus oralis|835",
+   "label": "Streptococcus oralis",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6748879db2558e554595a57b7cdcbf32",
+   "strain_parsed": "835",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT585525.1",
+   "isolate_group": "Streptococcus oralis|825",
+   "label": "Streptococcus oralis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c05222fadef215f7864b33005376f67",
+   "strain_parsed": "825",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT585509.1",
+   "isolate_group": "Streptococcus oralis|790",
+   "label": "Streptococcus oralis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06374eccf9a2a02b0548a0d0ddc8b6af",
+   "strain_parsed": "790",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT512135.1",
+   "isolate_group": "Streptococcus oralis|5040",
+   "label": "Streptococcus oralis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d216b428728e41fa21ee1109997d4a5d",
+   "strain_parsed": "5040",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT512122.1",
+   "isolate_group": "Streptococcus oralis|5021",
+   "label": "Streptococcus oralis",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "559d7ae4fb753c5e797d9e5519625319",
+   "strain_parsed": "5021",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT512107.1",
+   "isolate_group": "Streptococcus oralis|5003",
+   "label": "Streptococcus oralis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fbbafc9a42cfe2b169f490d6423c559",
+   "strain_parsed": "5003",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT512103.1",
+   "isolate_group": "Streptococcus oralis|4996",
+   "label": "Streptococcus oralis",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "591f7297019e303d8eaa183f10606c86",
+   "strain_parsed": "4996",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MT459209.1",
+   "isolate_group": "Streptococcus oralis|KCOM 2115 (= ChDC B766)",
+   "label": "Streptococcus oralis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5210a447fe06d5cc54ac00d2a7480f1f",
+   "strain_parsed": "KCOM 2115 (= ChDC B766)",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MN372126.1",
+   "isolate_group": "Streptococcus oralis|WP-4",
+   "label": "Streptococcus oralis",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0682f016efce65465dbc9faed2761ecc",
+   "strain_parsed": "WP-4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MN372112.1",
+   "isolate_group": "Streptococcus oralis|F-3",
+   "label": "Streptococcus oralis",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cbe0d637892413cc8af03556eecb2cb5",
+   "strain_parsed": "F-3",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MN577305.1",
+   "isolate_group": "Streptococcus oralis|LPB0308",
+   "label": "Streptococcus oralis",
+   "length": 1306,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1306,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "199e696fcd5dd6cdac8a47f38009f130",
+   "strain_parsed": "LPB0308",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MK611935.1",
+   "isolate_group": "Streptococcus oralis|444.1",
+   "label": "Streptococcus oralis",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7204399a0d59be24d3710d837ac6ecd",
+   "strain_parsed": "444.1",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MK611934.1",
+   "isolate_group": "Streptococcus oralis|469.4",
+   "label": "Streptococcus oralis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd3715042c764199c2a0627950801c57",
+   "strain_parsed": "469.4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MF374812.1",
+   "isolate_group": "Streptococcus oralis|1-D10",
+   "label": "Streptococcus oralis",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84734552a1b6b830b2a1ce85cf99bf60",
+   "strain_parsed": "1-D10",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "NR_118234.1",
+   "isolate_group": "Streptococcus oralis|NR_118234.1",
+   "label": "Streptococcus oralis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "17cebc3aefc2ca88f26555488346270c",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "NR_117719.1",
+   "isolate_group": "Streptococcus oralis|7747",
+   "label": "Streptococcus oralis",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "444ae298c81057015b923e120f5cae53",
+   "strain_parsed": "7747",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "NR_116210.1",
+   "isolate_group": "Streptococcus oralis|NR_116210.1",
+   "label": "Streptococcus oralis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e086ee7908514b2a0ae3ad11da630357",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "NR_115734.1",
+   "isolate_group": "Streptococcus oralis|CCUG 24891",
+   "label": "Streptococcus oralis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0385bb750e5c506a445aa10eac2c9f30",
+   "strain_parsed": "CCUG 24891",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "NR_114413.1",
+   "isolate_group": "Streptococcus oralis|NR_114413.1",
+   "label": "Streptococcus oralis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ab2a3e0994bb6f3893b18233c0ff4b5c",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "NR_042927.1",
+   "isolate_group": "Streptococcus oralis|NR_042927.1",
+   "label": "Streptococcus oralis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "47191fe57ee75d245a6eb6c8b2dc902f",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "MK253273.1",
+   "isolate_group": "Streptococcus oralis|MS2g",
+   "label": "Streptococcus oralis",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9208fadaa8ec8bb9070422afda426dcf",
+   "strain_parsed": "MS2g",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MK131306.1",
+   "isolate_group": "Streptococcus oralis|32P.4S2",
+   "label": "Streptococcus oralis",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1eaa6bbb389522d3db7641bffe315971",
+   "strain_parsed": "32P.4S2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MK131300.1",
+   "isolate_group": "Streptococcus oralis|67P.3B2",
+   "label": "Streptococcus oralis",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c91cf05744df1e9d1c324a9d65cc75fb",
+   "strain_parsed": "67P.3B2",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MH930451.1",
+   "isolate_group": "Streptococcus oralis|LPB0232",
+   "label": "Streptococcus oralis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27da0a96775d9c3087472d19dfd83cba",
+   "strain_parsed": "LPB0232",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MH817384.1",
+   "isolate_group": "Streptococcus oralis|10",
+   "label": "Streptococcus oralis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73c3aa34cd49c20eb0b2abae36369319",
+   "strain_parsed": "10",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MF578818.1",
+   "isolate_group": "Streptococcus oralis|K61",
+   "label": "Streptococcus oralis",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e496364786aa81a155f53cdec23b9999",
+   "strain_parsed": "K61",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MF578805.1",
+   "isolate_group": "Streptococcus oralis|K48",
+   "label": "Streptococcus oralis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1078a03a47bc60225722901dbf7992b8",
+   "strain_parsed": "K48",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MF578798.1",
+   "isolate_group": "Streptococcus oralis|K38",
+   "label": "Streptococcus oralis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9014ee47a38b327179e65c381244604",
+   "strain_parsed": "K38",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MH447065.1",
+   "isolate_group": "Streptococcus oralis|B0021-02R",
+   "label": "Streptococcus oralis",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "392d94f39d70ffceaf158397e442650c",
+   "strain_parsed": "B0021-02R",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "MH447064.1",
+   "isolate_group": "Streptococcus oralis|B0021-02F",
+   "label": "Streptococcus oralis",
+   "length": 1249,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1249,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "caf93e11d876eadf26ca562028ed1e7e",
+   "strain_parsed": "B0021-02F",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "LC383838.1",
+   "isolate_group": "Streptococcus oralis|LC383838.1",
+   "label": "Streptococcus oralis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7da5f859549844ccbfd1393bdcdf82fa",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "KY347887.1",
+   "isolate_group": "Streptococcus oralis|HKG 266",
+   "label": "Streptococcus oralis",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f7b2ef179757eead80d8271e85372fe",
+   "strain_parsed": "HKG 266",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KU922477.1",
+   "isolate_group": "Streptococcus oralis|K100",
+   "label": "Streptococcus oralis",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8a644b57979fd4cbaf1ca44177948c7",
+   "strain_parsed": "K100",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KU922379.1",
+   "isolate_group": "Streptococcus oralis|A4",
+   "label": "Streptococcus oralis",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e30bb09e02328d5284e5caab64f7e8b",
+   "strain_parsed": "A4",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KX661119.1",
+   "isolate_group": "Streptococcus oralis|PUA077",
+   "label": "Streptococcus oralis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca2bf2919e62ef0ac29a254932bc6900",
+   "strain_parsed": "PUA077",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KX661105.1",
+   "isolate_group": "Streptococcus oralis|PUA063",
+   "label": "Streptococcus oralis",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8bab06a0aafb47a53ab6b572380bd22",
+   "strain_parsed": "PUA063",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KT932114.1",
+   "isolate_group": "Streptococcus oralis|MARA5",
+   "label": "Streptococcus oralis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47191fe57ee75d245a6eb6c8b2dc902f",
+   "strain_parsed": "MARA5",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KT898825.1",
+   "isolate_group": "Streptococcus oralis|SS276",
+   "label": "Streptococcus oralis",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76d1be606cca313d3e7994784a899b02",
+   "strain_parsed": "SS276",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KT780462.1",
+   "isolate_group": "Streptococcus oralis|7117668",
+   "label": "Streptococcus oralis",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "KMNWY",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1dc59b322a38a8e1e34c86bdc919cb78",
+   "strain_parsed": "7117668",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KT780461.1",
+   "isolate_group": "Streptococcus oralis|5171713",
+   "label": "Streptococcus oralis",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae1241d9e4a8338553e2fd54520decf9",
+   "strain_parsed": "5171713",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KJ575557.1",
+   "isolate_group": "Streptococcus oralis|DP23",
+   "label": "Streptococcus oralis",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d815e0a533bcc2bd34d107216a417219",
+   "strain_parsed": "DP23",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KF261350.1",
+   "isolate_group": "Streptococcus oralis|D21",
+   "label": "Streptococcus oralis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa2667f1e507b1c2d34a331d0cd0f559",
+   "strain_parsed": "D21",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KF261349.1",
+   "isolate_group": "Streptococcus oralis|D20",
+   "label": "Streptococcus oralis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa2667f1e507b1c2d34a331d0cd0f559",
+   "strain_parsed": "D20",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589368.1",
+   "isolate_group": "Streptococcus oralis|KCCM 41567",
+   "label": "Streptococcus oralis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e1e503f78b13ce5ddbe5e8a8ef1a8cb",
+   "strain_parsed": "KCCM 41567",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589367.1",
+   "isolate_group": "Streptococcus oralis|ChDC B564",
+   "label": "Streptococcus oralis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7f9981e50127c7f9d2338dd8818bb61",
+   "strain_parsed": "ChDC B564",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589366.1",
+   "isolate_group": "Streptococcus oralis|ChDC B238",
+   "label": "Streptococcus oralis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81b595067ae9ac6a8ca130ff99703a0c",
+   "strain_parsed": "ChDC B238",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589365.1",
+   "isolate_group": "Streptococcus oralis|ChDC B691",
+   "label": "Streptococcus oralis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41fe10d8df811c1b404ec3cefb66d123",
+   "strain_parsed": "ChDC B691",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589364.1",
+   "isolate_group": "Streptococcus oralis|ChDC B680",
+   "label": "Streptococcus oralis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec68d7d5158eea2d3cc5657b2dad97c5",
+   "strain_parsed": "ChDC B680",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589363.1",
+   "isolate_group": "Streptococcus oralis|ChDC B678",
+   "label": "Streptococcus oralis",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4487fd948427853141ac00df8d57f606",
+   "strain_parsed": "ChDC B678",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589362.1",
+   "isolate_group": "Streptococcus oralis|ChDC B666",
+   "label": "Streptococcus oralis",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d0f8f12db83600a0473594635743e305",
+   "strain_parsed": "ChDC B666",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589361.1",
+   "isolate_group": "Streptococcus oralis|ChDC B402",
+   "label": "Streptococcus oralis",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19edbac2154e0f2dc3378e9254cca526",
+   "strain_parsed": "ChDC B402",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "KC589360.1",
+   "isolate_group": "Streptococcus oralis|ChDC B253",
+   "label": "Streptococcus oralis",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22127e00604e465907c6ee7aa6fea580",
+   "strain_parsed": "ChDC B253",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "JN004270.1",
+   "isolate_group": "Streptococcus oralis|AZ_3a",
+   "label": "Streptococcus oralis",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17cebc3aefc2ca88f26555488346270c",
+   "strain_parsed": "AZ_3a",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU326240.1",
+   "isolate_group": "Streptococcus oralis|ATCC 9811",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3184bcf21f31ddaa689062d7eb5c7c1d",
+   "strain_parsed": "ATCC 9811",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU326239.1",
+   "isolate_group": "Streptococcus oralis|ATCC 10557",
+   "label": "Streptococcus oralis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf7597756a0af3bd7610673f7a70b965",
+   "strain_parsed": "ATCC 10557",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "JQ782211.1",
+   "isolate_group": "Streptococcus oralis|HV 0s122",
+   "label": "Streptococcus oralis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73c5e4c3dc15c3419b76625f8000b46c",
+   "strain_parsed": "HV 0s122",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "JN713499.1",
+   "isolate_group": "Streptococcus oralis|JN713499.1",
+   "label": "Streptococcus oralis",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "36c2d64bef4e18b0367b520f856f6510",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "HQ219655.1",
+   "isolate_group": "Streptococcus oralis|HQ219655.1",
+   "label": "Streptococcus oralis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9e935933b4bce5b279fdc87670f08274",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "AY281086.1",
+   "isolate_group": "Streptococcus oralis|AY281086.1",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "19c6a6b3183275732a35421210f26c78",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "AY281080.1",
+   "isolate_group": "Streptococcus oralis|AY281080.1",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f6947bdb07b851679b7365cb04d47a21",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "AY281079.1",
+   "isolate_group": "Streptococcus oralis|AY281079.1",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "74a46d203ad0c5f617570baf27dc029b",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "EU156770.1",
+   "isolate_group": "Streptococcus oralis|CCRI-15027",
+   "label": "Streptococcus oralis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f1b3c584ce08b26c445bea51f163333",
+   "strain_parsed": "CCRI-15027",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "EU156769.1",
+   "isolate_group": "Streptococcus oralis|CCRI-15017",
+   "label": "Streptococcus oralis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "55437dc04a65990f6c549a73a0e2d83d",
+   "strain_parsed": "CCRI-15017",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "EU156768.1",
+   "isolate_group": "Streptococcus oralis|ATCC 35037",
+   "label": "Streptococcus oralis",
+   "length": 1269,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1269,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e086ee7908514b2a0ae3ad11da630357",
+   "strain_parsed": "ATCC 35037",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "FJ823151.1",
+   "isolate_group": "Streptococcus oralis|GiTF",
+   "label": "Streptococcus oralis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e59d7fc4e4a6a0a7f59779a7592315a",
+   "strain_parsed": "GiTF",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU561395.1",
+   "isolate_group": "Streptococcus oralis|TEJ6",
+   "label": "Streptococcus oralis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6c50c8ac33110213d62129fcc9c0bad",
+   "strain_parsed": "TEJ6",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU561394.1",
+   "isolate_group": "Streptococcus oralis|GEJ19",
+   "label": "Streptococcus oralis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "738d2aee6c62f3ea9d5b0d85956fd992",
+   "strain_parsed": "GEJ19",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU470907.1",
+   "isolate_group": "Streptococcus oralis|F0392",
+   "label": "Streptococcus oralis",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "197d39b1080df2caccb0c306c5e4ce96",
+   "strain_parsed": "F0392",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU907523.1",
+   "isolate_group": "Streptococcus oralis|C12",
+   "label": "Streptococcus oralis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a63cd99be9b634c0a14fe9f998fe449",
+   "strain_parsed": "C12",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045386.1",
+   "isolate_group": "Streptococcus oralis|DSMZ 20395",
+   "label": "Streptococcus oralis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "270ad6d35eb76196513da8b6845b2fe7",
+   "strain_parsed": "DSMZ 20395",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045385.1",
+   "isolate_group": "Streptococcus oralis|DSMZ 20066",
+   "label": "Streptococcus oralis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54621585ed36ace318ba25839ab8f793",
+   "strain_parsed": "DSMZ 20066",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045384.1",
+   "isolate_group": "Streptococcus oralis|ATCC 9811",
+   "label": "Streptococcus oralis",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc467068b8eba99d9ee9721937e4863c",
+   "strain_parsed": "ATCC 9811",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045383.1",
+   "isolate_group": "Streptococcus oralis|KCOM 1416",
+   "label": "Streptococcus oralis",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7136982db677bb1b86b331c6db33235",
+   "strain_parsed": "KCOM 1416",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045382.1",
+   "isolate_group": "Streptococcus oralis|KCOM 1414",
+   "label": "Streptococcus oralis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95d3a30ed694caeef4f48ac9713c91f7",
+   "strain_parsed": "KCOM 1414",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045381.1",
+   "isolate_group": "Streptococcus oralis|KCOM 1408",
+   "label": "Streptococcus oralis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3de4a16ab2d7c7f117cca1eb42a92e29",
+   "strain_parsed": "KCOM 1408",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045380.1",
+   "isolate_group": "Streptococcus oralis|KCOM 1407",
+   "label": "Streptococcus oralis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "82f6f7793158af1fe32141c036b78b1f",
+   "strain_parsed": "KCOM 1407",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045379.1",
+   "isolate_group": "Streptococcus oralis|KCOM 1401",
+   "label": "Streptococcus oralis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6e300c88c40b02e8b80e0f20396141e",
+   "strain_parsed": "KCOM 1401",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045378.1",
+   "isolate_group": "Streptococcus oralis|ATCC 700233",
+   "label": "Streptococcus oralis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c4ddd66c9c13738e61ad51087298db7",
+   "strain_parsed": "ATCC 700233",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "GU045377.1",
+   "isolate_group": "Streptococcus oralis|KCTC 13048",
+   "label": "Streptococcus oralis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84bbee5348b6f2e17a24d366a33b2cb2",
+   "strain_parsed": "KCTC 13048",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "DQ232537.1",
+   "isolate_group": "Streptococcus oralis|CIP 105158",
+   "label": "Streptococcus oralis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "127cf88a82d4762c7129202085bcff32",
+   "strain_parsed": "CIP 105158",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "DQ232536.1",
+   "isolate_group": "Streptococcus oralis|CIP 104985",
+   "label": "Streptococcus oralis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "07ba513fa48b4f6b9f54847b7d7654d6",
+   "strain_parsed": "CIP 104985",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "DQ232535.1",
+   "isolate_group": "Streptococcus oralis|CIP 103216",
+   "label": "Streptococcus oralis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c855d6c3f1eec1622169cba81e8f671b",
+   "strain_parsed": "CIP 103216",
+   "strand": "+",
+   "taxid": "1303"
+  },
+  {
+   "accession": "AY005045.1",
+   "isolate_group": "Streptococcus oralis|AY005045.1",
+   "label": "Streptococcus oralis",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "427f7bb5c1133c2a1d6ccd38fd0d2beb",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "AF003932.1",
+   "isolate_group": "Streptococcus oralis|AF003932.1",
+   "label": "Streptococcus oralis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ab2a3e0994bb6f3893b18233c0ff4b5c",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "AB355617.1",
+   "isolate_group": "Streptococcus oralis|AB355617.1",
+   "label": "Streptococcus oralis",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9c88919a6a120ebd163527d0d39f1593",
+   "strain_parsed": null,
+   "taxid": "1303"
+  },
+  {
+   "accession": "DQ303190.1",
+   "isolate_group": "Streptococcus oralis|CCUG 24891",
+   "label": "Streptococcus oralis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0385bb750e5c506a445aa10eac2c9f30",
+   "strain_parsed": "CCUG 24891",
+   "strand": "+",
+   "taxid": "1303"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1303.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1303",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

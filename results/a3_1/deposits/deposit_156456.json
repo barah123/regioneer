@@ -1,0 +1,187 @@
+{
+ "habitats": "oral",
+ "label": "Anaeroglobus geminatus",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Megasphaera geminata",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW714872.1",
+   "isolate_group": "Anaeroglobus geminatus|KCOM 3940 (=ChDC P039-Tf6)",
+   "label": "Anaeroglobus geminatus",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac4793161309a616b3bb4e01a3261bf2",
+   "strain_parsed": "KCOM 3940 (=ChDC P039-Tf6)",
+   "strand": "+",
+   "taxid": "156456"
+  },
+  {
+   "accession": "MW440621.1",
+   "isolate_group": "Anaeroglobus geminatus|ChDC P016-Td3",
+   "label": "Anaeroglobus geminatus",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "617a3f19d5949ebf7e1c1ed2ecf0561c",
+   "strain_parsed": "ChDC P016-Td3",
+   "strand": "+",
+   "taxid": "156456"
+  },
+  {
+   "accession": "MT510239.1",
+   "isolate_group": "Anaeroglobus geminatus|KCOM 3400 (=ChDC P013-Td2)",
+   "label": "Anaeroglobus geminatus",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "914ea3ec83c210193a56201092301083",
+   "strain_parsed": "KCOM 3400 (=ChDC P013-Td2)",
+   "strand": "+",
+   "taxid": "156456"
+  },
+  {
+   "accession": "MT482607.1",
+   "isolate_group": "Anaeroglobus geminatus|KCOM 3320 (=ChDC P005-Td2)",
+   "label": "Anaeroglobus geminatus",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd04e3bfa0e3dd61788e7990bc3e69c6",
+   "strain_parsed": "KCOM 3320 (=ChDC P005-Td2)",
+   "strand": "+",
+   "taxid": "156456"
+  },
+  {
+   "accession": "MT233307.1",
+   "isolate_group": "Anaeroglobus geminatus|KCOM 2930",
+   "label": "Anaeroglobus geminatus",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "617a3f19d5949ebf7e1c1ed2ecf0561c",
+   "strain_parsed": "KCOM 2930",
+   "strand": "+",
+   "taxid": "156456"
+  },
+  {
+   "accession": "NR_028812.1",
+   "isolate_group": "Anaeroglobus geminatus|AIP313.00",
+   "label": "Anaeroglobus geminatus",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1a2a4d0d09aaa926fe36455f08f2628",
+   "strain_parsed": "AIP313.00",
+   "strand": "+",
+   "taxid": "156456"
+  },
+  {
+   "accession": "JN713287.1",
+   "isolate_group": "Anaeroglobus geminatus|JN713287.1",
+   "label": "Anaeroglobus geminatus",
+   "length": 1560,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1560,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ecde6ae9fcb53c9ae31240dfb55cfd9c",
+   "strain_parsed": null,
+   "taxid": "156456"
+  },
+  {
+   "accession": "AF338413.1",
+   "isolate_group": "Anaeroglobus geminatus|AF338413.1",
+   "label": "Anaeroglobus geminatus",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b1a2a4d0d09aaa926fe36455f08f2628",
+   "strain_parsed": null,
+   "taxid": "156456"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_156456.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "156456",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

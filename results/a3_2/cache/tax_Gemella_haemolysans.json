@@ -1,0 +1,105 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.197355
+  ],
+  [
+   "oral",
+   0.827305
+  ],
+  [
+   "skin",
+   0.35119
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Gemella haemolysans",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1379"
+   ],
+   "term": "Gemella haemolysans"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Caryophanales; Gemellaceae; Gemella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Caryophanales",
+    "rank": "order",
+    "taxid": "1385"
+   },
+   {
+    "name": "Gemellaceae",
+    "rank": "family",
+    "taxid": "539738"
+   },
+   {
+    "name": "Gemella",
+    "rank": "genus",
+    "taxid": "1378"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Neisseria haemolysans\" Thjotta and Boe 1938",
+    "Gemella haemolysans (Thjotta and Boe 1938) Berger 1960",
+    "ATCC 10379",
+    "ATCC:10379",
+    "BCCM/LMG:18984",
+    "CCUG 37985",
+    "CCUG:37985",
+    "CIP 101126",
+    "CIP:101126",
+    "LMG 18984",
+    "LMG:18984",
+    "NCTC 12968",
+    "NCTC:12968"
+   ],
+   "Synonym": [
+    "Neisseria haemolysans"
+   ]
+  },
+  "parent_taxid": "1378",
+  "rank": "species",
+  "scientific_name": "Gemella haemolysans",
+  "taxid": "1379"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1379"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

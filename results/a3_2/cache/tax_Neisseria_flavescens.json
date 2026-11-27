@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.756126
+  ],
+  [
+   "skin",
+   0.25
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Neisseria flavescens",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "484"
+   ],
+   "term": "Neisseria flavescens"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Neisseria",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Neisseria",
+    "rank": "genus",
+    "taxid": "482"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Neisseria flavescens Branham 1930",
+    "ATCC 13120",
+    "ATCC:13120",
+    "BCCM/LMG:5297",
+    "CCUG 17913",
+    "CCUG 345",
+    "CCUG:17913",
+    "CCUG:345",
+    "CIP 73.15",
+    "CIP:73.15",
+    "DSM 17633",
+    "DSM:17633",
+    "LMG 5297",
+    "LMG:5297",
+    "NCTC 8263",
+    "NCTC:8263"
+   ]
+  },
+  "parent_taxid": "482",
+  "rank": "species",
+  "scientific_name": "Neisseria flavescens",
+  "taxid": "484"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "484"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

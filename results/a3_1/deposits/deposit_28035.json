@@ -1,0 +1,1724 @@
+{
+ "habitats": "skin",
+ "label": "Staphylococcus lugdunensis",
+ "n_declared": 85,
+ "n_failed_batches": 0,
+ "n_fetched": 85,
+ "n_listed": 85,
+ "n_pdb_excluded": 0,
+ "n_seq": 85,
+ "n_seq_passing_6_4_evaluated_dimensions": 77,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 80,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Staphylococcus lugdunensis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ444155.1",
+   "isolate_group": "Staphylococcus lugdunensis|7EB1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8fbd1552a01d8f8b1961c4e37947f421",
+   "strain_parsed": "7EB1",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "QB131032.1",
+   "isolate_group": "Staphylococcus lugdunensis|MBLB6084",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35a07d6cee59da0c37f5690c268a6019",
+   "strain_parsed": "MBLB6084",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PZ742407.1",
+   "isolate_group": "Staphylococcus lugdunensis|CEMTC_12367",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffeaf7b500fc6882ac411358dba21cfd",
+   "strain_parsed": "CEMTC_12367",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PZ671488.1",
+   "isolate_group": "Staphylococcus lugdunensis|ML-1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "47dbea1abc3c4fd0aa2d9b893200b4cf",
+   "strain_parsed": "ML-1",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PZ458796.1",
+   "isolate_group": "Staphylococcus lugdunensis|ABP29_24P",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52e0ba8ae53b30f9e111c14da1eb0827",
+   "strain_parsed": "ABP29_24P",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PZ458396.1",
+   "isolate_group": "Staphylococcus lugdunensis|ABP5_24P",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "723a691929fc17e086a94aaf9eab0b2a",
+   "strain_parsed": "ABP5_24P",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PX452172.1",
+   "isolate_group": "Staphylococcus lugdunensis|S3",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7dcd07b708d223c9cf72935f7e63c5e",
+   "strain_parsed": "S3",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PV224683.1",
+   "isolate_group": "Staphylococcus lugdunensis|T31-73",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce9550fbc54c979d67e16f60b7485981",
+   "strain_parsed": "T31-73",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917676.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-38",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1261,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1261,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec2d628099fcca4a2141b448125fbc31",
+   "strain_parsed": "M4-38",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917675.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-37",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fdfd623e23ef7d55ec1735505b3c2fe2",
+   "strain_parsed": "M4-37",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917670.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-32",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1212,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1212,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8894e6a654d3a0ce43d3991783aced66",
+   "strain_parsed": "M4-32",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917665.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-27",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1240,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1240,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2eea97ca868679a28e3e709df696261",
+   "strain_parsed": "M4-27",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917664.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-26",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1231,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1231,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fbad6984a855dfdf0417540987f397bc",
+   "strain_parsed": "M4-26",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917663.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-25",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1208,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1208,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43e93ad698d4cd98dceebc2cb84d1ce4",
+   "strain_parsed": "M4-25",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917660.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-22",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1210,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1210,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6aa2401fbed29b888f138db4a87c51b",
+   "strain_parsed": "M4-22",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917653.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-15",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1221,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1221,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c5d4e024fed3bcd7fffede3dc80071b",
+   "strain_parsed": "M4-15",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "PP917651.1",
+   "isolate_group": "Staphylococcus lugdunensis|M4-13",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1243,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1243,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06f218f710497fb54395115ba86f6f48",
+   "strain_parsed": "M4-13",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OQ346157.1",
+   "isolate_group": "Staphylococcus lugdunensis|CEMTC_4461/4459",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "730b65ba937991ade44b6730965281ba",
+   "strain_parsed": "CEMTC_4461/4459",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OR921275.1",
+   "isolate_group": "Staphylococcus lugdunensis|KJC191",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cc3eb32fb7295ce64ee8c8674b2ef4c",
+   "strain_parsed": "KJC191",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OR826658.1",
+   "isolate_group": "Staphylococcus lugdunensis|NA(3)",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf11ef65e6146d953cd06ab7ecd8bb9b",
+   "strain_parsed": "NA(3)",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OR398775.1",
+   "isolate_group": "Staphylococcus lugdunensis|SMCBIO/2023/ANA",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1292,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1292,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd0b86bbb5a1cb14cd156e2365512f98",
+   "strain_parsed": "SMCBIO/2023/ANA",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OR253228.1",
+   "isolate_group": "Staphylococcus lugdunensis|PCU4",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e12375bfdae1f5771b62c87e57899b6",
+   "strain_parsed": "PCU4",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OR237885.1",
+   "isolate_group": "Staphylococcus lugdunensis|NCT971",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fd6255866aa906661ba1d81738402c6",
+   "strain_parsed": "NCT971",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OR192944.1",
+   "isolate_group": "Staphylococcus lugdunensis|MCAR/VM/ZOO/ATA/2023",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1302,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1302,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba0ecb531b694694b5d41730ebc41c57",
+   "strain_parsed": "MCAR/VM/ZOO/ATA/2023",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "OQ875749.1",
+   "isolate_group": "Staphylococcus lugdunensis|ADFFT1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1356,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1356,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6bc435d79fbfdef5e76171667498fd2",
+   "strain_parsed": "ADFFT1",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584791.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW209",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7dcd07b708d223c9cf72935f7e63c5e",
+   "strain_parsed": "WAW209",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584790.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW168",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c8c0fbdeff2e96c7add87795d1ceba2",
+   "strain_parsed": "WAW168",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584789.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW120",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d873b6b31cb58d82d537a3542b53edf9",
+   "strain_parsed": "WAW120",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584788.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW12",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7dcd07b708d223c9cf72935f7e63c5e",
+   "strain_parsed": "WAW12",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584787.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW435",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW435",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584786.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW297",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW297",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584785.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW75",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7dcd07b708d223c9cf72935f7e63c5e",
+   "strain_parsed": "WAW75",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584784.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW3316",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW3316",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584783.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW3253",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW3253",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584782.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW3032",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW3032",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584781.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW3029",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW3029",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584780.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW2923",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW2923",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584779.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW2892",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5e34c97b8276b26ee60a844f32891ff",
+   "strain_parsed": "WAW2892",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584778.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW2837",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5915b8df626b4419f62aa8e022f7260",
+   "strain_parsed": "WAW2837",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584777.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW2787",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5915b8df626b4419f62aa8e022f7260",
+   "strain_parsed": "WAW2787",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584776.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW2660",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "WAW2660",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584775.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW2487",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5915b8df626b4419f62aa8e022f7260",
+   "strain_parsed": "WAW2487",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "ON584774.1",
+   "isolate_group": "Staphylococcus lugdunensis|WAW2480",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d7dcd07b708d223c9cf72935f7e63c5e",
+   "strain_parsed": "WAW2480",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MK949099.1",
+   "isolate_group": "Staphylococcus lugdunensis|ATNM3",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a7f1cbf06ad8e3cdf28d9f7f11b7c42d",
+   "strain_parsed": "ATNM3",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MW024064.1",
+   "isolate_group": "Staphylococcus lugdunensis|CAU 1627",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "364e866b4261ed3e15c3b3d3d11b59a3",
+   "strain_parsed": "CAU 1627",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MT573106.1",
+   "isolate_group": "Staphylococcus lugdunensis|509",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "409c78a06112b1219b06e9761e75176d",
+   "strain_parsed": "509",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MT449078.1",
+   "isolate_group": "Staphylococcus lugdunensis|KCOM 2083 (= ChDC B535)",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36386c236d554330ddd63859862aa6b0",
+   "strain_parsed": "KCOM 2083 (= ChDC B535)",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MT188036.1",
+   "isolate_group": "Staphylococcus lugdunensis|P1512",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6978a8850820855f424b85bfd956ea0e",
+   "strain_parsed": "P1512",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MT188034.1",
+   "isolate_group": "Staphylococcus lugdunensis|O514",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1224,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1224,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b65b9ecc405e0b6f2de4d514bdbabac0",
+   "strain_parsed": "O514",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MT188033.1",
+   "isolate_group": "Staphylococcus lugdunensis|O465_2",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1260,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1260,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9b47c83295a34a817e212c632aa7248",
+   "strain_parsed": "O465_2",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MT188032.1",
+   "isolate_group": "Staphylococcus lugdunensis|N281",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "983327cdfee27aabaffe1924b79fbf0f",
+   "strain_parsed": "N281",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "LC499613.1",
+   "isolate_group": "Staphylococcus lugdunensis|LC499613.1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "91ca12b11caefed53036b39b90822e11",
+   "strain_parsed": null,
+   "taxid": "28035"
+  },
+  {
+   "accession": "MF678945.1",
+   "isolate_group": "Staphylococcus lugdunensis|PCM 2430",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e93ecf158668e58a096fe2e4e0d1dc9a",
+   "strain_parsed": "PCM 2430",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "NR_024668.1",
+   "isolate_group": "Staphylococcus lugdunensis|ATCC 43809",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9693789d904457a467bb6ca9641fb7bd",
+   "strain_parsed": "ATCC 43809",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MK089546.1",
+   "isolate_group": "Staphylococcus lugdunensis|FC1393",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3a6b139f8b34b4ad62b4b5450a94cd4",
+   "strain_parsed": "FC1393",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MH778049.1",
+   "isolate_group": "Staphylococcus lugdunensis|SB25",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2915def2189a338a7ba5afbdfbf526b1",
+   "strain_parsed": "SB25",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MH532472.1",
+   "isolate_group": "Staphylococcus lugdunensis|FC2967",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dc63664379ed35bb601c4808b4315b2",
+   "strain_parsed": "FC2967",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MG871241.1",
+   "isolate_group": "Staphylococcus lugdunensis|FC1393",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef3bcaeeefe09abf1f7e8662a8da7b99",
+   "strain_parsed": "FC1393",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MG649999.1",
+   "isolate_group": "Staphylococcus lugdunensis|BB2",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "RSW",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "09cd820bf4c324a181e185ce0edd6e97",
+   "strain_parsed": "BB2",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "MF424241.1",
+   "isolate_group": "Staphylococcus lugdunensis|CAU8977",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd39f20bd11217aecd9719794564f099",
+   "strain_parsed": "CAU8977",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY630670.1",
+   "isolate_group": "Staphylococcus lugdunensis|UFVCC1200",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7ecdaadb15efd70889075bd7217ad15",
+   "strain_parsed": "UFVCC1200",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY630658.1",
+   "isolate_group": "Staphylococcus lugdunensis|UFVCC1193",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "468a6f20fd0efe02a005a8917f128ecb",
+   "strain_parsed": "UFVCC1193",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY630657.1",
+   "isolate_group": "Staphylococcus lugdunensis|UFVCC1192",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "481ca9c8e7c0dcd0413c6bf260296762",
+   "strain_parsed": "UFVCC1192",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038194.1",
+   "isolate_group": "Staphylococcus lugdunensis|F270",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2817e7a78b32470827cce32485b34d83",
+   "strain_parsed": "F270",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038190.1",
+   "isolate_group": "Staphylococcus lugdunensis|R88",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "40fa351ecfa2e2098c3154ed647350c8",
+   "strain_parsed": "R88",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038189.1",
+   "isolate_group": "Staphylococcus lugdunensis|B8",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21bcaa73722c4715611b853f49c57be3",
+   "strain_parsed": "B8",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038188.1",
+   "isolate_group": "Staphylococcus lugdunensis|B55",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9746a5080ded0932990af0accd694ff",
+   "strain_parsed": "B55",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038184.1",
+   "isolate_group": "Staphylococcus lugdunensis|R97",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa10377322d70b8f705edfc775eedb16",
+   "strain_parsed": "R97",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038183.1",
+   "isolate_group": "Staphylococcus lugdunensis|R87",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7185c1c2eb6ff64e773ed0393f4fd027",
+   "strain_parsed": "R87",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038182.1",
+   "isolate_group": "Staphylococcus lugdunensis|B18",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa10377322d70b8f705edfc775eedb16",
+   "strain_parsed": "B18",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038181.1",
+   "isolate_group": "Staphylococcus lugdunensis|R85",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35005f3d23b789cc36fedcd1e7440658",
+   "strain_parsed": "R85",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038180.1",
+   "isolate_group": "Staphylococcus lugdunensis|B51",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da555c39b1b639a072b11e92f0c1f0a9",
+   "strain_parsed": "B51",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KY038179.1",
+   "isolate_group": "Staphylococcus lugdunensis|B58",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e7c2396fcd3bca5352581a8446f316b",
+   "strain_parsed": "B58",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KX023247.1",
+   "isolate_group": "Staphylococcus lugdunensis|ARD45",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90e3ce0b814c9008c3db4c8730b08cf1",
+   "strain_parsed": "ARD45",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KU977140.1",
+   "isolate_group": "Staphylococcus lugdunensis|yangyueP2",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6a52a76adec4efa1bb2f23432090dac",
+   "strain_parsed": "yangyueP2",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "LC126627.1",
+   "isolate_group": "Staphylococcus lugdunensis|LC126627.1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ed91a4bb92a8ac2c8e6e10c53dbfb3c9",
+   "strain_parsed": null,
+   "taxid": "28035"
+  },
+  {
+   "accession": "LC126626.1",
+   "isolate_group": "Staphylococcus lugdunensis|LC126626.1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7e2b0e343ad604c4ceb2aac76ca9bfe4",
+   "strain_parsed": null,
+   "taxid": "28035"
+  },
+  {
+   "accession": "KT719590.1",
+   "isolate_group": "Staphylococcus lugdunensis|MER_5",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6efab2f5807c4d931fce3972d202b36",
+   "strain_parsed": "MER_5",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "KT026103.1",
+   "isolate_group": "Staphylococcus lugdunensis|KT026103.1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5aa47489468cab446f0ae02d7d59aa9b",
+   "strain_parsed": null,
+   "taxid": "28035"
+  },
+  {
+   "accession": "JX629460.1",
+   "isolate_group": "Staphylococcus lugdunensis|NBL01",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2b9458312565b6f4272d4d073f35d55",
+   "strain_parsed": "NBL01",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "AB009941.1",
+   "isolate_group": "Staphylococcus lugdunensis|AB009941.1",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9693789d904457a467bb6ca9641fb7bd",
+   "strain_parsed": null,
+   "taxid": "28035"
+  },
+  {
+   "accession": "EU373527.1",
+   "isolate_group": "Staphylococcus lugdunensis|FR1_146",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1318,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1318,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25018c3a3910b755d4ba3108bd3e3b40",
+   "strain_parsed": "FR1_146",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "AY903258.1",
+   "isolate_group": "Staphylococcus lugdunensis|Inje L4",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fee4b58025b4113bd69e08494cba044",
+   "strain_parsed": "Inje L4",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "AY903257.1",
+   "isolate_group": "Staphylococcus lugdunensis|Inje L3",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3cfe931a77a1ef68ce0b8772eebea6d",
+   "strain_parsed": "Inje L3",
+   "strand": "+",
+   "taxid": "28035"
+  },
+  {
+   "accession": "AY903256.1",
+   "isolate_group": "Staphylococcus lugdunensis|Inje L2",
+   "label": "Staphylococcus lugdunensis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff6b5ff55b764d286450275700d4d5d6",
+   "strain_parsed": "Inje L2",
+   "strand": "+",
+   "taxid": "28035"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28035.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28035",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,54 @@
+assay: V3-V4_Herlemann2011 | CCTACGGGNGGCWGCAG / GACTACHVGGGTATCTAATCC 
+panels: 265 
+fully-referenced panels need 89 labels; 22321 store rows
+ispcr_cache built per label in 42.1 min; 22321 observations
+[1] TRUE
+   10/265    0.0 min elapsed
+   20/265    0.0 min elapsed
+   30/265    0.0 min elapsed
+   50/265    0.0 min elapsed
+   90/265    0.0 min elapsed
+  100/265    0.0 min elapsed
+  240/265    0.0 min elapsed
+  250/265    0.0 min elapsed
+  260/265    0.0 min elapsed
+  265/265    0.0 min elapsed
+
+wrote results/a3_1/five_habitat_run.tsv incrementally; 265 rows
+
+n_attempted=265  n_resolved=101  n_refused_with_reason=164  n_errored=0
+
+No unexplained errors. Every row is resolved or refused with a stated reason.
+
+                     runnable
+habitat               FALSE TRUE
+  adult_gut              42   34
+  infant_gut              4   13
+  oral                  115   25
+  skin                    3   25
+  vaginal_PROVISIONAL     0    4
+
+verdicts where the tier is applicable:
+                     verdict
+habitat               insufficient_evidence resolvable <NA>
+  adult_gut                               0          0   76
+  infant_gut                              0         13    4
+  oral                                    0          0  140
+  skin                                   19          6    3
+  vaginal_PROVISIONAL                     0          4    0
+                     runnable
+habitat               FALSE TRUE
+  adult_gut              42   34
+  infant_gut              4   13
+  oral                  115   25
+  skin                    3   25
+  vaginal_PROVISIONAL     0    4
+
+verdicts where the tier is applicable:
+                     verdict
+habitat               insufficient_evidence resolvable <NA>
+  adult_gut                               0          0   76
+  infant_gut                              0         13    4
+  oral                                    0          0  140
+  skin                                   19          6    3
+  vaginal_PROVISIONAL                     0          4    0

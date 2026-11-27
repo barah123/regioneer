@@ -1,0 +1,506 @@
+{
+ "habitats": "oral",
+ "label": "Dialister pneumosintes",
+ "n_declared": 24,
+ "n_failed_batches": 0,
+ "n_fetched": 24,
+ "n_listed": 24,
+ "n_pdb_excluded": 0,
+ "n_seq": 24,
+ "n_seq_passing_6_4_evaluated_dimensions": 24,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 21,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Dialister pneumosintes",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ757318.1",
+   "isolate_group": "Dialister pneumosintes|ATCC 33048",
+   "label": "Dialister pneumosintes",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d554396d19010f0c6798e80979fc0fa",
+   "strain_parsed": "ATCC 33048",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "PQ676084.1",
+   "isolate_group": "Dialister pneumosintes|LOGO5a",
+   "label": "Dialister pneumosintes",
+   "length": 1527,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1527,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "615f9a3b6a98781e4a112a32fa4f7801",
+   "strain_parsed": "LOGO5a",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MW729396.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 3980 (=ChDC P047-Tf1)",
+   "label": "Dialister pneumosintes",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e9c951ff68074fa1b98264c84147f01",
+   "strain_parsed": "KCOM 3980 (=ChDC P047-Tf1)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MW555338.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 3634 (=ChDC P025-Pg1)",
+   "label": "Dialister pneumosintes",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5a02905c70070253c084c121d137868",
+   "strain_parsed": "KCOM 3634 (=ChDC P025-Pg1)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MW548419.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 3585 (=JS491)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7df2ed028d2339c6f5c7216a577e2baa",
+   "strain_parsed": "KCOM 3585 (=JS491)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT514018.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 3396 (=ChDC P013-2)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "161653bbcfa30cb5bebc807a22c23b3c",
+   "strain_parsed": "KCOM 3396 (=ChDC P013-2)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT510336.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 3401 (=ChDC P013-Td3)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d07422f3949a2611bcdd1b040290a0b",
+   "strain_parsed": "KCOM 3401 (=ChDC P013-Td3)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT477719.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 2260 (= ChDC F18)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fac036052d758c6b331adaa72069fb0f",
+   "strain_parsed": "KCOM 2260 (= ChDC F18)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT448997.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 2070 (= ChDC B508)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03bd957ea2d201b35be3ee7eea68cdc8",
+   "strain_parsed": "KCOM 2070 (= ChDC B508)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT436843.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 2019 (= ChDC B103)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bda5434f3eac38c88991e9ae395ab5b",
+   "strain_parsed": "KCOM 2019 (= ChDC B103)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT436833.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 2016 (= ChDC B100)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae41a78d9b14e449fe3db199f4c1c009",
+   "strain_parsed": "KCOM 2016 (= ChDC B100)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT436813.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 2003 (= ChDC B87)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "161653bbcfa30cb5bebc807a22c23b3c",
+   "strain_parsed": "KCOM 2003 (= ChDC B87)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT433828.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 2002 (= ChDC B86)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "926582b280c987f388956ed3be42d34c",
+   "strain_parsed": "KCOM 2002 (= ChDC B86)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT433827.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 1999 (= ChDC B83)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59fa9115a18e5020c780611130fd0e5e",
+   "strain_parsed": "KCOM 1999 (= ChDC B83)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT275661.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 1685 (= ChDC B414)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6f7bc96c572c3421baa266a635b43a3",
+   "strain_parsed": "KCOM 1685 (= ChDC B414)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT271962.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 3062 (=JS180)",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf25bb207306673b7df4e01e5a9e052d",
+   "strain_parsed": "KCOM 3062 (=JS180)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MT269315.1",
+   "isolate_group": "Dialister pneumosintes|KCOM 3035 (=JS177)",
+   "label": "Dialister pneumosintes",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74a3919ea9512fd11c56d70fca0b8495",
+   "strain_parsed": "KCOM 3035 (=JS177)",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "MN955540.1",
+   "isolate_group": "Dialister pneumosintes|Dp1",
+   "label": "Dialister pneumosintes",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f11f03ab6d37927e54ba7bd98c919048",
+   "strain_parsed": "Dp1",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "NR_026229.1",
+   "isolate_group": "Dialister pneumosintes|ATCC 33048",
+   "label": "Dialister pneumosintes",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd6d669019a118a7f207e4c1dda805d8",
+   "strain_parsed": "ATCC 33048",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "KX683931.1",
+   "isolate_group": "Dialister pneumosintes|R-27502",
+   "label": "Dialister pneumosintes",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26aa5abb0aba9c4c3692e01a234c83a1",
+   "strain_parsed": "R-27502",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "LC037225.1",
+   "isolate_group": "Dialister pneumosintes|LC037225.1",
+   "label": "Dialister pneumosintes",
+   "length": 1532,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1532,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "23eb60c9ac3a67e839c5fce97fedbcf5",
+   "strain_parsed": null,
+   "taxid": "39950"
+  },
+  {
+   "accession": "JN713286.1",
+   "isolate_group": "Dialister pneumosintes|JN713286.1",
+   "label": "Dialister pneumosintes",
+   "length": 1562,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1562,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "33ddc9a951f2582c678b9eb0ace61362",
+   "strain_parsed": null,
+   "taxid": "39950"
+  },
+  {
+   "accession": "HM596297.1",
+   "isolate_group": "Dialister pneumosintes|F0409",
+   "label": "Dialister pneumosintes",
+   "length": 1547,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1547,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3844a6e82986227509267bbf8adc5e09",
+   "strain_parsed": "F0409",
+   "strand": "+",
+   "taxid": "39950"
+  },
+  {
+   "accession": "U13040.1",
+   "isolate_group": "Dialister pneumosintes|U13040.1",
+   "label": "Dialister pneumosintes",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e472542126bad1ca5f56d131eb4d2ab5",
+   "strain_parsed": null,
+   "taxid": "39950"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_39950.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "39950",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

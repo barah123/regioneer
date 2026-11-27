@@ -1,0 +1,169 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Dorea formicigenerans",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Dorea formicigenerans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977917.1",
+   "isolate_group": "Dorea formicigenerans|CLA-AA-H264",
+   "label": "Dorea formicigenerans",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfb8a3071428ce778af9ea592c44b5b6",
+   "strain_parsed": "CLA-AA-H264",
+   "strand": "+",
+   "taxid": "39486"
+  },
+  {
+   "accession": "OK510308.1",
+   "isolate_group": "Dorea formicigenerans|CLA-AA-H264",
+   "label": "Dorea formicigenerans",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c030c0e06e3878d65fb68eae574fc49c",
+   "strain_parsed": "CLA-AA-H264",
+   "strand": "+",
+   "taxid": "39486"
+  },
+  {
+   "accession": "MT903132.1",
+   "isolate_group": "Dorea formicigenerans|ban6-CB-DE-D3-7",
+   "label": "Dorea formicigenerans",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb4c7e1b9c08ae6877fa4136043048b2",
+   "strain_parsed": "ban6-CB-DE-D3-7",
+   "strand": "+",
+   "taxid": "39486"
+  },
+  {
+   "accession": "MN537498.1",
+   "isolate_group": "Dorea formicigenerans|DSM 105840",
+   "label": "Dorea formicigenerans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2c971b1af0798205120a74ff6468ae5",
+   "strain_parsed": "DSM 105840",
+   "strand": "+",
+   "taxid": "39486"
+  },
+  {
+   "accession": "NR_044645.2",
+   "isolate_group": "Dorea formicigenerans|ATCC 27755",
+   "label": "Dorea formicigenerans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f5dd628313a348fa69ece779bffd13f",
+   "strain_parsed": "ATCC 27755",
+   "strand": "+",
+   "taxid": "39486"
+  },
+  {
+   "accession": "L34619.2",
+   "isolate_group": "Dorea formicigenerans|ATCC 27755",
+   "label": "Dorea formicigenerans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f5dd628313a348fa69ece779bffd13f",
+   "strain_parsed": "ATCC 27755",
+   "strand": "+",
+   "taxid": "39486"
+  },
+  {
+   "accession": "JN093132.2",
+   "isolate_group": "Dorea formicigenerans|SaLBHI-10",
+   "label": "Dorea formicigenerans",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65a9497f8efddea1f603de3a1eb28927",
+   "strain_parsed": "SaLBHI-10",
+   "strand": "+",
+   "taxid": "39486"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_39486.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "39486",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

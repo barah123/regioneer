@@ -1,0 +1,664 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Parabacteroides merdae",
+ "n_declared": 32,
+ "n_failed_batches": 0,
+ "n_fetched": 32,
+ "n_listed": 32,
+ "n_pdb_excluded": 0,
+ "n_seq": 32,
+ "n_seq_passing_6_4_evaluated_dimensions": 30,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 27,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Parabacteroides merdae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ543248.1",
+   "isolate_group": "Parabacteroides merdae|31282",
+   "label": "Parabacteroides merdae",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdf625032331c7f2afa15246752d9e9f",
+   "strain_parsed": "31282",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PZ543246.1",
+   "isolate_group": "Parabacteroides merdae|31280",
+   "label": "Parabacteroides merdae",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c754f1f423fdb68d5f48ce9999937846",
+   "strain_parsed": "31280",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PZ543227.1",
+   "isolate_group": "Parabacteroides merdae|31259",
+   "label": "Parabacteroides merdae",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a87cbb72208a04241481038f1d76517d",
+   "strain_parsed": "31259",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PZ543219.1",
+   "isolate_group": "Parabacteroides merdae|31251",
+   "label": "Parabacteroides merdae",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "51a62bae6349c1dd9dd9f0ac7b4322ba",
+   "strain_parsed": "31251",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PX419887.1",
+   "isolate_group": "Parabacteroides merdae|27626",
+   "label": "Parabacteroides merdae",
+   "length": 1317,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1317,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c380fed8f7914b64385d7163ae2ea3b7",
+   "strain_parsed": "27626",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PV960309.1",
+   "isolate_group": "Parabacteroides merdae|27452",
+   "label": "Parabacteroides merdae",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74dc7caa730fbb9a0e914bbda07db89e",
+   "strain_parsed": "27452",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PV960065.1",
+   "isolate_group": "Parabacteroides merdae|27432",
+   "label": "Parabacteroides merdae",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de9973b3e6175a2ecd6453f1af5dbf5c",
+   "strain_parsed": "27432",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PV960052.1",
+   "isolate_group": "Parabacteroides merdae|27415",
+   "label": "Parabacteroides merdae",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39336ee64726d3c17a11bec74d544f56",
+   "strain_parsed": "27415",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PV960024.1",
+   "isolate_group": "Parabacteroides merdae|27378",
+   "label": "Parabacteroides merdae",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dda79dc2fa1a7c0c6d3665e019466026",
+   "strain_parsed": "27378",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PV276752.1",
+   "isolate_group": "Parabacteroides merdae|27362",
+   "label": "Parabacteroides merdae",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4323e295f21bc8027b5b00551ea02d54",
+   "strain_parsed": "27362",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PP978074.1",
+   "isolate_group": "Parabacteroides merdae|CLA-KB-H117",
+   "label": "Parabacteroides merdae",
+   "length": 1527,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1527,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c86a9d5307b4ebbd92a05ae2f08af78",
+   "strain_parsed": "CLA-KB-H117",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PP978043.1",
+   "isolate_group": "Parabacteroides merdae|CLA-JM-H37",
+   "label": "Parabacteroides merdae",
+   "length": 1527,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1527,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a36354d56623f4dc7f678e098f16b72d",
+   "strain_parsed": "CLA-JM-H37",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ236809.1",
+   "isolate_group": "Parabacteroides merdae|C5-N-0s-9",
+   "label": "Parabacteroides merdae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e21c191686e4e060ef888936eb376f5",
+   "strain_parsed": "C5-N-0s-9",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ236808.1",
+   "isolate_group": "Parabacteroides merdae|C5-N-0s-1",
+   "label": "Parabacteroides merdae",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "423e8c1f49988e1c9df84fec3cf947f7",
+   "strain_parsed": "C5-N-0s-1",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ225927.1",
+   "isolate_group": "Parabacteroides merdae|C3-BN-3-91",
+   "label": "Parabacteroides merdae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2c04537c49ac2359084f8c6890fbe6e3",
+   "strain_parsed": "C3-BN-3-91",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ225900.1",
+   "isolate_group": "Parabacteroides merdae|C3-N-0-1-69",
+   "label": "Parabacteroides merdae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "281b99b575c36359431eddda9c50afb2",
+   "strain_parsed": "C3-N-0-1-69",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ225886.1",
+   "isolate_group": "Parabacteroides merdae|C3-N-0-2-30",
+   "label": "Parabacteroides merdae",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f866e51d04bb1c497a1f68dc522d792",
+   "strain_parsed": "C3-N-0-2-30",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ225785.1",
+   "isolate_group": "Parabacteroides merdae|C1-GN-9-84",
+   "label": "Parabacteroides merdae",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3bf6c7f2a37d400c9b440f09d06f509a",
+   "strain_parsed": "C1-GN-9-84",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ225784.1",
+   "isolate_group": "Parabacteroides merdae|C1-GN-9-224",
+   "label": "Parabacteroides merdae",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7be07d7cb96cad85264bb6c57e55f283",
+   "strain_parsed": "C1-GN-9-224",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ225776.1",
+   "isolate_group": "Parabacteroides merdae|C1-BN-9-176",
+   "label": "Parabacteroides merdae",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d96abc5c42a0790741e001b9451528ab",
+   "strain_parsed": "C1-BN-9-176",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "PQ222565.1",
+   "isolate_group": "Parabacteroides merdae|D14-N-15-18",
+   "label": "Parabacteroides merdae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b7f736f26677208289d62c28a167878",
+   "strain_parsed": "D14-N-15-18",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "OK626625.1",
+   "isolate_group": "Parabacteroides merdae|JCM 949720",
+   "label": "Parabacteroides merdae",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a94fdaeb25beca518448456002e8f3a7",
+   "strain_parsed": "JCM 949720",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "OK326471.1",
+   "isolate_group": "Parabacteroides merdae|TG-J-104",
+   "label": "Parabacteroides merdae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6b32b760900853da6dfe5944c9b63d5",
+   "strain_parsed": "TG-J-104",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "OK326418.1",
+   "isolate_group": "Parabacteroides merdae|T2-U-104",
+   "label": "Parabacteroides merdae",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "593e2f07ad077887f4f1edb26567db7a",
+   "strain_parsed": "T2-U-104",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "OK325814.1",
+   "isolate_group": "Parabacteroides merdae|B2-T-108",
+   "label": "Parabacteroides merdae",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "KMR",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf9a7dea1ac320af563c9d1bf685b068",
+   "strain_parsed": "B2-T-108",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "MT902995.1",
+   "isolate_group": "Parabacteroides merdae|1_YM_FAB_03_17.mj",
+   "label": "Parabacteroides merdae",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5520118d2e492dcabba3f84f876e4582",
+   "strain_parsed": "1_YM_FAB_03_17.mj",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "NR_119166.1",
+   "isolate_group": "Parabacteroides merdae|NR_119166.1",
+   "label": "Parabacteroides merdae",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "298cbd8c1563179082b1d8ab3d2249f9",
+   "strain_parsed": null,
+   "taxid": "46503"
+  },
+  {
+   "accession": "NR_041343.1",
+   "isolate_group": "Parabacteroides merdae|JCM 9497",
+   "label": "Parabacteroides merdae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8fb8e585445e09b6b92e3a489f999d7e",
+   "strain_parsed": "JCM 9497",
+   "strand": "+",
+   "taxid": "46503"
+  },
+  {
+   "accession": "AB238929.1",
+   "isolate_group": "Parabacteroides merdae|AB238929.1",
+   "label": "Parabacteroides merdae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "56e75a51c3f7e7c8541a612570f32cc7",
+   "strain_parsed": null,
+   "taxid": "46503"
+  },
+  {
+   "accession": "AB238928.1",
+   "isolate_group": "Parabacteroides merdae|AB238928.1",
+   "label": "Parabacteroides merdae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8fb8e585445e09b6b92e3a489f999d7e",
+   "strain_parsed": null,
+   "taxid": "46503"
+  },
+  {
+   "accession": "EU722738.1",
+   "isolate_group": "Parabacteroides merdae|EU722738.1",
+   "label": "Parabacteroides merdae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a3f655a848e2c9c10cae33fd7cd29052",
+   "strain_parsed": null,
+   "taxid": "46503"
+  },
+  {
+   "accession": "AY169416.1",
+   "isolate_group": "Parabacteroides merdae|AY169416.1",
+   "label": "Parabacteroides merdae",
+   "length": 1303,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1303,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5f09f480e7e5cdf8c6635fe078a89d36",
+   "strain_parsed": null,
+   "taxid": "46503"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_46503.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "46503",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

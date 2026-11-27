@@ -1,0 +1,229 @@
+{
+ "habitats": "oral",
+ "label": "Schaalia georgiae",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 10,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Schaalia georgiae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT436787.1",
+   "isolate_group": "Schaalia georgiae|KCOM 3202 (=JS309)",
+   "label": "Schaalia georgiae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "add685011a799c5169b4143cc8885c89",
+   "strain_parsed": "KCOM 3202 (=JS309)",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "MT323069.1",
+   "isolate_group": "Schaalia georgiae|KCOM 3159 (=JS266)",
+   "label": "Schaalia georgiae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d3cb2fe9545f3547659771e75326259",
+   "strain_parsed": "KCOM 3159 (=JS266)",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "MT312830.1",
+   "isolate_group": "Schaalia georgiae|KCOM 3121 (=JS228)",
+   "label": "Schaalia georgiae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5c9d3a02260e541f3c8d76071b96b38",
+   "strain_parsed": "KCOM 3121 (=JS228)",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "MT261822.1",
+   "isolate_group": "Schaalia georgiae|KCOM 1478 (= ChDC B651)",
+   "label": "Schaalia georgiae",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7923cbd5c1b0a81b1e8ae2a81610b279",
+   "strain_parsed": "KCOM 1478 (= ChDC B651)",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "MT242523.1",
+   "isolate_group": "Schaalia georgiae|KCOM 2982",
+   "label": "Schaalia georgiae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61baf0673159657ac2354c36dc663ebb",
+   "strain_parsed": "KCOM 2982",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "MT233342.1",
+   "isolate_group": "Schaalia georgiae|KCOM 2940",
+   "label": "Schaalia georgiae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "022751168fbe80a53d0c4c2f107c2385",
+   "strain_parsed": "KCOM 2940",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "MT233336.1",
+   "isolate_group": "Schaalia georgiae|KCOM 2937",
+   "label": "Schaalia georgiae",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "392667d4eed9b8640028cacf449cfe59",
+   "strain_parsed": "KCOM 2937",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "NR_026182.1",
+   "isolate_group": "Schaalia georgiae|DSM 6843",
+   "label": "Schaalia georgiae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cec839aeae2f48480e01f3fc97b0a511",
+   "strain_parsed": "DSM 6843",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "FJ821296.1",
+   "isolate_group": "Schaalia georgiae|600681/2009",
+   "label": "Schaalia georgiae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a9945703f956607842648daa1cd8f3a7",
+   "strain_parsed": "600681/2009",
+   "strand": "+",
+   "taxid": "52768"
+  },
+  {
+   "accession": "GU561319.1",
+   "isolate_group": "Schaalia georgiae|AGU5",
+   "label": "Schaalia georgiae",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "28457264dd3db7b994510bee475c485b",
+   "strain_parsed": "AGU5",
+   "strand": "+",
+   "taxid": "52768"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_52768.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "52768",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

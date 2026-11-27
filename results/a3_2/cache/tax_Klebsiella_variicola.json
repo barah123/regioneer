@@ -1,0 +1,116 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.150399
+  ],
+  [
+   "infant_gut",
+   0.209082
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Klebsiella variicola",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "244366"
+   ],
+   "term": "Klebsiella variicola"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria; Enterobacterales; Enterobacteriaceae; Klebsiella; Klebsiella pneumoniae complex",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Gammaproteobacteria",
+    "rank": "class",
+    "taxid": "1236"
+   },
+   {
+    "name": "Enterobacterales",
+    "rank": "order",
+    "taxid": "91347"
+   },
+   {
+    "name": "Enterobacteriaceae",
+    "rank": "family",
+    "taxid": "543"
+   },
+   {
+    "name": "Klebsiella",
+    "rank": "genus",
+    "taxid": "570"
+   },
+   {
+    "name": "Klebsiella pneumoniae complex",
+    "rank": "species group",
+    "taxid": "3390273"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Klebsiella sp. 1_1_55",
+    "Klebsiella sp. ICB572",
+    "Klebsiella sp. LX3",
+    "bacterium DX120E"
+   ],
+   "Name": [
+    "Klebsiella singaporensis Li et al. 2004",
+    "Klebsiella variicola Rosenblueth et al. 2004",
+    "ATCC BAA-830",
+    "ATCC:BAA-830",
+    "ATCC:BAA:830",
+    "CFNE 2004",
+    "CFNE:2004",
+    "DSM 15968",
+    "DSM 16265",
+    "DSM:15968",
+    "DSM:16265",
+    "JCM 12419",
+    "JCM:12419",
+    "personal::F2R9",
+    "personal::LX3",
+    "strain F2R9",
+    "strain LX3"
+   ],
+   "Synonym": [
+    "Klebsiella singaporensis"
+   ]
+  },
+  "parent_taxid": "3390273",
+  "rank": "species",
+  "scientific_name": "Klebsiella variicola",
+  "taxid": "244366"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "244366"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

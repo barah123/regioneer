@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.229872
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Neisseria cinerea",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "483"
+   ],
+   "term": "Neisseria cinerea"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Neisseria",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Neisseria",
+    "rank": "genus",
+    "taxid": "482"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Micrococcus cinereus\" von Lingelsheim 1906",
+    "Neisseria cinerea (von Lingelsheim 1906) Murray 1939",
+    "ATCC 14685",
+    "ATCC:14685",
+    "BCCM/LMG:8380",
+    "CCUG 2156",
+    "CCUG 346",
+    "CCUG:2156",
+    "CCUG:346",
+    "CIP 73.16",
+    "CIP:73.16",
+    "DSM 4630",
+    "DSM:4630",
+    "LMG 8380",
+    "LMG:8380",
+    "NCTC 10294",
+    "NCTC:10294"
+   ],
+   "Synonym": [
+    "Micrococcus cinereus"
+   ]
+  },
+  "parent_taxid": "482",
+  "rank": "species",
+  "scientific_name": "Neisseria cinerea",
+  "taxid": "483"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "483"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

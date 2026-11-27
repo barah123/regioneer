@@ -1,0 +1,786 @@
+{
+ "habitats": "oral",
+ "label": "Campylobacter showae",
+ "n_declared": 38,
+ "n_failed_batches": 0,
+ "n_fetched": 38,
+ "n_listed": 38,
+ "n_pdb_excluded": 0,
+ "n_seq": 38,
+ "n_seq_passing_6_4_evaluated_dimensions": 35,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 35,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Campylobacter showae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW730531.1",
+   "isolate_group": "Campylobacter showae|KCOM 4015 (=ChDC P050-Tf1)",
+   "label": "Campylobacter showae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52a09861655f780771080d066469fdea",
+   "strain_parsed": "KCOM 4015 (=ChDC P050-Tf1)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MW725241.1",
+   "isolate_group": "Campylobacter showae|KCOM 3965 (=ChDC P043-Pg4)",
+   "label": "Campylobacter showae",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb798acfc7cae1291244a631fea5f48f",
+   "strain_parsed": "KCOM 3965 (=ChDC P043-Pg4)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MW725216.1",
+   "isolate_group": "Campylobacter showae|KCOM 3957 (=ChDC P041-Tf10)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16b7048195ba7a867da8cff10748f3e0",
+   "strain_parsed": "KCOM 3957 (=ChDC P041-Tf10)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MW725155.1",
+   "isolate_group": "Campylobacter showae|KCOM 3954 (=ChDC P041-Tf5)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ae72cee0b23d279f4778f2a57c812e1",
+   "strain_parsed": "KCOM 3954 (=ChDC P041-Tf5)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MW686922.1",
+   "isolate_group": "Campylobacter showae|KCOM 3929 (=ChDC P037-Pg7)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cb74f64bd831ead64fb07033d56556c",
+   "strain_parsed": "KCOM 3929 (=ChDC P037-Pg7)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MW652697.1",
+   "isolate_group": "Campylobacter showae|KCOM 3792 (= JS648)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52ae2acdd12f2424394a17b5885d76bc",
+   "strain_parsed": "KCOM 3792 (= JS648)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT472016.1",
+   "isolate_group": "Campylobacter showae|KCOM 2241 (= ChDC C49)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4559cf18b7b46b07dc42696eb91ec585",
+   "strain_parsed": "KCOM 2241 (= ChDC C49)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT472014.1",
+   "isolate_group": "Campylobacter showae|KCOM 2240 (= ChDC C48)",
+   "label": "Campylobacter showae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91a496e93755f7d0baba299c95cb9608",
+   "strain_parsed": "KCOM 2240 (= ChDC C48)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT472013.1",
+   "isolate_group": "Campylobacter showae|KCOM 2239 (= ChDC C47)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79fafc71449ce7c27e1ccd2195204674",
+   "strain_parsed": "KCOM 2239 (= ChDC C47)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT472012.1",
+   "isolate_group": "Campylobacter showae|KCOM 2237 (= ChDC C45)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2826242473c5df836c925f1ac1e747ce",
+   "strain_parsed": "KCOM 2237 (= ChDC C45)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT472011.1",
+   "isolate_group": "Campylobacter showae|KCOM 2235 (= ChDC C43)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37a5a45f7043b55f85639cdef35090f4",
+   "strain_parsed": "KCOM 2235 (= ChDC C43)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT472008.1",
+   "isolate_group": "Campylobacter showae|KCOM 2234 (= ChDC C42)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5c449298c34ebe72257c2b99033dbd7",
+   "strain_parsed": "KCOM 2234 (= ChDC C42)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT463681.1",
+   "isolate_group": "Campylobacter showae|KCOM 2207 (= ChDC C15)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d8ceb396bb99ba726baf888b9ef151b",
+   "strain_parsed": "KCOM 2207 (= ChDC C15)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT463541.1",
+   "isolate_group": "Campylobacter showae|KCOM 2201 (= ChDC C9)",
+   "label": "Campylobacter showae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f76427daf7115e7d9bcd163ebe040c29",
+   "strain_parsed": "KCOM 2201 (= ChDC C9)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT323077.1",
+   "isolate_group": "Campylobacter showae|KCOM 3167 (=JS274)",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cc6f28c154a711fdb29dccdfd16ecc0",
+   "strain_parsed": "KCOM 3167 (=JS274)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT269504.1",
+   "isolate_group": "Campylobacter showae|KCOM 3044 (=ChDC 3Tf3)",
+   "label": "Campylobacter showae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d97fb09e0c8b1db43784cfec7d2a6539",
+   "strain_parsed": "KCOM 3044 (=ChDC 3Tf3)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "MT269327.1",
+   "isolate_group": "Campylobacter showae|KCOM 3039 (=ChDC 2Tf)",
+   "label": "Campylobacter showae",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a095bac22d13cacf8c472ede492dbe71",
+   "strain_parsed": "KCOM 3039 (=ChDC 2Tf)",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "NR_118526.1",
+   "isolate_group": "Campylobacter showae|ATCC 51146",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a5e8b9b42715f536fe83471f44fe4da",
+   "strain_parsed": "ATCC 51146",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "NR_118151.1",
+   "isolate_group": "Campylobacter showae|ATCC 51146",
+   "label": "Campylobacter showae",
+   "length": 1274,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1274,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3891216e057f9cf8d707b002063d6c4",
+   "strain_parsed": "ATCC 51146",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "NR_043601.1",
+   "isolate_group": "Campylobacter showae|CCUG 30254",
+   "label": "Campylobacter showae",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fe03ca63b2e0858aad0010e7550da9a",
+   "strain_parsed": "CCUG 30254",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "KX096290.1",
+   "isolate_group": "Campylobacter showae|KX096290.1",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d819905431ccb376b377cfcbe5bfbdab",
+   "strain_parsed": null,
+   "taxid": "204"
+  },
+  {
+   "accession": "JX912525.1",
+   "isolate_group": "Campylobacter showae|ATCC 51146",
+   "label": "Campylobacter showae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9a5e8b9b42715f536fe83471f44fe4da",
+   "strain_parsed": "ATCC 51146",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "DQ174156.1",
+   "isolate_group": "Campylobacter showae|CCUG 11641",
+   "label": "Campylobacter showae",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0199df4206691c8b54c7f6fe1ee44ae6",
+   "strain_parsed": "CCUG 11641",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "DQ174155.1",
+   "isolate_group": "Campylobacter showae|CCUG 30254",
+   "label": "Campylobacter showae",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fe03ca63b2e0858aad0010e7550da9a",
+   "strain_parsed": "CCUG 30254",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JQ228546.1",
+   "isolate_group": "Campylobacter showae|WAL 18658",
+   "label": "Campylobacter showae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d11d6c01a83900ca308424303fe5d491",
+   "strain_parsed": "WAL 18658",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JQ228545.1",
+   "isolate_group": "Campylobacter showae|WAL 18657",
+   "label": "Campylobacter showae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bd6c121e47fc0af343a3cfed4e98574",
+   "strain_parsed": "WAL 18657",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JQ228544.1",
+   "isolate_group": "Campylobacter showae|WAL 18656",
+   "label": "Campylobacter showae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c51e96f5555498c98fa752a0d455e2a4",
+   "strain_parsed": "WAL 18656",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JQ228543.1",
+   "isolate_group": "Campylobacter showae|WAL 18655",
+   "label": "Campylobacter showae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c808ce0870dd2a7153944fa40d7538b6",
+   "strain_parsed": "WAL 18655",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JQ228542.1",
+   "isolate_group": "Campylobacter showae|WAL 18654",
+   "label": "Campylobacter showae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d17b885351bca06dd87934fd5bf47ec",
+   "strain_parsed": "WAL 18654",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JQ228541.1",
+   "isolate_group": "Campylobacter showae|WAL 18653",
+   "label": "Campylobacter showae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5858894335e3316dc28b92decdef144d",
+   "strain_parsed": "WAL 18653",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JQ228540.1",
+   "isolate_group": "Campylobacter showae|WAL 18652",
+   "label": "Campylobacter showae",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "128363be0e3d9e882939073b296fddbc",
+   "strain_parsed": "WAL 18652",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "GQ167660.1",
+   "isolate_group": "Campylobacter showae|UNSWCD",
+   "label": "Campylobacter showae",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b5fe379df98614960a4254b7e0301d7",
+   "strain_parsed": "UNSWCD",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "AF550655.1",
+   "isolate_group": "Campylobacter showae|LMG 12636",
+   "label": "Campylobacter showae",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0aa695fc8adcd1e7f4e53d81e5057ef6",
+   "strain_parsed": "LMG 12636",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "JF747611.1",
+   "isolate_group": "Campylobacter showae|ATCC 51146",
+   "label": "Campylobacter showae",
+   "length": 1274,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1274,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3891216e057f9cf8d707b002063d6c4",
+   "strain_parsed": "ATCC 51146",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "GU561414.1",
+   "isolate_group": "Campylobacter showae|AGU3",
+   "label": "Campylobacter showae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ea281c7ea675b0868d639af84173a7f",
+   "strain_parsed": "AGU3",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "EU781616.1",
+   "isolate_group": "Campylobacter showae|3",
+   "label": "Campylobacter showae",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8631e7b95fe403e961d959b9fc11ff3c",
+   "strain_parsed": "3",
+   "strand": "+",
+   "taxid": "204"
+  },
+  {
+   "accession": "L06974.1",
+   "isolate_group": "Campylobacter showae|L06974.1",
+   "label": "Campylobacter showae",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "183f00c37fad010d55a6f061d26140dc",
+   "strain_parsed": null,
+   "taxid": "204"
+  },
+  {
+   "accession": "L06975.1",
+   "isolate_group": "Campylobacter showae|L06975.1",
+   "label": "Campylobacter showae",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ce025137ab4ded0fd8e318aeb8a6cbd2",
+   "strain_parsed": null,
+   "taxid": "204"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_204.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "204",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

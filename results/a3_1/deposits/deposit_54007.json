@@ -1,0 +1,68 @@
+{
+ "habitats": "skin",
+ "label": "Anaerococcus octavius",
+ "n_declared": 2,
+ "n_failed_batches": 0,
+ "n_fetched": 2,
+ "n_listed": 2,
+ "n_pdb_excluded": 0,
+ "n_seq": 2,
+ "n_seq_passing_6_4_evaluated_dimensions": 2,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 1,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Anaerococcus octavius",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_026360.1",
+   "isolate_group": "Anaerococcus octavius|NR_026360.1",
+   "label": "Anaerococcus octavius",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2fb0a1985191822015542b1855e928ff",
+   "strain_parsed": null,
+   "taxid": "54007"
+  },
+  {
+   "accession": "KU258256.1",
+   "isolate_group": "Anaerococcus octavius|BL5",
+   "label": "Anaerococcus octavius",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8032dfc5f71d32de2e5bad1c7520f114",
+   "strain_parsed": "BL5",
+   "strand": "+",
+   "taxid": "54007"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_54007.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "54007",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

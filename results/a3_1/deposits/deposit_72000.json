@@ -1,0 +1,4141 @@
+{
+ "habitats": "skin",
+ "label": "Kocuria rhizophila",
+ "n_declared": 206,
+ "n_failed_batches": 0,
+ "n_fetched": 206,
+ "n_listed": 206,
+ "n_pdb_excluded": 0,
+ "n_seq": 206,
+ "n_seq_passing_6_4_evaluated_dimensions": 175,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 198,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 8,
+ "ncbi_name": "Kocuria rhizophila",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV749716.1",
+   "isolate_group": "Kocuria rhizophila|V85",
+   "label": "Kocuria rhizophila",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3c414d46521609ea95d5c52f7a20f5e",
+   "strain_parsed": "V85",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "QB338204.1",
+   "isolate_group": "Kocuria rhizophila|SL9",
+   "label": "Kocuria rhizophila",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa6519916c355f8c04400dff1f1e1b67",
+   "strain_parsed": "SL9",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "QB338197.1",
+   "isolate_group": "Kocuria rhizophila|SL2",
+   "label": "Kocuria rhizophila",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9071465ee9a46d49c8aa2f2798b31410",
+   "strain_parsed": "SL2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ444105.1",
+   "isolate_group": "Kocuria rhizophila|4AB17",
+   "label": "Kocuria rhizophila",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ac0cce201d05cc8172567236e0a5ef1",
+   "strain_parsed": "4AB17",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "QB188894.1",
+   "isolate_group": "Kocuria rhizophila|PBS7",
+   "label": "Kocuria rhizophila",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d837b8565e5003736dd48394823c0669",
+   "strain_parsed": "PBS7",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "QB151534.1",
+   "isolate_group": "Kocuria rhizophila|ED8",
+   "label": "Kocuria rhizophila",
+   "length": 1291,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1291,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ce03e1a4c109221cb3fa647f1a8327a",
+   "strain_parsed": "ED8",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "QB131003.1",
+   "isolate_group": "Kocuria rhizophila|MBLB6035",
+   "label": "Kocuria rhizophila",
+   "length": 1346,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1346,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ae449e2bd831f477199e58c6ad4e422",
+   "strain_parsed": "MBLB6035",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX106209.1",
+   "isolate_group": "Kocuria rhizophila|HR1-190",
+   "label": "Kocuria rhizophila",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e00f543c884a776bac01e0c8bb1eba0d",
+   "strain_parsed": "HR1-190",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX106192.1",
+   "isolate_group": "Kocuria rhizophila|HR1-033",
+   "label": "Kocuria rhizophila",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b420d9f4318b16b15199bd3d509d1f91",
+   "strain_parsed": "HR1-033",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX106191.1",
+   "isolate_group": "Kocuria rhizophila|HR1-023",
+   "label": "Kocuria rhizophila",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63c54f5f4a48e4a52a8df8f56ff7872c",
+   "strain_parsed": "HR1-023",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "QB007669.1",
+   "isolate_group": "Kocuria rhizophila|CM-099",
+   "label": "Kocuria rhizophila",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5d909abcb63e6f0803f00772de83079",
+   "strain_parsed": "CM-099",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ716273.1",
+   "isolate_group": "Kocuria rhizophila|C22",
+   "label": "Kocuria rhizophila",
+   "length": 1343,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1343,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abfa9b901be6395da6862b072c4adddf",
+   "strain_parsed": "C22",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ713298.1",
+   "isolate_group": "Kocuria rhizophila|R6-1",
+   "label": "Kocuria rhizophila",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e096f47fd96ac7d59e1ad3946a4df25b",
+   "strain_parsed": "R6-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ574317.1",
+   "isolate_group": "Kocuria rhizophila|A11487-WD24-2379-X41",
+   "label": "Kocuria rhizophila",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2ff8b3339939bb65d9dded479fbed43",
+   "strain_parsed": "A11487-WD24-2379-X41",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ567245.1",
+   "isolate_group": "Kocuria rhizophila|A10670-WD24-2255-B8",
+   "label": "Kocuria rhizophila",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f89ff64af124d84819ba26ef901c450",
+   "strain_parsed": "A10670-WD24-2255-B8",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ489247.1",
+   "isolate_group": "Kocuria rhizophila|ZJH",
+   "label": "Kocuria rhizophila",
+   "length": 1320,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1320,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6feb79707aed354322702ee09191f15b",
+   "strain_parsed": "ZJH",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ462493.1",
+   "isolate_group": "Kocuria rhizophila|KWQ444",
+   "label": "Kocuria rhizophila",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3cb08f97f793ae1a031b91a76c187c1",
+   "strain_parsed": "KWQ444",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ389761.1",
+   "isolate_group": "Kocuria rhizophila|GRN1",
+   "label": "Kocuria rhizophila",
+   "length": 1353,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1353,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9212cc18d9d391b2979226ae11471382",
+   "strain_parsed": "GRN1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ193896.1",
+   "isolate_group": "Kocuria rhizophila|U3CS",
+   "label": "Kocuria rhizophila",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "064977ce0116fb26c417afec727a5c81",
+   "strain_parsed": "U3CS",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ554978.1",
+   "isolate_group": "Kocuria rhizophila|SR1",
+   "label": "Kocuria rhizophila",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49b977166abd4797c9e5727d0dab55d2",
+   "strain_parsed": "SR1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PZ059429.1",
+   "isolate_group": "Kocuria rhizophila|1",
+   "label": "Kocuria rhizophila",
+   "length": 1215,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1215,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "517f01d9b5a5bc5ce2ff00307ac9f64b",
+   "strain_parsed": "1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX963716.1",
+   "isolate_group": "Kocuria rhizophila|R6-1",
+   "label": "Kocuria rhizophila",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "34a5c53b8f5e756b80e395d70b22d276",
+   "strain_parsed": "R6-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX850956.1",
+   "isolate_group": "Kocuria rhizophila|A12",
+   "label": "Kocuria rhizophila",
+   "length": 1333,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1333,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb6005a1e38a75d3ded1dc48c0433253",
+   "strain_parsed": "A12",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX830348.1",
+   "isolate_group": "Kocuria rhizophila|PPME3",
+   "label": "Kocuria rhizophila",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "668883de8742c8b75042bbbf20778c72",
+   "strain_parsed": "PPME3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PP748400.1",
+   "isolate_group": "Kocuria rhizophila|SFI-C118",
+   "label": "Kocuria rhizophila",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5e3f95e344aae5c116bce63d19d8359",
+   "strain_parsed": "SFI-C118",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PP748364.1",
+   "isolate_group": "Kocuria rhizophila|SFI-C58",
+   "label": "Kocuria rhizophila",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "428a9f3e87d095172d92bed89249566b",
+   "strain_parsed": "SFI-C58",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX760591.1",
+   "isolate_group": "Kocuria rhizophila|SD-49",
+   "label": "Kocuria rhizophila",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c3ad2e9c1287d1e3201d14469d64cc3",
+   "strain_parsed": "SD-49",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX760565.1",
+   "isolate_group": "Kocuria rhizophila|ERUVET-S60",
+   "label": "Kocuria rhizophila",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1992a353779a3fba63dbc9cdda07ac40",
+   "strain_parsed": "ERUVET-S60",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PV760458.1",
+   "isolate_group": "Kocuria rhizophila|Lu_LT235_045",
+   "label": "Kocuria rhizophila",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "WY",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e533d9df189d83b2972d0fa42ecc262b",
+   "strain_parsed": "Lu_LT235_045",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX518703.1",
+   "isolate_group": "Kocuria rhizophila|SCSIO85059",
+   "label": "Kocuria rhizophila",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a03f68bb3fd81f346f5f9450b66d6eaf",
+   "strain_parsed": "SCSIO85059",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ573138.1",
+   "isolate_group": "Kocuria rhizophila|ED256",
+   "label": "Kocuria rhizophila",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c51f90d69c1d810b85d21900f3b2c09f",
+   "strain_parsed": "ED256",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX471259.1",
+   "isolate_group": "Kocuria rhizophila|GBP6_25A",
+   "label": "Kocuria rhizophila",
+   "length": 1240,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1240,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "507a4608017acad66884f186ce84f2e7",
+   "strain_parsed": "GBP6_25A",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX207288.1",
+   "isolate_group": "Kocuria rhizophila|C22",
+   "label": "Kocuria rhizophila",
+   "length": 1348,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1348,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "42f45e099711a9ebfd7420e02f4758a1",
+   "strain_parsed": "C22",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX149094.1",
+   "isolate_group": "Kocuria rhizophila|BMA236",
+   "label": "Kocuria rhizophila",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0b69f1d4eb62ed14e1ad93fea0c3589a",
+   "strain_parsed": "BMA236",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PX022683.1",
+   "isolate_group": "Kocuria rhizophila|ZMC73",
+   "label": "Kocuria rhizophila",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b6def42d5149fbde6b25c8045d59ceb",
+   "strain_parsed": "ZMC73",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PV954778.1",
+   "isolate_group": "Kocuria rhizophila|FSP120",
+   "label": "Kocuria rhizophila",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4861b4ca3c17760070f548c16e910c21",
+   "strain_parsed": "FSP120",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PV776666.1",
+   "isolate_group": "Kocuria rhizophila|J266-1",
+   "label": "Kocuria rhizophila",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "711db1a9df1d7a01755b76b4f2536129",
+   "strain_parsed": "J266-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PV575796.1",
+   "isolate_group": "Kocuria rhizophila|DKY-UYA3",
+   "label": "Kocuria rhizophila",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f339dba30519b57574f20a61a4b6964c",
+   "strain_parsed": "DKY-UYA3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PV162840.1",
+   "isolate_group": "Kocuria rhizophila|4MA09",
+   "label": "Kocuria rhizophila",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2aab850c4f35fc8e8de35514e5b510c2",
+   "strain_parsed": "4MA09",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ653553.1",
+   "isolate_group": "Kocuria rhizophila|HI-68",
+   "label": "Kocuria rhizophila",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20abf363c1c437cb2249495c5dde232a",
+   "strain_parsed": "HI-68",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ638363.1",
+   "isolate_group": "Kocuria rhizophila|MW4M-6",
+   "label": "Kocuria rhizophila",
+   "length": 1276,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1276,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6114725046cc004475b07bb9a13756a5",
+   "strain_parsed": "MW4M-6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ638362.1",
+   "isolate_group": "Kocuria rhizophila|HK3H-6",
+   "label": "Kocuria rhizophila",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9bac36f5044959d7dda63f07b562aa2",
+   "strain_parsed": "HK3H-6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ638361.1",
+   "isolate_group": "Kocuria rhizophila|HK3H-0",
+   "label": "Kocuria rhizophila",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8ae6181d9febb63b4bed7111b9e05bf",
+   "strain_parsed": "HK3H-0",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ638360.1",
+   "isolate_group": "Kocuria rhizophila|HK",
+   "label": "Kocuria rhizophila",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "944f8963d3185b1953bec39beeee319e",
+   "strain_parsed": "HK",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ638359.1",
+   "isolate_group": "Kocuria rhizophila|SW6H-6",
+   "label": "Kocuria rhizophila",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf4dc9484d458948421fc0a1381fb28e",
+   "strain_parsed": "SW6H-6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ432534.1",
+   "isolate_group": "Kocuria rhizophila|G",
+   "label": "Kocuria rhizophila",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed608e1c3b51356474a766e7a01d0ab8",
+   "strain_parsed": "G",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ417919.1",
+   "isolate_group": "Kocuria rhizophila|P5AGU2",
+   "label": "Kocuria rhizophila",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "645fc892280d9118381e57f868c7d2b8",
+   "strain_parsed": "P5AGU2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ417915.1",
+   "isolate_group": "Kocuria rhizophila|P1AGU3",
+   "label": "Kocuria rhizophila",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d98dda4e779fbeb168fd2cf94e6345bf",
+   "strain_parsed": "P1AGU3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ380178.1",
+   "isolate_group": "Kocuria rhizophila|fd3",
+   "label": "Kocuria rhizophila",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08f38409d4320a362ade2b8b716eeb7f",
+   "strain_parsed": "fd3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ216552.1",
+   "isolate_group": "Kocuria rhizophila|3CT2.11",
+   "label": "Kocuria rhizophila",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e7ada27cf9f2d62ccfef6642eb49fa8",
+   "strain_parsed": "3CT2.11",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PQ192162.1",
+   "isolate_group": "Kocuria rhizophila|1",
+   "label": "Kocuria rhizophila",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52a0f156c82bfde0806ed0e962f64814",
+   "strain_parsed": "1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PP938116.1",
+   "isolate_group": "Kocuria rhizophila|KJC496",
+   "label": "Kocuria rhizophila",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7183b11722d3f736dc1754e87739d23f",
+   "strain_parsed": "KJC496",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PP928341.1",
+   "isolate_group": "Kocuria rhizophila|DK186",
+   "label": "Kocuria rhizophila",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9000bf016333f9318a36bad695f892bc",
+   "strain_parsed": "DK186",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PP723421.1",
+   "isolate_group": "Kocuria rhizophila|JUb220",
+   "label": "Kocuria rhizophila",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b3dccfbca581b120551805ebee00a2b",
+   "strain_parsed": "JUb220",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PP526976.1",
+   "isolate_group": "Kocuria rhizophila|HJ-4",
+   "label": "Kocuria rhizophila",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f3e47fc1c40b6c48b4c852a68709a5c",
+   "strain_parsed": "HJ-4",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "PP087472.1",
+   "isolate_group": "Kocuria rhizophila|BB045",
+   "label": "Kocuria rhizophila",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1fee5d2ef7f6c819c56ee37f6645af10",
+   "strain_parsed": "BB045",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP852815.1",
+   "isolate_group": "Kocuria rhizophila|A3-6",
+   "label": "Kocuria rhizophila",
+   "length": 1300,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1300,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b16b82c41386e92160f85f7829afca70",
+   "strain_parsed": "A3-6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OR647580.1",
+   "isolate_group": "Kocuria rhizophila|DLS-2-10",
+   "label": "Kocuria rhizophila",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df70bc815bc8d78c18b30e666754d925",
+   "strain_parsed": "DLS-2-10",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OR448786.1",
+   "isolate_group": "Kocuria rhizophila|SP1",
+   "label": "Kocuria rhizophila",
+   "length": 1220,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1220,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7740b645d3d9c248877e3cdde9f34c3",
+   "strain_parsed": "SP1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OQ975912.1",
+   "isolate_group": "Kocuria rhizophila|K1-2",
+   "label": "Kocuria rhizophila",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9dc48aaf1e2649b5fbfce7115b65e854",
+   "strain_parsed": "K1-2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OR253229.1",
+   "isolate_group": "Kocuria rhizophila|PCU6",
+   "label": "Kocuria rhizophila",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d23690cdbe21665406043a1c35ec107",
+   "strain_parsed": "PCU6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OR243864.1",
+   "isolate_group": "Kocuria rhizophila|ZG13-74",
+   "label": "Kocuria rhizophila",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98ccf18df19854db18408793be7d438a",
+   "strain_parsed": "ZG13-74",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OR234373.1",
+   "isolate_group": "Kocuria rhizophila|H2",
+   "label": "Kocuria rhizophila",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20abf363c1c437cb2249495c5dde232a",
+   "strain_parsed": "H2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "LC767644.1",
+   "isolate_group": "Kocuria rhizophila|LC767644.1",
+   "label": "Kocuria rhizophila",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "49439b0b32d6ee1b69db155c71a6009e",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "OQ979274.1",
+   "isolate_group": "Kocuria rhizophila|Bel 1-5",
+   "label": "Kocuria rhizophila",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e72a1e4918eb735829de82a66c33aed7",
+   "strain_parsed": "Bel 1-5",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OQ979272.1",
+   "isolate_group": "Kocuria rhizophila|Bel 1-3",
+   "label": "Kocuria rhizophila",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a2f92f0864d51c824bce398bedbfbb5",
+   "strain_parsed": "Bel 1-3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OQ690703.1",
+   "isolate_group": "Kocuria rhizophila|microbio2",
+   "label": "Kocuria rhizophila",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "069e170da07eccbcd18c92466221e47b",
+   "strain_parsed": "microbio2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP108786.1",
+   "isolate_group": "Kocuria rhizophila|5-7-826-5r",
+   "label": "Kocuria rhizophila",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b56b2be8f91eee6128a3c60b4052456e",
+   "strain_parsed": "5-7-826-5r",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP108783.1",
+   "isolate_group": "Kocuria rhizophila|5-2-826-6r",
+   "label": "Kocuria rhizophila",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aecece1c4df2a3857878449b17134b1e",
+   "strain_parsed": "5-2-826-6r",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OQ223292.1",
+   "isolate_group": "Kocuria rhizophila|OQ223292.1",
+   "label": "Kocuria rhizophila",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3dc74b1640b72a293c543a10fb30c634",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "OQ220317.1",
+   "isolate_group": "Kocuria rhizophila|SBUZOORRK5",
+   "label": "Kocuria rhizophila",
+   "length": 1226,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1226,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2acd2cc8623db84ccdbc2cf8a9301110",
+   "strain_parsed": "SBUZOORRK5",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OQ071700.1",
+   "isolate_group": "Kocuria rhizophila|DU-Yell",
+   "label": "Kocuria rhizophila",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d261b9754aaf10925ec1bf63fff716b",
+   "strain_parsed": "DU-Yell",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP836556.1",
+   "isolate_group": "Kocuria rhizophila|SPTT8",
+   "label": "Kocuria rhizophila",
+   "length": 1224,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1224,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d4cfb064447cdd0ea565f02ce4fd1e7",
+   "strain_parsed": "SPTT8",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP696594.1",
+   "isolate_group": "Kocuria rhizophila|CG_2-1",
+   "label": "Kocuria rhizophila",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5be4cd36f0df5df4e3d7603a2ce9befe",
+   "strain_parsed": "CG_2-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP648229.1",
+   "isolate_group": "Kocuria rhizophila|WSB108",
+   "label": "Kocuria rhizophila",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d0ee1d55d1d818a0d6c557646969b4f",
+   "strain_parsed": "WSB108",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP425703.1",
+   "isolate_group": "Kocuria rhizophila|C60",
+   "label": "Kocuria rhizophila",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afc2eef4d0fac48ee941ef6ac4cec7be",
+   "strain_parsed": "C60",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP344298.1",
+   "isolate_group": "Kocuria rhizophila|W359",
+   "label": "Kocuria rhizophila",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b169ae8d9067b8d0ec9451ce00bdf3c1",
+   "strain_parsed": "W359",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP344211.1",
+   "isolate_group": "Kocuria rhizophila|W251",
+   "label": "Kocuria rhizophila",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b130e9b342ad32f8092ed461f87c250c",
+   "strain_parsed": "W251",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP343105.1",
+   "isolate_group": "Kocuria rhizophila|F289",
+   "label": "Kocuria rhizophila",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "750cb271eac07a37f6f8827da725bbcf",
+   "strain_parsed": "F289",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP263524.1",
+   "isolate_group": "Kocuria rhizophila|RERA400",
+   "label": "Kocuria rhizophila",
+   "length": 1242,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1242,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80715d0da02643b415126ac5d9f85a44",
+   "strain_parsed": "RERA400",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OP104184.1",
+   "isolate_group": "Kocuria rhizophila|EMJ52",
+   "label": "Kocuria rhizophila",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d488cb45c712809af869f845f0775fd",
+   "strain_parsed": "EMJ52",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OM585539.1",
+   "isolate_group": "Kocuria rhizophila|LSH32",
+   "label": "Kocuria rhizophila",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9422afca019d103b6c16d3673b597aea",
+   "strain_parsed": "LSH32",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OM585512.1",
+   "isolate_group": "Kocuria rhizophila|LAA5",
+   "label": "Kocuria rhizophila",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a57ba26c2b61891ccc463d3010e02508",
+   "strain_parsed": "LAA5",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OK090513.1",
+   "isolate_group": "Kocuria rhizophila|SC3",
+   "label": "Kocuria rhizophila",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d9bfdc5dd42e1593d10e73bddec547a",
+   "strain_parsed": "SC3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OM182836.1",
+   "isolate_group": "Kocuria rhizophila|KN8",
+   "label": "Kocuria rhizophila",
+   "length": 1211,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1211,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3721647c8ce1817ddeb567b100dda7bc",
+   "strain_parsed": "KN8",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OM743439.1",
+   "isolate_group": "Kocuria rhizophila|SMV476",
+   "label": "Kocuria rhizophila",
+   "length": 1301,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1301,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2820e56dc66cfc2ab1f32e21755a1baf",
+   "strain_parsed": "SMV476",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MW947584.2",
+   "isolate_group": "Kocuria rhizophila|TMU97910 clone Y1",
+   "label": "Kocuria rhizophila",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d2f1ac0e21af4de4c11613716352475",
+   "strain_parsed": "TMU97910 clone Y1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OK103773.1",
+   "isolate_group": "Kocuria rhizophila|LT-018",
+   "label": "Kocuria rhizophila",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c7a34b29481b90fe841cf5992241b38c",
+   "strain_parsed": "LT-018",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "OK018346.1",
+   "isolate_group": "Kocuria rhizophila|Fcl20",
+   "label": "Kocuria rhizophila",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b42fa0b39b6c15e41ea2e040ff90a019",
+   "strain_parsed": "Fcl20",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MZ914486.1",
+   "isolate_group": "Kocuria rhizophila|LBKURCC421",
+   "label": "Kocuria rhizophila",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "KMNRSWY",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "befcc2fadc801b12d12f47dc67e19e99",
+   "strain_parsed": "LBKURCC421",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MZ707893.1",
+   "isolate_group": "Kocuria rhizophila|SLB14",
+   "label": "Kocuria rhizophila",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b6bb1fe21f9e238a1a35278fdf2ce74",
+   "strain_parsed": "SLB14",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MZ595916.1",
+   "isolate_group": "Kocuria rhizophila|DWS_99",
+   "label": "Kocuria rhizophila",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "088d7d4439d0f04886d4c6f4d14ca28c",
+   "strain_parsed": "DWS_99",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MZ452112.1",
+   "isolate_group": "Kocuria rhizophila|3b127",
+   "label": "Kocuria rhizophila",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee9ccfeb79a8b9914573ad34d9b04a18",
+   "strain_parsed": "3b127",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MZ128818.1",
+   "isolate_group": "Kocuria rhizophila|CMP92",
+   "label": "Kocuria rhizophila",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb5e5aaac1f7d3b76016e480a45f7d43",
+   "strain_parsed": "CMP92",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MZ128817.1",
+   "isolate_group": "Kocuria rhizophila|CMP36",
+   "label": "Kocuria rhizophila",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56bdf683e9d9b4180cdff724832c9ec9",
+   "strain_parsed": "CMP36",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MW866690.1",
+   "isolate_group": "Kocuria rhizophila|20744",
+   "label": "Kocuria rhizophila",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "428a9f3e87d095172d92bed89249566b",
+   "strain_parsed": "20744",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MT320181.1",
+   "isolate_group": "Kocuria rhizophila|S-6-1",
+   "label": "Kocuria rhizophila",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce3cd3c5da91a5a1fc4e7cbf3e44204d",
+   "strain_parsed": "S-6-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MT320118.1",
+   "isolate_group": "Kocuria rhizophila|S-1-9",
+   "label": "Kocuria rhizophila",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7c4c146709302b9ea67263dff08a6e2",
+   "strain_parsed": "S-1-9",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK491106.1",
+   "isolate_group": "Kocuria rhizophila|BF262",
+   "label": "Kocuria rhizophila",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c2fa0ca0d692d7fc8085cebc4ca7b08",
+   "strain_parsed": "BF262",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MW711435.1",
+   "isolate_group": "Kocuria rhizophila|MAIDO-R10b-4",
+   "label": "Kocuria rhizophila",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f0dd7ba6ccdd0df08e07f9a4e79ce1c",
+   "strain_parsed": "MAIDO-R10b-4",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MW703143.1",
+   "isolate_group": "Kocuria rhizophila|MNA6",
+   "label": "Kocuria rhizophila",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06070a4352b93a1d5b31e56580329a17",
+   "strain_parsed": "MNA6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MW167080.1",
+   "isolate_group": "Kocuria rhizophila|4A-2G",
+   "label": "Kocuria rhizophila",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfef8a54c5b7590d485d4ffe3e84a8d4",
+   "strain_parsed": "4A-2G",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MT949639.1",
+   "isolate_group": "Kocuria rhizophila|HKG349",
+   "label": "Kocuria rhizophila",
+   "length": 1277,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1277,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bed42a11c49e92faed56d33326793612",
+   "strain_parsed": "HKG349",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MT789184.1",
+   "isolate_group": "Kocuria rhizophila|IN_1042",
+   "label": "Kocuria rhizophila",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "228aa3cd53ac21bac9151f59ab9023ae",
+   "strain_parsed": "IN_1042",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KM874398.1",
+   "isolate_group": "Kocuria rhizophila|NM2E10",
+   "label": "Kocuria rhizophila",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0b65a61b3de9434809f7eeb649093ce",
+   "strain_parsed": "NM2E10",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG062895.2",
+   "isolate_group": "Kocuria rhizophila|TRO18",
+   "label": "Kocuria rhizophila",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e94c76dd935ae7c21c5804437f950945",
+   "strain_parsed": "TRO18",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MT377849.1",
+   "isolate_group": "Kocuria rhizophila|NO4",
+   "label": "Kocuria rhizophila",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9d3c68741aec130e362f5113a8d0fad1",
+   "strain_parsed": "NO4",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH127603.1",
+   "isolate_group": "Kocuria rhizophila|EB172",
+   "label": "Kocuria rhizophila",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec64db26729d30d0e8894af42135343a",
+   "strain_parsed": "EB172",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MT071659.1",
+   "isolate_group": "Kocuria rhizophila|ZJH",
+   "label": "Kocuria rhizophila",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca1f76e5242ceed63a514907c1ec4e15",
+   "strain_parsed": "ZJH",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MN919646.1",
+   "isolate_group": "Kocuria rhizophila|S4DM",
+   "label": "Kocuria rhizophila",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92d77934af89f483c387cf70909daf0f",
+   "strain_parsed": "S4DM",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MN704426.1",
+   "isolate_group": "Kocuria rhizophila|EGI111",
+   "label": "Kocuria rhizophila",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "226efe810b2940c91551ecfdedfefa9e",
+   "strain_parsed": "EGI111",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MN704397.1",
+   "isolate_group": "Kocuria rhizophila|EGI23",
+   "label": "Kocuria rhizophila",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b8d7b1de857bf113e3878bd6cbaa64e8",
+   "strain_parsed": "EGI23",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK465368.1",
+   "isolate_group": "Kocuria rhizophila|27",
+   "label": "Kocuria rhizophila",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b69e488ed7e88f0099c104122cc2eea",
+   "strain_parsed": "27",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK465367.1",
+   "isolate_group": "Kocuria rhizophila|26",
+   "label": "Kocuria rhizophila",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fcced14bfae43bdcebf72ed562e9ef3",
+   "strain_parsed": "26",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK465366.1",
+   "isolate_group": "Kocuria rhizophila|25",
+   "label": "Kocuria rhizophila",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9e6c886f80872ce26e14dab5cb3e727",
+   "strain_parsed": "25",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK465365.1",
+   "isolate_group": "Kocuria rhizophila|24",
+   "label": "Kocuria rhizophila",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75e6f8fe25850326b78ac9494f716b57",
+   "strain_parsed": "24",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MN252079.1",
+   "isolate_group": "Kocuria rhizophila|A28",
+   "label": "Kocuria rhizophila",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89295913721b6d3a260c6801ea686e06",
+   "strain_parsed": "A28",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MN103913.1",
+   "isolate_group": "Kocuria rhizophila|IJ_2_C1",
+   "label": "Kocuria rhizophila",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "NS",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cf595e217879a77960c9b9d8438aec46",
+   "strain_parsed": "IJ_2_C1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH393513.1",
+   "isolate_group": "Kocuria rhizophila|FOP172D",
+   "label": "Kocuria rhizophila",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c67377285cc247ea8056364d8aaefcb",
+   "strain_parsed": "FOP172D",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK341734.1",
+   "isolate_group": "Kocuria rhizophila|CMCC(B)28001",
+   "label": "Kocuria rhizophila",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3662f48d9ecb66facd5107a8bf6c128",
+   "strain_parsed": "CMCC(B)28001",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MN062066.1",
+   "isolate_group": "Kocuria rhizophila|8d-S5",
+   "label": "Kocuria rhizophila",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2385a8bf73416c25c7ec4550727df722",
+   "strain_parsed": "8d-S5",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MN013884.1",
+   "isolate_group": "Kocuria rhizophila|Y1",
+   "label": "Kocuria rhizophila",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ccf0e958c20659491be9d487f44f30d",
+   "strain_parsed": "Y1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH972188.1",
+   "isolate_group": "Kocuria rhizophila|DP1TSA86",
+   "label": "Kocuria rhizophila",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "KMS",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "76f15e9c3a01b26c6e12dda28a848b4b",
+   "strain_parsed": "DP1TSA86",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "NR_026452.1",
+   "isolate_group": "Kocuria rhizophila|TA68",
+   "label": "Kocuria rhizophila",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "49439b0b32d6ee1b69db155c71a6009e",
+   "strain_parsed": "TA68",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK558966.1",
+   "isolate_group": "Kocuria rhizophila|RM18",
+   "label": "Kocuria rhizophila",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f9b6cd25a8fd08434ff0aaf549bde7c",
+   "strain_parsed": "RM18",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK558967.1",
+   "isolate_group": "Kocuria rhizophila|MT22",
+   "label": "Kocuria rhizophila",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f9b6cd25a8fd08434ff0aaf549bde7c",
+   "strain_parsed": "MT22",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK532018.1",
+   "isolate_group": "Kocuria rhizophila|RR18",
+   "label": "Kocuria rhizophila",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f9b6cd25a8fd08434ff0aaf549bde7c",
+   "strain_parsed": "RR18",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK474997.1",
+   "isolate_group": "Kocuria rhizophila|E24CS2",
+   "label": "Kocuria rhizophila",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f707ac707a4c05aaa25fc2ee1ab84199",
+   "strain_parsed": "E24CS2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK312487.1",
+   "isolate_group": "Kocuria rhizophila|SL4-6",
+   "label": "Kocuria rhizophila",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b790ad47c23b5026809fff7a040c39be",
+   "strain_parsed": "SL4-6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG920272.1",
+   "isolate_group": "Kocuria rhizophila|FS7",
+   "label": "Kocuria rhizophila",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b5cd3f5d4594787c0f51eb64624eafc",
+   "strain_parsed": "FS7",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG920266.1",
+   "isolate_group": "Kocuria rhizophila|FS1",
+   "label": "Kocuria rhizophila",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1a4917d75a2e1546e9cefcf228a3a93",
+   "strain_parsed": "FS1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK037458.1",
+   "isolate_group": "Kocuria rhizophila|TH122",
+   "label": "Kocuria rhizophila",
+   "length": 1235,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1235,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09367c9602b2a021963b99ace9a23c01",
+   "strain_parsed": "TH122",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MK005285.1",
+   "isolate_group": "Kocuria rhizophila|TH121",
+   "label": "Kocuria rhizophila",
+   "length": 1200,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1200,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f2af7fcbc1a2dde61f03cc9229cb467",
+   "strain_parsed": "TH121",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG780345.1",
+   "isolate_group": "Kocuria rhizophila|FEB3-08",
+   "label": "Kocuria rhizophila",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2478966d0bfad46c86a5e5465d79b7fa",
+   "strain_parsed": "FEB3-08",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH741273.1",
+   "isolate_group": "Kocuria rhizophila|AT14",
+   "label": "Kocuria rhizophila",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9dd3bbae926cb0bbdcba2acad0566071",
+   "strain_parsed": "AT14",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH715224.1",
+   "isolate_group": "Kocuria rhizophila|RW13",
+   "label": "Kocuria rhizophila",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f7938e136bd042309d81e18fc1bd90f",
+   "strain_parsed": "RW13",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH715218.1",
+   "isolate_group": "Kocuria rhizophila|RW6",
+   "label": "Kocuria rhizophila",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f3594df6a3261d3e730490c7cfc50f8",
+   "strain_parsed": "RW6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH715213.1",
+   "isolate_group": "Kocuria rhizophila|RW1",
+   "label": "Kocuria rhizophila",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c147f6bbafc644218af22a3287cd62aa",
+   "strain_parsed": "RW1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MF925210.1",
+   "isolate_group": "Kocuria rhizophila|LAEU9",
+   "label": "Kocuria rhizophila",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "963d1be7c084bc8f2e444a2d3344ee19",
+   "strain_parsed": "LAEU9",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH665978.1",
+   "isolate_group": "Kocuria rhizophila|FC1736",
+   "label": "Kocuria rhizophila",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a502af67c97ea43ce335f79e66615964",
+   "strain_parsed": "FC1736",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH493699.1",
+   "isolate_group": "Kocuria rhizophila|Ko2",
+   "label": "Kocuria rhizophila",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66723da04760205b59c609a24700f4cb",
+   "strain_parsed": "Ko2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG195150.1",
+   "isolate_group": "Kocuria rhizophila|MG195150.1",
+   "label": "Kocuria rhizophila",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f9930781b43ba262ce548fe0ecdd111f",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "KJ476722.1",
+   "isolate_group": "Kocuria rhizophila|DSM 11926",
+   "label": "Kocuria rhizophila",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e7d8524d5fccdbd9bde3b339808a733",
+   "strain_parsed": "DSM 11926",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG966294.1",
+   "isolate_group": "Kocuria rhizophila|PRG19",
+   "label": "Kocuria rhizophila",
+   "length": 1213,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1213,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e05400e713c48bbcc85cf79c99b4512d",
+   "strain_parsed": "PRG19",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MH005095.1",
+   "isolate_group": "Kocuria rhizophila|D2",
+   "label": "Kocuria rhizophila",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0749f84ef3467b5d86d73e51e2a1964",
+   "strain_parsed": "D2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KX418587.1",
+   "isolate_group": "Kocuria rhizophila|53209",
+   "label": "Kocuria rhizophila",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "362ad97feb714da0d664b5c3a73a413b",
+   "strain_parsed": "53209",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MF039698.1",
+   "isolate_group": "Kocuria rhizophila|AUMC B-196",
+   "label": "Kocuria rhizophila",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "68355f536d6231491b5588e4f814faa3",
+   "strain_parsed": "AUMC B-196",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG230529.1",
+   "isolate_group": "Kocuria rhizophila|28",
+   "label": "Kocuria rhizophila",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05709595a150167bde396fb974927f21",
+   "strain_parsed": "28",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG230493.1",
+   "isolate_group": "Kocuria rhizophila|p4-1",
+   "label": "Kocuria rhizophila",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9b4b483f9e0ade22c84c43eeeb84ee3",
+   "strain_parsed": "p4-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG230492.1",
+   "isolate_group": "Kocuria rhizophila|p5-2",
+   "label": "Kocuria rhizophila",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9f7bd55e94d85211a925613b0a245a3",
+   "strain_parsed": "p5-2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG230442.1",
+   "isolate_group": "Kocuria rhizophila|p5-1",
+   "label": "Kocuria rhizophila",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "RS",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0cfe101b42ea8da3989a59e61f1cd766",
+   "strain_parsed": "p5-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG230441.1",
+   "isolate_group": "Kocuria rhizophila|20-2",
+   "label": "Kocuria rhizophila",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "644267835ece6475ed67ba96431f50e5",
+   "strain_parsed": "20-2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG230434.1",
+   "isolate_group": "Kocuria rhizophila|p2-3",
+   "label": "Kocuria rhizophila",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fe506ae66863fa1694a8a76db7af70c5",
+   "strain_parsed": "p2-3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MG230324.1",
+   "isolate_group": "Kocuria rhizophila|PCM 2931",
+   "label": "Kocuria rhizophila",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "63e36432b6080ad6988c04fec546e40d",
+   "strain_parsed": "PCM 2931",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MF962607.1",
+   "isolate_group": "Kocuria rhizophila|39SBG",
+   "label": "Kocuria rhizophila",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac10003f25d9ee8b13acad3832bcd58c",
+   "strain_parsed": "39SBG",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "MF620068.1",
+   "isolate_group": "Kocuria rhizophila|TSS8",
+   "label": "Kocuria rhizophila",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cce7e6874a1a92c74874fa70e06a2802",
+   "strain_parsed": "TSS8",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "LC310915.1",
+   "isolate_group": "Kocuria rhizophila|LC310915.1",
+   "label": "Kocuria rhizophila",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "46e7b8604451abf1f314525b92a09c03",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "KY859854.1",
+   "isolate_group": "Kocuria rhizophila|SAGH-2",
+   "label": "Kocuria rhizophila",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92c585c7000b31f932709c0ea896b28b",
+   "strain_parsed": "SAGH-2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KY608144.1",
+   "isolate_group": "Kocuria rhizophila|PSTJ-99",
+   "label": "Kocuria rhizophila",
+   "length": 1316,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1316,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62ef16ac375f54d069a619eac2f462c0",
+   "strain_parsed": "PSTJ-99",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KX713131.1",
+   "isolate_group": "Kocuria rhizophila|26",
+   "label": "Kocuria rhizophila",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e98da8f0cfeec5db8027cbdf4edfb17",
+   "strain_parsed": "26",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KY522911.1",
+   "isolate_group": "Kocuria rhizophila|KD14/2014",
+   "label": "Kocuria rhizophila",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03d2e09757e09f438fd6e3c38c756dff",
+   "strain_parsed": "KD14/2014",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KY522908.1",
+   "isolate_group": "Kocuria rhizophila|KD13/2014",
+   "label": "Kocuria rhizophila",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec01e149a54b4ecb586d93f27aa4afb4",
+   "strain_parsed": "KD13/2014",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KX216398.1",
+   "isolate_group": "Kocuria rhizophila|A1",
+   "label": "Kocuria rhizophila",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdff2999ef53af394d7b64c0f52e4575",
+   "strain_parsed": "A1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KU922406.1",
+   "isolate_group": "Kocuria rhizophila|I49",
+   "label": "Kocuria rhizophila",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "082f495050ddfc2f2612a47f2e053218",
+   "strain_parsed": "I49",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KU922276.1",
+   "isolate_group": "Kocuria rhizophila|H85",
+   "label": "Kocuria rhizophila",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dac3e4a1765b454bc579fea9fe862c2",
+   "strain_parsed": "H85",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KU922140.1",
+   "isolate_group": "Kocuria rhizophila|D32",
+   "label": "Kocuria rhizophila",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "83e58b5a6a1c0d9f99e91cc8b24c0994",
+   "strain_parsed": "D32",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KU922135.1",
+   "isolate_group": "Kocuria rhizophila|G19",
+   "label": "Kocuria rhizophila",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e850e3b77f33100953dd526f95c0d1bb",
+   "strain_parsed": "G19",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KC429605.1",
+   "isolate_group": "Kocuria rhizophila|XFB-BG",
+   "label": "Kocuria rhizophila",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "84afb5645ee2322c284e1dd9e2a85d31",
+   "strain_parsed": "XFB-BG",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KC429601.1",
+   "isolate_group": "Kocuria rhizophila|XFB-AX",
+   "label": "Kocuria rhizophila",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ccc738a73d29f65c0ef34236f7be961",
+   "strain_parsed": "XFB-AX",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KX168134.1",
+   "isolate_group": "Kocuria rhizophila|SBSK-125",
+   "label": "Kocuria rhizophila",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b783b4c2e46f3e4e6fd7a54e66b75f82",
+   "strain_parsed": "SBSK-125",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KX658678.1",
+   "isolate_group": "Kocuria rhizophila|Amic_8",
+   "label": "Kocuria rhizophila",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd8f332675fdbd5edf1bc19a6e818833",
+   "strain_parsed": "Amic_8",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KX527663.1",
+   "isolate_group": "Kocuria rhizophila|sMM6",
+   "label": "Kocuria rhizophila",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8cce71fae12c55eb42d4e2f1da5509c7",
+   "strain_parsed": "sMM6",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KX082875.1",
+   "isolate_group": "Kocuria rhizophila|SL-08",
+   "label": "Kocuria rhizophila",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e99b0514a29ba5e8fbf05cde956eec2",
+   "strain_parsed": "SL-08",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KU184502.1",
+   "isolate_group": "Kocuria rhizophila|CDDS 15",
+   "label": "Kocuria rhizophila",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2e2cec2f9d97e6ceb4ec0038999dc8a2",
+   "strain_parsed": "CDDS 15",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KT805415.1",
+   "isolate_group": "Kocuria rhizophila|JGTA-S2",
+   "label": "Kocuria rhizophila",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "179eab81d98841eff6d9750f26201773",
+   "strain_parsed": "JGTA-S2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "HM022771.1",
+   "isolate_group": "Kocuria rhizophila|MB-CZ3",
+   "label": "Kocuria rhizophila",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "998ab75ffe0bfe67b1a95c53704f34d6",
+   "strain_parsed": "MB-CZ3",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KT387335.1",
+   "isolate_group": "Kocuria rhizophila|NT_92",
+   "label": "Kocuria rhizophila",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7d7d53163d2747c068cc098a0a9bf25",
+   "strain_parsed": "NT_92",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "FJ696630.1",
+   "isolate_group": "Kocuria rhizophila|S5",
+   "label": "Kocuria rhizophila",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01fd3cfac3503097b2001c4050149f0a",
+   "strain_parsed": "S5",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KU144697.1",
+   "isolate_group": "Kocuria rhizophila|CCB3F",
+   "label": "Kocuria rhizophila",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4f57df76cbe657776d5ca1a75d664edf",
+   "strain_parsed": "CCB3F",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KP868685.1",
+   "isolate_group": "Kocuria rhizophila|KP868685.1",
+   "label": "Kocuria rhizophila",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8794d5d049b6b3551a05e019292730d0",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "KP345930.1",
+   "isolate_group": "Kocuria rhizophila|3333",
+   "label": "Kocuria rhizophila",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bd51ab9e38ae0863949f523f2a4e9c7",
+   "strain_parsed": "3333",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KP345929.1",
+   "isolate_group": "Kocuria rhizophila|3330",
+   "label": "Kocuria rhizophila",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3428efae27cdf622a19db1567f91316",
+   "strain_parsed": "3330",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KP345924.1",
+   "isolate_group": "Kocuria rhizophila|3319",
+   "label": "Kocuria rhizophila",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "67fc9620c7368ee92b9cc011cfc33ac3",
+   "strain_parsed": "3319",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KP282774.1",
+   "isolate_group": "Kocuria rhizophila|ZJY-487",
+   "label": "Kocuria rhizophila",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a31b9d7ac51b6894b4f7efe2db0ebb49",
+   "strain_parsed": "ZJY-487",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KM978822.1",
+   "isolate_group": "Kocuria rhizophila|AHT-1",
+   "label": "Kocuria rhizophila",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73d8b141d826b559fd0205e66ebb5838",
+   "strain_parsed": "AHT-1",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KM522854.1",
+   "isolate_group": "Kocuria rhizophila|11Y",
+   "label": "Kocuria rhizophila",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2ea7b532834b076b910b37e2aa3c6ed",
+   "strain_parsed": "11Y",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KM577162.1",
+   "isolate_group": "Kocuria rhizophila|F2",
+   "label": "Kocuria rhizophila",
+   "length": 1534,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1534,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8edca1c602e7f527af81c98113ba1f1",
+   "strain_parsed": "F2",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KM460939.1",
+   "isolate_group": "Kocuria rhizophila|KM460939.1",
+   "label": "Kocuria rhizophila",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0b28351d1a506d8d2137f3fe619627d5",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "KM378581.1",
+   "isolate_group": "Kocuria rhizophila|BCX-32",
+   "label": "Kocuria rhizophila",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10800be8b2783c7620b3f5cd7ccc7068",
+   "strain_parsed": "BCX-32",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KM378570.1",
+   "isolate_group": "Kocuria rhizophila|BCX-8",
+   "label": "Kocuria rhizophila",
+   "length": 1395,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1395,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c26b2cad656d1450009e72ff04ea9dd",
+   "strain_parsed": "BCX-8",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KJ890561.1",
+   "isolate_group": "Kocuria rhizophila|EAGB08",
+   "label": "Kocuria rhizophila",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc08922b5742b2baf6fa71bbe3f92fca",
+   "strain_parsed": "EAGB08",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KC768808.1",
+   "isolate_group": "Kocuria rhizophila|DC2201",
+   "label": "Kocuria rhizophila",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1f638ebbb2e8ff896881846e03e41fa",
+   "strain_parsed": "DC2201",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KC967080.1",
+   "isolate_group": "Kocuria rhizophila|NA-76",
+   "label": "Kocuria rhizophila",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "962d3b47156bfcecb3cb4bda4d5beaea",
+   "strain_parsed": "NA-76",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "KC294233.1",
+   "isolate_group": "Kocuria rhizophila|YUAB-SO-40",
+   "label": "Kocuria rhizophila",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "781188b10a88b9af1bb83c47aa731b0b",
+   "strain_parsed": "YUAB-SO-40",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "JX435048.1",
+   "isolate_group": "Kocuria rhizophila|236-4A",
+   "label": "Kocuria rhizophila",
+   "length": 1355,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1355,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d5aced2b4c8646c17f3434120416fe3c",
+   "strain_parsed": "236-4A",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "AB274746.1",
+   "isolate_group": "Kocuria rhizophila|AB274746.1",
+   "label": "Kocuria rhizophila",
+   "length": 1222,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1222,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "96647c024e7107f11f230b9730d96680",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "EU554435.1",
+   "isolate_group": "Kocuria rhizophila|Ag09",
+   "label": "Kocuria rhizophila",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba41345e92c2496476e9033f26d2b298",
+   "strain_parsed": "Ag09",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "HM209733.1",
+   "isolate_group": "Kocuria rhizophila|GRM903a",
+   "label": "Kocuria rhizophila",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4791ce6a2bb4594c4df651ae72ab2c16",
+   "strain_parsed": "GRM903a",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "HQ908748.1",
+   "isolate_group": "Kocuria rhizophila|F71013",
+   "label": "Kocuria rhizophila",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea467624fc51eaf4889a936ce134cb58",
+   "strain_parsed": "F71013",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "HQ641339.1",
+   "isolate_group": "Kocuria rhizophila|BD310",
+   "label": "Kocuria rhizophila",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fca9bba0275caa913295891a2ea4cb5e",
+   "strain_parsed": "BD310",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "HM854258.1",
+   "isolate_group": "Kocuria rhizophila|KNA-32",
+   "label": "Kocuria rhizophila",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b01c174bcee59c5f10910cae86c92499",
+   "strain_parsed": "KNA-32",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "EU934094.1",
+   "isolate_group": "Kocuria rhizophila|ES_145con",
+   "label": "Kocuria rhizophila",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcb765f312d821e53ca7f192b6c99193",
+   "strain_parsed": "ES_145con",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "AY030341.1",
+   "isolate_group": "Kocuria rhizophila|KL-057",
+   "label": "Kocuria rhizophila",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "851c80712adfef63cfbaf7840d23fabd",
+   "strain_parsed": "KL-057",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "AY030315.1",
+   "isolate_group": "Kocuria rhizophila|JPL-9",
+   "label": "Kocuria rhizophila",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0dd5800fc83a04b57828d603d2e4a9b4",
+   "strain_parsed": "JPL-9",
+   "strand": "+",
+   "taxid": "72000"
+  },
+  {
+   "accession": "AF542072.1",
+   "isolate_group": "Kocuria rhizophila|AF542072.1",
+   "label": "Kocuria rhizophila",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f8cbb0356593c6ddb28a6239775f0d1e",
+   "strain_parsed": null,
+   "taxid": "72000"
+  },
+  {
+   "accession": "EU660422.1",
+   "isolate_group": "Kocuria rhizophila|ID4123",
+   "label": "Kocuria rhizophila",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "50ae52d0d4b35a5e2679e6d3b4c5597f",
+   "strain_parsed": "ID4123",
+   "strand": "+",
+   "taxid": "72000"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_72000.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "72000",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

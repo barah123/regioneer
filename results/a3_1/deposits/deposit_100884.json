@@ -1,0 +1,167 @@
+{
+ "habitats": "adult_gut",
+ "label": "Coprobacillus cateniformis",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Coprobacillus cateniformis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ223143.1",
+   "isolate_group": "Coprobacillus cateniformis|D5-N-0-69",
+   "label": "Coprobacillus cateniformis",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e7774261cd1e6020b90df2b4b77b672",
+   "strain_parsed": "D5-N-0-69",
+   "strand": "+",
+   "taxid": "100884"
+  },
+  {
+   "accession": "PQ223142.1",
+   "isolate_group": "Coprobacillus cateniformis|D5-N-0-15",
+   "label": "Coprobacillus cateniformis",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eca94800a22e5431144010c252efd510",
+   "strain_parsed": "D5-N-0-15",
+   "strand": "+",
+   "taxid": "100884"
+  },
+  {
+   "accession": "MT903169.1",
+   "isolate_group": "Coprobacillus cateniformis|AT_D16_41=95",
+   "label": "Coprobacillus cateniformis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "271a77378741089e650c7c140eb70efe",
+   "strain_parsed": "AT_D16_41=95",
+   "strand": "+",
+   "taxid": "100884"
+  },
+  {
+   "accession": "LC515567.1",
+   "isolate_group": "Coprobacillus cateniformis|LC515567.1",
+   "label": "Coprobacillus cateniformis",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4dcc294a4c3908ef022fc8cdacd3bf28",
+   "strain_parsed": null,
+   "taxid": "100884"
+  },
+  {
+   "accession": "NR_024733.1",
+   "isolate_group": "Coprobacillus cateniformis|NR_024733.1",
+   "label": "Coprobacillus cateniformis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "435842d6e3e43a21b95bda2e9fb08eee",
+   "strain_parsed": null,
+   "taxid": "100884"
+  },
+  {
+   "accession": "MG592703.1",
+   "isolate_group": "Coprobacillus cateniformis|ASD2413",
+   "label": "Coprobacillus cateniformis",
+   "length": 1267,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1267,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f3b9a1b2f774881d3edceef18d48f38f",
+   "strain_parsed": "ASD2413",
+   "strand": "+",
+   "taxid": "100884"
+  },
+  {
+   "accession": "GU811876.1",
+   "isolate_group": "Coprobacillus cateniformis|SWP04",
+   "label": "Coprobacillus cateniformis",
+   "length": 1293,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1293,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a8dd5976a6abe2500ec5e0cf095ad9d",
+   "strain_parsed": "SWP04",
+   "strand": "+",
+   "taxid": "100884"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_100884.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "100884",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

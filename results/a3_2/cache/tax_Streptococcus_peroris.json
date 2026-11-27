@@ -1,0 +1,101 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.191365
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Streptococcus peroris",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "68891"
+   ],
+   "term": "Streptococcus peroris"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Lactobacillales; Streptococcaceae; Streptococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Lactobacillales",
+    "rank": "order",
+    "taxid": "186826"
+   },
+   {
+    "name": "Streptococcaceae",
+    "rank": "family",
+    "taxid": "1300"
+   },
+   {
+    "name": "Streptococcus",
+    "rank": "genus",
+    "taxid": "1301"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Streptococcus peroris Kawamura et al. 1998",
+    "ATCC 700780",
+    "ATCC:700780",
+    "BCCM/LMG:18719",
+    "CCUG 39814",
+    "CCUG:39814",
+    "CIP 105950",
+    "CIP:105950",
+    "DSM 12493",
+    "DSM:12493",
+    "GTC 848",
+    "GTC:848",
+    "JCM 10158",
+    "JCM:10158",
+    "LMG 18719",
+    "LMG:18719",
+    "NCTC 13785",
+    "NCTC:13785",
+    "personal::O-66",
+    "strain O-66"
+   ]
+  },
+  "parent_taxid": "1301",
+  "rank": "species",
+  "scientific_name": "Streptococcus peroris",
+  "taxid": "68891"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "68891"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

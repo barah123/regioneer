@@ -1,0 +1,128 @@
+{
+ "habitats": "adult_gut",
+ "label": "Anaerotignum lactatifermentans",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Anaerotignum lactatifermentans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ222769.1",
+   "isolate_group": "Anaerotignum lactatifermentans|D17-N-0-9",
+   "label": "Anaerotignum lactatifermentans",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d063f767e703c65bd94ffd4dd98499a",
+   "strain_parsed": "D17-N-0-9",
+   "strand": "+",
+   "taxid": "160404"
+  },
+  {
+   "accession": "OK626606.1",
+   "isolate_group": "Anaerotignum lactatifermentans|G20",
+   "label": "Anaerotignum lactatifermentans",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c386a2973d89e362a8696de05532bfb",
+   "strain_parsed": "G20",
+   "strand": "+",
+   "taxid": "160404"
+  },
+  {
+   "accession": "MN055962.1",
+   "isolate_group": "Anaerotignum lactatifermentans|ClaCZ174",
+   "label": "Anaerotignum lactatifermentans",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96c463146b97feba3c0f132ce282f47b",
+   "strain_parsed": "ClaCZ174",
+   "strand": "+",
+   "taxid": "160404"
+  },
+  {
+   "accession": "NR_025651.1",
+   "isolate_group": "Anaerotignum lactatifermentans|G17",
+   "label": "Anaerotignum lactatifermentans",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "012ae01e82316d244275f262c374dc39",
+   "strain_parsed": "G17",
+   "strand": "+",
+   "taxid": "160404"
+  },
+  {
+   "accession": "AY033434.1",
+   "isolate_group": "Anaerotignum lactatifermentans|AY033434.1",
+   "label": "Anaerotignum lactatifermentans",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "012ae01e82316d244275f262c374dc39",
+   "strain_parsed": null,
+   "taxid": "160404"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_160404.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "160404",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

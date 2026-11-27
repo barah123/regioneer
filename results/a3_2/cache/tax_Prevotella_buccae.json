@@ -1,0 +1,150 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.148191
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Prevotella buccae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Prevotella buccae"
+  },
+  {
+   "count": 1,
+   "form": "datasets:exact",
+   "idlist": [
+    "28126"
+   ],
+   "reason": "",
+   "term": "Prevotella buccae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Prevotellaceae; Segatella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Prevotellaceae",
+    "rank": "family",
+    "taxid": "171552"
+   },
+   {
+    "name": "Segatella",
+    "rank": "genus",
+    "taxid": "2974251"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacteroides capillus\" Kornman and Holt 1981",
+    "\"Bacteroides pentosaceus\" Shah and Collins 1981",
+    "Bacteroides buccae Holdeman et al. 1982",
+    "Bacteroides capillus Kornman and Holt 1982",
+    "Bacteroides pentosaceus Shah and Collins 1982",
+    "ATCC 33574",
+    "ATCC 33690",
+    "ATCC-33690",
+    "ATCC33690",
+    "ATCC:33574",
+    "ATCC:33690",
+    "ATCC:33690",
+    "CCUG 15401",
+    "CCUG 15403",
+    "CCUG 15559",
+    "CCUG-15403",
+    "CCUG-15559",
+    "CCUG15403",
+    "CCUG15559",
+    "CCUG:15401",
+    "CCUG:15403",
+    "CCUG:15403",
+    "CCUG:15559",
+    "CCUG:15559",
+    "CIP 105106",
+    "CIP:105106",
+    "DSM 19025",
+    "DSM:19025",
+    "JCM 12245",
+    "JCM:12245",
+    "NCFB 2353",
+    "NCFB-2353",
+    "NCFB2353",
+    "NCFB:2353",
+    "NCFB:2353",
+    "VPI D3A-6",
+    "VPI-D3A-6",
+    "VPI:D3A-6",
+    "VPI:D3A-6",
+    "VPID3A-6",
+    "personal::938.11",
+    "personal::NP 333",
+    "strain 938.11",
+    "strain NP 333"
+   ],
+   "Synonym": [
+    "Bacteroides buccae",
+    "Bacteroides capillus",
+    "Bacteroides pentosaceus",
+    "Prevotella buccae (Holdeman et al. 1982) Shah and Collins 1990",
+    "Segatella buccae (Holdeman et al. 1982) Hitch et al. 2023"
+   ]
+  },
+  "parent_taxid": "2974251",
+  "rank": "species",
+  "scientific_name": "Segatella buccae",
+  "taxid": "28126"
+ },
+ "resolver": "datasets_v2_taxonomy_name",
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "28126"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,88 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.333722
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Holdemanella biformis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1735"
+   ],
+   "term": "Holdemanella biformis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Erysipelotrichaceae; Holdemanella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Erysipelotrichaceae",
+    "rank": "family",
+    "taxid": "128827"
+   },
+   {
+    "name": "Holdemanella",
+    "rank": "genus",
+    "taxid": "1573535"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacteroides biformis\" Eggerth 1935",
+    "\"Pseudobacterium biforme\" (Eggerth 1935) Krasil'nikov 1949",
+    "Holdemanella biformis (Eggerth 1935) De Maesschalck et al. 2014"
+   ],
+   "Synonym": [
+    "Bacteroides biformis",
+    "Pseudobacterium biforme"
+   ]
+  },
+  "parent_taxid": "1573535",
+  "rank": "species",
+  "scientific_name": "Holdemanella biformis",
+  "taxid": "1735"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1735"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

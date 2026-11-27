@@ -1,0 +1,66 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_031172035.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM3117203v1",
+   "biosample": "SAMN37098068",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_018291945.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1829194v1",
+   "biosample": "SAMN16451187",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_020091385.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2009138v1",
+   "biosample": "SAMN15547012",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_020091345.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2009134v1",
+   "biosample": "SAMN15546909",
+   "n_16s": 5,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Bacteroides salyersiae",
+ "metadata_file": "meta_291644.json",
+ "n_16s": 20,
+ "n_16s_passing_6_4": 20,
+ "n_assemblies_declared": 4,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 4,
+ "n_assemblies_ok": 4,
+ "ncbi_name": "Bacteroides salyersiae",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_291644.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "291644",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

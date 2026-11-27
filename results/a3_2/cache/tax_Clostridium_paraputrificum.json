@@ -1,0 +1,98 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "infant_gut",
+   0.132485
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Clostridium paraputrificum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "29363"
+   ],
+   "term": "Clostridium paraputrificum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Clostridiaceae; Clostridium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Clostridiaceae",
+    "rank": "family",
+    "taxid": "31979"
+   },
+   {
+    "name": "Clostridium",
+    "rank": "genus",
+    "taxid": "1485"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacillus diaphthirus\" Trevisan 1889",
+    "ATCC 25780",
+    "ATCC:25780",
+    "CCUG 32755",
+    "CCUG:32755",
+    "DSM 2630",
+    "DSM:2630",
+    "JCM 1293",
+    "JCM:1293",
+    "NCTC 11833",
+    "NCTC:11833",
+    "VPI 1584",
+    "VPI:1584"
+   ],
+   "Synonym": [
+    "Bacillus diaphthirus",
+    "Clostridium paraputrificum (Bienstock 1906) Snyder 1936 (Approved Lists 1980)"
+   ]
+  },
+  "parent_taxid": "1485",
+  "rank": "species",
+  "scientific_name": "Clostridium paraputrificum",
+  "taxid": "29363"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "29363"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

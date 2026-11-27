@@ -1,0 +1,38 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "division": "Bacteria",
+   "rank": "kingdom",
+   "scientific_name": "Bacillati",
+   "taxid": "1783272"
+  },
+  {
+   "division": "Bacteria",
+   "rank": "phylum",
+   "scientific_name": "Bacillota",
+   "taxid": "1239"
+  }
+ ],
+ "family": null,
+ "genus": "Firmicutes",
+ "n_prokaryotic_candidates": 2,
+ "note": "resolved to rank kingdom, not genus - no genus standing",
+ "order": null,
+ "phylum": null,
+ "rank": "kingdom",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Bacillati",
+ "superseded": {
+  "family": null,
+  "note": "resolved to rank kingdom, not genus",
+  "phylum": null,
+  "rank": "kingdom",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "1783272"
+ },
+ "taxid": "1783272"
+}

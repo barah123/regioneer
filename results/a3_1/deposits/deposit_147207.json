@@ -1,0 +1,348 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Collinsella intestinalis",
+ "n_declared": 16,
+ "n_failed_batches": 0,
+ "n_fetched": 16,
+ "n_listed": 16,
+ "n_pdb_excluded": 0,
+ "n_seq": 16,
+ "n_seq_passing_6_4_evaluated_dimensions": 15,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 15,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Collinsella intestinalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ225787.1",
+   "isolate_group": "Collinsella intestinalis|C1-N-0-10",
+   "label": "Collinsella intestinalis",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eebec816cdfbe87bd3e8e4c8f457622d",
+   "strain_parsed": "C1-N-0-10",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "MT902949.1",
+   "isolate_group": "Collinsella intestinalis|3_YF_D14_13",
+   "label": "Collinsella intestinalis",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d55aec0b03f0e05e747f0729add0ad06",
+   "strain_parsed": "3_YF_D14_13",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "NR_113165.1",
+   "isolate_group": "Collinsella intestinalis|JCM 10643",
+   "label": "Collinsella intestinalis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2a1aa5f76e56f7e52b089bf79b9dd54",
+   "strain_parsed": "JCM 10643",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "NR_027528.1",
+   "isolate_group": "Collinsella intestinalis|RCA56-68",
+   "label": "Collinsella intestinalis",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "440be1e29acb7744c5c56e276ca0feba",
+   "strain_parsed": "RCA56-68",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233385.1",
+   "isolate_group": "Collinsella intestinalis|D3-91",
+   "label": "Collinsella intestinalis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8ed9339afb79bf0dc9730317227eae9",
+   "strain_parsed": "D3-91",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233383.1",
+   "isolate_group": "Collinsella intestinalis|D3-70",
+   "label": "Collinsella intestinalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff2ad464b6caab734556a6dc58ab38b3",
+   "strain_parsed": "D3-70",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233380.1",
+   "isolate_group": "Collinsella intestinalis|D3-5",
+   "label": "Collinsella intestinalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff2ad464b6caab734556a6dc58ab38b3",
+   "strain_parsed": "D3-5",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233379.1",
+   "isolate_group": "Collinsella intestinalis|D3-44",
+   "label": "Collinsella intestinalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff2ad464b6caab734556a6dc58ab38b3",
+   "strain_parsed": "D3-44",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233378.1",
+   "isolate_group": "Collinsella intestinalis|D3-152",
+   "label": "Collinsella intestinalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1b67bb33948a52f937c792fd91cfd8e",
+   "strain_parsed": "D3-152",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233377.1",
+   "isolate_group": "Collinsella intestinalis|D3-150",
+   "label": "Collinsella intestinalis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8ed9339afb79bf0dc9730317227eae9",
+   "strain_parsed": "D3-150",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233376.1",
+   "isolate_group": "Collinsella intestinalis|D3-141",
+   "label": "Collinsella intestinalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff2ad464b6caab734556a6dc58ab38b3",
+   "strain_parsed": "D3-141",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233375.1",
+   "isolate_group": "Collinsella intestinalis|D3-140",
+   "label": "Collinsella intestinalis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f06f7e8f9ab17dcbabb4d1746a305af5",
+   "strain_parsed": "D3-140",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233374.1",
+   "isolate_group": "Collinsella intestinalis|D3-130",
+   "label": "Collinsella intestinalis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8ed9339afb79bf0dc9730317227eae9",
+   "strain_parsed": "D3-130",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233373.1",
+   "isolate_group": "Collinsella intestinalis|D3-123",
+   "label": "Collinsella intestinalis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8ed9339afb79bf0dc9730317227eae9",
+   "strain_parsed": "D3-123",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "KP233372.1",
+   "isolate_group": "Collinsella intestinalis|D3-11",
+   "label": "Collinsella intestinalis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff2ad464b6caab734556a6dc58ab38b3",
+   "strain_parsed": "D3-11",
+   "strand": "+",
+   "taxid": "147207"
+  },
+  {
+   "accession": "AB558489.1",
+   "isolate_group": "Collinsella intestinalis|AB558489.1",
+   "label": "Collinsella intestinalis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a2a1aa5f76e56f7e52b089bf79b9dd54",
+   "strain_parsed": null,
+   "taxid": "147207"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_147207.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "147207",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

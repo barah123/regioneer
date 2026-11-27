@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/opt/homebrew/Caskroom/miniconda/base/envs/glm-benchmark/bin/python:*)",
+      "Bash(Rscript:*)",
+      "Bash(R CMD:*)",
+      "Bash(curl -sL --max-time * https://eutils.ncbi.nlm.nih.gov/*)",
+      "Bash(curl -sL --max-time * https://www.homd.org/*)",
+      "Bash(cat:*)",
+      "Bash(head:*)",
+      "Bash(tail:*)",
+      "Bash(wc:*)",
+      "Bash(ls:*)",
+      "Bash(grep:*)",
+      "Bash(sed -n:*)",
+      "Bash(find:*)",
+      "Bash(diff:*)",
+      "Bash(sort:*)",
+      "Bash(cut:*)",
+      "Bash(awk:*)",
+      "Bash(du:*)",
+      "Bash(pgrep:*)",
+      "Bash(mkdir -p:*)"
+    ],
+    "deny": [
+      "Bash(*torch*)",
+      "Bash(*trust_remote_code*)",
+      "Bash(pip install torch*)",
+      "Bash(rm -rf:*)",
+      "Edit(DECISIONS.md)",
+      "Edit(FROZEN_RULES.md)",
+      "Write(DECISIONS.md)",
+      "Write(FROZEN_RULES.md)"
+    ]
+  }
+}

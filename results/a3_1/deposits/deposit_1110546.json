@@ -1,0 +1,145 @@
+{
+ "habitats": "oral",
+ "label": "Veillonella tobetsuensis",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Veillonella tobetsuensis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT903186.1",
+   "isolate_group": "Veillonella tobetsuensis|2-MRS-D20-DE-32",
+   "label": "Veillonella tobetsuensis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "48ec9cc8275e61fff27a7d7f2b865266",
+   "strain_parsed": "2-MRS-D20-DE-32",
+   "strand": "+",
+   "taxid": "1110546"
+  },
+  {
+   "accession": "NR_113570.1",
+   "isolate_group": "Veillonella tobetsuensis|JCM 17976",
+   "label": "Veillonella tobetsuensis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d24b2208030ec1bb08406566a338b780",
+   "strain_parsed": "JCM 17976",
+   "strand": "+",
+   "taxid": "1110546"
+  },
+  {
+   "accession": "AB679112.1",
+   "isolate_group": "Veillonella tobetsuensis|AB679112.1",
+   "label": "Veillonella tobetsuensis",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d16c3ba5dd2bbf8c05d811a5a44ba3a9",
+   "strain_parsed": null,
+   "taxid": "1110546"
+  },
+  {
+   "accession": "AB679111.1",
+   "isolate_group": "Veillonella tobetsuensis|AB679111.1",
+   "label": "Veillonella tobetsuensis",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ec3119b406815b475bb16dbacb10da0c",
+   "strain_parsed": null,
+   "taxid": "1110546"
+  },
+  {
+   "accession": "AB679110.1",
+   "isolate_group": "Veillonella tobetsuensis|AB679110.1",
+   "label": "Veillonella tobetsuensis",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "544aa212894ddbe86025c90338557004",
+   "strain_parsed": null,
+   "taxid": "1110546"
+  },
+  {
+   "accession": "AB679109.1",
+   "isolate_group": "Veillonella tobetsuensis|AB679109.1",
+   "label": "Veillonella tobetsuensis",
+   "length": 1520,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1520,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d24b2208030ec1bb08406566a338b780",
+   "strain_parsed": null,
+   "taxid": "1110546"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1110546.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1110546",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

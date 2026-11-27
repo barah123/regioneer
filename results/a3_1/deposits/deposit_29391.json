@@ -1,0 +1,367 @@
+{
+ "habitats": "oral;skin",
+ "label": "Gemella morbillorum",
+ "n_declared": 17,
+ "n_failed_batches": 0,
+ "n_fetched": 17,
+ "n_listed": 17,
+ "n_pdb_excluded": 0,
+ "n_seq": 17,
+ "n_seq_passing_6_4_evaluated_dimensions": 17,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 15,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Gemella morbillorum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR398762.1",
+   "isolate_group": "Gemella morbillorum|F37",
+   "label": "Gemella morbillorum",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ef55874566803a1e5c482ffa8070e4cf",
+   "strain_parsed": "F37",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MW578850.1",
+   "isolate_group": "Gemella morbillorum|KCOM 3715 (= JS579)",
+   "label": "Gemella morbillorum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "694e1cae3e4470423258bfdf0f7caa02",
+   "strain_parsed": "KCOM 3715 (= JS579)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MW527144.1",
+   "isolate_group": "Gemella morbillorum|KCOM 3532 (=JS444)",
+   "label": "Gemella morbillorum",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f84b9121eede095e5fc0db6d2d9ae3e3",
+   "strain_parsed": "KCOM 3532 (=JS444)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MW485742.1",
+   "isolate_group": "Gemella morbillorum|KCOM 3508 (=ChDC P020-Td3)",
+   "label": "Gemella morbillorum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "935c0e2aabaaba0a82eaab1ad090d431",
+   "strain_parsed": "KCOM 3508 (=ChDC P020-Td3)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MW365352.1",
+   "isolate_group": "Gemella morbillorum|KCOM 2695 (= ChDC KB33)",
+   "label": "Gemella morbillorum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "adb0f1cd1cbc2374b0f3f6c17d93d735",
+   "strain_parsed": "KCOM 2695 (= ChDC KB33)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MT505538.1",
+   "isolate_group": "Gemella morbillorum|KCOM 3366 (=ChDC P010-3)",
+   "label": "Gemella morbillorum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0507e9f52dc7e814fcb09c4e6a1537d",
+   "strain_parsed": "KCOM 3366 (=ChDC P010-3)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MT453904.1",
+   "isolate_group": "Gemella morbillorum|KCOM 2096 (= ChDC B725)",
+   "label": "Gemella morbillorum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6cded90255f43f3e7711bc9f49b93ab1",
+   "strain_parsed": "KCOM 2096 (= ChDC B725)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MT280198.1",
+   "isolate_group": "Gemella morbillorum|KCOM 3090 (=ChDC 60Pg2)",
+   "label": "Gemella morbillorum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae201430ca1cc2af6b6d2ee69c30e2f6",
+   "strain_parsed": "KCOM 3090 (=ChDC 60Pg2)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MT271933.1",
+   "isolate_group": "Gemella morbillorum|KCOM 1680 (= ChDC B409)",
+   "label": "Gemella morbillorum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "238f5f25a649b7884349efaea7a0bfb4",
+   "strain_parsed": "KCOM 1680 (= ChDC B409)",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "MT125884.1",
+   "isolate_group": "Gemella morbillorum|S20BTE003",
+   "label": "Gemella morbillorum",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c12a0555817e0c7db89cade4ab696719",
+   "strain_parsed": "S20BTE003",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "NR_025904.1",
+   "isolate_group": "Gemella morbillorum|2917B",
+   "label": "Gemella morbillorum",
+   "length": 1536,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1536,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5e81607a257cc64ca2c05d717404534",
+   "strain_parsed": "2917B",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "LC096237.1",
+   "isolate_group": "Gemella morbillorum|LC096237.1",
+   "label": "Gemella morbillorum",
+   "length": 1495,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1495,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ae39d147b0e20df6f50728071b3d1c31",
+   "strain_parsed": null,
+   "taxid": "29391"
+  },
+  {
+   "accession": "JQ726526.1",
+   "isolate_group": "Gemella morbillorum|XJ-RY-2",
+   "label": "Gemella morbillorum",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22662da308efee098e65425008f4b3e6",
+   "strain_parsed": "XJ-RY-2",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "JQ726525.1",
+   "isolate_group": "Gemella morbillorum|XJ-RY-1",
+   "label": "Gemella morbillorum",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc42a628a999c283ef52e3e3c120e5b3",
+   "strain_parsed": "XJ-RY-1",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "GU561406.1",
+   "isolate_group": "Gemella morbillorum|GHG3",
+   "label": "Gemella morbillorum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "faa79c4bbe384003d5f242a3305d24b5",
+   "strain_parsed": "GHG3",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "GU561405.1",
+   "isolate_group": "Gemella morbillorum|GEJ4",
+   "label": "Gemella morbillorum",
+   "length": 1299,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1299,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b1ef6a6800160dff516bd8f8a81fdad",
+   "strain_parsed": "GEJ4",
+   "strand": "+",
+   "taxid": "29391"
+  },
+  {
+   "accession": "L14327.1",
+   "isolate_group": "Gemella morbillorum|L14327.1",
+   "label": "Gemella morbillorum",
+   "length": 1536,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1536,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f5e81607a257cc64ca2c05d717404534",
+   "strain_parsed": null,
+   "taxid": "29391"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_29391.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "29391",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

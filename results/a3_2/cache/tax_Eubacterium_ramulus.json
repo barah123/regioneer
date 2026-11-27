@@ -1,0 +1,86 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.675904
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Eubacterium ramulus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "39490"
+   ],
+   "term": "Eubacterium ramulus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Eubacteriaceae; Eubacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Eubacteriaceae",
+    "rank": "family",
+    "taxid": "186806"
+   },
+   {
+    "name": "Eubacterium",
+    "rank": "genus",
+    "taxid": "1730"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Eubacterium ramulus Moore et al. 1976 (Approved Lists 1980)",
+    "ATCC 29099",
+    "ATCC:29099",
+    "DSM 3995",
+    "DSM:3995"
+   ]
+  },
+  "parent_taxid": "1730",
+  "rank": "species",
+  "scientific_name": "Eubacterium ramulus",
+  "taxid": "39490"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "39490"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

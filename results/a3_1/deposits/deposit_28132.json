@@ -1,0 +1,961 @@
+{
+ "habitats": "oral;skin",
+ "label": "Prevotella melaninogenica",
+ "n_declared": 47,
+ "n_failed_batches": 0,
+ "n_fetched": 47,
+ "n_listed": 47,
+ "n_pdb_excluded": 0,
+ "n_seq": 47,
+ "n_seq_passing_6_4_evaluated_dimensions": 35,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 39,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 8,
+ "ncbi_name": "Prevotella melaninogenica",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ845675.1",
+   "isolate_group": "Prevotella melaninogenica|107461",
+   "label": "Prevotella melaninogenica",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95d663cfaf21b3bdd281c660700dccb7",
+   "strain_parsed": "107461",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "PQ845655.1",
+   "isolate_group": "Prevotella melaninogenica|1042479",
+   "label": "Prevotella melaninogenica",
+   "length": 1568,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1568,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13bf0f2edb0b31c84529d40a0519ea2e",
+   "strain_parsed": "1042479",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294535.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1258-P5",
+   "label": "Prevotella melaninogenica",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "790d9d454384c311309fb1aca2895366",
+   "strain_parsed": "OMI1258-P5",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294534.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1347-C10",
+   "label": "Prevotella melaninogenica",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb2f57d54eb670713e9879d486cd370d",
+   "strain_parsed": "OMI1347-C10",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294533.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1280-C2",
+   "label": "Prevotella melaninogenica",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4759a9e9b8e53ec47220b79877161df6",
+   "strain_parsed": "OMI1280-C2",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294532.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1244-P16",
+   "label": "Prevotella melaninogenica",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6dd77a1b5286bb2ab64b5ab4db848d67",
+   "strain_parsed": "OMI1244-P16",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294531.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1248-P16",
+   "label": "Prevotella melaninogenica",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a21194f2ddb92cca59ed83995b586643",
+   "strain_parsed": "OMI1248-P16",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294530.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1342-C13",
+   "label": "Prevotella melaninogenica",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "218c24ea8fae410051991bdc750c45b2",
+   "strain_parsed": "OMI1342-C13",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294529.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1181-P1",
+   "label": "Prevotella melaninogenica",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "319a8df83c5a542e22c871acfda6c7e9",
+   "strain_parsed": "OMI1181-P1",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294528.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1328-C5",
+   "label": "Prevotella melaninogenica",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c9252f017bfc6ee0a412209b6f68b0e",
+   "strain_parsed": "OMI1328-C5",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294527.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1288-C3",
+   "label": "Prevotella melaninogenica",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "35ffbb6e1006deff882c2cb203ecf8c9",
+   "strain_parsed": "OMI1288-C3",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294526.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1330-P7",
+   "label": "Prevotella melaninogenica",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76eea94e403445038c76a5ffbaf46c69",
+   "strain_parsed": "OMI1330-P7",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294525.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1277-P9",
+   "label": "Prevotella melaninogenica",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "461a66e4765d6546109a6342c3b12489",
+   "strain_parsed": "OMI1277-P9",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "OR294524.1",
+   "isolate_group": "Prevotella melaninogenica|OMI1396-P6",
+   "label": "Prevotella melaninogenica",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "323e1f0521c2729edef9b420e20cba36",
+   "strain_parsed": "OMI1396-P6",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MW581841.1",
+   "isolate_group": "Prevotella melaninogenica|KCOM 3719 (= JS583)",
+   "label": "Prevotella melaninogenica",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1596c852a4249beefab4707666b8b577",
+   "strain_parsed": "KCOM 3719 (= JS583)",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MW527127.1",
+   "isolate_group": "Prevotella melaninogenica|KCOM 3525 (=JS437)",
+   "label": "Prevotella melaninogenica",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0527770de30ef713bf485b84ac6900a2",
+   "strain_parsed": "KCOM 3525 (=JS437)",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MW444994.1",
+   "isolate_group": "Prevotella melaninogenica|KCOM 3495 (=ChDC P018-STd2)",
+   "label": "Prevotella melaninogenica",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2af5baf91f2d9e1cbf7dfdb999114840",
+   "strain_parsed": "KCOM 3495 (=ChDC P018-STd2)",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MT807897.1",
+   "isolate_group": "Prevotella melaninogenica|135.1T",
+   "label": "Prevotella melaninogenica",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72504facef6ac817241b95a4aa280012",
+   "strain_parsed": "135.1T",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MT807841.1",
+   "isolate_group": "Prevotella melaninogenica|113.2T",
+   "label": "Prevotella melaninogenica",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72504facef6ac817241b95a4aa280012",
+   "strain_parsed": "113.2T",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MT795746.1",
+   "isolate_group": "Prevotella melaninogenica|KCOM 2677 (= ChDC KB11)",
+   "label": "Prevotella melaninogenica",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "879094152800109b300c62da710165fa",
+   "strain_parsed": "KCOM 2677 (= ChDC KB11)",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MT795744.1",
+   "isolate_group": "Prevotella melaninogenica|KCOM 2680 (= ChDC KB15)",
+   "label": "Prevotella melaninogenica",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9bd84d488b7855729665937c40a6bad",
+   "strain_parsed": "KCOM 2680 (= ChDC KB15)",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MT318596.1",
+   "isolate_group": "Prevotella melaninogenica|KCOM 3144 (=JS251)",
+   "label": "Prevotella melaninogenica",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17327ddda449c20385547d66b99869bf",
+   "strain_parsed": "KCOM 3144 (=JS251)",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MT318595.1",
+   "isolate_group": "Prevotella melaninogenica|KCOM 3143 (=JS250)",
+   "label": "Prevotella melaninogenica",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45df983cee1ef221908901ce1d55bac2",
+   "strain_parsed": "KCOM 3143 (=JS250)",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "MN270182.1",
+   "isolate_group": "Prevotella melaninogenica|HAP507",
+   "label": "Prevotella melaninogenica",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6defb520c44a064c66def9cb4ea0803d",
+   "strain_parsed": "HAP507",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "NR_113113.1",
+   "isolate_group": "Prevotella melaninogenica|JCM 6325",
+   "label": "Prevotella melaninogenica",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5df4095924c8568450843d115c6490e5",
+   "strain_parsed": "JCM 6325",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "NR_102895.1",
+   "isolate_group": "Prevotella melaninogenica|NR_102895.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1531,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1531,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5b0c78e4f1a6f7bbcedf4144ccfa9f29",
+   "strain_parsed": null,
+   "taxid": "28132"
+  },
+  {
+   "accession": "NR_042843.1",
+   "isolate_group": "Prevotella melaninogenica|NR_042843.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "feb75f35104456f5c5756fb156c61f91",
+   "strain_parsed": null,
+   "taxid": "28132"
+  },
+  {
+   "accession": "KU321258.1",
+   "isolate_group": "Prevotella melaninogenica|VTT E-052771",
+   "label": "Prevotella melaninogenica",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1df8469e8ac2ecefb883c31fad546e76",
+   "strain_parsed": "VTT E-052771",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "KF280298.1",
+   "isolate_group": "Prevotella melaninogenica|DNF00666",
+   "label": "Prevotella melaninogenica",
+   "length": 1286,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1286,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e2312dd403847637aa259db927f9a1e",
+   "strain_parsed": "DNF00666",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "AB686661.1",
+   "isolate_group": "Prevotella melaninogenica|AB686661.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bb2642775005ee7ec9113a0ef029ceee",
+   "strain_parsed": null,
+   "taxid": "28132"
+  },
+  {
+   "accession": "AB547694.1",
+   "isolate_group": "Prevotella melaninogenica|AB547694.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a0c65259b699b7a97532b064aa420656",
+   "strain_parsed": null,
+   "taxid": "28132"
+  },
+  {
+   "accession": "AB547693.1",
+   "isolate_group": "Prevotella melaninogenica|AB547693.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5df4095924c8568450843d115c6490e5",
+   "strain_parsed": null,
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867317.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ244",
+   "label": "Prevotella melaninogenica",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "424a860ef0d00100a8da6ca2f0d5c887",
+   "strain_parsed": "SEQ244",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867309.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ236",
+   "label": "Prevotella melaninogenica",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25842e01d66c1bcbbd3d67e3ca1ebc39",
+   "strain_parsed": "SEQ236",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867295.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ220",
+   "label": "Prevotella melaninogenica",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "WY",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "19f347c1a329602cc561d3294eef71eb",
+   "strain_parsed": "SEQ220",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867264.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ189",
+   "label": "Prevotella melaninogenica",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "429b61a31610495c8f9ec9f74f854516",
+   "strain_parsed": "SEQ189",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867258.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ182",
+   "label": "Prevotella melaninogenica",
+   "length": 1326,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1326,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb4f57378bf9f304b0ea5dfba5a1e493",
+   "strain_parsed": "SEQ182",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867247.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ117",
+   "label": "Prevotella melaninogenica",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8643824feee319c1fccaf82e107bb1f0",
+   "strain_parsed": "SEQ117",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867245.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ115",
+   "label": "Prevotella melaninogenica",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7e2eee331ad9760771dd796708e0d49",
+   "strain_parsed": "SEQ115",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JN867240.1",
+   "isolate_group": "Prevotella melaninogenica|SEQ074",
+   "label": "Prevotella melaninogenica",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "MRSWY",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8dbc1784d730c61fdb83ff5bd15f4751",
+   "strain_parsed": "SEQ074",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "JF803512.1",
+   "isolate_group": "Prevotella melaninogenica|C561",
+   "label": "Prevotella melaninogenica",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "67f5b5e1ae6784b674573d8ee069d305",
+   "strain_parsed": "C561",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "GU561347.1",
+   "isolate_group": "Prevotella melaninogenica|SG14",
+   "label": "Prevotella melaninogenica",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f99c342ef2f451e2645d3abb9d39c0e",
+   "strain_parsed": "SG14",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "GU561346.1",
+   "isolate_group": "Prevotella melaninogenica|H2_18",
+   "label": "Prevotella melaninogenica",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60241cef36ea80c78029719e22951a6c",
+   "strain_parsed": "H2_18",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "AY323525.1",
+   "isolate_group": "Prevotella melaninogenica|AY323525.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "feb75f35104456f5c5756fb156c61f91",
+   "strain_parsed": null,
+   "taxid": "28132"
+  },
+  {
+   "accession": "FJ792538.1",
+   "isolate_group": "Prevotella melaninogenica|ATCC 43982",
+   "label": "Prevotella melaninogenica",
+   "length": 1372,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1372,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a333d92b6220f8e25968e78ec8ad8a3",
+   "strain_parsed": "ATCC 43982",
+   "strand": "+",
+   "taxid": "28132"
+  },
+  {
+   "accession": "L16470.1",
+   "isolate_group": "Prevotella melaninogenica|L16470.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1d4648f6ede0d87a084edd08a873faa6",
+   "strain_parsed": null,
+   "taxid": "28132"
+  },
+  {
+   "accession": "L16469.1",
+   "isolate_group": "Prevotella melaninogenica|L16469.1",
+   "label": "Prevotella melaninogenica",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cc26d62633ba05f5578124870f375a1d",
+   "strain_parsed": null,
+   "taxid": "28132"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28132.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28132",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

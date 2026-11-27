@@ -1,0 +1,1143 @@
+{
+ "habitats": "oral",
+ "label": "Treponema denticola",
+ "n_declared": 57,
+ "n_failed_batches": 0,
+ "n_fetched": 57,
+ "n_listed": 57,
+ "n_pdb_excluded": 0,
+ "n_seq": 57,
+ "n_seq_passing_6_4_evaluated_dimensions": 56,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 31,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 26,
+ "ncbi_name": "Treponema denticola",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW474827.1",
+   "isolate_group": "Treponema denticola|KCOM 3500 (=ChDC P019-Td1)",
+   "label": "Treponema denticola",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9810c7fcc4d5416d5c4e020ea5cb0951",
+   "strain_parsed": "KCOM 3500 (=ChDC P019-Td1)",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "NR_113327.1",
+   "isolate_group": "Treponema denticola|JCM 8153",
+   "label": "Treponema denticola",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6bff9101baf746329257a3f497855c7",
+   "strain_parsed": "JCM 8153",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "NR_074582.1",
+   "isolate_group": "Treponema denticola|ATCC 35405",
+   "label": "Treponema denticola",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9fac91d2a42ea585b4ef2e2300203ea",
+   "strain_parsed": "ATCC 35405",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "NR_036899.1",
+   "isolate_group": "Treponema denticola|a",
+   "label": "Treponema denticola",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11393ec2352b2401c9313c7bd494d5e3",
+   "strain_parsed": "a",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KT192147.1",
+   "isolate_group": "Treponema denticola|OMZ 908",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cb0b3b10d4c9b069ba5ad69f77fdfea9",
+   "strain_parsed": "OMZ 908",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KT192146.1",
+   "isolate_group": "Treponema denticola|OMZ 898",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6285198415c9ef463d05fd0987483c57",
+   "strain_parsed": "OMZ 898",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KT192145.1",
+   "isolate_group": "Treponema denticola|OMZ 850",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6285198415c9ef463d05fd0987483c57",
+   "strain_parsed": "OMZ 850",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KT192144.1",
+   "isolate_group": "Treponema denticola|OMZ 849",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": "OMZ 849",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KT192143.1",
+   "isolate_group": "Treponema denticola|OMZ 845",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3bf9f4ca4aa111af71044b0a7ab988c",
+   "strain_parsed": "OMZ 845",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KT192142.1",
+   "isolate_group": "Treponema denticola|OMZ 823",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "408c1dca9b1b78a9346b06564d99dbf6",
+   "strain_parsed": "OMZ 823",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KP101529.1",
+   "isolate_group": "Treponema denticola|OMZ 910",
+   "label": "Treponema denticola",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b2550a15f7c0fda92652b0b0b207747",
+   "strain_parsed": "OMZ 910",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KP101528.1",
+   "isolate_group": "Treponema denticola|OMZ 905",
+   "label": "Treponema denticola",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2a2bcd8c0ce6dad8da527ca243d0d3d",
+   "strain_parsed": "OMZ 905",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KP101527.1",
+   "isolate_group": "Treponema denticola|OMZ 854",
+   "label": "Treponema denticola",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d82079b6a1cf41436d05cabc44e8a1f",
+   "strain_parsed": "OMZ 854",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "LC037215.1",
+   "isolate_group": "Treponema denticola|LC037215.1",
+   "label": "Treponema denticola",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c6bff9101baf746329257a3f497855c7",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "KM462185.1",
+   "isolate_group": "Treponema denticola|KM462185.1",
+   "label": "Treponema denticola",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cb45254c4e63fd220d26c5860d0753ab",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "KM462181.1",
+   "isolate_group": "Treponema denticola|KM462181.1",
+   "label": "Treponema denticola",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "54f77b01a8c40ab61c4e5ee75b45f606",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "KM462165.1",
+   "isolate_group": "Treponema denticola|KM462165.1",
+   "label": "Treponema denticola",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "515ab26ef74436911e380038892d2956",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "LC007112.1",
+   "isolate_group": "Treponema denticola|LC007112.1",
+   "label": "Treponema denticola",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c6bff9101baf746329257a3f497855c7",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "AB910736.1",
+   "isolate_group": "Treponema denticola|AB910736.1",
+   "label": "Treponema denticola",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "587f40f0b5671c4295bd1e852b608ae7",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "KC415235.1",
+   "isolate_group": "Treponema denticola|OMZ853-1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee97d87c6691c43052551dcc381dcee1",
+   "strain_parsed": "OMZ853-1",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KC415234.1",
+   "isolate_group": "Treponema denticola|OMZ852-1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae181abbdc75c035b3fd5f83e29c5976",
+   "strain_parsed": "OMZ852-1",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KC415233.1",
+   "isolate_group": "Treponema denticola|NY553-1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae181abbdc75c035b3fd5f83e29c5976",
+   "strain_parsed": "NY553-1",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "KC415232.1",
+   "isolate_group": "Treponema denticola|NY531-1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": "NY531-1",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700268.1",
+   "isolate_group": "Treponema denticola|GM1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3bf9f4ca4aa111af71044b0a7ab988c",
+   "strain_parsed": "GM1",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700267.1",
+   "isolate_group": "Treponema denticola|OKA3",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36770338a78147443ac0d00e95125d9f",
+   "strain_parsed": "OKA3",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700266.1",
+   "isolate_group": "Treponema denticola|S2",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "345fad623a60b55c235cc35444652895",
+   "strain_parsed": "S2",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700265.1",
+   "isolate_group": "Treponema denticola|ST10",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": "ST10",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700264.1",
+   "isolate_group": "Treponema denticola|OT2B",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": "OT2B",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700263.1",
+   "isolate_group": "Treponema denticola|JF700263.1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "4eb9d7092c92ac36226e35f914dd0eb9",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700262.1",
+   "isolate_group": "Treponema denticola|NY545",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": "NY545",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700261.1",
+   "isolate_group": "Treponema denticola|NY535",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "40a7ef3106eacb66ed5ebdd1e5bafd98",
+   "strain_parsed": "NY535",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700260.1",
+   "isolate_group": "Treponema denticola|MS25",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": "MS25",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700259.1",
+   "isolate_group": "Treponema denticola|CD1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": "CD1",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700258.1",
+   "isolate_group": "Treponema denticola|ATCC 700768",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73f2a722877370983aaf7231322f0c06",
+   "strain_parsed": "ATCC 700768",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700257.1",
+   "isolate_group": "Treponema denticola|ATCC 700771",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c54e75cd1d6e5d4c5a717260f1a63e5d",
+   "strain_parsed": "ATCC 700771",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "JF700256.1",
+   "isolate_group": "Treponema denticola|JF700256.1",
+   "label": "Treponema denticola",
+   "length": 1497,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1497,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3384d77c444f98dc6b4335d8e203a802",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "AB621358.1",
+   "isolate_group": "Treponema denticola|AB621358.1",
+   "label": "Treponema denticola",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c6bff9101baf746329257a3f497855c7",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "JN713362.1",
+   "isolate_group": "Treponema denticola|JN713362.1",
+   "label": "Treponema denticola",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "54e35d2993578523fa2eb0023b29b23f",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "JN713361.1",
+   "isolate_group": "Treponema denticola|JN713361.1",
+   "label": "Treponema denticola",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0634bdb7e3ac23347c09798712988d9d",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU470911.1",
+   "isolate_group": "Treponema denticola|F0402",
+   "label": "Treponema denticola",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f03c92ee6f87b06594156a69026f2788",
+   "strain_parsed": "F0402",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "AF139204.1",
+   "isolate_group": "Treponema denticola|ATCC35404",
+   "label": "Treponema denticola",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f461018126bab2dc75bbbde9e7fe5101",
+   "strain_parsed": "ATCC35404",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416640.1",
+   "isolate_group": "Treponema denticola|GU416640.1",
+   "label": "Treponema denticola",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a90c7dabaab7341a64e46e2384930eb4",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416613.1",
+   "isolate_group": "Treponema denticola|GU416613.1",
+   "label": "Treponema denticola",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bf4ac5dd090662488b545dd994fa0082",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416612.1",
+   "isolate_group": "Treponema denticola|GU416612.1",
+   "label": "Treponema denticola",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8becc71d69c84cdc9ae345822caf4ea6",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416611.1",
+   "isolate_group": "Treponema denticola|GU416611.1",
+   "label": "Treponema denticola",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9bf0a20fba51ba03441df3f21798fa25",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416610.1",
+   "isolate_group": "Treponema denticola|GU416610.1",
+   "label": "Treponema denticola",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5380bddda6fc5cdb014d21adc157eb4d",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416600.1",
+   "isolate_group": "Treponema denticola|GU416600.1",
+   "label": "Treponema denticola",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ef3de38a03f7781a1b4e281e22f5d7fc",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416572.1",
+   "isolate_group": "Treponema denticola|GU416572.1",
+   "label": "Treponema denticola",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f64cd437854af7ec5d9924247c285475",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416571.1",
+   "isolate_group": "Treponema denticola|GU416571.1",
+   "label": "Treponema denticola",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "387fa352a0b32b8a5cbe22abb03a5e55",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416570.1",
+   "isolate_group": "Treponema denticola|GU416570.1",
+   "label": "Treponema denticola",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6eb41b31ff95d352cef5868876a495b1",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416569.1",
+   "isolate_group": "Treponema denticola|GU416569.1",
+   "label": "Treponema denticola",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "45b7eb82122ab0555a6038d90c2624cf",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416568.1",
+   "isolate_group": "Treponema denticola|GU416568.1",
+   "label": "Treponema denticola",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fea3e834adb464730249a875112963e3",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "GU416567.1",
+   "isolate_group": "Treponema denticola|GU416567.1",
+   "label": "Treponema denticola",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "786504356e1e24661a6d4ccd7ffc7acb",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "AF139203.1",
+   "isolate_group": "Treponema denticola|ATCC35405",
+   "label": "Treponema denticola",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "11393ec2352b2401c9313c7bd494d5e3",
+   "strain_parsed": "ATCC35405",
+   "strand": "+",
+   "taxid": "158"
+  },
+  {
+   "accession": "M71236.1",
+   "isolate_group": "Treponema denticola|M71236.1",
+   "label": "Treponema denticola",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "72564a966caf12a79e117f7651fc4500",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "AY119692.1",
+   "isolate_group": "Treponema denticola|AY119692.1",
+   "label": "Treponema denticola",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "281932589d2ab9afad962a29edaa206b",
+   "strain_parsed": null,
+   "taxid": "158"
+  },
+  {
+   "accession": "D85438.1",
+   "isolate_group": "Treponema denticola|D85438.1",
+   "label": "Treponema denticola",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a516861e96b050c46e4b0e66b33a85ba",
+   "strain_parsed": null,
+   "taxid": "158"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_158.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "158",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

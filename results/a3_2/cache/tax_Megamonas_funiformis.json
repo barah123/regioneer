@@ -1,0 +1,104 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.114347
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Megamonas funiformis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "437897"
+   ],
+   "term": "Megamonas funiformis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Selenomonadales; Selenomonadaceae; Megamonas",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Selenomonadales",
+    "rank": "order",
+    "taxid": "909929"
+   },
+   {
+    "name": "Selenomonadaceae",
+    "rank": "family",
+    "taxid": "1843491"
+   },
+   {
+    "name": "Megamonas",
+    "rank": "genus",
+    "taxid": "158846"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Megamonas sp. FM1025",
+    "Megamonas sp. Marseille-P3344"
+   ],
+   "Name": [
+    "Megamonas funiformis Sakon et al. 2008",
+    "Megamonas rupellensis Chevrot et al. 2008",
+    "CIP 109788",
+    "CIP:109788",
+    "DSM 19343",
+    "DSM 19944",
+    "DSM:19343",
+    "DSM:19944",
+    "JCM 14723",
+    "JCM:14723",
+    "YIT 11815",
+    "YIT:11815",
+    "personal::FM1025",
+    "strain FM1025",
+    "Megamonas massiliensis",
+    "Megamonas rupella"
+   ],
+   "Synonym": [
+    "Megamonas rupellensis"
+   ]
+  },
+  "parent_taxid": "158846",
+  "rank": "species",
+  "scientific_name": "Megamonas funiformis",
+  "taxid": "437897"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "437897"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

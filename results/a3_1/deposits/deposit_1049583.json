@@ -1,0 +1,729 @@
+{
+ "habitats": "skin",
+ "label": "Kocuria indica",
+ "n_declared": 35,
+ "n_failed_batches": 0,
+ "n_fetched": 35,
+ "n_listed": 35,
+ "n_pdb_excluded": 0,
+ "n_seq": 35,
+ "n_seq_passing_6_4_evaluated_dimensions": 30,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 35,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Kocuria marina subsp. indica",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ716281.1",
+   "isolate_group": "Kocuria indica|D331",
+   "label": "Kocuria indica",
+   "length": 1279,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1279,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31b4ade00d889231eaad845b50ffe244",
+   "strain_parsed": "D331",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PZ414214.1",
+   "isolate_group": "Kocuria indica|AOS1",
+   "label": "Kocuria indica",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d761731d99c800dcb536b645800c3bb4",
+   "strain_parsed": "AOS1",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PZ118551.1",
+   "isolate_group": "Kocuria indica|GYA-120",
+   "label": "Kocuria indica",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "KMRW",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f7faedd8e46641e084f0a69515f169af",
+   "strain_parsed": "GYA-120",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PX210438.1",
+   "isolate_group": "Kocuria indica|D331",
+   "label": "Kocuria indica",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "df467952e380f91897422b1d5ec7e31e",
+   "strain_parsed": "D331",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PV225211.1",
+   "isolate_group": "Kocuria indica|T4-423",
+   "label": "Kocuria indica",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8687bdabc6c6f435e29bee16d7369b6e",
+   "strain_parsed": "T4-423",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PV224744.1",
+   "isolate_group": "Kocuria indica|T32-36",
+   "label": "Kocuria indica",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0d4863916c8527dc4a8d1e046865965",
+   "strain_parsed": "T32-36",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PP446099.1",
+   "isolate_group": "Kocuria indica|PRA-1",
+   "label": "Kocuria indica",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cc5dcbda1ee832651f9cc271fde5981",
+   "strain_parsed": "PRA-1",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PP990796.1",
+   "isolate_group": "Kocuria indica|DKLBF6-11",
+   "label": "Kocuria indica",
+   "length": 1240,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1240,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c6be547165b6367854b0d60c577b8fb",
+   "strain_parsed": "DKLBF6-11",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PP843582.1",
+   "isolate_group": "Kocuria indica|CUAB-MAT",
+   "label": "Kocuria indica",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10a84823c370605509ed0263175d78db",
+   "strain_parsed": "CUAB-MAT",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PP809370.1",
+   "isolate_group": "Kocuria indica|VIT-SSR2",
+   "label": "Kocuria indica",
+   "length": 1255,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1255,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbfbac4cfe6320209ee87f7973bf6ece",
+   "strain_parsed": "VIT-SSR2",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "PP053192.1",
+   "isolate_group": "Kocuria indica|X6",
+   "label": "Kocuria indica",
+   "length": 1267,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1267,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "700aed6a4ee219b164aa9fa171511a0b",
+   "strain_parsed": "X6",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "OR352490.1",
+   "isolate_group": "Kocuria indica|CIFRI.KI.1",
+   "label": "Kocuria indica",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68b3ea22e75e564f1ed308364403cadd",
+   "strain_parsed": "CIFRI.KI.1",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "OQ825041.1",
+   "isolate_group": "Kocuria indica|ASS-8",
+   "label": "Kocuria indica",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20457d011ec28a1575af74bd5ac7550d",
+   "strain_parsed": "ASS-8",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "OQ981425.1",
+   "isolate_group": "Kocuria indica|ZG14-22",
+   "label": "Kocuria indica",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ba3a5cdc8a9d2a21a3e3ab48fab2204f",
+   "strain_parsed": "ZG14-22",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "OP935838.1",
+   "isolate_group": "Kocuria indica|CA15",
+   "label": "Kocuria indica",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd81137d81eecf4a87f007890d7ad17d",
+   "strain_parsed": "CA15",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "OP935837.1",
+   "isolate_group": "Kocuria indica|CA3B",
+   "label": "Kocuria indica",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78fcd27c2a381c2d899fd9bbadddd546",
+   "strain_parsed": "CA3B",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MW828120.1",
+   "isolate_group": "Kocuria indica|T335",
+   "label": "Kocuria indica",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ed941c9467ded8c0877c7621507f0e1",
+   "strain_parsed": "T335",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MW828099.1",
+   "isolate_group": "Kocuria indica|T314",
+   "label": "Kocuria indica",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce5f5854b3942a2c99aedc8155f28690",
+   "strain_parsed": "T314",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "OP107843.1",
+   "isolate_group": "Kocuria indica|WNAS98",
+   "label": "Kocuria indica",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a625bbbb6e55803ec6b9e99998c66f3",
+   "strain_parsed": "WNAS98",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MZ723459.1",
+   "isolate_group": "Kocuria indica|4104",
+   "label": "Kocuria indica",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "BKMRSWY",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f14304668e801ff4eb05a7f4a280cdc3",
+   "strain_parsed": "4104",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MN611310.1",
+   "isolate_group": "Kocuria indica|BT121",
+   "label": "Kocuria indica",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63c79567fd076bf70299aa583b950cc1",
+   "strain_parsed": "BT121",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT434343.1",
+   "isolate_group": "Kocuria indica|T1057",
+   "label": "Kocuria indica",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce5f5854b3942a2c99aedc8155f28690",
+   "strain_parsed": "T1057",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT225696.1",
+   "isolate_group": "Kocuria indica|1910ICU32",
+   "label": "Kocuria indica",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b7881634ff9a36d4e5662d75a9616e90",
+   "strain_parsed": "1910ICU32",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT225695.1",
+   "isolate_group": "Kocuria indica|1910ICU33",
+   "label": "Kocuria indica",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdb6502b9d59783ac1f30ae1450bbadb",
+   "strain_parsed": "1910ICU33",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT225694.1",
+   "isolate_group": "Kocuria indica|1910ICU133",
+   "label": "Kocuria indica",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "SW",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c196e9c6eefd9e66699bb1b9e4274218",
+   "strain_parsed": "1910ICU133",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT225693.1",
+   "isolate_group": "Kocuria indica|1910ICU331",
+   "label": "Kocuria indica",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "KMRW",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "283769457afbf86bd3c4aa05505a39a2",
+   "strain_parsed": "1910ICU331",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT214320.1",
+   "isolate_group": "Kocuria indica|NL54",
+   "label": "Kocuria indica",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b0b87ff1a40317267dc3e82ff3e3005",
+   "strain_parsed": "NL54",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT214302.1",
+   "isolate_group": "Kocuria indica|MS511",
+   "label": "Kocuria indica",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a65336b8e7cac720f70539d63f186dff",
+   "strain_parsed": "MS511",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MT214298.1",
+   "isolate_group": "Kocuria indica|MS51",
+   "label": "Kocuria indica",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "41695199edeb14682dcb88d795abdd23",
+   "strain_parsed": "MS51",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MN689807.1",
+   "isolate_group": "Kocuria indica|DP-K7",
+   "label": "Kocuria indica",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec5e85f3ea1f94fe8b7a305e9dba365e",
+   "strain_parsed": "DP-K7",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MN511772.1",
+   "isolate_group": "Kocuria indica|SJU27",
+   "label": "Kocuria indica",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea9f8699ef0fa63b72397682d1c03425",
+   "strain_parsed": "SJU27",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "NR_133767.1",
+   "isolate_group": "Kocuria indica|NIO-1021",
+   "label": "Kocuria indica",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66c7dead34f84373a7365d6310870c0a",
+   "strain_parsed": "NIO-1021",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "MK131327.1",
+   "isolate_group": "Kocuria indica|BT121",
+   "label": "Kocuria indica",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5c6b72503c0fcbdd27a4e1b9c11014f",
+   "strain_parsed": "BT121",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "KX168137.1",
+   "isolate_group": "Kocuria indica|SBSK-330",
+   "label": "Kocuria indica",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69433dd249779668a006bf25781f3bd4",
+   "strain_parsed": "SBSK-330",
+   "strand": "+",
+   "taxid": "1049583"
+  },
+  {
+   "accession": "HQ858010.2",
+   "isolate_group": "Kocuria indica|NIO-1021",
+   "label": "Kocuria indica",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66c7dead34f84373a7365d6310870c0a",
+   "strain_parsed": "NIO-1021",
+   "strand": "+",
+   "taxid": "1049583"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1049583.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1049583",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

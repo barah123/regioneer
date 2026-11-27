@@ -1,0 +1,266 @@
+{
+ "habitats": "oral",
+ "label": "[Eubacterium] yurii",
+ "n_declared": 12,
+ "n_failed_batches": 0,
+ "n_fetched": 12,
+ "n_listed": 12,
+ "n_pdb_excluded": 0,
+ "n_seq": 12,
+ "n_seq_passing_6_4_evaluated_dimensions": 10,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 9,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "[Eubacterium] yurii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW449614.1",
+   "isolate_group": "[Eubacterium] yurii|KCOM 2896 (= JS77)",
+   "label": "[Eubacterium] yurii",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "346af718b8ff2e9e82f1d25763e24de0",
+   "strain_parsed": "KCOM 2896 (= JS77)",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "MW449605.1",
+   "isolate_group": "[Eubacterium] yurii|KCOM 2891 (= JS72)",
+   "label": "[Eubacterium] yurii",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee5a300f11805847b20d9f7410a3e8d0",
+   "strain_parsed": "KCOM 2891 (= JS72)",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "MT534037.1",
+   "isolate_group": "[Eubacterium] yurii|KCOM 3430 (=JS398)",
+   "label": "[Eubacterium] yurii",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92083ec04cce444131ea94068a250e07",
+   "strain_parsed": "KCOM 3430 (=JS398)",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "MT472098.1",
+   "isolate_group": "[Eubacterium] yurii|KCOM 3310 (=JS373)",
+   "label": "[Eubacterium] yurii",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2ba6be48d211415fb9cf9f989a841da",
+   "strain_parsed": "KCOM 3310 (=JS373)",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "MT459227.1",
+   "isolate_group": "[Eubacterium] yurii|KCOM 3228 (=JS335)",
+   "label": "[Eubacterium] yurii",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "64fd87f0bc2e6b76ab21bb795e8531f3",
+   "strain_parsed": "KCOM 3228 (=JS335)",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "MT445016.1",
+   "isolate_group": "[Eubacterium] yurii|KCOM 2024 (= ChDC B108)",
+   "label": "[Eubacterium] yurii",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ed0d7fce0ec33d7550aaa7b681c2e94",
+   "strain_parsed": "KCOM 2024 (= ChDC B108)",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "NR_115260.1",
+   "isolate_group": "[Eubacterium] yurii|ATCC 43716",
+   "label": "[Eubacterium] yurii",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cd375e64a2293d3ac3e041e2320689c",
+   "strain_parsed": "ATCC 43716",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "NR_115259.1",
+   "isolate_group": "[Eubacterium] yurii|NR_115259.1",
+   "label": "[Eubacterium] yurii",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0546f2d010b94f87cc0d77e4ae9e8674",
+   "strain_parsed": null,
+   "taxid": "39498"
+  },
+  {
+   "accession": "NR_104843.1",
+   "isolate_group": "[Eubacterium] yurii|SM14",
+   "label": "[Eubacterium] yurii",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f2f64ab19f56aa24d68134aea42dd9f",
+   "strain_parsed": "SM14",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "AY533381.1",
+   "isolate_group": "[Eubacterium] yurii|AY533381.1",
+   "label": "[Eubacterium] yurii",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0546f2d010b94f87cc0d77e4ae9e8674",
+   "strain_parsed": null,
+   "taxid": "39498"
+  },
+  {
+   "accession": "GU269551.1",
+   "isolate_group": "[Eubacterium] yurii|SM14",
+   "label": "[Eubacterium] yurii",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f2f64ab19f56aa24d68134aea42dd9f",
+   "strain_parsed": "SM14",
+   "strand": "+",
+   "taxid": "39498"
+  },
+  {
+   "accession": "AY533382.1",
+   "isolate_group": "[Eubacterium] yurii|AY533382.1",
+   "label": "[Eubacterium] yurii",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3cd375e64a2293d3ac3e041e2320689c",
+   "strain_parsed": null,
+   "taxid": "39498"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_39498.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "39498",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

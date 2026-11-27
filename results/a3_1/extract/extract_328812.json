@@ -1,0 +1,77 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_020091425.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM2009142v1",
+   "biosample": "SAMN15547026",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_017873595.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM1787359v1",
+   "biosample": "SAMN16673178",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_988238815.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "RSZYD15081343_A",
+   "biosample": "SAMEA123410211",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_041119805.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM4111980v1",
+   "biosample": "SAMN42943616",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_042852775.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM4285277v1",
+   "biosample": "SAMD00758961",
+   "n_16s": 6,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Parabacteroides goldsteinii",
+ "metadata_file": "meta_328812.json",
+ "n_16s": 30,
+ "n_16s_passing_6_4": 30,
+ "n_assemblies_declared": 5,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 5,
+ "n_assemblies_ok": 5,
+ "ncbi_name": "Parabacteroides goldsteinii",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_328812.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "328812",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

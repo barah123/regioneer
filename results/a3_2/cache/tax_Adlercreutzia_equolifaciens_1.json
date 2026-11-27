@@ -1,0 +1,103 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.587308
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Adlercreutzia equolifaciens_1",
+ "matched_form": "sgb_suffix_stripped",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "Adlercreutzia equolifaciens_1"
+  },
+  {
+   "count": 1,
+   "form": "sgb_suffix_stripped",
+   "idlist": [
+    "446660"
+   ],
+   "term": "Adlercreutzia equolifaciens"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Actinomycetota; Coriobacteriia; Eggerthellales; Eggerthellaceae; Adlercreutzia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Actinomycetota",
+    "rank": "phylum",
+    "taxid": "201174"
+   },
+   {
+    "name": "Coriobacteriia",
+    "rank": "class",
+    "taxid": "84998"
+   },
+   {
+    "name": "Eggerthellales",
+    "rank": "order",
+    "taxid": "1643822"
+   },
+   {
+    "name": "Eggerthellaceae",
+    "rank": "family",
+    "taxid": "1643826"
+   },
+   {
+    "name": "Adlercreutzia",
+    "rank": "genus",
+    "taxid": "447020"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "equol-producing bacterium FJC-A10",
+    "equol-producing bacterium FJC-B20",
+    "equol-producing bacterium FJC-B9",
+    "equol-producing bacterium FJC-D53"
+   ],
+   "Name": [
+    "Adlercreutzia equolifaciens Maruo et al. 2008",
+    "CCUG 54925",
+    "CCUG:54925",
+    "DSM 19450",
+    "DSM:19450",
+    "JCM 14793",
+    "JCM:14793",
+    "personal::FJC-B9",
+    "strain FJC-B9",
+    "Adlercreutzia equolfaciens"
+   ]
+  },
+  "parent_taxid": "447020",
+  "rank": "species",
+  "scientific_name": "Adlercreutzia equolifaciens",
+  "taxid": "446660"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "446660"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

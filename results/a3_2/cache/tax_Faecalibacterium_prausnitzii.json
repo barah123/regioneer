@@ -1,0 +1,103 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.954874
+  ],
+  [
+   "infant_gut",
+   0.365519
+  ],
+  [
+   "skin",
+   0.117063
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Faecalibacterium prausnitzii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "853"
+   ],
+   "term": "Faecalibacterium prausnitzii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Faecalibacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Faecalibacterium",
+    "rank": "genus",
+    "taxid": "216851"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "butyrate-producing bacterium A2-165"
+   ],
+   "Name": [
+    "\"Bacillus mucosus anaerobius\" Prausnitz 1922",
+    "Faecalibacterium prausnitzii (Hauduroy et al. 1937) Duncan et al. 2002",
+    "ATCC 27768",
+    "ATCC:27768",
+    "NCIMB 13872",
+    "NCIMB:13872",
+    "Faecalibacterium parazitii"
+   ],
+   "Synonym": [
+    "Bacillus mucosus anaerobius",
+    "Fusobacterium prausnitzii (Hauduroy et al. 1937) Moore and Holdeman 1970 (Approved Lists 1980)"
+   ]
+  },
+  "parent_taxid": "216851",
+  "rank": "species",
+  "scientific_name": "Faecalibacterium prausnitzii",
+  "taxid": "853"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "853"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

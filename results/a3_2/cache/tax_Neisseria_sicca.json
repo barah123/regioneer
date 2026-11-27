@@ -1,0 +1,103 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.740957
+  ],
+  [
+   "skin",
+   0.259921
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Neisseria sicca",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "490"
+   ],
+   "term": "Neisseria sicca"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Neisseria",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Neisseria",
+    "rank": "genus",
+    "taxid": "482"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "ATCC 29256",
+    "ATCC:29256",
+    "BCCM/LMG:5290",
+    "CCUG 23929",
+    "CCUG 24959",
+    "CCUG:23929",
+    "CCUG:24959",
+    "CIP 103345",
+    "CIP:103345",
+    "DSM 17713",
+    "DSM:17713",
+    "LMG 5290",
+    "LMG:5290",
+    "NRL 30,016",
+    "NRL:30,016"
+   ],
+   "Synonym": [
+    "Neisseria sicca (von Lingelsheim 1908) Bergey et al. 1923 (Approved Lists 1980)"
+   ]
+  },
+  "parent_taxid": "482",
+  "rank": "species",
+  "scientific_name": "Neisseria sicca",
+  "taxid": "490"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "490"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.830349
+  ],
+  [
+   "infant_gut",
+   0.214072
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Ruthenibacterium lactatiformans",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1550024"
+   ],
+   "term": "Ruthenibacterium lactatiformans"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Ruthenibacterium",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Ruthenibacterium",
+    "rank": "genus",
+    "taxid": "1905344"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Ruminococcaceae bacterium 585-1",
+    "Ruminococcaceae bacterium 668"
+   ],
+   "Name": [
+    "Ruthenibacterium lactatiformans Shkoporov et al. 2016",
+    "DSM 100348",
+    "DSM:100348",
+    "VKM B-2901",
+    "VKM:B-2901",
+    "VKM:B:2901",
+    "personal::585-1",
+    "strain 585-1"
+   ]
+  },
+  "parent_taxid": "1905344",
+  "rank": "species",
+  "scientific_name": "Ruthenibacterium lactatiformans",
+  "taxid": "1550024"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1550024"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

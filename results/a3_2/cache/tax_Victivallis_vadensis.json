@@ -1,0 +1,94 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.149418
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Victivallis vadensis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "172901"
+   ],
+   "term": "Victivallis vadensis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; PVC group; Lentisphaerota; Lentisphaeria; Victivallales; Victivallaceae; Victivallis",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "PVC group",
+    "rank": "clade",
+    "taxid": "1783257"
+   },
+   {
+    "name": "Lentisphaerota",
+    "rank": "phylum",
+    "taxid": "256845"
+   },
+   {
+    "name": "Lentisphaeria",
+    "rank": "class",
+    "taxid": "1313211"
+   },
+   {
+    "name": "Victivallales",
+    "rank": "order",
+    "taxid": "278082"
+   },
+   {
+    "name": "Victivallaceae",
+    "rank": "family",
+    "taxid": "255528"
+   },
+   {
+    "name": "Victivallis",
+    "rank": "genus",
+    "taxid": "172900"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Victivallis vadensis Zoetendal et al. 2003",
+    "ATCC BAA-548",
+    "ATCC:BAA-548",
+    "ATCC:BAA:548",
+    "DSM 14823",
+    "DSM:14823",
+    "personal::Cello",
+    "strain Cello"
+   ]
+  },
+  "parent_taxid": "172900",
+  "rank": "species",
+  "scientific_name": "Victivallis vadensis",
+  "taxid": "172901"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "172901"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

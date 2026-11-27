@@ -1,0 +1,104 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.17241
+  ],
+  [
+   "oral",
+   0.815636
+  ],
+  [
+   "skin",
+   0.228175
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Gemella sanguinis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "84135"
+   ],
+   "term": "Gemella sanguinis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Bacilli; Caryophanales; Gemellaceae; Gemella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Bacilli",
+    "rank": "class",
+    "taxid": "91061"
+   },
+   {
+    "name": "Caryophanales",
+    "rank": "order",
+    "taxid": "1385"
+   },
+   {
+    "name": "Gemellaceae",
+    "rank": "family",
+    "taxid": "539738"
+   },
+   {
+    "name": "Gemella",
+    "rank": "genus",
+    "taxid": "1378"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Gemella sp. 2045-94"
+   ],
+   "Name": [
+    "Gemella sanguinis Collins et al. 1999",
+    "ATCC 700632",
+    "ATCC:700632",
+    "BCCM/LMG:18986",
+    "CCUG 37820",
+    "CCUG:37820",
+    "CIP 105929",
+    "CIP:105929",
+    "LMG 18986",
+    "LMG:18986",
+    "personal::2045-94",
+    "strain 2045-94"
+   ]
+  },
+  "parent_taxid": "1378",
+  "rank": "species",
+  "scientific_name": "Gemella sanguinis",
+  "taxid": "84135"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "84135"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,88 @@
+{
+ "habitats": "oral",
+ "label": "Mogibacterium pumilum",
+ "n_declared": 3,
+ "n_failed_batches": 0,
+ "n_fetched": 3,
+ "n_listed": 3,
+ "n_pdb_excluded": 0,
+ "n_seq": 3,
+ "n_seq_passing_6_4_evaluated_dimensions": 1,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Mogibacterium pumilum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MT807593.1",
+   "isolate_group": "Mogibacterium pumilum|18.2T",
+   "label": "Mogibacterium pumilum",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "KMNRSWY",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0821fd7b8d0f1abb2dfec3df2e41d70f",
+   "strain_parsed": "18.2T",
+   "strand": "+",
+   "taxid": "86332"
+  },
+  {
+   "accession": "NR_028608.1",
+   "isolate_group": "Mogibacterium pumilum|D2-18",
+   "label": "Mogibacterium pumilum",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "405e85303c9446c97bacb643e64fd4d6",
+   "strain_parsed": "D2-18",
+   "strand": "+",
+   "taxid": "86332"
+  },
+  {
+   "accession": "LC096232.1",
+   "isolate_group": "Mogibacterium pumilum|LC096232.1",
+   "label": "Mogibacterium pumilum",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1f4be784dae8c083fb087390fcb84be2",
+   "strain_parsed": null,
+   "taxid": "86332"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_86332.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "86332",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

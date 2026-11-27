@@ -1,0 +1,44 @@
+{
+ "assemblies": [
+  {
+   "accession": "GCF_004154955.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM415495v1",
+   "biosample": "SAMN03610663",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  },
+  {
+   "accession": "GCF_001454945.1",
+   "assembly_level": "Complete Genome",
+   "assembly_name": "ASM145494v1",
+   "biosample": "SAMN03072853",
+   "n_16s": 2,
+   "retrieval_date": "2026-11-25",
+   "source": "RefSeq",
+   "status": "ok",
+   "submission_date": null
+  }
+ ],
+ "assembly_level_filter": "complete_genome",
+ "habitats": "adult_gut",
+ "label": "Intestinimonas butyriciproducens",
+ "metadata_file": "meta_1297617.json",
+ "n_16s": 4,
+ "n_16s_passing_6_4": 4,
+ "n_assemblies_declared": 2,
+ "n_assemblies_failed": 0,
+ "n_assemblies_listed": 2,
+ "n_assemblies_ok": 2,
+ "ncbi_name": "Intestinimonas butyriciproducens",
+ "retrieved": "2026-11-25",
+ "route": "RefSeq annotated rRNA features, *_rna_from_genomic.fna.gz (D63)",
+ "sequence_file": "seq_1297617.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "taxid": "1297617",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

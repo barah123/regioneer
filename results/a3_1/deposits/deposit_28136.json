@@ -1,0 +1,167 @@
+{
+ "habitats": "oral",
+ "label": "Prevotella oulorum",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Segatella oulorum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW725255.1",
+   "isolate_group": "Prevotella oulorum|KCOM 3971 (=ChDC P041-Pg)",
+   "label": "Prevotella oulorum",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "32168986683c286567beb3ffcbc7b763",
+   "strain_parsed": "KCOM 3971 (=ChDC P041-Pg)",
+   "strand": "+",
+   "taxid": "28136"
+  },
+  {
+   "accession": "NR_113120.1",
+   "isolate_group": "Prevotella oulorum|JCM 14966",
+   "label": "Prevotella oulorum",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d349d8cead00429e1f178a20218b26ed",
+   "strain_parsed": "JCM 14966",
+   "strand": "+",
+   "taxid": "28136"
+  },
+  {
+   "accession": "NR_029147.1",
+   "isolate_group": "Prevotella oulorum|WPH 179",
+   "label": "Prevotella oulorum",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3a516291997d18d5f8a7b79f033661b3",
+   "strain_parsed": "WPH 179",
+   "strand": "+",
+   "taxid": "28136"
+  },
+  {
+   "accession": "AB547702.1",
+   "isolate_group": "Prevotella oulorum|AB547702.1",
+   "label": "Prevotella oulorum",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d349d8cead00429e1f178a20218b26ed",
+   "strain_parsed": null,
+   "taxid": "28136"
+  },
+  {
+   "accession": "GU470906.1",
+   "isolate_group": "Prevotella oulorum|F0390",
+   "label": "Prevotella oulorum",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c5e60e9146f0e897499ca38f28d0d56",
+   "strain_parsed": "F0390",
+   "strand": "+",
+   "taxid": "28136"
+  },
+  {
+   "accession": "L16472.2",
+   "isolate_group": "Prevotella oulorum|L16472.2",
+   "label": "Prevotella oulorum",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "eec01b82d26d2d5e5734715ff5a6eabb",
+   "strain_parsed": null,
+   "taxid": "28136"
+  },
+  {
+   "accession": "GQ422734.1",
+   "isolate_group": "Prevotella oulorum|C08KA",
+   "label": "Prevotella oulorum",
+   "length": 1505,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1505,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "951ab57687e126fdbe51b80cc8167757",
+   "strain_parsed": "C08KA",
+   "strand": "+",
+   "taxid": "28136"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28136.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28136",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

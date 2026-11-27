@@ -1,0 +1,406 @@
+{
+ "habitats": "oral",
+ "label": "Alloprevotella tannerae",
+ "n_declared": 19,
+ "n_failed_batches": 0,
+ "n_fetched": 19,
+ "n_listed": 19,
+ "n_pdb_excluded": 0,
+ "n_seq": 19,
+ "n_seq_passing_6_4_evaluated_dimensions": 17,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 16,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Alloprevotella tannerae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW647716.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3760 (= JS616)",
+   "label": "Alloprevotella tannerae",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "589925093f65becdd26b8a62b02f07e0",
+   "strain_parsed": "KCOM 3760 (= JS616)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MW581929.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3749 (= JS605)",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45796e4c1177aded5a143d0af76d0203",
+   "strain_parsed": "KCOM 3749 (= JS605)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MW578705.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3704 (= JS568)",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "580338603fe65faa17ebf15198ad13ae",
+   "strain_parsed": "KCOM 3704 (= JS568)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MW534696.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3558 (=JS464)",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a08324cc18dda0891e9d1b42dcc88b2",
+   "strain_parsed": "KCOM 3558 (=JS464)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MT453903.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3218 (=JS325)",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e90498e2b7f89835d3f8c52a4c9d29c",
+   "strain_parsed": "KCOM 3218 (=JS325)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MT436836.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3212 (=JS319)",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0db69809f834f08a0e3d83d78f59c971",
+   "strain_parsed": "KCOM 3212 (=JS319)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MT436834.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3211 (=JS318)",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "588900b48306632ff71e61adbad1050b",
+   "strain_parsed": "KCOM 3211 (=JS318)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MT323074.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3165 (=JS272)",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9647baaa8458dd6f7fb1dd06a0eca394",
+   "strain_parsed": "KCOM 3165 (=JS272)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "MT312859.1",
+   "isolate_group": "Alloprevotella tannerae|KCOM 3134 (=JS241)",
+   "label": "Alloprevotella tannerae",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "92a05b81f54878190c4b60c0e53d71ec",
+   "strain_parsed": "KCOM 3134 (=JS241)",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "NR_037088.1",
+   "isolate_group": "Alloprevotella tannerae|VPI N14B",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7ba3705da2c7ba6c6af108fc0d14bc46",
+   "strain_parsed": "VPI N14B",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "AB971822.1",
+   "isolate_group": "Alloprevotella tannerae|AB971822.1",
+   "label": "Alloprevotella tannerae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3e090ccd629c7fe2245e98d73b2b55e1",
+   "strain_parsed": null,
+   "taxid": "76122"
+  },
+  {
+   "accession": "GU561345.1",
+   "isolate_group": "Alloprevotella tannerae|GEJ16",
+   "label": "Alloprevotella tannerae",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7fdd96829b8fb9cb6e2d60c6d81e2195",
+   "strain_parsed": "GEJ16",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "GU413057.1",
+   "isolate_group": "Alloprevotella tannerae|GU413057.1",
+   "label": "Alloprevotella tannerae",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "518ec42e9c8b54aed2763b57695bb4f6",
+   "strain_parsed": null,
+   "taxid": "76122"
+  },
+  {
+   "accession": "GU413056.1",
+   "isolate_group": "Alloprevotella tannerae|GU413056.1",
+   "label": "Alloprevotella tannerae",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "33d1c7d68ff36a6490151c9fe3ddf58c",
+   "strain_parsed": null,
+   "taxid": "76122"
+  },
+  {
+   "accession": "AF183406.1",
+   "isolate_group": "Alloprevotella tannerae|93-1-2",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "69b4c0dbbe299a236eace4ae7020c4f2",
+   "strain_parsed": "93-1-2",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "AF183405.1",
+   "isolate_group": "Alloprevotella tannerae|89-9-1",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4d5c7c65ecf1178dd569cc0eb7a4bb1b",
+   "strain_parsed": "89-9-1",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "AF183404.1",
+   "isolate_group": "Alloprevotella tannerae|83-10-2",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "59372a2e924d19f6d701eb4b65f62a15",
+   "strain_parsed": "83-10-2",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "AF183403.1",
+   "isolate_group": "Alloprevotella tannerae|29-1",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a0a39610d2107c69ef403d840579a63",
+   "strain_parsed": "29-1",
+   "strand": "+",
+   "taxid": "76122"
+  },
+  {
+   "accession": "AF183402.1",
+   "isolate_group": "Alloprevotella tannerae|131-9-1",
+   "label": "Alloprevotella tannerae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "61ef9f70342251f73b317faf012e8946",
+   "strain_parsed": "131-9-1",
+   "strand": "+",
+   "taxid": "76122"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_76122.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "76122",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

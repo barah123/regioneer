@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.275843
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Anaerotruncus colihominis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "169435"
+   ],
+   "term": "Anaerotruncus colihominis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Anaerotruncus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Anaerotruncus",
+    "rank": "genus",
+    "taxid": "244127"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Ruminococcus sp. 14565"
+   ],
+   "Name": [
+    "Anaerotruncus colihominis Lawson et al. 2004",
+    "CCUG 45055",
+    "CCUG:45055",
+    "CIP 107754",
+    "CIP:107754",
+    "DSM 17241",
+    "DSM:17241",
+    "JCM 15631",
+    "JCM:15631",
+    "WAL 14565",
+    "WAL:14565"
+   ]
+  },
+  "parent_taxid": "244127",
+  "rank": "species",
+  "scientific_name": "Anaerotruncus colihominis",
+  "taxid": "169435"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "169435"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,102 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.423571
+  ]
+ ],
+ "hit_count": 1,
+ "label": "[Eubacterium] sulci",
+ "matched_form": "brackets_removed",
+ "queries": [
+  {
+   "count": 0,
+   "form": "exact",
+   "idlist": [],
+   "term": "[Eubacterium] sulci"
+  },
+  {
+   "count": 1,
+   "form": "brackets_removed",
+   "idlist": [
+    "143393"
+   ],
+   "term": "Eubacterium sulci"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Peptostreptococcales; Anaerovoracaceae; unclassified Anaerovoracaceae Incertae Sedis",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Peptostreptococcales",
+    "rank": "order",
+    "taxid": "3082720"
+   },
+   {
+    "name": "Anaerovoracaceae",
+    "rank": "family",
+    "taxid": "543314"
+   },
+   {
+    "name": "unclassified Anaerovoracaceae Incertae Sedis",
+    "rank": "no rank",
+    "taxid": "3106714"
+   }
+  ],
+  "other_names": {
+   "EquivalentName": [
+    "Fusibacterium sulci"
+   ],
+   "Name": [
+    "Eubacterium sulci (Cato et al. 1985) Jalava and Eerola 1999",
+    "Fusobacterium sulci Cato et al. 1985",
+    "ATCC 35585",
+    "ATCC:35585",
+    "CCUG 20560",
+    "CCUG:20560",
+    "VPI D45A-29A",
+    "Pareubacterium sulci T7745-1"
+   ],
+   "Synonym": [
+    "Eubacterium sulci",
+    "Fusobacterium sulci"
+   ]
+  },
+  "parent_taxid": "3106714",
+  "rank": "species",
+  "scientific_name": "[Eubacterium] sulci",
+  "taxid": "143393"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "143393"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

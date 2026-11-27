@@ -1,0 +1,804 @@
+{
+ "habitats": "oral;skin",
+ "label": "Rothia dentocariosa",
+ "n_declared": 39,
+ "n_failed_batches": 0,
+ "n_fetched": 39,
+ "n_listed": 39,
+ "n_pdb_excluded": 0,
+ "n_seq": 39,
+ "n_seq_passing_6_4_evaluated_dimensions": 34,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 34,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Rothia dentocariosa",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ292979.1",
+   "isolate_group": "Rothia dentocariosa|SRD 01",
+   "label": "Rothia dentocariosa",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06693c93b96459d2df916b392cfebc9a",
+   "strain_parsed": "SRD 01",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "PX420586.1",
+   "isolate_group": "Rothia dentocariosa|26357",
+   "label": "Rothia dentocariosa",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0946d5244a1973ece6f7066f4212d4f7",
+   "strain_parsed": "26357",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "PP326257.1",
+   "isolate_group": "Rothia dentocariosa|CEMTC_1689",
+   "label": "Rothia dentocariosa",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8b3aec6a3cedb6e5e4cb8aa76da2f77",
+   "strain_parsed": "CEMTC_1689",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MW566750.1",
+   "isolate_group": "Rothia dentocariosa|c3Ub_232_AE",
+   "label": "Rothia dentocariosa",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87cef8c951862290a59bed5e207f4f8d",
+   "strain_parsed": "c3Ub_232_AE",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MW581912.1",
+   "isolate_group": "Rothia dentocariosa|KCOM 3741 (=ChDC P028-Aa1)",
+   "label": "Rothia dentocariosa",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5933d46415fe5ff791bb532aca460a48",
+   "strain_parsed": "KCOM 3741 (=ChDC P028-Aa1)",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT807683.1",
+   "isolate_group": "Rothia dentocariosa|45.1T",
+   "label": "Rothia dentocariosa",
+   "length": 1365,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1365,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "efa3e7a306decbcd8bc4d037a4bb0372",
+   "strain_parsed": "45.1T",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT807334.1",
+   "isolate_group": "Rothia dentocariosa|362.2",
+   "label": "Rothia dentocariosa",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "94f435bcacb6c2fc00cdc870dfa31431",
+   "strain_parsed": "362.2",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT807333.1",
+   "isolate_group": "Rothia dentocariosa|362.1M",
+   "label": "Rothia dentocariosa",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d046516a71ee2280e3a63a924594a6c2",
+   "strain_parsed": "362.1M",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT807140.1",
+   "isolate_group": "Rothia dentocariosa|275.1AE",
+   "label": "Rothia dentocariosa",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18734fd59780a3afc10c8f4ea967438a",
+   "strain_parsed": "275.1AE",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT807139.1",
+   "isolate_group": "Rothia dentocariosa|275.1",
+   "label": "Rothia dentocariosa",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a76915ee31470d30893e4c58c5cfbfe1",
+   "strain_parsed": "275.1",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT512093.1",
+   "isolate_group": "Rothia dentocariosa|4981",
+   "label": "Rothia dentocariosa",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "20a6e6564b5c5522df17b32a7f66019a",
+   "strain_parsed": "4981",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT512088.1",
+   "isolate_group": "Rothia dentocariosa|4973",
+   "label": "Rothia dentocariosa",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9626e2d5e476bae5b9d30461424405f7",
+   "strain_parsed": "4973",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MT512083.1",
+   "isolate_group": "Rothia dentocariosa|4967",
+   "label": "Rothia dentocariosa",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a54db0c00ac69b47ad728f059e1ecd40",
+   "strain_parsed": "4967",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MG062916.2",
+   "isolate_group": "Rothia dentocariosa|TRO214",
+   "label": "Rothia dentocariosa",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2fa4c88b79b7e92115faa2992459b42",
+   "strain_parsed": "TRO214",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KF733727.1",
+   "isolate_group": "Rothia dentocariosa|ChDC B587",
+   "label": "Rothia dentocariosa",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8709dcbb7310f6a2427547768c064b8",
+   "strain_parsed": "ChDC B587",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KF733676.1",
+   "isolate_group": "Rothia dentocariosa|ChDC B350",
+   "label": "Rothia dentocariosa",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37a1a90b9266e8a38244a58314c3ae8e",
+   "strain_parsed": "ChDC B350",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MN832990.1",
+   "isolate_group": "Rothia dentocariosa|RECBT MDP2",
+   "label": "Rothia dentocariosa",
+   "length": 1261,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1261,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "907ec50ef97f2de4bdf7048d5cbcd8a8",
+   "strain_parsed": "RECBT MDP2",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MK841031.1",
+   "isolate_group": "Rothia dentocariosa|NRK60",
+   "label": "Rothia dentocariosa",
+   "length": 1273,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1273,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be1142632f3141906f010800dd0e1400",
+   "strain_parsed": "NRK60",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "NR_044712.2",
+   "isolate_group": "Rothia dentocariosa|NR_044712.2",
+   "label": "Rothia dentocariosa",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "09af0484cf7942e654f8b74aaecbf100",
+   "strain_parsed": null,
+   "taxid": "2047"
+  },
+  {
+   "accession": "NR_074568.1",
+   "isolate_group": "Rothia dentocariosa|NR_074568.1",
+   "label": "Rothia dentocariosa",
+   "length": 1515,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1515,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7a25e6779d4a76b6e7cbc39728af3e95",
+   "strain_parsed": null,
+   "taxid": "2047"
+  },
+  {
+   "accession": "MH930449.1",
+   "isolate_group": "Rothia dentocariosa|LPB0230",
+   "label": "Rothia dentocariosa",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5885edd326749d341ce598607719f1c",
+   "strain_parsed": "LPB0230",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "MG675044.1",
+   "isolate_group": "Rothia dentocariosa|BM10",
+   "label": "Rothia dentocariosa",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "97c0bd012b951dab9d0fd554c740c122",
+   "strain_parsed": "BM10",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KY425811.1",
+   "isolate_group": "Rothia dentocariosa|MA39",
+   "label": "Rothia dentocariosa",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73261eb0af85e2ee863733cd453bee63",
+   "strain_parsed": "MA39",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KF933781.1",
+   "isolate_group": "Rothia dentocariosa|ChDC B334",
+   "label": "Rothia dentocariosa",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63a29697793e4cbf7489c46745392f1e",
+   "strain_parsed": "ChDC B334",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KF933779.1",
+   "isolate_group": "Rothia dentocariosa|ChDC B308",
+   "label": "Rothia dentocariosa",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "23d82742a5d50ff26f55e5efcea45fa6",
+   "strain_parsed": "ChDC B308",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KM225760.1",
+   "isolate_group": "Rothia dentocariosa|S9",
+   "label": "Rothia dentocariosa",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ce641570fe9585fc3a9df366d63e0b59",
+   "strain_parsed": "S9",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KM225748.1",
+   "isolate_group": "Rothia dentocariosa|C1",
+   "label": "Rothia dentocariosa",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "336b384d68c9132c753d80a3d3024868",
+   "strain_parsed": "C1",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KM225746.1",
+   "isolate_group": "Rothia dentocariosa|B11",
+   "label": "Rothia dentocariosa",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ed6211358e55fdeb5792bfbba6bf171",
+   "strain_parsed": "B11",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "KM225736.1",
+   "isolate_group": "Rothia dentocariosa|A7",
+   "label": "Rothia dentocariosa",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "829e815604d7fa56b3723ddd11e18121",
+   "strain_parsed": "A7",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "M59055.2",
+   "isolate_group": "Rothia dentocariosa|M59055.2",
+   "label": "Rothia dentocariosa",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "09af0484cf7942e654f8b74aaecbf100",
+   "strain_parsed": null,
+   "taxid": "2047"
+  },
+  {
+   "accession": "KJ719247.1",
+   "isolate_group": "Rothia dentocariosa|BFMW1",
+   "label": "Rothia dentocariosa",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d9b24c9fa65f299dfe513c11ceac0fa",
+   "strain_parsed": "BFMW1",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "AB697164.1",
+   "isolate_group": "Rothia dentocariosa|AB697164.1",
+   "label": "Rothia dentocariosa",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "11dd37706fea175dec2d06911f102292",
+   "strain_parsed": null,
+   "taxid": "2047"
+  },
+  {
+   "accession": "GU561326.1",
+   "isolate_group": "Rothia dentocariosa|PG1B",
+   "label": "Rothia dentocariosa",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6318df40f398a40c1862bf9908909837",
+   "strain_parsed": "PG1B",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "AF543284.1",
+   "isolate_group": "Rothia dentocariosa|ChDC OS32",
+   "label": "Rothia dentocariosa",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e7383b3e350d0f5414ca2f4986efb46b",
+   "strain_parsed": "ChDC OS32",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "AF543278.1",
+   "isolate_group": "Rothia dentocariosa|ChDC B200",
+   "label": "Rothia dentocariosa",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08a6a69d99383e874cd93655f0b60568",
+   "strain_parsed": "ChDC B200",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "AF543277.1",
+   "isolate_group": "Rothia dentocariosa|ChDC B199",
+   "label": "Rothia dentocariosa",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a0e6bedc1d3e1f79db96de8865a9902",
+   "strain_parsed": "ChDC B199",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "AF543276.1",
+   "isolate_group": "Rothia dentocariosa|ChDC B198",
+   "label": "Rothia dentocariosa",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a0e6bedc1d3e1f79db96de8865a9902",
+   "strain_parsed": "ChDC B198",
+   "strand": "+",
+   "taxid": "2047"
+  },
+  {
+   "accession": "AY546095.1",
+   "isolate_group": "Rothia dentocariosa|AY546095.1",
+   "label": "Rothia dentocariosa",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5933d46415fe5ff791bb532aca460a48",
+   "strain_parsed": null,
+   "taxid": "2047"
+  },
+  {
+   "accession": "AY594189.1",
+   "isolate_group": "Rothia dentocariosa|Inje L1",
+   "label": "Rothia dentocariosa",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dee9f736e17db279fd875c2be5823d77",
+   "strain_parsed": "Inje L1",
+   "strand": "+",
+   "taxid": "2047"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_2047.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "2047",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

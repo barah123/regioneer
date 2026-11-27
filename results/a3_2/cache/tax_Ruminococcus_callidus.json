@@ -1,0 +1,86 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.200307
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Ruminococcus callidus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "40519"
+   ],
+   "term": "Ruminococcus callidus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Eubacteriales; Oscillospiraceae; Ruminococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Eubacteriales",
+    "rank": "order",
+    "taxid": "186802"
+   },
+   {
+    "name": "Oscillospiraceae",
+    "rank": "family",
+    "taxid": "216572"
+   },
+   {
+    "name": "Ruminococcus",
+    "rank": "genus",
+    "taxid": "1263"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Ruminococcus callidus Holdeman and Moore 1974 (Approved Lists 1980)",
+    "ATCC 27760",
+    "ATCC:27760",
+    "VPI 57-31",
+    "VPI:57-31"
+   ]
+  },
+  "parent_taxid": "1263",
+  "rank": "species",
+  "scientific_name": "Ruminococcus callidus",
+  "taxid": "40519"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "40519"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

@@ -1,0 +1,126 @@
+{
+ "habitats": "oral",
+ "label": "Porphyromonas endodontalis",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 2,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Porphyromonas endodontalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_113085.1",
+   "isolate_group": "Porphyromonas endodontalis|JCM 8526",
+   "label": "Porphyromonas endodontalis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ad5a2db37f8f49fb75bf5c5b536c45e",
+   "strain_parsed": "JCM 8526",
+   "strand": "+",
+   "taxid": "28124"
+  },
+  {
+   "accession": "NR_042803.1",
+   "isolate_group": "Porphyromonas endodontalis|ATCC 35406",
+   "label": "Porphyromonas endodontalis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f3f6f5940e9dc6f630391b5dbec0938",
+   "strain_parsed": "ATCC 35406",
+   "strand": "+",
+   "taxid": "28124"
+  },
+  {
+   "accession": "AB547659.1",
+   "isolate_group": "Porphyromonas endodontalis|AB547659.1",
+   "label": "Porphyromonas endodontalis",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0ad5a2db37f8f49fb75bf5c5b536c45e",
+   "strain_parsed": null,
+   "taxid": "28124"
+  },
+  {
+   "accession": "AY253728.1",
+   "isolate_group": "Porphyromonas endodontalis|AY253728.1",
+   "label": "Porphyromonas endodontalis",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9f3f6f5940e9dc6f630391b5dbec0938",
+   "strain_parsed": null,
+   "taxid": "28124"
+  },
+  {
+   "accession": "L16491.1",
+   "isolate_group": "Porphyromonas endodontalis|L16491.1",
+   "label": "Porphyromonas endodontalis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8a2e2945d1987307f41b4521ce9f9c6e",
+   "strain_parsed": null,
+   "taxid": "28124"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28124.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28124",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,125 @@
+{
+ "habitats": "oral",
+ "label": "[Eubacterium] nodatum",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 1,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "[Eubacterium] nodatum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW474855.1",
+   "isolate_group": "[Eubacterium] nodatum|KCOM 3504 (=ChDC P019-Td8)",
+   "label": "[Eubacterium] nodatum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "745f620a8bc31b33783b946da39ce209",
+   "strain_parsed": "KCOM 3504 (=ChDC P019-Td8)",
+   "strand": "+",
+   "taxid": "35518"
+  },
+  {
+   "accession": "NR_119311.1",
+   "isolate_group": "[Eubacterium] nodatum|NR_119311.1",
+   "label": "[Eubacterium] nodatum",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "6b6b564ebe73b80dd48d6ce4c8c029ff",
+   "strain_parsed": null,
+   "taxid": "35518"
+  },
+  {
+   "accession": "NR_118781.1",
+   "isolate_group": "[Eubacterium] nodatum|NR_118781.1",
+   "label": "[Eubacterium] nodatum",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "95a53752d09ea084c4c5d1b0bbbd4094",
+   "strain_parsed": null,
+   "taxid": "35518"
+  },
+  {
+   "accession": "JN713213.1",
+   "isolate_group": "[Eubacterium] nodatum|JN713213.1",
+   "label": "[Eubacterium] nodatum",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "307198b69acee4aff15fd80f00166f02",
+   "strain_parsed": null,
+   "taxid": "35518"
+  },
+  {
+   "accession": "U13041.1",
+   "isolate_group": "[Eubacterium] nodatum|U13041.1",
+   "label": "[Eubacterium] nodatum",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "95a53752d09ea084c4c5d1b0bbbd4094",
+   "strain_parsed": null,
+   "taxid": "35518"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_35518.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "35518",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

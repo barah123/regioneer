@@ -1,0 +1,386 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Alistipes shahii",
+ "n_declared": 18,
+ "n_failed_batches": 0,
+ "n_fetched": 18,
+ "n_listed": 18,
+ "n_pdb_excluded": 0,
+ "n_seq": 18,
+ "n_seq_passing_6_4_evaluated_dimensions": 13,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 15,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Alistipes shahii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP977981.1",
+   "isolate_group": "Alistipes shahii|CLA-AP-H30",
+   "label": "Alistipes shahii",
+   "length": 1309,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1309,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5839e20f036cea453ccdee40ad203994",
+   "strain_parsed": "CLA-AP-H30",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "PQ407756.1",
+   "isolate_group": "Alistipes shahii|RACS_D10.5",
+   "label": "Alistipes shahii",
+   "length": 1206,
+   "qc": {
+    "ambiguous_bases": "KMR",
+    "chimera_evaluated": false,
+    "length": 1206,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "75b10355d5014b81e5228490b84c5029",
+   "strain_parsed": "RACS_D10.5",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "PQ236894.1",
+   "isolate_group": "Alistipes shahii|C6-N-4s-64",
+   "label": "Alistipes shahii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a405d6e61d243301e7f3c7fd278ace40",
+   "strain_parsed": "C6-N-4s-64",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "PQ225923.1",
+   "isolate_group": "Alistipes shahii|C3-BN-3-79",
+   "label": "Alistipes shahii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77009694768a6f78331baebadb194fc6",
+   "strain_parsed": "C3-BN-3-79",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "PQ222553.1",
+   "isolate_group": "Alistipes shahii|D14-N-11-69",
+   "label": "Alistipes shahii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cedb946acd6f3d58e8004227e42a08c5",
+   "strain_parsed": "D14-N-11-69",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "PQ222552.1",
+   "isolate_group": "Alistipes shahii|D14-N-7-44",
+   "label": "Alistipes shahii",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc31cc299f67f46caca48879bd17237f",
+   "strain_parsed": "D14-N-7-44",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "PQ222489.1",
+   "isolate_group": "Alistipes shahii|D6-N-11-12",
+   "label": "Alistipes shahii",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2da24cdafe08476db823df9b9564ceea",
+   "strain_parsed": "D6-N-11-12",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "OQ683805.1",
+   "isolate_group": "Alistipes shahii|As274",
+   "label": "Alistipes shahii",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee83104712373b52654f64da4a7d70b9",
+   "strain_parsed": "As274",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "OQ683803.1",
+   "isolate_group": "Alistipes shahii|As355",
+   "label": "Alistipes shahii",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9efda99f7da528f80f8f5d92307440c",
+   "strain_parsed": "As355",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "OQ683802.1",
+   "isolate_group": "Alistipes shahii|As364",
+   "label": "Alistipes shahii",
+   "length": 1390,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1390,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac3607008440a261bc91a1413876595b",
+   "strain_parsed": "As364",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "OQ683800.1",
+   "isolate_group": "Alistipes shahii|As360",
+   "label": "Alistipes shahii",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d98448aa24316da7a53480d6c909827b",
+   "strain_parsed": "As360",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "MT903003.1",
+   "isolate_group": "Alistipes shahii|1_NF_D15_88",
+   "label": "Alistipes shahii",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d2788e9deb677901cfc3fadf419b8ea",
+   "strain_parsed": "1_NF_D15_88",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "MN537530.1",
+   "isolate_group": "Alistipes shahii|DSM 107272",
+   "label": "Alistipes shahii",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ad9e5a80051661cf9e63b5154fdfcd5",
+   "strain_parsed": "DSM 107272",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "NR_113153.1",
+   "isolate_group": "Alistipes shahii|JCM 16773",
+   "label": "Alistipes shahii",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bddc5800887e7f1160a53d0de4a2653c",
+   "strain_parsed": "JCM 16773",
+   "strand": "+",
+   "taxid": "328814"
+  },
+  {
+   "accession": "NR_102861.1",
+   "isolate_group": "Alistipes shahii|NR_102861.1",
+   "label": "Alistipes shahii",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0f21578efd65bacc366c5141cdb42a19",
+   "strain_parsed": null,
+   "taxid": "328814"
+  },
+  {
+   "accession": "NR_043319.1",
+   "isolate_group": "Alistipes shahii|NR_043319.1",
+   "label": "Alistipes shahii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5948aeaa86a7ba4c0bf644f40f4eeecb",
+   "strain_parsed": null,
+   "taxid": "328814"
+  },
+  {
+   "accession": "AB554233.1",
+   "isolate_group": "Alistipes shahii|AB554233.1",
+   "label": "Alistipes shahii",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bddc5800887e7f1160a53d0de4a2653c",
+   "strain_parsed": null,
+   "taxid": "328814"
+  },
+  {
+   "accession": "AY974072.1",
+   "isolate_group": "Alistipes shahii|WAL 8301",
+   "label": "Alistipes shahii",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5948aeaa86a7ba4c0bf644f40f4eeecb",
+   "strain_parsed": "WAL 8301",
+   "strand": "+",
+   "taxid": "328814"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_328814.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "328814",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

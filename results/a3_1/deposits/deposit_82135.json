@@ -1,0 +1,226 @@
+{
+ "habitats": "vaginal_PROVISIONAL",
+ "label": "Fannyhessea vaginae",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 3,
+ "ncbi_name": "Fannyhessea vaginae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OR287194.1",
+   "isolate_group": "Fannyhessea vaginae|S3341-3",
+   "label": "Fannyhessea vaginae",
+   "length": 1446,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1446,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2379a737ab79aeb6a33243f7b6a81be1",
+   "strain_parsed": "S3341-3",
+   "strand": "+",
+   "taxid": "82135"
+  },
+  {
+   "accession": "PQ757280.1",
+   "isolate_group": "Fannyhessea vaginae|SOM-201",
+   "label": "Fannyhessea vaginae",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a32ab4a51128c1c965c71fb49660d53",
+   "strain_parsed": "SOM-201",
+   "strand": "+",
+   "taxid": "82135"
+  },
+  {
+   "accession": "NR_117757.1",
+   "isolate_group": "Fannyhessea vaginae|NR_117757.1",
+   "label": "Fannyhessea vaginae",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0839cfd460af6258378fa913614cfab6",
+   "strain_parsed": null,
+   "taxid": "82135"
+  },
+  {
+   "accession": "NR_029349.1",
+   "isolate_group": "Fannyhessea vaginae|961*00022/98",
+   "label": "Fannyhessea vaginae",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3063bc5a92e4b63faa3b0916fc6fdca6",
+   "strain_parsed": "961*00022/98",
+   "strand": "+",
+   "taxid": "82135"
+  },
+  {
+   "accession": "MH628052.1",
+   "isolate_group": "Fannyhessea vaginae|VCE255",
+   "label": "Fannyhessea vaginae",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a87d5e1c5b1855cfee984254c54cfdd",
+   "strain_parsed": "VCE255",
+   "strand": "+",
+   "taxid": "82135"
+  },
+  {
+   "accession": "KU726641.1",
+   "isolate_group": "Fannyhessea vaginae|DNF00180",
+   "label": "Fannyhessea vaginae",
+   "length": 1236,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1236,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9e8b2961660160762697840fe391306b",
+   "strain_parsed": "DNF00180",
+   "strand": "+",
+   "taxid": "82135"
+  },
+  {
+   "accession": "JQ511973.1",
+   "isolate_group": "Fannyhessea vaginae|PW2458",
+   "label": "Fannyhessea vaginae",
+   "length": 1252,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1252,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "042063861483563956358a566a364724",
+   "strain_parsed": "PW2458",
+   "strand": "+",
+   "taxid": "82135"
+  },
+  {
+   "accession": "HM007563.1",
+   "isolate_group": "Fannyhessea vaginae|HM007563.1",
+   "label": "Fannyhessea vaginae",
+   "length": 1331,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1331,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0839cfd460af6258378fa913614cfab6",
+   "strain_parsed": null,
+   "taxid": "82135"
+  },
+  {
+   "accession": "AF325325.1",
+   "isolate_group": "Fannyhessea vaginae|AF325325.1",
+   "label": "Fannyhessea vaginae",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "49d2135b8d6f25999c023d6ba673379d",
+   "strain_parsed": null,
+   "taxid": "82135"
+  },
+  {
+   "accession": "Y17195.1",
+   "isolate_group": "Fannyhessea vaginae|CCUG 38953",
+   "label": "Fannyhessea vaginae",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3063bc5a92e4b63faa3b0916fc6fdca6",
+   "strain_parsed": "CCUG 38953",
+   "strand": "+",
+   "taxid": "82135"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_82135.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "82135",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

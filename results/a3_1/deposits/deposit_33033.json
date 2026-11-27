@@ -1,0 +1,1182 @@
+{
+ "habitats": "oral",
+ "label": "Parvimonas micra",
+ "n_declared": 58,
+ "n_failed_batches": 0,
+ "n_fetched": 58,
+ "n_listed": 58,
+ "n_pdb_excluded": 0,
+ "n_seq": 58,
+ "n_seq_passing_6_4_evaluated_dimensions": 55,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 51,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Parvimonas micra",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OQ457037.1",
+   "isolate_group": "Parvimonas micra|G5",
+   "label": "Parvimonas micra",
+   "length": 1221,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1221,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8964b4173c2187a2339b0484bfb3fd00",
+   "strain_parsed": "G5",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW729400.1",
+   "isolate_group": "Parvimonas micra|KCOM 3983 (=ChDC P047-Tf4)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea85c3534e9c8b40cfd0de069f4ae206",
+   "strain_parsed": "KCOM 3983 (=ChDC P047-Tf4)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW714796.1",
+   "isolate_group": "Parvimonas micra|KCOM 3938 (=ChDC P039-Tf4)",
+   "label": "Parvimonas micra",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b5671cf13f750fb4eebe50c0034c830",
+   "strain_parsed": "KCOM 3938 (=ChDC P039-Tf4)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW652555.1",
+   "isolate_group": "Parvimonas micra|KCOM 3766 (= JS622)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60305811104a983a8ae8a04b70fab868",
+   "strain_parsed": "KCOM 3766 (= JS622)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW647712.1",
+   "isolate_group": "Parvimonas micra|KCOM 3759 (= JS615)",
+   "label": "Parvimonas micra",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1a645db92d1d8ba1edfc771036c950ac",
+   "strain_parsed": "KCOM 3759 (= JS615)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW647697.1",
+   "isolate_group": "Parvimonas micra|KCOM 3753 (= JS609)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cfaf10b77c6060fa92683b5e8cd58634",
+   "strain_parsed": "KCOM 3753 (= JS609)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW617288.1",
+   "isolate_group": "Parvimonas micra|KCOM 3667 (=ChDC P026-Tf1)",
+   "label": "Parvimonas micra",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9df6d4b05fb1adea5562259173534f43",
+   "strain_parsed": "KCOM 3667 (=ChDC P026-Tf1)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW578844.1",
+   "isolate_group": "Parvimonas micra|KCOM 3712 (= JS576)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "00c8f7ca987daa2cb8bfb6c62f05945d",
+   "strain_parsed": "KCOM 3712 (= JS576)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW577115.1",
+   "isolate_group": "Parvimonas micra|KCOM 3695 (= JS559)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16dc87541280e859ca44ab2b80fae50",
+   "strain_parsed": "KCOM 3695 (= JS559)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW570809.1",
+   "isolate_group": "Parvimonas micra|KCOM 3679 (= JS543)",
+   "label": "Parvimonas micra",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c8f1875b810c7725d71651744e67925",
+   "strain_parsed": "KCOM 3679 (= JS543)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW562845.1",
+   "isolate_group": "Parvimonas micra|KCOM 3626",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16dc87541280e859ca44ab2b80fae50",
+   "strain_parsed": "KCOM 3626",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW562843.1",
+   "isolate_group": "Parvimonas micra|KCOM 2924",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0106b5efa59700cdc955c867467ea174",
+   "strain_parsed": "KCOM 2924",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW440518.1",
+   "isolate_group": "Parvimonas micra|KCOM 3471 (=ChDC P016-5)",
+   "label": "Parvimonas micra",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c9b025c7d0b6b49b4d4f85dbb6226d2",
+   "strain_parsed": "KCOM 3471 (=ChDC P016-5)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW420918.1",
+   "isolate_group": "Parvimonas micra|KCOM 2884 (= JS65)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16dc87541280e859ca44ab2b80fae50",
+   "strain_parsed": "KCOM 2884 (= JS65)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW412563.1",
+   "isolate_group": "Parvimonas micra|KCOM 2857 (= JS38)",
+   "label": "Parvimonas micra",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3809a97a66ef0cc1213916a62f0be44",
+   "strain_parsed": "KCOM 2857 (= JS38)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MW412559.1",
+   "isolate_group": "Parvimonas micra|KCOM 2852 (= JS33)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1796af621fa31f1d90ed451bbd0320cc",
+   "strain_parsed": "KCOM 2852 (= JS33)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT791356.1",
+   "isolate_group": "Parvimonas micra|KCOM 2551 (= ChDC F294)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "11d8790c864b2018bd9510fabf0cbba7",
+   "strain_parsed": "KCOM 2551 (= ChDC F294)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT678582.1",
+   "isolate_group": "Parvimonas micra|KCOM 2509 (= ChDC F244)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78cd79b9c95692e1f3aaf20dcad205f7",
+   "strain_parsed": "KCOM 2509 (= ChDC F244)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT658560.1",
+   "isolate_group": "Parvimonas micra|KCOM 2350 (= ChDC PV-F68)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d6cfa5c962069944b37b9cf6d53ae94",
+   "strain_parsed": "KCOM 2350 (= ChDC PV-F68)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT534282.1",
+   "isolate_group": "Parvimonas micra|MT534282.1",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "dc0669ba0b17ff8a3413e34fc9982e41",
+   "strain_parsed": null,
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT500686.1",
+   "isolate_group": "Parvimonas micra|KCOM 2339 (= ChDC PV-F40)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16dc87541280e859ca44ab2b80fae50",
+   "strain_parsed": "KCOM 2339 (= ChDC PV-F40)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT498463.1",
+   "isolate_group": "Parvimonas micra|KCOM 2335 (= ChDC PV-F33)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6a1203374e5a91f8aed4008a6a28ccd",
+   "strain_parsed": "KCOM 2335 (= ChDC PV-F33)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT489351.1",
+   "isolate_group": "Parvimonas micra|KCOM 3313",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16dc87541280e859ca44ab2b80fae50",
+   "strain_parsed": "KCOM 3313",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT482682.1",
+   "isolate_group": "Parvimonas micra|KCOM 3335 (=ChDC P006-Tf1)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c32f985013cfbdf8d5313d9573ce88f",
+   "strain_parsed": "KCOM 3335 (=ChDC P006-Tf1)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT482610.1",
+   "isolate_group": "Parvimonas micra|KCOM 3322 (=ChDC P005-Tf1)",
+   "label": "Parvimonas micra",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "09d66574a0f497a77f01a297e96b99fc",
+   "strain_parsed": "KCOM 3322 (=ChDC P005-Tf1)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT472009.1",
+   "isolate_group": "Parvimonas micra|KCOM 2233 (= ChDC C41)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc0669ba0b17ff8a3413e34fc9982e41",
+   "strain_parsed": "KCOM 2233 (= ChDC C41)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT471999.1",
+   "isolate_group": "Parvimonas micra|KCOM 2229 (= ChDC C37)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bbb104d794b705ae6c57726ac9b9ceb",
+   "strain_parsed": "KCOM 2229 (= ChDC C37)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT463682.1",
+   "isolate_group": "Parvimonas micra|KCOM 2210 (= ChDC C18)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d9d818bed6fa09dbec5a33e91ea4ae25",
+   "strain_parsed": "KCOM 2210 (= ChDC C18)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT436815.1",
+   "isolate_group": "Parvimonas micra|KCOM 2005 (= ChDC B89)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "010fb9cb852942186de1513bbd012b05",
+   "strain_parsed": "KCOM 2005 (= ChDC B89)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT331857.1",
+   "isolate_group": "Parvimonas micra|KCOM 1957 (= ChDC B41)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16dc87541280e859ca44ab2b80fae50",
+   "strain_parsed": "KCOM 1957 (= ChDC B41)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT328621.1",
+   "isolate_group": "Parvimonas micra|KCOM 1947 (= ChDC B31)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a6f2e15e291ce0215375644a5e0151a4",
+   "strain_parsed": "KCOM 1947 (= ChDC B31)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT323076.1",
+   "isolate_group": "Parvimonas micra|KCOM 3168 (=JS275)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0d95d2c2a0eacdbb75e74348aaa3354d",
+   "strain_parsed": "KCOM 3168 (=JS275)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT318586.1",
+   "isolate_group": "Parvimonas micra|KCOM 3141 (=JS248)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d16dc87541280e859ca44ab2b80fae50",
+   "strain_parsed": "KCOM 3141 (=JS248)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT318568.1",
+   "isolate_group": "Parvimonas micra|KCOM 3135 (=JS242)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0106b5efa59700cdc955c867467ea174",
+   "strain_parsed": "KCOM 3135 (=JS242)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT318566.1",
+   "isolate_group": "Parvimonas micra|KCOM 1865 (= ChDC B598)",
+   "label": "Parvimonas micra",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "850d06c9c20a06a7ac9244ee60ef997b",
+   "strain_parsed": "KCOM 1865 (= ChDC B598)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT318510.1",
+   "isolate_group": "Parvimonas micra|KCOM 1811 (= ChDC B488)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c2c1e92abd9cd76aab001523d4dca5d",
+   "strain_parsed": "KCOM 1811 (= ChDC B488)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT299720.1",
+   "isolate_group": "Parvimonas micra|KCOM 1800 (= ChDC B477)",
+   "label": "Parvimonas micra",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9982f6a4eb8ce6e64de5438c55daead6",
+   "strain_parsed": "KCOM 1800 (= ChDC B477)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT280314.1",
+   "isolate_group": "Parvimonas micra|KCOM 3103 (=JS210)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4874aa4a236d649e0cad3f2330b2e138",
+   "strain_parsed": "KCOM 3103 (=JS210)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT280207.1",
+   "isolate_group": "Parvimonas micra|KCOM 1724 (= ChDC B431)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f040f7e75cb1de8621d4f6af5a81f18",
+   "strain_parsed": "KCOM 1724 (= ChDC B431)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT271931.1",
+   "isolate_group": "Parvimonas micra|KCOM 1651 (= ChDC B145)",
+   "label": "Parvimonas micra",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0f7b730870e4424372ed7fc4246eea0",
+   "strain_parsed": "KCOM 1651 (= ChDC B145)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT271928.1",
+   "isolate_group": "Parvimonas micra|KCOM 1645 (= ChDC B139)",
+   "label": "Parvimonas micra",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffe2136aa7cfc621a768cca4cbbd16b1",
+   "strain_parsed": "KCOM 1645 (= ChDC B139)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT271926.1",
+   "isolate_group": "Parvimonas micra|KCOM 1639 (= ChDC B163)",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "130682ec208a41efbae68d9ff9380710",
+   "strain_parsed": "KCOM 1639 (= ChDC B163)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT271921.1",
+   "isolate_group": "Parvimonas micra|KCOM 1634 (= ChDC B158)",
+   "label": "Parvimonas micra",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd0529997310db03b22af1417f21f80f",
+   "strain_parsed": "KCOM 1634 (= ChDC B158)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT269316.1",
+   "isolate_group": "Parvimonas micra|KCOM 1535 (= ChDC B708)",
+   "label": "Parvimonas micra",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cecee26d4139da9dec81811d5b6f7349",
+   "strain_parsed": "KCOM 1535 (= ChDC B708)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT256202.1",
+   "isolate_group": "Parvimonas micra|KCOM 2994 (=JS171)",
+   "label": "Parvimonas micra",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2c3bcbd8bf0d74d54ddef0e252e4f7b",
+   "strain_parsed": "KCOM 2994 (=JS171)",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT242500.1",
+   "isolate_group": "Parvimonas micra|KCOM 2973",
+   "label": "Parvimonas micra",
+   "length": 1448,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1448,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67cdedd3a4eb16fa6adbff285d20a73f",
+   "strain_parsed": "KCOM 2973",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "MT233331.1",
+   "isolate_group": "Parvimonas micra|KCOM 1037",
+   "label": "Parvimonas micra",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2412dd97535c45704cc52db9e4150fee",
+   "strain_parsed": "KCOM 1037",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "NR_114675.1",
+   "isolate_group": "Parvimonas micra|NR_114675.1",
+   "label": "Parvimonas micra",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f88078c0b0b279da55f13f34244a4858",
+   "strain_parsed": null,
+   "taxid": "33033"
+  },
+  {
+   "accession": "NR_114338.1",
+   "isolate_group": "Parvimonas micra|JCM 12970",
+   "label": "Parvimonas micra",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e3e0d7f986612fd98f7aac1d9f89587a",
+   "strain_parsed": "JCM 12970",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "NR_036934.1",
+   "isolate_group": "Parvimonas micra|3119B",
+   "label": "Parvimonas micra",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c2683474ba7444f9147403f4d7d6a48",
+   "strain_parsed": "3119B",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "KP944178.1",
+   "isolate_group": "Parvimonas micra|NN01105",
+   "label": "Parvimonas micra",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5ebcb7c2cf8bf34a6b2e6d4c21b1795d",
+   "strain_parsed": "NN01105",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "KP944177.1",
+   "isolate_group": "Parvimonas micra|1002-10071",
+   "label": "Parvimonas micra",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5070eeb67175b2b61d07a7b813876238",
+   "strain_parsed": "1002-10071",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "AB729072.1",
+   "isolate_group": "Parvimonas micra|AB729072.1",
+   "label": "Parvimonas micra",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e3e0d7f986612fd98f7aac1d9f89587a",
+   "strain_parsed": null,
+   "taxid": "33033"
+  },
+  {
+   "accession": "AY435495.2",
+   "isolate_group": "Parvimonas micra|HG1259",
+   "label": "Parvimonas micra",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "MNSWY",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "db7d4508b7488a609d434416083c4cdc",
+   "strain_parsed": "HG1259",
+   "strand": "+",
+   "taxid": "33033"
+  },
+  {
+   "accession": "JN713239.1",
+   "isolate_group": "Parvimonas micra|JN713239.1",
+   "label": "Parvimonas micra",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "27de710a4c4ba941c7674e3a91effd81",
+   "strain_parsed": null,
+   "taxid": "33033"
+  },
+  {
+   "accession": "AY323523.1",
+   "isolate_group": "Parvimonas micra|AY323523.1",
+   "label": "Parvimonas micra",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5c2683474ba7444f9147403f4d7d6a48",
+   "strain_parsed": null,
+   "taxid": "33033"
+  },
+  {
+   "accession": "AF542231.1",
+   "isolate_group": "Parvimonas micra|AF542231.1",
+   "label": "Parvimonas micra",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f88078c0b0b279da55f13f34244a4858",
+   "strain_parsed": null,
+   "taxid": "33033"
+  },
+  {
+   "accession": "D14143.1",
+   "isolate_group": "Parvimonas micra|D14143.1",
+   "label": "Parvimonas micra",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "72b9e325fda88e07ec80fbe4a9a0ac25",
+   "strain_parsed": null,
+   "taxid": "33033"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_33033.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "33033",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

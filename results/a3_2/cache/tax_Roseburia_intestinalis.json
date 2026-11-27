@@ -1,0 +1,93 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.703004
+  ],
+  [
+   "infant_gut",
+   0.200848
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Roseburia intestinalis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "166486"
+   ],
+   "term": "Roseburia intestinalis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Roseburia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Roseburia",
+    "rank": "genus",
+    "taxid": "841"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Roseburia intestinalis Duncan et al. 2002 emend. Duncan et al. 2006",
+    "DSM 14610",
+    "DSM:14610",
+    "NCIMB 13810",
+    "NCIMB:13810",
+    "personal::L1-82",
+    "strain L1-82",
+    "Eubacterium intestinalis"
+   ]
+  },
+  "parent_taxid": "841",
+  "rank": "species",
+  "scientific_name": "Roseburia intestinalis",
+  "taxid": "166486"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "166486"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

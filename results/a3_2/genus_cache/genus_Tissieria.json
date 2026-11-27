@@ -1,0 +1,36 @@
+{
+ "ambiguous": false,
+ "candidates": [
+  {
+   "class": "Actinomycetes",
+   "division": "Bacteria",
+   "family": "Bifidobacteriaceae",
+   "order": "Bifidobacteriales",
+   "phylum": "Actinomycetota",
+   "rank": "genus",
+   "scientific_name": "Bifidobacterium",
+   "taxid": "1678"
+  }
+ ],
+ "family": "Bifidobacteriaceae",
+ "genus": "Tissieria",
+ "n_prokaryotic_candidates": 1,
+ "note": "name maps to current genus Bifidobacterium",
+ "order": "Bifidobacteriales",
+ "phylum": "Actinomycetota",
+ "rank": "genus",
+ "rejected_non_prokaryotic": [],
+ "resolution_pass": "all_candidates",
+ "resolver": "esearch_subtree_constrained",
+ "retrieved": "2026-11-24",
+ "scientific_name": "Bifidobacterium",
+ "superseded": {
+  "family": "Bifidobacteriaceae",
+  "note": "",
+  "phylum": "Actinomycetota",
+  "rank": "genus",
+  "resolver": "esearch_subtree_constrained",
+  "taxid": "1678"
+ },
+ "taxid": "1678"
+}

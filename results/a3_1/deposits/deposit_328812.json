@@ -1,0 +1,288 @@
+{
+ "habitats": "adult_gut",
+ "label": "Parabacteroides goldsteinii",
+ "n_declared": 13,
+ "n_failed_batches": 0,
+ "n_fetched": 13,
+ "n_listed": 13,
+ "n_pdb_excluded": 0,
+ "n_seq": 13,
+ "n_seq_passing_6_4_evaluated_dimensions": 12,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 12,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Parabacteroides goldsteinii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP978042.1",
+   "isolate_group": "Parabacteroides goldsteinii|CLA-JM-H36",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "75a96bf5c531edb140bf2a05aa3c79e4",
+   "strain_parsed": "CLA-JM-H36",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "OM658614.1",
+   "isolate_group": "Parabacteroides goldsteinii|DSM 111136",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0175b0faa4bb36df3f4e29c47c10a020",
+   "strain_parsed": "DSM 111136",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "MW659080.1",
+   "isolate_group": "Parabacteroides goldsteinii|Granada",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdc4e17d5f0d05aaaef5715c7f3e3a99",
+   "strain_parsed": "Granada",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "MW175680.1",
+   "isolate_group": "Parabacteroides goldsteinii|P14-biofilm",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1380,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1380,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "27103fcdd5f1e440fd32a34ac0185baf",
+   "strain_parsed": "P14-biofilm",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "MT902993.1",
+   "isolate_group": "Parabacteroides goldsteinii|3_BLK_dy_D2_54",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71d9e651617f030aeae6f84e99f5e6a1",
+   "strain_parsed": "3_BLK_dy_D2_54",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "MT764994.1",
+   "isolate_group": "Parabacteroides goldsteinii|MGM002",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e433e964ddb1ce4172c8f343ac04a68",
+   "strain_parsed": "MGM002",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "MN081673.1",
+   "isolate_group": "Parabacteroides goldsteinii|526_21",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc297e7de6ba9a88438366f95a96018a",
+   "strain_parsed": "526_21",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "MK696407.1",
+   "isolate_group": "Parabacteroides goldsteinii|DM-PG9",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ca83c5378bae2eccf84b724f25418f0",
+   "strain_parsed": "DM-PG9",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "NR_113076.1",
+   "isolate_group": "Parabacteroides goldsteinii|JCM 13446",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5be6abf07070dc4db59937ab37de810e",
+   "strain_parsed": "JCM 13446",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "NR_043317.1",
+   "isolate_group": "Parabacteroides goldsteinii|WAL 12034",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1441baf02357a0420a42bb19bfa891b5",
+   "strain_parsed": "WAL 12034",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "GQ456205.2",
+   "isolate_group": "Parabacteroides goldsteinii|BS-C3-2",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecb00c2620821f3782c37547a74140c5",
+   "strain_parsed": "BS-C3-2",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "AY974070.1",
+   "isolate_group": "Parabacteroides goldsteinii|WAL 12034",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1441baf02357a0420a42bb19bfa891b5",
+   "strain_parsed": "WAL 12034",
+   "strand": "+",
+   "taxid": "328812"
+  },
+  {
+   "accession": "AB547650.1",
+   "isolate_group": "Parabacteroides goldsteinii|AB547650.1",
+   "label": "Parabacteroides goldsteinii",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5be6abf07070dc4db59937ab37de810e",
+   "strain_parsed": null,
+   "taxid": "328812"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_328812.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "328812",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

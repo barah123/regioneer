@@ -1,0 +1,97 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.118945
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Acidaminococcus intestini",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "187327"
+   ],
+   "term": "Acidaminococcus intestini"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Acidaminococcales; Acidaminococcaceae; Acidaminococcus",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Acidaminococcales",
+    "rank": "order",
+    "taxid": "1843488"
+   },
+   {
+    "name": "Acidaminococcaceae",
+    "rank": "family",
+    "taxid": "909930"
+   },
+   {
+    "name": "Acidaminococcus",
+    "rank": "genus",
+    "taxid": "904"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Acidaminococcus sp. ADV 255.99",
+    "Acidaminococcus sp. D21"
+   ],
+   "Name": [
+    "Acidaminococcus intestini Jumas-Bilak et al. 2007",
+    "AIP 283.01",
+    "AIP:283.01",
+    "CCUG 50930",
+    "CCUG:50930",
+    "CIP 108586",
+    "CIP:108586",
+    "DSM 21505",
+    "DSM:21505",
+    "personal::ADV 255.99",
+    "strain ADV 255.99",
+    "Acidaminococcus intestinalis"
+   ]
+  },
+  "parent_taxid": "904",
+  "rank": "species",
+  "scientific_name": "Acidaminococcus intestini",
+  "taxid": "187327"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "187327"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

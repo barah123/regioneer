@@ -1,0 +1,204 @@
+{
+ "habitats": "adult_gut",
+ "label": "Bacteroides nordii",
+ "n_declared": 9,
+ "n_failed_batches": 0,
+ "n_fetched": 9,
+ "n_listed": 9,
+ "n_pdb_excluded": 0,
+ "n_seq": 9,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Bacteroides nordii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV954392.1",
+   "isolate_group": "Bacteroides nordii|27634",
+   "label": "Bacteroides nordii",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "132e162171868eaa48ea277674dbbf21",
+   "strain_parsed": "27634",
+   "strand": "+",
+   "taxid": "291645"
+  },
+  {
+   "accession": "PP512836.1",
+   "isolate_group": "Bacteroides nordii|7-633",
+   "label": "Bacteroides nordii",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d39df0a2961b58477dab74b00a42e9e0",
+   "strain_parsed": "7-633",
+   "strand": "+",
+   "taxid": "291645"
+  },
+  {
+   "accession": "MT902974.1",
+   "isolate_group": "Bacteroides nordii|CP-GAM-D3-68",
+   "label": "Bacteroides nordii",
+   "length": 1371,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1371,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13f69621bb9459496e6396a8e5af7867",
+   "strain_parsed": "CP-GAM-D3-68",
+   "strand": "+",
+   "taxid": "291645"
+  },
+  {
+   "accession": "NR_112939.1",
+   "isolate_group": "Bacteroides nordii|NR_112939.1",
+   "label": "Bacteroides nordii",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3fb48092eccf17885b1f50a9dba5730c",
+   "strain_parsed": null,
+   "taxid": "291645"
+  },
+  {
+   "accession": "NR_043017.1",
+   "isolate_group": "Bacteroides nordii|NR_043017.1",
+   "label": "Bacteroides nordii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0cbd72064eb621ef057668da7e98036b",
+   "strain_parsed": null,
+   "taxid": "291645"
+  },
+  {
+   "accession": "EU887841.1",
+   "isolate_group": "Bacteroides nordii|H6",
+   "label": "Bacteroides nordii",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6d24baebcd6e31eab96203d0550a0b0",
+   "strain_parsed": "H6",
+   "strand": "+",
+   "taxid": "291645"
+  },
+  {
+   "accession": "KF999872.1",
+   "isolate_group": "Bacteroides nordii|KF999872.1",
+   "label": "Bacteroides nordii",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ff9b8d39f0f22ed01811088177b9f493",
+   "strain_parsed": null,
+   "taxid": "291645"
+  },
+  {
+   "accession": "AB510704.1",
+   "isolate_group": "Bacteroides nordii|AB510704.1",
+   "label": "Bacteroides nordii",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3fb48092eccf17885b1f50a9dba5730c",
+   "strain_parsed": null,
+   "taxid": "291645"
+  },
+  {
+   "accession": "AY608697.1",
+   "isolate_group": "Bacteroides nordii|AY608697.1",
+   "label": "Bacteroides nordii",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0cbd72064eb621ef057668da7e98036b",
+   "strain_parsed": null,
+   "taxid": "291645"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_291645.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "291645",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,227 @@
+{
+ "habitats": "oral",
+ "label": "Haemophilus sputorum",
+ "n_declared": 10,
+ "n_failed_batches": 0,
+ "n_fetched": 10,
+ "n_listed": 10,
+ "n_pdb_excluded": 0,
+ "n_seq": 10,
+ "n_seq_passing_6_4_evaluated_dimensions": 5,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 8,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Pseudohaemophilus sputorum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW444892.1",
+   "isolate_group": "Haemophilus sputorum|KCOM 3491 (=ChDC P018-Aa1)",
+   "label": "Haemophilus sputorum",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e805b8235528da082726548f8e29d936",
+   "strain_parsed": "KCOM 3491 (=ChDC P018-Aa1)",
+   "strand": "+",
+   "taxid": "1078480"
+  },
+  {
+   "accession": "NR_118143.1",
+   "isolate_group": "Haemophilus sputorum|NR_118143.1",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7f0308b7ef3d4880cac6bf005ed6d813",
+   "strain_parsed": null,
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506649.1",
+   "isolate_group": "Haemophilus sputorum|PN198",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c457329e76eb2d2a794a3cf9b6b5209b",
+   "strain_parsed": "PN198",
+   "strand": "+",
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506648.1",
+   "isolate_group": "Haemophilus sputorum|PN188",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8d048d0c113a99e1bc7067a11b626688",
+   "strain_parsed": "PN188",
+   "strand": "+",
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506647.1",
+   "isolate_group": "Haemophilus sputorum|HK 2156",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f0308b7ef3d4880cac6bf005ed6d813",
+   "strain_parsed": "HK 2156",
+   "strand": "+",
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506646.1",
+   "isolate_group": "Haemophilus sputorum|HK 2155",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd05a5ca6bc4ba37278a1c904f65ca26",
+   "strain_parsed": "HK 2155",
+   "strand": "+",
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506645.1",
+   "isolate_group": "Haemophilus sputorum|JF506645.1",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fd05a5ca6bc4ba37278a1c904f65ca26",
+   "strain_parsed": null,
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506644.1",
+   "isolate_group": "Haemophilus sputorum|CCUG 47809",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "388a4a9bc44dd5c0b7b7411632c03ec8",
+   "strain_parsed": "CCUG 47809",
+   "strand": "+",
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506643.1",
+   "isolate_group": "Haemophilus sputorum|CCUG 26672",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "388a4a9bc44dd5c0b7b7411632c03ec8",
+   "strain_parsed": "CCUG 26672",
+   "strand": "+",
+   "taxid": "1078480"
+  },
+  {
+   "accession": "JF506642.1",
+   "isolate_group": "Haemophilus sputorum|CCUG 13788",
+   "label": "Haemophilus sputorum",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f0308b7ef3d4880cac6bf005ed6d813",
+   "strain_parsed": "CCUG 13788",
+   "strand": "+",
+   "taxid": "1078480"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1078480.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1078480",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

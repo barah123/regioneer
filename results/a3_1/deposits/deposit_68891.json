@@ -1,0 +1,207 @@
+{
+ "habitats": "oral",
+ "label": "Streptococcus peroris",
+ "n_declared": 9,
+ "n_failed_batches": 0,
+ "n_fetched": 9,
+ "n_listed": 9,
+ "n_pdb_excluded": 0,
+ "n_seq": 9,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Streptococcus peroris",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OQ713690.1",
+   "isolate_group": "Streptococcus peroris|BM11",
+   "label": "Streptococcus peroris",
+   "length": 1249,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1249,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e080cbfd1ce0021a2e55d466cd8026c3",
+   "strain_parsed": "BM11",
+   "strand": "+",
+   "taxid": "68891"
+  },
+  {
+   "accession": "MN372137.1",
+   "isolate_group": "Streptococcus peroris|XY-53",
+   "label": "Streptococcus peroris",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "526dd4ecdaaf6ae00ff532ad0ae81270",
+   "strain_parsed": "XY-53",
+   "strand": "+",
+   "taxid": "68891"
+  },
+  {
+   "accession": "MN372136.1",
+   "isolate_group": "Streptococcus peroris|XY-38",
+   "label": "Streptococcus peroris",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "KMY",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "18b7c10d7792b849c343a79b0c86ff0a",
+   "strain_parsed": "XY-38",
+   "strand": "+",
+   "taxid": "68891"
+  },
+  {
+   "accession": "MN372117.1",
+   "isolate_group": "Streptococcus peroris|M-6",
+   "label": "Streptococcus peroris",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec87bd414800cd028d2cb90bdddd7f65",
+   "strain_parsed": "M-6",
+   "strand": "+",
+   "taxid": "68891"
+  },
+  {
+   "accession": "NR_116212.1",
+   "isolate_group": "Streptococcus peroris|CCUG 39814",
+   "label": "Streptococcus peroris",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e1d7e37a48953c3e2f6b47d8acd172e",
+   "strain_parsed": "CCUG 39814",
+   "strand": "+",
+   "taxid": "68891"
+  },
+  {
+   "accession": "NR_024659.1",
+   "isolate_group": "Streptococcus peroris|NR_024659.1",
+   "label": "Streptococcus peroris",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "68b900fddf54c7c2fefbda5fdc97de40",
+   "strain_parsed": null,
+   "taxid": "68891"
+  },
+  {
+   "accession": "LC096228.1",
+   "isolate_group": "Streptococcus peroris|LC096228.1",
+   "label": "Streptococcus peroris",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "51c0ba2c405ece1b05d3158a26322846",
+   "strain_parsed": null,
+   "taxid": "68891"
+  },
+  {
+   "accession": "KC589373.1",
+   "isolate_group": "Streptococcus peroris|ChDC B648",
+   "label": "Streptococcus peroris",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd21c8275a0a379c01f1c2006b458dd5",
+   "strain_parsed": "ChDC B648",
+   "strand": "+",
+   "taxid": "68891"
+  },
+  {
+   "accession": "EU156772.1",
+   "isolate_group": "Streptococcus peroris|CCUG 39814",
+   "label": "Streptococcus peroris",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e1d7e37a48953c3e2f6b47d8acd172e",
+   "strain_parsed": "CCUG 39814",
+   "strand": "+",
+   "taxid": "68891"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_68891.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "68891",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

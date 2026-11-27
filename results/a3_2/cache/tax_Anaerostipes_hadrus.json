@@ -1,0 +1,108 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.873207
+  ],
+  [
+   "infant_gut",
+   0.310379
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Anaerostipes hadrus",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "649756"
+   ],
+   "term": "Anaerostipes hadrus"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Anaerostipes",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Anaerostipes",
+    "rank": "genus",
+    "taxid": "207244"
+   }
+  ],
+  "other_names": {
+   "Includes": [
+    "Anaerostipes sp. 5/1/63FAA",
+    "Clostridiales bacterium SSC/2",
+    "butyrate-producing bacterium SS2/1",
+    "butyrate-producing bacterium SSC/2"
+   ],
+   "Name": [
+    "Anaerostipes hadrus (Moore et al. 1976) Allen-Vercoe et al. 2013",
+    "Eubacterium hadrum Moore et al. 1976 (Approved Lists 1980)",
+    "ATCC 29173",
+    "ATCC:29173",
+    "DSM 3319",
+    "DSM:3319",
+    "JCM 9980",
+    "JCM:9980",
+    "VP 82-52",
+    "VP:82-52",
+    "VPI B2-52",
+    "Anaerostipes coli",
+    "Anaerostipes sp. 5_1_63FAA",
+    "Clostridiales sp. SSC/2"
+   ],
+   "Synonym": [
+    "Eubacterium hadrum"
+   ]
+  },
+  "parent_taxid": "207244",
+  "rank": "species",
+  "scientific_name": "Anaerostipes hadrus",
+  "taxid": "649756"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "649756"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

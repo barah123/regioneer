@@ -1,0 +1,129 @@
+{
+ "habitats": "oral",
+ "label": "Alloprevotella rava",
+ "n_declared": 5,
+ "n_failed_batches": 0,
+ "n_fetched": 5,
+ "n_listed": 5,
+ "n_pdb_excluded": 0,
+ "n_seq": 5,
+ "n_seq_passing_6_4_evaluated_dimensions": 2,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Alloprevotella rava",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_118334.1",
+   "isolate_group": "Alloprevotella rava|81/4-12",
+   "label": "Alloprevotella rava",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2f9738304c5f6d2fe4b195ba5cda6e3",
+   "strain_parsed": "81/4-12",
+   "strand": "+",
+   "taxid": "671218"
+  },
+  {
+   "accession": "JQ039189.1",
+   "isolate_group": "Alloprevotella rava|81/4-12",
+   "label": "Alloprevotella rava",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b2f9738304c5f6d2fe4b195ba5cda6e3",
+   "strain_parsed": "81/4-12",
+   "strand": "+",
+   "taxid": "671218"
+  },
+  {
+   "accession": "JQ039190.1",
+   "isolate_group": "Alloprevotella rava|W6968",
+   "label": "Alloprevotella rava",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "0623df1be99f96a7b5b3dc13224cb3a0",
+   "strain_parsed": "W6968",
+   "strand": "+",
+   "taxid": "671218"
+  },
+  {
+   "accession": "GU470887.1",
+   "isolate_group": "Alloprevotella rava|F0323",
+   "label": "Alloprevotella rava",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e4e138c7a05d39db724daa577b68f26",
+   "strain_parsed": "F0323",
+   "strand": "+",
+   "taxid": "671218"
+  },
+  {
+   "accession": "GQ422736.1",
+   "isolate_group": "Alloprevotella rava|F0020",
+   "label": "Alloprevotella rava",
+   "length": 1507,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1507,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5c2fc6b53eefedbd7beceaba91d04d1",
+   "strain_parsed": "F0020",
+   "strand": "+",
+   "taxid": "671218"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_671218.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "671218",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

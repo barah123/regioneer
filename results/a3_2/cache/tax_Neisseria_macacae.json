@@ -1,0 +1,89 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.354726
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Neisseria macacae",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "496"
+   ],
+   "term": "Neisseria macacae"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Neisseria",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Neisseria",
+    "rank": "genus",
+    "taxid": "482"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Neisseria macacae Vedros et al. 1983",
+    "ATCC 33926",
+    "ATCC:33926",
+    "CIP 103346",
+    "CIP:103346",
+    "personal::M-740",
+    "strain M-740",
+    "Neisseria macaca"
+   ]
+  },
+  "parent_taxid": "482",
+  "rank": "species",
+  "scientific_name": "Neisseria macacae",
+  "taxid": "496"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "496"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

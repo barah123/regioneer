@@ -1,0 +1,805 @@
+{
+ "habitats": "skin;vaginal_PROVISIONAL",
+ "label": "Prevotella bivia",
+ "n_declared": 39,
+ "n_failed_batches": 0,
+ "n_fetched": 39,
+ "n_listed": 39,
+ "n_pdb_excluded": 0,
+ "n_seq": 39,
+ "n_seq_passing_6_4_evaluated_dimensions": 12,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 35,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Prevotella bivia",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ865225.1",
+   "isolate_group": "Prevotella bivia|PB_5749",
+   "label": "Prevotella bivia",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b7d85239cdda1b160bbdb91470f07ba",
+   "strain_parsed": "PB_5749",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "PQ865212.1",
+   "isolate_group": "Prevotella bivia|PB_0499",
+   "label": "Prevotella bivia",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed53173eef07fbc93c252439ef33e765",
+   "strain_parsed": "PB_0499",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "PQ763968.1",
+   "isolate_group": "Prevotella bivia|ATCC 29303",
+   "label": "Prevotella bivia",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9fdea2a1d36679697d1ef8612b349d4",
+   "strain_parsed": "ATCC 29303",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "MT807313.1",
+   "isolate_group": "Prevotella bivia|348.2",
+   "label": "Prevotella bivia",
+   "length": 1358,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1358,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbbfc2e45d7eaaf14293e93ccf6b2920",
+   "strain_parsed": "348.2",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "MT807283.1",
+   "isolate_group": "Prevotella bivia|325.1",
+   "label": "Prevotella bivia",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8a19e94aa699fbb5cabb47ce7d3c35ea",
+   "strain_parsed": "325.1",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "MK424028.1",
+   "isolate_group": "Prevotella bivia|DCW_SL_21",
+   "label": "Prevotella bivia",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afb7d7ab54284f1f32434daf97c3ac3d",
+   "strain_parsed": "DCW_SL_21",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "NR_113096.1",
+   "isolate_group": "Prevotella bivia|JCM 6331",
+   "label": "Prevotella bivia",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "859fa299a76bd837bc1909629c7df69e",
+   "strain_parsed": "JCM 6331",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "NR_044629.1",
+   "isolate_group": "Prevotella bivia|ATCC 29303",
+   "label": "Prevotella bivia",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9fdea2a1d36679697d1ef8612b349d4",
+   "strain_parsed": "ATCC 29303",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "KP944198.1",
+   "isolate_group": "Prevotella bivia|N81706",
+   "label": "Prevotella bivia",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e981f5a44d9c12fe43742d8f6bf6be0",
+   "strain_parsed": "N81706",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "KC311737.1",
+   "isolate_group": "Prevotella bivia|KC311737.1",
+   "label": "Prevotella bivia",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1d2abccb684feef41f93595b964ce9cb",
+   "strain_parsed": null,
+   "taxid": "28125"
+  },
+  {
+   "accession": "KF999877.1",
+   "isolate_group": "Prevotella bivia|KF999877.1",
+   "label": "Prevotella bivia",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e9991647ffbfc1d1eac35198505fbd12",
+   "strain_parsed": null,
+   "taxid": "28125"
+  },
+  {
+   "accession": "L16475.1",
+   "isolate_group": "Prevotella bivia|ATCC 29303",
+   "label": "Prevotella bivia",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e9fdea2a1d36679697d1ef8612b349d4",
+   "strain_parsed": "ATCC 29303",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "KF280289.1",
+   "isolate_group": "Prevotella bivia|DNF00320",
+   "label": "Prevotella bivia",
+   "length": 1209,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1209,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ac61df8fce9f5414eeef88f8a66052e",
+   "strain_parsed": "DNF00320",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "KC297224.1",
+   "isolate_group": "Prevotella bivia|DNF00188",
+   "label": "Prevotella bivia",
+   "length": 1225,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1225,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2134ff033968a5cb05e03fbc53894977",
+   "strain_parsed": "DNF00188",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "AB547674.1",
+   "isolate_group": "Prevotella bivia|AB547674.1",
+   "label": "Prevotella bivia",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8df076ffcc16a25e61993640424ba91e",
+   "strain_parsed": null,
+   "taxid": "28125"
+  },
+  {
+   "accession": "AB547673.1",
+   "isolate_group": "Prevotella bivia|AB547673.1",
+   "label": "Prevotella bivia",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "859fa299a76bd837bc1909629c7df69e",
+   "strain_parsed": null,
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867318.1",
+   "isolate_group": "Prevotella bivia|SEQ245",
+   "label": "Prevotella bivia",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "RWY",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "148fb57cbd2007259dc960635c057a35",
+   "strain_parsed": "SEQ245",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867314.1",
+   "isolate_group": "Prevotella bivia|SEQ241",
+   "label": "Prevotella bivia",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bb50b728c991a4a5c384b647d1eb2270",
+   "strain_parsed": "SEQ241",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867312.1",
+   "isolate_group": "Prevotella bivia|SEQ239",
+   "label": "Prevotella bivia",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "MRWY",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fec52b3350b5ba41654405067572b974",
+   "strain_parsed": "SEQ239",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867311.1",
+   "isolate_group": "Prevotella bivia|SEQ238",
+   "label": "Prevotella bivia",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "MRSY",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "32ecec7adf011270c6eb580976d83090",
+   "strain_parsed": "SEQ238",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867307.1",
+   "isolate_group": "Prevotella bivia|SEQ234",
+   "label": "Prevotella bivia",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc08062f7b44493deeb1d8ebb02c2404",
+   "strain_parsed": "SEQ234",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867305.1",
+   "isolate_group": "Prevotella bivia|SEQ232",
+   "label": "Prevotella bivia",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "cebb67d93d5adbb32d3a58ebb03cebd7",
+   "strain_parsed": "SEQ232",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867302.1",
+   "isolate_group": "Prevotella bivia|SEQ229",
+   "label": "Prevotella bivia",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "MRY",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "43c97ed189990495b661424fcf28e99a",
+   "strain_parsed": "SEQ229",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867301.1",
+   "isolate_group": "Prevotella bivia|SEQ228",
+   "label": "Prevotella bivia",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "55c3861a9cf880966b89af2f522855cb",
+   "strain_parsed": "SEQ228",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867300.1",
+   "isolate_group": "Prevotella bivia|SEQ227",
+   "label": "Prevotella bivia",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "de0ac70d63d5d9a908f5b9ddaabd84d6",
+   "strain_parsed": "SEQ227",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867279.1",
+   "isolate_group": "Prevotella bivia|SEQ204",
+   "label": "Prevotella bivia",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "03176a598a594c720893806800dc1d58",
+   "strain_parsed": "SEQ204",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867274.1",
+   "isolate_group": "Prevotella bivia|SEQ199",
+   "label": "Prevotella bivia",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "MY",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "76d8b4a28933b691a27f17415b576728",
+   "strain_parsed": "SEQ199",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867273.1",
+   "isolate_group": "Prevotella bivia|SEQ198",
+   "label": "Prevotella bivia",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca5d21703f9d62b94d7583cb26aecbc5",
+   "strain_parsed": "SEQ198",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867270.1",
+   "isolate_group": "Prevotella bivia|SEQ195",
+   "label": "Prevotella bivia",
+   "length": 1553,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1553,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2578b6d7ffc38a2753d276f41fd7bbc",
+   "strain_parsed": "SEQ195",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867267.1",
+   "isolate_group": "Prevotella bivia|SEQ192",
+   "label": "Prevotella bivia",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "626ab63561c7898104f03d76c708cd7f",
+   "strain_parsed": "SEQ192",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867265.1",
+   "isolate_group": "Prevotella bivia|SEQ190",
+   "label": "Prevotella bivia",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa0b0a684b0026c29dbd7f2aadee6f94",
+   "strain_parsed": "SEQ190",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867262.1",
+   "isolate_group": "Prevotella bivia|SEQ187",
+   "label": "Prevotella bivia",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "72da0f5aeacf38ba0822f5def9f7e163",
+   "strain_parsed": "SEQ187",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867260.1",
+   "isolate_group": "Prevotella bivia|SEQ185",
+   "label": "Prevotella bivia",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0252629de561d370326658fb48f3f86",
+   "strain_parsed": "SEQ185",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867259.1",
+   "isolate_group": "Prevotella bivia|SEQ184",
+   "label": "Prevotella bivia",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "KRW",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "77d94057a29aa529ab8b01d611005653",
+   "strain_parsed": "SEQ184",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867251.1",
+   "isolate_group": "Prevotella bivia|SEQ175",
+   "label": "Prevotella bivia",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "02072b049047d2b51e02476af3600d92",
+   "strain_parsed": "SEQ175",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867250.1",
+   "isolate_group": "Prevotella bivia|SEQ174",
+   "label": "Prevotella bivia",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "051b15b878f0a24badf09831c8eb14c9",
+   "strain_parsed": "SEQ174",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867249.1",
+   "isolate_group": "Prevotella bivia|SEQ173",
+   "label": "Prevotella bivia",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "KMSWY",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5329b04067662e2ee8efa709029fe157",
+   "strain_parsed": "SEQ173",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867248.1",
+   "isolate_group": "Prevotella bivia|SEQ171",
+   "label": "Prevotella bivia",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6a478922ac97f74dfd3a7fcfba30f23",
+   "strain_parsed": "SEQ171",
+   "strand": "+",
+   "taxid": "28125"
+  },
+  {
+   "accession": "JN867244.1",
+   "isolate_group": "Prevotella bivia|SEQ078",
+   "label": "Prevotella bivia",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "KRSY",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b5a920c9e30c5394d77f6a4373e29cb6",
+   "strain_parsed": "SEQ078",
+   "strand": "+",
+   "taxid": "28125"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_28125.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "28125",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

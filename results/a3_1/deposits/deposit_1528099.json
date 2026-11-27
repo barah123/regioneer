@@ -1,0 +1,148 @@
+{
+ "habitats": "skin",
+ "label": "Lawsonella clevelandensis",
+ "n_declared": 6,
+ "n_failed_batches": 0,
+ "n_fetched": 6,
+ "n_listed": 6,
+ "n_pdb_excluded": 0,
+ "n_seq": 6,
+ "n_seq_passing_6_4_evaluated_dimensions": 6,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Lawsonella clevelandensis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX908973.1",
+   "isolate_group": "Lawsonella clevelandensis|HBUAS70192",
+   "label": "Lawsonella clevelandensis",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e6629e87ab3f482d4ee13a23ae9e488",
+   "strain_parsed": "HBUAS70192",
+   "strand": "+",
+   "taxid": "1528099"
+  },
+  {
+   "accession": "MW965690.1",
+   "isolate_group": "Lawsonella clevelandensis|DK2-1-1",
+   "label": "Lawsonella clevelandensis",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5e1f919f8580e6c30740023b539e482a",
+   "strain_parsed": "DK2-1-1",
+   "strand": "+",
+   "taxid": "1528099"
+  },
+  {
+   "accession": "NR_151867.1",
+   "isolate_group": "Lawsonella clevelandensis|X1036",
+   "label": "Lawsonella clevelandensis",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b1f84cc74da6ed716d7e95d75cdee9",
+   "strain_parsed": "X1036",
+   "strand": "+",
+   "taxid": "1528099"
+  },
+  {
+   "accession": "KM401816.1",
+   "isolate_group": "Lawsonella clevelandensis|X1698",
+   "label": "Lawsonella clevelandensis",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "88f21428c8c0feed389e764716c41366",
+   "strain_parsed": "X1698",
+   "strand": "+",
+   "taxid": "1528099"
+  },
+  {
+   "accession": "KC669624.1",
+   "isolate_group": "Lawsonella clevelandensis|KC669624.1",
+   "label": "Lawsonella clevelandensis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "31c438619437513fb0c6a95926a34c44",
+   "strain_parsed": null,
+   "taxid": "1528099"
+  },
+  {
+   "accession": "JX877776.1",
+   "isolate_group": "Lawsonella clevelandensis|X1036",
+   "label": "Lawsonella clevelandensis",
+   "length": 1445,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1445,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "38b1f84cc74da6ed716d7e95d75cdee9",
+   "strain_parsed": "X1036",
+   "strand": "+",
+   "taxid": "1528099"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1528099.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1528099",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

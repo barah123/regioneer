@@ -1,0 +1,427 @@
+{
+ "habitats": "oral",
+ "label": "Selenomonas infelix",
+ "n_declared": 20,
+ "n_failed_batches": 0,
+ "n_fetched": 20,
+ "n_listed": 20,
+ "n_pdb_excluded": 0,
+ "n_seq": 20,
+ "n_seq_passing_6_4_evaluated_dimensions": 18,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 18,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Centipeda infelix",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW714920.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3951 (=ChDC P041-Tf1)",
+   "label": "Selenomonas infelix",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d125b2bc05d8b37c71a67118bc7a5b8b",
+   "strain_parsed": "KCOM 3951 (=ChDC P041-Tf1)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MW652656.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3783 (= JS639)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78f56a6baf94ad0ed98776ea8a807dab",
+   "strain_parsed": "KCOM 3783 (= JS639)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MW581897.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3734 (= JS598)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4531758947449dbfc7c2218e69384fea",
+   "strain_parsed": "KCOM 3734 (= JS598)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MW581861.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3728 (= JS592)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "53bae9bb277c84ef47b187f88af36d3d",
+   "strain_parsed": "KCOM 3728 (= JS592)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MW563950.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3659 (=JS537)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "213bd37e744f79241c5b12457eea62bd",
+   "strain_parsed": "KCOM 3659 (=JS537)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MW527132.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3528 (=JS440)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "803b510a0ebb7c3b107331da87e7c6fd",
+   "strain_parsed": "KCOM 3528 (=JS440)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MW485760.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3515 (=ChDC P021-Td3)",
+   "label": "Selenomonas infelix",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ecc0c29b2ecde56f287c30e8f815744c",
+   "strain_parsed": "KCOM 3515 (=ChDC P021-Td3)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT534028.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3421 (=JS389)",
+   "label": "Selenomonas infelix",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e3787315b5cc66c00f862df1d573578",
+   "strain_parsed": "KCOM 3421 (=JS389)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT525231.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3413 (=JS381)",
+   "label": "Selenomonas infelix",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d142845ad207829ce0a99735642a245a",
+   "strain_parsed": "KCOM 3413 (=JS381)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT328663.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3177 (=JS284)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f355f37031401e85b2ebe9aa4929b4a8",
+   "strain_parsed": "KCOM 3177 (=JS284)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT328667.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3180 (=JS287)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcf2753b841c7c33d76252242af5f0ea",
+   "strain_parsed": "KCOM 3180 (=JS287)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT322986.1",
+   "isolate_group": "Selenomonas infelix|KCOM 1938 (= ChDC B16)",
+   "label": "Selenomonas infelix",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9364361e2b9c218ca7d5a777a3b7f17b",
+   "strain_parsed": "KCOM 1938 (= ChDC B16)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT322933.1",
+   "isolate_group": "Selenomonas infelix|KCOM 1935 (= ChDC B13)",
+   "label": "Selenomonas infelix",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f71bde99ca8f30f33896eacc1ec28175",
+   "strain_parsed": "KCOM 1935 (= ChDC B13)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT312847.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3132 (=JS239)",
+   "label": "Selenomonas infelix",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0f424e9fcab336cee5590b72c0bf75d",
+   "strain_parsed": "KCOM 3132 (=JS239)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT312844.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3130 (=JS237)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1787b193501421ee09e2a0c8df233546",
+   "strain_parsed": "KCOM 3130 (=JS237)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT280313.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3102 (=JS209)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa63632e07ff1324a74bc79a41cf8ce4",
+   "strain_parsed": "KCOM 3102 (=JS209)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "MT271994.1",
+   "isolate_group": "Selenomonas infelix|KCOM 3082 (=JS199)",
+   "label": "Selenomonas infelix",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d39017e622fecc7e22a1b4186a808302",
+   "strain_parsed": "KCOM 3082 (=JS199)",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "NR_028797.1",
+   "isolate_group": "Selenomonas infelix|VPI D 75 B-30",
+   "label": "Selenomonas infelix",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "89b3aa98ee64d3e7ec38fa11a458eff8",
+   "strain_parsed": "VPI D 75 B-30",
+   "strand": "+",
+   "taxid": "135082"
+  },
+  {
+   "accession": "LC037220.1",
+   "isolate_group": "Selenomonas infelix|LC037220.1",
+   "label": "Selenomonas infelix",
+   "length": 1282,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1282,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bc599fdf562cdd17c2c40faa4931e707",
+   "strain_parsed": null,
+   "taxid": "135082"
+  },
+  {
+   "accession": "AF287802.1",
+   "isolate_group": "Selenomonas infelix|AF287802.1",
+   "label": "Selenomonas infelix",
+   "length": 1524,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1524,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "89b3aa98ee64d3e7ec38fa11a458eff8",
+   "strain_parsed": null,
+   "taxid": "135082"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_135082.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "135082",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

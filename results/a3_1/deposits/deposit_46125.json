@@ -1,0 +1,369 @@
+{
+ "habitats": "oral;skin",
+ "label": "Abiotrophia defectiva",
+ "n_declared": 17,
+ "n_failed_batches": 0,
+ "n_fetched": 17,
+ "n_listed": 17,
+ "n_pdb_excluded": 0,
+ "n_seq": 17,
+ "n_seq_passing_6_4_evaluated_dimensions": 14,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 17,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Abiotrophia defectiva",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ892089.1",
+   "isolate_group": "Abiotrophia defectiva|E11004",
+   "label": "Abiotrophia defectiva",
+   "length": 1552,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1552,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f539fc3bc75568cbc94a67ff084144f",
+   "strain_parsed": "E11004",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MW730537.1",
+   "isolate_group": "Abiotrophia defectiva|KCOM 4016 (=ChDC P050-Tf2)",
+   "label": "Abiotrophia defectiva",
+   "length": 1478,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1478,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3ed90f8eb6dd81c2eb73c2f832c8e6ee",
+   "strain_parsed": "KCOM 4016 (=ChDC P050-Tf2)",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MT807537.1",
+   "isolate_group": "Abiotrophia defectiva|482.4",
+   "label": "Abiotrophia defectiva",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3972e2a23b09985474e6d0ac681ce234",
+   "strain_parsed": "482.4",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MT807435.1",
+   "isolate_group": "Abiotrophia defectiva|426.4",
+   "label": "Abiotrophia defectiva",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f2b1b4ec9ba54aec7cdc283a8a324789",
+   "strain_parsed": "426.4",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MT807387.1",
+   "isolate_group": "Abiotrophia defectiva|391.3",
+   "label": "Abiotrophia defectiva",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b3c8cd4e36fe2d855bcf1c1db9b6e1c",
+   "strain_parsed": "391.3",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MT807386.1",
+   "isolate_group": "Abiotrophia defectiva|391.2",
+   "label": "Abiotrophia defectiva",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c7e153c0436d8f5a460df08fbd2e471",
+   "strain_parsed": "391.2",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MT807223.1",
+   "isolate_group": "Abiotrophia defectiva|299.1",
+   "label": "Abiotrophia defectiva",
+   "length": 1347,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1347,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ba9c0f7a773040476c1ecac99f82db6",
+   "strain_parsed": "299.1",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MT233337.1",
+   "isolate_group": "Abiotrophia defectiva|KCOM 1049",
+   "label": "Abiotrophia defectiva",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f70712a423f22b1994e0cb187dbecc57",
+   "strain_parsed": "KCOM 1049",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "NR_025863.1",
+   "isolate_group": "Abiotrophia defectiva|GIFU 12707",
+   "label": "Abiotrophia defectiva",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0b81f10e3a98d11206790e3c3288f4d",
+   "strain_parsed": "GIFU 12707",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "MK156764.1",
+   "isolate_group": "Abiotrophia defectiva|MDR1-3",
+   "label": "Abiotrophia defectiva",
+   "length": 1256,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1256,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad342f6624e88034fb2a73590ec111cc",
+   "strain_parsed": "MDR1-3",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "KF574956.1",
+   "isolate_group": "Abiotrophia defectiva|7060",
+   "label": "Abiotrophia defectiva",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "fcf40088a39515566bda5d7f5b15882f",
+   "strain_parsed": "7060",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "KF574955.1",
+   "isolate_group": "Abiotrophia defectiva|7059",
+   "label": "Abiotrophia defectiva",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18a37b5126ec3a1bd7791600b2f38dca",
+   "strain_parsed": "7059",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "KF574954.1",
+   "isolate_group": "Abiotrophia defectiva|7058",
+   "label": "Abiotrophia defectiva",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e25fc4724c668c6f9652ff663592ea2",
+   "strain_parsed": "7058",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "KF574953.1",
+   "isolate_group": "Abiotrophia defectiva|7057",
+   "label": "Abiotrophia defectiva",
+   "length": 1444,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1444,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "727a685aadb471d6bba9e6e84c4b6b2a",
+   "strain_parsed": "7057",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "AY879308.1",
+   "isolate_group": "Abiotrophia defectiva|98223019",
+   "label": "Abiotrophia defectiva",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f51d32fc564b58e4a72bcef2d303a94",
+   "strain_parsed": "98223019",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "AY879307.1",
+   "isolate_group": "Abiotrophia defectiva|00394037",
+   "label": "Abiotrophia defectiva",
+   "length": 1523,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1523,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ba2a22e3e8c4ff2d0a7ba6b7ac46dd7",
+   "strain_parsed": "00394037",
+   "strand": "+",
+   "taxid": "46125"
+  },
+  {
+   "accession": "AY879306.1",
+   "isolate_group": "Abiotrophia defectiva|99383068",
+   "label": "Abiotrophia defectiva",
+   "length": 1517,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1517,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b66b9de6d585a2cfbcca630aba2af63d",
+   "strain_parsed": "99383068",
+   "strand": "+",
+   "taxid": "46125"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_46125.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "46125",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

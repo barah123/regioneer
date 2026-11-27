@@ -1,0 +1,107 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.774494
+  ],
+  [
+   "infant_gut",
+   0.216816
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Roseburia faecis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "301302"
+   ],
+   "term": "Roseburia faecis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Clostridia; Lachnospirales; Lachnospiraceae; Roseburia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Clostridia",
+    "rank": "class",
+    "taxid": "186801"
+   },
+   {
+    "name": "Lachnospirales",
+    "rank": "order",
+    "taxid": "3085636"
+   },
+   {
+    "name": "Lachnospiraceae",
+    "rank": "family",
+    "taxid": "186803"
+   },
+   {
+    "name": "Roseburia",
+    "rank": "genus",
+    "taxid": "841"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Roseburia faecis Duncan et al. 2006",
+    "CIP 109404",
+    "CIP-109404",
+    "CIP109404",
+    "CIP:109404",
+    "CIP:109404",
+    "DSM 16840",
+    "DSM:16840",
+    "JCM 17581",
+    "JCM-17581",
+    "JCM17581",
+    "JCM:17581",
+    "JCM:17581",
+    "NCIMB 14031",
+    "NCIMB:14031",
+    "personal::M72/1",
+    "strain M72",
+    "strain M72/1",
+    "Roseburia faecalis"
+   ],
+   "Synonym": [
+    "Agathobacter faecis"
+   ]
+  },
+  "parent_taxid": "841",
+  "rank": "species",
+  "scientific_name": "Roseburia faecis",
+  "taxid": "301302"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "301302"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

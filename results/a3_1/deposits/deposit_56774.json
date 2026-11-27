@@ -1,0 +1,187 @@
+{
+ "habitats": "oral",
+ "label": "[Eubacterium] infirmum",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 8,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 6,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "[Eubacterium] infirmum",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "MW686921.1",
+   "isolate_group": "[Eubacterium] infirmum|KCOM 3927 (=ChDC P037-Pg4)",
+   "label": "[Eubacterium] infirmum",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52a900d6810676fb46a0ebe91af4e484",
+   "strain_parsed": "KCOM 3927 (=ChDC P037-Pg4)",
+   "strand": "+",
+   "taxid": "56774"
+  },
+  {
+   "accession": "MT505510.1",
+   "isolate_group": "[Eubacterium] infirmum|KCOM 3361 (=ChDC P009-Tf1)",
+   "label": "[Eubacterium] infirmum",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9da9edb03a684880f189a9cc1292c7d",
+   "strain_parsed": "KCOM 3361 (=ChDC P009-Tf1)",
+   "strand": "+",
+   "taxid": "56774"
+  },
+  {
+   "accession": "MT269311.1",
+   "isolate_group": "[Eubacterium] infirmum|KCOM 1533 (= ChDC B706)",
+   "label": "[Eubacterium] infirmum",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f02313b2ec325068f7556fd403631a1",
+   "strain_parsed": "KCOM 1533 (= ChDC B706)",
+   "strand": "+",
+   "taxid": "56774"
+  },
+  {
+   "accession": "NR_118780.1",
+   "isolate_group": "[Eubacterium] infirmum|W 1471",
+   "label": "[Eubacterium] infirmum",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a750d136f6f69eba5a16dae5fb82af4",
+   "strain_parsed": "W 1471",
+   "strand": "+",
+   "taxid": "56774"
+  },
+  {
+   "accession": "KP326381.1",
+   "isolate_group": "[Eubacterium] infirmum|67-4aa",
+   "label": "[Eubacterium] infirmum",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "021bf0e75baa5914f7f323bac93deb9f",
+   "strain_parsed": "67-4aa",
+   "strand": "+",
+   "taxid": "56774"
+  },
+  {
+   "accession": "JN713279.1",
+   "isolate_group": "[Eubacterium] infirmum|JN713279.1",
+   "label": "[Eubacterium] infirmum",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8103166b7eda92b0827661da898c1adb",
+   "strain_parsed": null,
+   "taxid": "56774"
+  },
+  {
+   "accession": "HM596276.1",
+   "isolate_group": "[Eubacterium] infirmum|F0142",
+   "label": "[Eubacterium] infirmum",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "63a442672ef884e5adc54814deac94cb",
+   "strain_parsed": "F0142",
+   "strand": "+",
+   "taxid": "56774"
+  },
+  {
+   "accession": "U13039.1",
+   "isolate_group": "[Eubacterium] infirmum|U13039.1",
+   "label": "[Eubacterium] infirmum",
+   "length": 1496,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1496,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7a750d136f6f69eba5a16dae5fb82af4",
+   "strain_parsed": null,
+   "taxid": "56774"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_56774.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "56774",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

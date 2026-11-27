@@ -1,0 +1,104 @@
+{
+ "habitats": "oral",
+ "label": "Catonella morbi",
+ "n_declared": 4,
+ "n_failed_batches": 0,
+ "n_fetched": 4,
+ "n_listed": 4,
+ "n_pdb_excluded": 0,
+ "n_seq": 4,
+ "n_seq_passing_6_4_evaluated_dimensions": 3,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 0,
+ "n_strand_unresolved": 0,
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Catonella morbi",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "NR_026248.1",
+   "isolate_group": "Catonella morbi|NR_026248.1",
+   "label": "Catonella morbi",
+   "length": 1467,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1467,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "233398896b6c7ee7d7d4901f1829c8dc",
+   "strain_parsed": null,
+   "taxid": "43997"
+  },
+  {
+   "accession": "GU407024.1",
+   "isolate_group": "Catonella morbi|GU407024.1",
+   "label": "Catonella morbi",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "2ed4ea76e4e0af0f8bc1004304bce130",
+   "strain_parsed": null,
+   "taxid": "43997"
+  },
+  {
+   "accession": "GU407023.1",
+   "isolate_group": "Catonella morbi|GU407023.1",
+   "label": "Catonella morbi",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a3d5251a1d8603ffbe8cbe166abff617",
+   "strain_parsed": null,
+   "taxid": "43997"
+  },
+  {
+   "accession": "GU406953.1",
+   "isolate_group": "Catonella morbi|GU406953.1",
+   "label": "Catonella morbi",
+   "length": 1215,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1215,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e9978b377febe9e98e8ef661d7580ced",
+   "strain_parsed": null,
+   "taxid": "43997"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_43997.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "43997",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

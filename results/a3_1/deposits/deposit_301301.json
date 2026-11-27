@@ -1,0 +1,185 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Roseburia hominis",
+ "n_declared": 8,
+ "n_failed_batches": 0,
+ "n_fetched": 8,
+ "n_listed": 8,
+ "n_pdb_excluded": 0,
+ "n_seq": 8,
+ "n_seq_passing_6_4_evaluated_dimensions": 7,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 4,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 4,
+ "ncbi_name": "Roseburia hominis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PP101276.1",
+   "isolate_group": "Roseburia hominis|BBH 030",
+   "label": "Roseburia hominis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad5ec93bd4a07bdbd28d48c73da6f189",
+   "strain_parsed": "BBH 030",
+   "strand": "+",
+   "taxid": "301301"
+  },
+  {
+   "accession": "MT875037.1",
+   "isolate_group": "Roseburia hominis|HGM001",
+   "label": "Roseburia hominis",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8bed5ec84ebf4721718a77f6848ebdce",
+   "strain_parsed": "HGM001",
+   "strand": "+",
+   "taxid": "301301"
+  },
+  {
+   "accession": "MT903137.1",
+   "isolate_group": "Roseburia hominis|p8-44-X-T-D5",
+   "label": "Roseburia hominis",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb1b93acb6680c26eb1c7f13aea33b03",
+   "strain_parsed": "p8-44-X-T-D5",
+   "strand": "+",
+   "taxid": "301301"
+  },
+  {
+   "accession": "LC515636.1",
+   "isolate_group": "Roseburia hominis|LC515636.1",
+   "label": "Roseburia hominis",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d04a54577414a495a933d254e2861230",
+   "strain_parsed": null,
+   "taxid": "301301"
+  },
+  {
+   "accession": "NR_074809.1",
+   "isolate_group": "Roseburia hominis|NR_074809.1",
+   "label": "Roseburia hominis",
+   "length": 1535,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1535,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5602a4ccff3ed8c8dd44105d6a502bf2",
+   "strain_parsed": null,
+   "taxid": "301301"
+  },
+  {
+   "accession": "NR_042008.1",
+   "isolate_group": "Roseburia hominis|NR_042008.1",
+   "label": "Roseburia hominis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7fe36a088018cda15b33d8f0d7f08cbe",
+   "strain_parsed": null,
+   "taxid": "301301"
+  },
+  {
+   "accession": "AB661434.1",
+   "isolate_group": "Roseburia hominis|AB661434.1",
+   "label": "Roseburia hominis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1ff0c47d9b56a5935fe9b3ab9666eff3",
+   "strain_parsed": null,
+   "taxid": "301301"
+  },
+  {
+   "accession": "AY804148.1",
+   "isolate_group": "Roseburia hominis|A2-181",
+   "label": "Roseburia hominis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa89e98417005122cefd505a657602a7",
+   "strain_parsed": "A2-181",
+   "strand": "+",
+   "taxid": "301301"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_301301.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "301301",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

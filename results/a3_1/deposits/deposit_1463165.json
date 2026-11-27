@@ -1,0 +1,5088 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Klebsiella quasipneumoniae",
+ "n_declared": 253,
+ "n_failed_batches": 0,
+ "n_fetched": 253,
+ "n_listed": 253,
+ "n_pdb_excluded": 0,
+ "n_seq": 253,
+ "n_seq_passing_6_4_evaluated_dimensions": 212,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 252,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 1,
+ "ncbi_name": "Klebsiella quasipneumoniae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "QB282204.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Na03-14",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1288,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1288,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ad80943f12607f81334e94cc55cbe6d",
+   "strain_parsed": "Na03-14",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "QB070422.1",
+   "isolate_group": "Klebsiella quasipneumoniae|W.2.13",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec637fddfb1d52e641b7de66debec609",
+   "strain_parsed": "W.2.13",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "QB030882.1",
+   "isolate_group": "Klebsiella quasipneumoniae|UBD23",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0ce99eb2e23bf37481d06ebeea1142a",
+   "strain_parsed": "UBD23",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ215881.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PB-G",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca0cdc2357c31a01685328605162bcfa",
+   "strain_parsed": "PB-G",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ888554.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SDKGW35",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1369,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1369,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c0dad861f62cbc64623e9d6ce0b69d0a",
+   "strain_parsed": "SDKGW35",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ794523.1",
+   "isolate_group": "Klebsiella quasipneumoniae|s4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1502,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1502,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e2a2e51934f2d3a72a030dab944b7b3",
+   "strain_parsed": "s4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ711524.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SM14",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1435,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1435,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24a4b1c7aae9b9aeae6606ec1ee3349c",
+   "strain_parsed": "SM14",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ711512.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SM2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f8d908c7fd42005efe291ea944f378e",
+   "strain_parsed": "SM2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ675215.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PRA15",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e869558dec75a8f6929048b7e3e88443",
+   "strain_parsed": "PRA15",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ462462.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KWQ337",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1318,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1318,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ca930eec28a735096302b673da75fae",
+   "strain_parsed": "KWQ337",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ462457.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KWQ330",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1317,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1317,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a69883df5e7ee882b58d7a6f16beffbd",
+   "strain_parsed": "KWQ330",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ395317.1",
+   "isolate_group": "Klebsiella quasipneumoniae|43",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1df8aeed1d3b3cdfc376cff5b6123a14",
+   "strain_parsed": "43",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ274588.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MDU108",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "be0211b514de392101af1cad41d9645f",
+   "strain_parsed": "MDU108",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ256770.1",
+   "isolate_group": "Klebsiella quasipneumoniae|EB_11",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ff53d8dff02f7eac1191ead41122edb",
+   "strain_parsed": "EB_11",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PZ213292.1",
+   "isolate_group": "Klebsiella quasipneumoniae|ABMS3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1300,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1300,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fee18d6f8619f30652175f41ffd8ab3d",
+   "strain_parsed": "ABMS3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX986303.1",
+   "isolate_group": "Klebsiella quasipneumoniae|LY",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fff037d22b12513eb1fbb0232a277f47",
+   "strain_parsed": "LY",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX980626.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CHE5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87c14bb91ec1e0fce1638d5f9a0bb80c",
+   "strain_parsed": "CHE5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX973500.1",
+   "isolate_group": "Klebsiella quasipneumoniae|J13",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "KSY",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3053de84ef4afe35be400381e9c24ad",
+   "strain_parsed": "J13",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX963701.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PRCOC2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a47fcb9c623ccd0d4c6ebecfe7b2f569",
+   "strain_parsed": "PRCOC2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX931834.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MSLY6-4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a836ce0470592a7a461da0bf1b91a08f",
+   "strain_parsed": "MSLY6-4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX909601.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS65813",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "79bdf9049da328c70024ac1ff336bf2b",
+   "strain_parsed": "HBUAS65813",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX909591.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS65802",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd9a8a51a36651b4cf73e4175ec99d51",
+   "strain_parsed": "HBUAS65802",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX899488.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CB09",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd742e6e291684568306ae15068c89db",
+   "strain_parsed": "CB09",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX899487.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CB08",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a662693bac10ca7aee5235336e563eb6",
+   "strain_parsed": "CB08",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX745082.1",
+   "isolate_group": "Klebsiella quasipneumoniae|J12",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bfe9b372a6806c5af284fe9baf6cdfc",
+   "strain_parsed": "J12",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX688108.1",
+   "isolate_group": "Klebsiella quasipneumoniae|EU-PMRN-783",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "980383be6d84de3af068fec499d5e98d",
+   "strain_parsed": "EU-PMRN-783",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX631748.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Siew/DS1BC1/2025",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbfb7aa433ec9d937341642a5c8b6f95",
+   "strain_parsed": "Siew/DS1BC1/2025",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX631747.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Siew/DAS21/2025",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc435b137961dd3d07404db0be30ce56",
+   "strain_parsed": "Siew/DAS21/2025",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX631696.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Siew/DS2BC/2025",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a375d7039d02855b5d045be44b257f2c",
+   "strain_parsed": "Siew/DS2BC/2025",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX631688.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Siew/DS1BC/2025",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbfb7aa433ec9d937341642a5c8b6f95",
+   "strain_parsed": "Siew/DS1BC/2025",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX631660.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Siew/DAS2/2025",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc435b137961dd3d07404db0be30ce56",
+   "strain_parsed": "Siew/DAS2/2025",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX461769.1",
+   "isolate_group": "Klebsiella quasipneumoniae|BX2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8ccb6e53515a907c11617c0959a167e1",
+   "strain_parsed": "BX2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX457005.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PG1.3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1294,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1294,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "48d874aa6fd1056c80e1496648bffe18",
+   "strain_parsed": "PG1.3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX205026.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MMD5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf506d646c8438d5b054edcb1bc7c4a3",
+   "strain_parsed": "MMD5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PX056922.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SY1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b95610c0deebe93ac5da9d84213cbb10",
+   "strain_parsed": "SY1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV998797.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PSB13",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1237,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1237,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f0c908f9c6f0a3a82a0a8a1d2044ba8",
+   "strain_parsed": "PSB13",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV936670.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PRC-AA2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1891e0c2037451212fc0a7f67e75672",
+   "strain_parsed": "PRC-AA2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV876480.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HRB1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ea90ab56893a426a3c347f76739aa345",
+   "strain_parsed": "HRB1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV855679.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A5(2)",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "56b5c9c0c60de6dc117087fe1b55f4c6",
+   "strain_parsed": "A5(2)",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV826567.1",
+   "isolate_group": "Klebsiella quasipneumoniae|1UK",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ccadc2351b0072d4c8342a184cca04a8",
+   "strain_parsed": "1UK",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV800384.1",
+   "isolate_group": "Klebsiella quasipneumoniae|28e",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1202,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1202,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b709c2818e5d815adb50d926b78b7ee",
+   "strain_parsed": "28e",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV800376.1",
+   "isolate_group": "Klebsiella quasipneumoniae|19e",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cccc4247a2876076144bdab3aace0086",
+   "strain_parsed": "19e",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV800368.1",
+   "isolate_group": "Klebsiella quasipneumoniae|11e",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1251,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1251,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5d266b4a17f8fc601e6a96bade13e2e6",
+   "strain_parsed": "11e",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV441980.1",
+   "isolate_group": "Klebsiella quasipneumoniae|1.1.8",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1265,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1265,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd24da99edf082defc29168d0fddbfc2",
+   "strain_parsed": "1.1.8",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV441978.1",
+   "isolate_group": "Klebsiella quasipneumoniae|1.1.2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed6e6ec07cc31df75b3921bfeadf723f",
+   "strain_parsed": "1.1.2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV441957.1",
+   "isolate_group": "Klebsiella quasipneumoniae|11.2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1287,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1287,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1514349e196ac2a1838b3e94dd4fb2ff",
+   "strain_parsed": "11.2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV441949.1",
+   "isolate_group": "Klebsiella quasipneumoniae|6.6",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1279,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1279,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ee176d217b8bb4115c60a73540f202c",
+   "strain_parsed": "6.6",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV441945.1",
+   "isolate_group": "Klebsiella quasipneumoniae|3.5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6193e269de50dfb679830b3bf3276116",
+   "strain_parsed": "3.5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV441941.1",
+   "isolate_group": "Klebsiella quasipneumoniae|2.3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1292,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1292,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd9f89b33f08496663d22f8034ab3422",
+   "strain_parsed": "2.3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV760235.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SY2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1518,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1518,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa491be39f6d7d0214a4d17d95dae068",
+   "strain_parsed": "SY2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV566760.1",
+   "isolate_group": "Klebsiella quasipneumoniae|07A044",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1234,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1234,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a317f21541796ac6851508b6bd67a8ac",
+   "strain_parsed": "07A044",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV412593.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SN1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "80262e75316420d41a9fbed940c034aa",
+   "strain_parsed": "SN1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV390952.1",
+   "isolate_group": "Klebsiella quasipneumoniae|RNB 44",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1330,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1330,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "52521a9d120133947bb291eed5711166",
+   "strain_parsed": "RNB 44",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PV361226.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PV361226.1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1373,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1373,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9c8e9a6f500bb2011c70e56ae88ae99d",
+   "strain_parsed": null,
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ459729.1",
+   "isolate_group": "Klebsiella quasipneumoniae|GC48",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "90a35e17a55cde733c1a10b2e6696920",
+   "strain_parsed": "GC48",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ459728.1",
+   "isolate_group": "Klebsiella quasipneumoniae|GC47",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f334d8446ad4f2ae8d3526336c43530c",
+   "strain_parsed": "GC47",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ459702.1",
+   "isolate_group": "Klebsiella quasipneumoniae|GC12",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a408997925bd6d50b41299182daf9e2d",
+   "strain_parsed": "GC12",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ459696.1",
+   "isolate_group": "Klebsiella quasipneumoniae|GC04",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1414,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1414,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a408997925bd6d50b41299182daf9e2d",
+   "strain_parsed": "GC04",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ459694.1",
+   "isolate_group": "Klebsiella quasipneumoniae|GC02",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "90a35e17a55cde733c1a10b2e6696920",
+   "strain_parsed": "GC02",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ721999.1",
+   "isolate_group": "Klebsiella quasipneumoniae|VITMHAS3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1359,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1359,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b56a2054f7450a2f8a154626b035528",
+   "strain_parsed": "VITMHAS3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ475816.1",
+   "isolate_group": "Klebsiella quasipneumoniae|BW1-7",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "764bdea25628375c149594d277561ea1",
+   "strain_parsed": "BW1-7",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ452689.1",
+   "isolate_group": "Klebsiella quasipneumoniae|NMCG 109",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1412,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1412,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "08df301a67083e5f2e9e0dc0121a4fc5",
+   "strain_parsed": "NMCG 109",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ452573.1",
+   "isolate_group": "Klebsiella quasipneumoniae|NMCG 94.1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd78ba7f83dc3bbc8a8b1d6e0cfc79d0",
+   "strain_parsed": "NMCG 94.1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ432918.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HAE2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1272,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1272,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d422b7f1f1ea7287b72900cc5fd94219",
+   "strain_parsed": "HAE2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ432915.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HAmp1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a12288083c42f5643e89f5a6d718225d",
+   "strain_parsed": "HAmp1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ336212.1",
+   "isolate_group": "Klebsiella quasipneumoniae|UGISO1 (B)",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04322f7624a1da0af08132214cc96dee",
+   "strain_parsed": "UGISO1 (B)",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ336193.1",
+   "isolate_group": "Klebsiella quasipneumoniae|UGISO1(A)",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "91bdf9179a71786f3719cecdc76784fd",
+   "strain_parsed": "UGISO1(A)",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ336191.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SYNO3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1411,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1411,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72b2dd90380bbefd3287c298cd287016",
+   "strain_parsed": "SYNO3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ336178.1",
+   "isolate_group": "Klebsiella quasipneumoniae|S4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d29542d823b477ff822d20db7c0d818f",
+   "strain_parsed": "S4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ336177.1",
+   "isolate_group": "Klebsiella quasipneumoniae|S2No1A",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "65e5f3bd9d8ef0fc5e77799f58e7ec63",
+   "strain_parsed": "S2No1A",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ222858.1",
+   "isolate_group": "Klebsiella quasipneumoniae|D22-A-21-24",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db8e95a20777192144cde723cc9bdf26",
+   "strain_parsed": "D22-A-21-24",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PQ035908.1",
+   "isolate_group": "Klebsiella quasipneumoniae|ML-Y1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1361,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1361,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6f01bc99dc91f417b71dafed869faef",
+   "strain_parsed": "ML-Y1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ954163.1",
+   "isolate_group": "Klebsiella quasipneumoniae|BE55",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "NY",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d68a1e5b70b855d306f6f4f0e6f26b98",
+   "strain_parsed": "BE55",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP902498.1",
+   "isolate_group": "Klebsiella quasipneumoniae|AGM06",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fab6e755769eed530fa809beefbbbb6e",
+   "strain_parsed": "AGM06",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP841396.1",
+   "isolate_group": "Klebsiella quasipneumoniae|kleqp9",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8f62fbeca890f6111e55be925fc569f",
+   "strain_parsed": "kleqp9",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP841277.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Klebqp(d2)6",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee1b8d94e6b1a9d2cbfe4a32de2dc8d1",
+   "strain_parsed": "Klebqp(d2)6",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP841125.1",
+   "isolate_group": "Klebsiella quasipneumoniae|klebQuap2(D)",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1516,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1516,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee1b8d94e6b1a9d2cbfe4a32de2dc8d1",
+   "strain_parsed": "klebQuap2(D)",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP840896.1",
+   "isolate_group": "Klebsiella quasipneumoniae|klebQuap1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "941fd471b4bbfbefa7ac372fbbf78e65",
+   "strain_parsed": "klebQuap1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP840618.1",
+   "isolate_group": "Klebsiella quasipneumoniae|klebQuap2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7202faa5569d73cd2f7a3ee6fb6c00d9",
+   "strain_parsed": "klebQuap2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP832590.1",
+   "isolate_group": "Klebsiella quasipneumoniae|V1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1521,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1521,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "21c69fffd31afc69cad605e920c63ad9",
+   "strain_parsed": "V1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP811736.1",
+   "isolate_group": "Klebsiella quasipneumoniae|VITSSSPJ3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1274,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1274,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95c4d56969281127c1de906dee42cba9",
+   "strain_parsed": "VITSSSPJ3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP780061.1",
+   "isolate_group": "Klebsiella quasipneumoniae|07A044",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3e53d1a483e2aac38f2bae77a161cb0d",
+   "strain_parsed": "07A044",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP780051.1",
+   "isolate_group": "Klebsiella quasipneumoniae|07A044",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "61b65c4dabc380e69b55c3b6e59da360",
+   "strain_parsed": "07A044",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP754484.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CNT5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5c1ae99161653a6fffcd8bb19b26ebc6",
+   "strain_parsed": "CNT5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP647767.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SHL14A",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec637fddfb1d52e641b7de66debec609",
+   "strain_parsed": "SHL14A",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP535440.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MRC38727",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c4d0499c6e07785427021b7f297d5f1",
+   "strain_parsed": "MRC38727",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP515587.1",
+   "isolate_group": "Klebsiella quasipneumoniae|BI4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b64f47db7fcd678059efa623976fea0b",
+   "strain_parsed": "BI4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP406956.1",
+   "isolate_group": "Klebsiella quasipneumoniae|38410",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1458,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1458,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f6a40c33ed95422f0071e612fd206c23",
+   "strain_parsed": "38410",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP340490.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Quasipneumoniae 01A030(T)",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d30d418743037c3e5931be5498404bd1",
+   "strain_parsed": "Quasipneumoniae 01A030(T)",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP262618.1",
+   "isolate_group": "Klebsiella quasipneumoniae|7",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1323,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1323,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d190f8d84eff2ea95de3ebe2e6fa2f4",
+   "strain_parsed": "7",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP179219.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Heet2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb3d54df074846aa09da603cf746c2f8",
+   "strain_parsed": "Heet2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP178669.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CPO 2.273",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7528a4f3291c8f7a1301e4711975c89f",
+   "strain_parsed": "CPO 2.273",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP177908.1",
+   "isolate_group": "Klebsiella quasipneumoniae|EFTU115",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fe67ad998f5ac8c7ae3aadeb40f88d6",
+   "strain_parsed": "EFTU115",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "PP177443.1",
+   "isolate_group": "Klebsiella quasipneumoniae|EFTU106",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bd1ed338a466127dcbbdae647e96ae64",
+   "strain_parsed": "EFTU106",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR889330.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A3GWS1-22(1)-E1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "82d08c19df6fc80b074cc07881534867",
+   "strain_parsed": "A3GWS1-22(1)-E1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR708651.1",
+   "isolate_group": "Klebsiella quasipneumoniae|K-4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "54b536049cd8017f805a65f5024dd5da",
+   "strain_parsed": "K-4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP564151.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IITGEMTLMA2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1218,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1218,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c51fa3e4f0e9f11f61c7a6de15e920ac",
+   "strain_parsed": "IITGEMTLMA2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR567252.1",
+   "isolate_group": "Klebsiella quasipneumoniae|GBY1T",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1452,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1452,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "95158924d6bd017c8b1d6a89e174db3d",
+   "strain_parsed": "GBY1T",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP132990.1",
+   "isolate_group": "Klebsiella quasipneumoniae|FMG8",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1200,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1200,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c9dd7ba69b94a2d6a290d4f6956e9e86",
+   "strain_parsed": "FMG8",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR426645.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Kq_Ldh",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1216,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1216,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d8e82d413a7bd7c66dda5282160d4fe",
+   "strain_parsed": "Kq_Ldh",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR426188.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CPO 2.244",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5818eb8b1c8400ce671bb6addc0b9351",
+   "strain_parsed": "CPO 2.244",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR426180.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CPO 2.236",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1314,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1314,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dc9a25dbed89669bb5d09e10306bb490",
+   "strain_parsed": "CPO 2.236",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR426150.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CPO 2.204",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5188e9f94c59554f19b1ecd02261cc32",
+   "strain_parsed": "CPO 2.204",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR352591.1",
+   "isolate_group": "Klebsiella quasipneumoniae|ha16",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1554,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1554,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f11ad261dea0c91f2c6a18a6d752f79",
+   "strain_parsed": "ha16",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR350535.1",
+   "isolate_group": "Klebsiella quasipneumoniae|ENR5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee3289d68450b0507f52f3bbf48d8740",
+   "strain_parsed": "ENR5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR206418.1",
+   "isolate_group": "Klebsiella quasipneumoniae|FAE7",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1433,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1433,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f55b57da7ea9bd5c2c5e610c914937e",
+   "strain_parsed": "FAE7",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR141143.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MH6",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1337,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1337,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c75eda3c1d217ca1448eaf218189bd4",
+   "strain_parsed": "MH6",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OR095176.1",
+   "isolate_group": "Klebsiella quasipneumoniae|RE11",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca79f6d217a4df81e529c91b6f59c5b1",
+   "strain_parsed": "RE11",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK779122.1",
+   "isolate_group": "Klebsiella quasipneumoniae|JL6",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d46b97031eade94be04bf27ca9ca2c9",
+   "strain_parsed": "JL6",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ406071.1",
+   "isolate_group": "Klebsiella quasipneumoniae|S48",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37c0a918dbba3ab8b96bc3b7a0953eff",
+   "strain_parsed": "S48",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405949.1",
+   "isolate_group": "Klebsiella quasipneumoniae|O02",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7f5edcfb0a13d1ac49540319e7c1edf3",
+   "strain_parsed": "O02",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405680.1",
+   "isolate_group": "Klebsiella quasipneumoniae|H07",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8c212e55991ebbca019dd44bd7cf198",
+   "strain_parsed": "H07",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405550.1",
+   "isolate_group": "Klebsiella quasipneumoniae|E11",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1418,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1418,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a577700e7ba1c926a7205db480ab9592",
+   "strain_parsed": "E11",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405549.1",
+   "isolate_group": "Klebsiella quasipneumoniae|E10",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e5f8b1b6911056b2b9fc9c91751dcb67",
+   "strain_parsed": "E10",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405445.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A46",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33faaae8a88fabd91eabb86c674fef6a",
+   "strain_parsed": "A46",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405444.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A45",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "17e220922bfb379f61943cb5476f4e40",
+   "strain_parsed": "A45",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405442.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A43",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3914d0fff5c3c346e1af75f212088ff",
+   "strain_parsed": "A43",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405441.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A42",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2eb8c531f127640b60720e2e6e5ff8ed",
+   "strain_parsed": "A42",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405431.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A32",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9524b528ed2a43f7fc3bd289e13f796",
+   "strain_parsed": "A32",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405430.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A31",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "303d9a092e26c82bd61959a7e1865e8d",
+   "strain_parsed": "A31",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405428.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A29",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ad649ce6e734b23fed40da017fd09759",
+   "strain_parsed": "A29",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405426.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A27",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b47f918d80a2704990f3be22bc8a8497",
+   "strain_parsed": "A27",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405425.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A26",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e066dca8fa1d1ac0fae96b2318261365",
+   "strain_parsed": "A26",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ405423.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A24",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57d8dd74173506fb972cf47f3f133f4e",
+   "strain_parsed": "A24",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ408153.1",
+   "isolate_group": "Klebsiella quasipneumoniae|A2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1449,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1449,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0e9c130153b6e224fecee7eb5065fcc",
+   "strain_parsed": "A2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OQ184726.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SWSLM14",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "aad3caa87023b060c270d6282c3e5c89",
+   "strain_parsed": "SWSLM14",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP938810.1",
+   "isolate_group": "Klebsiella quasipneumoniae|C07",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6e6a166618b7c2b85679b4ec747022b5",
+   "strain_parsed": "C07",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861112.1",
+   "isolate_group": "Klebsiella quasipneumoniae|WW3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a95c4635de5eaaad12d6609cf270c6f",
+   "strain_parsed": "WW3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861111.1",
+   "isolate_group": "Klebsiella quasipneumoniae|W3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5a525d7fbf66a3cc40f1f3c78d3323a4",
+   "strain_parsed": "W3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861105.1",
+   "isolate_group": "Klebsiella quasipneumoniae|rr3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0fccfeff91d603b8ac398b872e1e31b6",
+   "strain_parsed": "rr3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861104.1",
+   "isolate_group": "Klebsiella quasipneumoniae|r4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a403ca5ef3e757155dd0bc5cd51588f9",
+   "strain_parsed": "r4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861102.1",
+   "isolate_group": "Klebsiella quasipneumoniae|pp3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4231f7b1a0afa8decb742112be673a7",
+   "strain_parsed": "pp3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861101.1",
+   "isolate_group": "Klebsiella quasipneumoniae|oo3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b9c7c391e05d4607b01b2ae29b8cc0cb",
+   "strain_parsed": "oo3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861016.1",
+   "isolate_group": "Klebsiella quasipneumoniae|ff3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7694d8c913b65ebc95f4282addce9bd5",
+   "strain_parsed": "ff3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861013.1",
+   "isolate_group": "Klebsiella quasipneumoniae|dd3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b58d4e04e90335b337b7787407fed6a",
+   "strain_parsed": "dd3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP861012.1",
+   "isolate_group": "Klebsiella quasipneumoniae|cc-3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1397,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1397,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ea2bafefe4219b6b57d947cba8363f5",
+   "strain_parsed": "cc-3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP854688.1",
+   "isolate_group": "Klebsiella quasipneumoniae|42-3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "864b021502b6243c843222aee3ce6474",
+   "strain_parsed": "42-3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP597654.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CN-8",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "144f08c35aee2d47de4d128be3be0f38",
+   "strain_parsed": "CN-8",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP597648.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CN-9",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1360,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1360,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6d3fbfa03d211872818737cfce7bde8b",
+   "strain_parsed": "CN-9",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP597545.1",
+   "isolate_group": "Klebsiella quasipneumoniae|ABSKSLAB02",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1284,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1284,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07b6124c9fc12930e07a68e9c645188e",
+   "strain_parsed": "ABSKSLAB02",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP597535.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CN-14",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d66393f0330ae9058e009401cd05277b",
+   "strain_parsed": "CN-14",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP548601.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SP-156",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1299,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1299,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6b8e83d27484fa6f188eb9aa28378560",
+   "strain_parsed": "SP-156",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP491988.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CD-M-13",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "MW",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4eb5a3ab92c78bc8dc369ef870ffa9dc",
+   "strain_parsed": "CD-M-13",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP491987.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CD-M-12",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1e4436923115ccc8eb968056aab516d6",
+   "strain_parsed": "CD-M-12",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP491972.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CD-H-11",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2a5266034a01538ddc869701f75bcef3",
+   "strain_parsed": "CD-H-11",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP491965.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CD-H-4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "M",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c6c7bfe579ae14d63b8908b87b3a958",
+   "strain_parsed": "CD-H-4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP474149.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PS02",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87f1ba650e3f0c6b947c33aff7aeee59",
+   "strain_parsed": "PS02",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP456530.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PKI13",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "476ad3f3f3e36c3b0b26228d70a7b061",
+   "strain_parsed": "PKI13",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP257241.1",
+   "isolate_group": "Klebsiella quasipneumoniae|EMADD6",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c109d6456664a0322c4c18ce1979a25",
+   "strain_parsed": "EMADD6",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP355258.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71212",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "381259288b739076baf83ab762bf3caa",
+   "strain_parsed": "HBUAS71212",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP355251.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71205",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "006f7fd27c6136f508d7add005d636ba",
+   "strain_parsed": "HBUAS71205",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP355229.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71183",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f0a2ca0d8ea8f680ea6017deb0b63de1",
+   "strain_parsed": "HBUAS71183",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP355221.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71175",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c1faae1ee11ee8014f1e2fa1a6b27fab",
+   "strain_parsed": "HBUAS71175",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP355216.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71170",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f1bbaba2007e8a4dc38f749b80b71a41",
+   "strain_parsed": "HBUAS71170",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP355193.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71147",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da6500b3259a3fb21a821f3979c9d1d1",
+   "strain_parsed": "HBUAS71147",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP355190.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71144",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "553066e2e1ad4df2a3463894aaf16c8a",
+   "strain_parsed": "HBUAS71144",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP317242.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS73289",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50aba01db2940ef33343a47ec2d8bec8",
+   "strain_parsed": "HBUAS73289",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP218057.1",
+   "isolate_group": "Klebsiella quasipneumoniae|6R",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1244,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1244,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "48a04119588f36a2602a482b9c917528",
+   "strain_parsed": "6R",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP104193.1",
+   "isolate_group": "Klebsiella quasipneumoniae|EMJ3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1318,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1318,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "920dce29a474f0c673b20b8dc246765e",
+   "strain_parsed": "EMJ3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP048851.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PKI11",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f39efea49c1aa41f11dc05acd2e2657b",
+   "strain_parsed": "PKI11",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OP020654.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBUAS71084",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b92644fd90e757f9dde3cb595427547",
+   "strain_parsed": "HBUAS71084",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ242609.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MU5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04cddc67ec50d2bb1a4a5de87ac3669c",
+   "strain_parsed": "MU5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "ON738242.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CUAB-BOLU001",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1240,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1240,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "893fae6c16fdcb3892c240fa6ae76713",
+   "strain_parsed": "CUAB-BOLU001",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "ON627718.1",
+   "isolate_group": "Klebsiella quasipneumoniae|NAU5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1290,
+   "qc": {
+    "ambiguous_bases": "SY",
+    "chimera_evaluated": false,
+    "length": 1290,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "89ee106e94e94884aa21f40d1907e3ce",
+   "strain_parsed": "NAU5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "ON340567.1",
+   "isolate_group": "Klebsiella quasipneumoniae|L1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6ecb1e64a3405234a2f5da7e2ac3510",
+   "strain_parsed": "L1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OM996024.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SL17",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "KM",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a84cb153fcdeebd4bdc4122152d0eae8",
+   "strain_parsed": "SL17",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OM919686.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SH1GKU",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1324,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1324,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "aa8c3e6f5984f2c25a65903d175f5090",
+   "strain_parsed": "SH1GKU",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OM919685.1",
+   "isolate_group": "Klebsiella quasipneumoniae|NH4GKU",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50af3f1c1df90ae0e7cf4f6d6e5224b9",
+   "strain_parsed": "NH4GKU",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OM919684.1",
+   "isolate_group": "Klebsiella quasipneumoniae|NH2GKU",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1354,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1354,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ffd223275f9938f269be0e348ea06099",
+   "strain_parsed": "NH2GKU",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT439106.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CEMTC_1250",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1352,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1352,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "656f630e1d72cc6880c65e1cac3aba21",
+   "strain_parsed": "CEMTC_1250",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OM780282.1",
+   "isolate_group": "Klebsiella quasipneumoniae|W15",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1297,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1297,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90c24cf31632df96ba505ed698a01e03",
+   "strain_parsed": "W15",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OM256445.1",
+   "isolate_group": "Klebsiella quasipneumoniae|DJ-SHW",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1258,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1258,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ff48d852e9f119a0803fde87a02628b6",
+   "strain_parsed": "DJ-SHW",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OK087374.1",
+   "isolate_group": "Klebsiella quasipneumoniae|TH114",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "S",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e0a4039eb9416c649bacd6caa01f482c",
+   "strain_parsed": "TH114",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OK087367.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MGL25",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d0c2fb850d0b1c54f6a3acac79274c7",
+   "strain_parsed": "MGL25",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OK087364.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KP18-31",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "KMRSWY",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d8fd56c7f9f4e76caf7e3751251f9110",
+   "strain_parsed": "KP18-31",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "OK083714.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KB1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1744c78229664d407a9bd60453911829",
+   "strain_parsed": "KB1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ947166.1",
+   "isolate_group": "Klebsiella quasipneumoniae|AMHWRT3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b7c04d7566da706a8c54f8e26d3a17e",
+   "strain_parsed": "AMHWRT3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ923715.1",
+   "isolate_group": "Klebsiella quasipneumoniae|RBB3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8d5295d768a96e7b70a6a956379936b",
+   "strain_parsed": "RBB3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ882365.1",
+   "isolate_group": "Klebsiella quasipneumoniae|BMKQ",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3398c45428fba2892420cde65855550",
+   "strain_parsed": "BMKQ",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ496680.1",
+   "isolate_group": "Klebsiella quasipneumoniae|ES22T",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1341,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1341,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2890c3587017b572c4e2ed24ee0fdb49",
+   "strain_parsed": "ES22T",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT510105.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CCRMKQ117",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1267,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1267,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39238a40af91dc5296e303599ef09b74",
+   "strain_parsed": "CCRMKQ117",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT510104.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CCRMKQ111",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1273,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1273,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93fee849e759c664283b58ebf74727cb",
+   "strain_parsed": "CCRMKQ111",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ379584.1",
+   "isolate_group": "Klebsiella quasipneumoniae|AMHWRB2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2d95db5a8f86807d605b089ee60be665",
+   "strain_parsed": "AMHWRB2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ379583.1",
+   "isolate_group": "Klebsiella quasipneumoniae|AMHWRB1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "313e1cf57f3efdbb7e95b4c37953ab30",
+   "strain_parsed": "AMHWRB1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ379426.1",
+   "isolate_group": "Klebsiella quasipneumoniae|TH7",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1399,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1399,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "010cdd9bf5ee3e71a2874ea1c78ad9dd",
+   "strain_parsed": "TH7",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ317929.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HB161576",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b37330b7a6e4bd467a757fa67fd523a",
+   "strain_parsed": "HB161576",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ317924.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HB161574",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b070b5d1f8902d3da9c43e4aa7b51be",
+   "strain_parsed": "HB161574",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ310638.1",
+   "isolate_group": "Klebsiella quasipneumoniae|N100",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0094b83d936645bccf48deea21c8cb3b",
+   "strain_parsed": "N100",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ222161.1",
+   "isolate_group": "Klebsiella quasipneumoniae|B26",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24c22c94ff3c25054db8718c92ffa223",
+   "strain_parsed": "B26",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MZ169421.1",
+   "isolate_group": "Klebsiella quasipneumoniae|RS17",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa013de9dbe5eb57b3d451ecfdb40288",
+   "strain_parsed": "RS17",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT013396.1",
+   "isolate_group": "Klebsiella quasipneumoniae|RKM25",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b091469cc7d09a76775558524b0b40db",
+   "strain_parsed": "RKM25",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MW534729.1",
+   "isolate_group": "Klebsiella quasipneumoniae|LAP",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1310,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1310,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f53127c9a854b95d1ac08dcdcaeaa21",
+   "strain_parsed": "LAP",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MW435514.1",
+   "isolate_group": "Klebsiella quasipneumoniae|gall3052",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1367,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1367,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "710eebc72cd2b7eabab4b4855e4c21bc",
+   "strain_parsed": "gall3052",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MW426392.1",
+   "isolate_group": "Klebsiella quasipneumoniae|YUSC3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "24f866b9443fef5b436d12fd0f0d18b9",
+   "strain_parsed": "YUSC3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MW365539.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KP18-31 chromosome",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1512,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1512,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "83be0cbdf36d522f51cabe298d835641",
+   "strain_parsed": "KP18-31 chromosome",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN598658.1",
+   "isolate_group": "Klebsiella quasipneumoniae|07A044",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4ce54ca4299ee2ebb3a44234c1016f5a",
+   "strain_parsed": "07A044",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MW263338.1",
+   "isolate_group": "Klebsiella quasipneumoniae|BU2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1332,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1332,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c356415b584a297fc4a6d730c8fb7f0e",
+   "strain_parsed": "BU2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT912685.1",
+   "isolate_group": "Klebsiella quasipneumoniae|TR30",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1217,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1217,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26e7aa2cff1ec369c7f058a5b2bc02cf",
+   "strain_parsed": "TR30",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT903218.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CG-D2-1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1415,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1415,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4e0cc34a93b76fb6008f2f9368a52a3b",
+   "strain_parsed": "CG-D2-1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT826235.1",
+   "isolate_group": "Klebsiella quasipneumoniae|VITDJ2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "73fb8ae6e73c912fe99e661b2fad8f67",
+   "strain_parsed": "VITDJ2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MT604862.1",
+   "isolate_group": "Klebsiella quasipneumoniae|2437",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abc8e551857e74cc4c0faaaf18f60de0",
+   "strain_parsed": "2437",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN901228.1",
+   "isolate_group": "Klebsiella quasipneumoniae|XN51",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "213c6c530c1f45c1425257883ced4c19",
+   "strain_parsed": "XN51",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN900629.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SP.203",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8b5cf1afdd0459836f25288312d15f5",
+   "strain_parsed": "SP.203",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN880114.1",
+   "isolate_group": "Klebsiella quasipneumoniae|AKBUK",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "KMWY",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "dcf71e8a46676d985f0da000a4df02ab",
+   "strain_parsed": "AKBUK",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN082077.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IILSFSC70",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2265d4f868ca33db5e3d53c23248e7f0",
+   "strain_parsed": "IILSFSC70",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN082073.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IILSFSC224",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1386,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1386,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2dfe37513d5834f69c53149ad071f2e4",
+   "strain_parsed": "IILSFSC224",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN822880.1",
+   "isolate_group": "Klebsiella quasipneumoniae|OrgS39",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc4d2828b97d25da4038150523b2a4c1",
+   "strain_parsed": "OrgS39",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN177203.1",
+   "isolate_group": "Klebsiella quasipneumoniae|cjy20",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a41f8b378a8b0cbb43bf719fcd531344",
+   "strain_parsed": "cjy20",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN177200.1",
+   "isolate_group": "Klebsiella quasipneumoniae|cjy02",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "60ad2300b8f22f7eb099093d36bcb070",
+   "strain_parsed": "cjy02",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MH463551.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PpSM5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2f3c8935297489f7c51a4039a65ed04e",
+   "strain_parsed": "PpSM5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN032416.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KSB26",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fb87ae281a12e55ccce679dc9067bb1",
+   "strain_parsed": "KSB26",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN032408.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KSB1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5897092f11c45a71af1f41ab7cc4114e",
+   "strain_parsed": "KSB1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN032380.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MSB5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1463,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1463,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ffee7acb3c1d2af922bb12c2726db44",
+   "strain_parsed": "MSB5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MN022595.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SSRY1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "288266a78b215be85dfa226dfca05bb5",
+   "strain_parsed": "SSRY1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK949139.1",
+   "isolate_group": "Klebsiella quasipneumoniae|C13",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ab42f7436e1723017f024f46d1fe9246",
+   "strain_parsed": "C13",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK880381.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Kq-CW12",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "acbfa96683ece6c20aaf731dd2bb8db0",
+   "strain_parsed": "Kq-CW12",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK855503.1",
+   "isolate_group": "Klebsiella quasipneumoniae|SMB1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1439bce14f35d9a2e7bf52cf0f2e1124",
+   "strain_parsed": "SMB1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MG997085.1",
+   "isolate_group": "Klebsiella quasipneumoniae|BMCPN18_1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1416,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1416,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2ff06d4a741920bb6400a3e425e6d4ed",
+   "strain_parsed": "BMCPN18_1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK621206.1",
+   "isolate_group": "Klebsiella quasipneumoniae|NAGA02",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "435b5f0405190385f7f90974b83f51a2",
+   "strain_parsed": "NAGA02",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "NR_134063.1",
+   "isolate_group": "Klebsiella quasipneumoniae|07A044",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "d35fd28933f80c9730a1845ae8a4ba65",
+   "strain_parsed": "07A044",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "NR_134062.1",
+   "isolate_group": "Klebsiella quasipneumoniae|01A030",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "RSY",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec975ac8aa1475832a9f92eb864f3678",
+   "strain_parsed": "01A030",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "NR_132596.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CW-D 3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "980383be6d84de3af068fec499d5e98d",
+   "strain_parsed": "CW-D 3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK371823.1",
+   "isolate_group": "Klebsiella quasipneumoniae|Q2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1334,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1334,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "233fd5764e495d2c987ad3fd1737d267",
+   "strain_parsed": "Q2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK336743.1",
+   "isolate_group": "Klebsiella quasipneumoniae|P64",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2145e107367122ed6d7f23631d91fd80",
+   "strain_parsed": "P64",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK336741.1",
+   "isolate_group": "Klebsiella quasipneumoniae|P56",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2145e107367122ed6d7f23631d91fd80",
+   "strain_parsed": "P56",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK336740.1",
+   "isolate_group": "Klebsiella quasipneumoniae|P55",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1422,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1422,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d664210a741cf2dad8c3e1006b12fb6e",
+   "strain_parsed": "P55",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK336739.1",
+   "isolate_group": "Klebsiella quasipneumoniae|P54",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7760139c77e5e304891d25542a961c46",
+   "strain_parsed": "P54",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK336735.1",
+   "isolate_group": "Klebsiella quasipneumoniae|P10",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1404,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1404,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9309770afd36e1462b5cca8f1df9e4ec",
+   "strain_parsed": "P10",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MK336733.1",
+   "isolate_group": "Klebsiella quasipneumoniae|C56A",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5634bc6d12473c8cb6fb1d3759475f1a",
+   "strain_parsed": "C56A",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MH105253.1",
+   "isolate_group": "Klebsiella quasipneumoniae|E1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1321,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1321,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71c7d72cf6586f55081d4d696ab7f963",
+   "strain_parsed": "E1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MG201996.1",
+   "isolate_group": "Klebsiella quasipneumoniae|KQu3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e398119db3a11478d42fdeb997e0043f",
+   "strain_parsed": "KQu3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MH620384.1",
+   "isolate_group": "Klebsiella quasipneumoniae|I",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1262,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1262,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f8923359f1a1b302729141571f2f9a2b",
+   "strain_parsed": "I",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MF033467.1",
+   "isolate_group": "Klebsiella quasipneumoniae|3X25",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "96e09257f9145ad9474a51d671b70b98",
+   "strain_parsed": "3X25",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MF033466.1",
+   "isolate_group": "Klebsiella quasipneumoniae|3X26",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "793d4c8ba5669bc4b5cfe4a04fd7b7d4",
+   "strain_parsed": "3X26",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MG675599.1",
+   "isolate_group": "Klebsiella quasipneumoniae|S3R25",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f186d44e89ab89a38efac3a31a8662ce",
+   "strain_parsed": "S3R25",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MG516165.1",
+   "isolate_group": "Klebsiella quasipneumoniae|HBG30",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b7e4954b079c341fa9cd2f2c07db3e5",
+   "strain_parsed": "HBG30",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "MG231209.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MKT39",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1234,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1234,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4b69019cf2a0ec9b969c1914d3587f51",
+   "strain_parsed": "MKT39",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY926881.1",
+   "isolate_group": "Klebsiella quasipneumoniae|PKS-1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e2f0ec57a3a63a93e8be59d701264a81",
+   "strain_parsed": "PKS-1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY548848.1",
+   "isolate_group": "Klebsiella quasipneumoniae|G1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1247,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1247,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fc1cd8bf5de07c644b80cb7814752c08",
+   "strain_parsed": "G1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY357316.1",
+   "isolate_group": "Klebsiella quasipneumoniae|GT7",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bf152cc7fc8ea0aa0502832d63c7a1c",
+   "strain_parsed": "GT7",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY317925.1",
+   "isolate_group": "Klebsiella quasipneumoniae|MAHI 4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6bae662813ccb7f6e2657aca374e9d28",
+   "strain_parsed": "MAHI 4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY218818.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IF3SW-P1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b47c979bc4fedec6664381bb22c8b37",
+   "strain_parsed": "IF3SW-P1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY218814.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IF2SW-P1",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e2bf723e42e873f8b49fd481c12d431",
+   "strain_parsed": "IF2SW-P1",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY218811.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IF2SW-B3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1417,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1417,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abacc40ce4509ec2c3e914c4f45d2db7",
+   "strain_parsed": "IF2SW-B3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY218810.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IF2SW-B2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "BMSW",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b6b024e3fc5ca944da4a2ecaea8f186",
+   "strain_parsed": "IF2SW-B2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY218808.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IF1SW-P4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b47c979bc4fedec6664381bb22c8b37",
+   "strain_parsed": "IF1SW-P4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY218807.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IF1SW-P3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1339,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1339,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e2bf723e42e873f8b49fd481c12d431",
+   "strain_parsed": "IF1SW-P3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KY218802.1",
+   "isolate_group": "Klebsiella quasipneumoniae|IF1SW-B2",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1338,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1338,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b47c979bc4fedec6664381bb22c8b37",
+   "strain_parsed": "IF1SW-B2",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KU212145.1",
+   "isolate_group": "Klebsiella quasipneumoniae|L5",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1492,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1492,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cde6d09cd1faf895dcb1999467acb73a",
+   "strain_parsed": "L5",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KU212144.1",
+   "isolate_group": "Klebsiella quasipneumoniae|L4",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1566,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1566,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "31119c136240068ac2503632cc5550ff",
+   "strain_parsed": "L4",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "KU359264.1",
+   "isolate_group": "Klebsiella quasipneumoniae|VITARMJ",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "defd60ad78a5ae15cdbb9592797ba09d",
+   "strain_parsed": "VITARMJ",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "EF154517.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CW-D 3",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1456,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1456,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "980383be6d84de3af068fec499d5e98d",
+   "strain_parsed": "CW-D 3",
+   "strand": "+",
+   "taxid": "1463165"
+  },
+  {
+   "accession": "HM756485.1",
+   "isolate_group": "Klebsiella quasipneumoniae|CECRI-IOC32",
+   "label": "Klebsiella quasipneumoniae",
+   "length": 1378,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1378,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "04c56bac90bb65c4d52171e584ad7b11",
+   "strain_parsed": "CECRI-IOC32",
+   "strand": "+",
+   "taxid": "1463165"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1463165.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1463165",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

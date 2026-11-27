@@ -1,0 +1,384 @@
+{
+ "habitats": "oral",
+ "label": "Olsenella uli",
+ "n_declared": 18,
+ "n_failed_batches": 0,
+ "n_fetched": 18,
+ "n_listed": 18,
+ "n_pdb_excluded": 0,
+ "n_seq": 18,
+ "n_seq_passing_6_4_evaluated_dimensions": 16,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 13,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Olsenella uli",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ360151.1",
+   "isolate_group": "Olsenella uli|b8019",
+   "label": "Olsenella uli",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "356c3e48fbf30f1a3a97cad1f5239f59",
+   "strain_parsed": "b8019",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MZ220350.1",
+   "isolate_group": "Olsenella uli|S000332-B",
+   "label": "Olsenella uli",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "05e47556aecb94e5707f9764f4b0475e",
+   "strain_parsed": "S000332-B",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MZ220349.1",
+   "isolate_group": "Olsenella uli|S000332-A",
+   "label": "Olsenella uli",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c65f51a6d06efcdd7b6f9f7b10eab519",
+   "strain_parsed": "S000332-A",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MW729391.1",
+   "isolate_group": "Olsenella uli|KCOM 3968 (=ChDC P044-Pg2)",
+   "label": "Olsenella uli",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2faccdaa87e7c19073a0e16e4d9daa55",
+   "strain_parsed": "KCOM 3968 (=ChDC P044-Pg2)",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MW725218.1",
+   "isolate_group": "Olsenella uli|KCOM 3958 (=ChDC P042-Pg2)",
+   "label": "Olsenella uli",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3823d8048d53fafb3ffcc0578f25d864",
+   "strain_parsed": "KCOM 3958 (=ChDC P042-Pg2)",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MW583379.1",
+   "isolate_group": "Olsenella uli|KCOM 3730",
+   "label": "Olsenella uli",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "217b043a073ae2f348a17f28cc83543c",
+   "strain_parsed": "KCOM 3730",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MW581908.1",
+   "isolate_group": "Olsenella uli|KCOM 3737 (= JS601)",
+   "label": "Olsenella uli",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e69447894a99729377b41c510fb4a41",
+   "strain_parsed": "KCOM 3737 (= JS601)",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MW578713.1",
+   "isolate_group": "Olsenella uli|KCOM 3707 (= JS571)",
+   "label": "Olsenella uli",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "015d2edccfc5f43d918ecb4d28754a22",
+   "strain_parsed": "KCOM 3707 (= JS571)",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MW418030.1",
+   "isolate_group": "Olsenella uli|KCOM 2879 (= JS60)",
+   "label": "Olsenella uli",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29e945650fcf3ac8a9cf713d512202a2",
+   "strain_parsed": "KCOM 2879 (= JS60)",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MT463683.1",
+   "isolate_group": "Olsenella uli|KCOM 2209 (= ChDC C17)",
+   "label": "Olsenella uli",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fd95aaf509dda2c967ed2e575bca6fca",
+   "strain_parsed": "KCOM 2209 (= ChDC C17)",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "MT463497.1",
+   "isolate_group": "Olsenella uli|KCOM 3270 (=ChDC P001-Pg4)",
+   "label": "Olsenella uli",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "217b043a073ae2f348a17f28cc83543c",
+   "strain_parsed": "KCOM 3270 (=ChDC P001-Pg4)",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "LC480796.1",
+   "isolate_group": "Olsenella uli|LC480796.1",
+   "label": "Olsenella uli",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "844e76a500cb78c2a9fed3881f33baf5",
+   "strain_parsed": null,
+   "taxid": "133926"
+  },
+  {
+   "accession": "NR_116937.1",
+   "isolate_group": "Olsenella uli|NR_116937.1",
+   "label": "Olsenella uli",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b1964c97ed54ecbc7eebaf7ff679fece",
+   "strain_parsed": null,
+   "taxid": "133926"
+  },
+  {
+   "accession": "NR_115110.1",
+   "isolate_group": "Olsenella uli|ATCC 49627",
+   "label": "Olsenella uli",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "89f394b312f3c1e7c75138da460b30e0",
+   "strain_parsed": "ATCC 49627",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "NR_074414.1",
+   "isolate_group": "Olsenella uli|NR_074414.1",
+   "label": "Olsenella uli",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "67c00ba8484b95c5add79a25bdf6609f",
+   "strain_parsed": null,
+   "taxid": "133926"
+  },
+  {
+   "accession": "NR_036820.1",
+   "isolate_group": "Olsenella uli|ATCC 49627",
+   "label": "Olsenella uli",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "07882b49f24f84ef35f049a2d5607c70",
+   "strain_parsed": "ATCC 49627",
+   "strand": "+",
+   "taxid": "133926"
+  },
+  {
+   "accession": "AF292373.1",
+   "isolate_group": "Olsenella uli|AF292373.1",
+   "label": "Olsenella uli",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "07882b49f24f84ef35f049a2d5607c70",
+   "strain_parsed": null,
+   "taxid": "133926"
+  },
+  {
+   "accession": "AY005814.1",
+   "isolate_group": "Olsenella uli|AY005814.1",
+   "label": "Olsenella uli",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "89f394b312f3c1e7c75138da460b30e0",
+   "strain_parsed": null,
+   "taxid": "133926"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_133926.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "133926",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

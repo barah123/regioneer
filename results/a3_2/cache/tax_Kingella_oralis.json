@@ -1,0 +1,95 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.427071
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Kingella oralis",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "505"
+   ],
+   "term": "Kingella oralis"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Kingella",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Kingella",
+    "rank": "genus",
+    "taxid": "32257"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Kingella oralis corrig. Dewhirst et al. 1993",
+    "ATCC 51147",
+    "ATCC:51147",
+    "CCUG 30450",
+    "CCUG:30450",
+    "CIP 103803",
+    "CIP:103803",
+    "DSM 18271",
+    "DSM:18271",
+    "personal::UB-38",
+    "strain UB-38"
+   ],
+   "Synonym": [
+    "Kingella orale"
+   ]
+  },
+  "parent_taxid": "32257",
+  "rank": "species",
+  "scientific_name": "Kingella oralis",
+  "taxid": "505"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "505"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

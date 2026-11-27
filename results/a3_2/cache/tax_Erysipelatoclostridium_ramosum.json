@@ -1,0 +1,115 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.238013
+  ],
+  [
+   "infant_gut",
+   0.268962
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Erysipelatoclostridium ramosum",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "1547"
+   ],
+   "term": "Erysipelatoclostridium ramosum"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Erysipelotrichia; Erysipelotrichales; Coprobacillaceae; Thomasclavelia",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Erysipelotrichia",
+    "rank": "class",
+    "taxid": "526524"
+   },
+   {
+    "name": "Erysipelotrichales",
+    "rank": "order",
+    "taxid": "526525"
+   },
+   {
+    "name": "Coprobacillaceae",
+    "rank": "family",
+    "taxid": "2810280"
+   },
+   {
+    "name": "Thomasclavelia",
+    "rank": "genus",
+    "taxid": "3025755"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "\"Bacillus ramosus\" Veillon and Zuber 1898",
+    "\"Erysipelatoclostridium ramosum\" (Veillon and Zuber 1898) Yutin and Galperin 2013",
+    "\"Nocardia ramosa\" Vuillemin 1931",
+    "Thomasclavelia ramosa (Veillon and Zuber 1898) Lawson et al. 2023",
+    "ATCC 25582",
+    "ATCC:25582",
+    "BCRC 14518",
+    "BCRC:14518",
+    "CCRC 14518",
+    "CCRC:14518",
+    "CCUG 24038",
+    "CCUG:24038",
+    "CHUV1985",
+    "CHUV:1985",
+    "DSM 1402",
+    "DSM:1402",
+    "JCM 1298",
+    "JCM:1298",
+    "NCIMB 10673",
+    "NCIMB:10673",
+    "NCTC 11812",
+    "NCTC:11812",
+    "VPI 0427",
+    "VPI:0427"
+   ],
+   "Synonym": [
+    "Bacillus ramosus",
+    "Clostridium ramosum (Veillon and Zuber 1898) Holdeman et al. 1971 (Approved Lists 1980)",
+    "Erysipelatoclostridium ramosum",
+    "Nocardia ramosa"
+   ]
+  },
+  "parent_taxid": "3025755",
+  "rank": "species",
+  "scientific_name": "Thomasclavelia ramosa",
+  "taxid": "1547"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "1547"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

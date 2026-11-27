@@ -1,0 +1,109 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "adult_gut",
+   0.5084
+  ],
+  [
+   "infant_gut",
+   0.129242
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Bacteroides stercoris",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "46506"
+   ],
+   "term": "Bacteroides stercoris"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; FCB group; Bacteroidota/Chlorobiota group; Bacteroidota; Bacteroidia; Bacteroidales; Bacteroidaceae; Bacteroides",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "FCB group",
+    "rank": "clade",
+    "taxid": "1783270"
+   },
+   {
+    "name": "Bacteroidota/Chlorobiota group",
+    "rank": "clade",
+    "taxid": "68336"
+   },
+   {
+    "name": "Bacteroidota",
+    "rank": "phylum",
+    "taxid": "976"
+   },
+   {
+    "name": "Bacteroidia",
+    "rank": "class",
+    "taxid": "200643"
+   },
+   {
+    "name": "Bacteroidales",
+    "rank": "order",
+    "taxid": "171549"
+   },
+   {
+    "name": "Bacteroidaceae",
+    "rank": "family",
+    "taxid": "815"
+   },
+   {
+    "name": "Bacteroides",
+    "rank": "genus",
+    "taxid": "816"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Bacteroides stercoris Johnson et al. 1986",
+    "ATCC 43183",
+    "ATCC:43183",
+    "CCUG 38733",
+    "CCUG:38733",
+    "CIP 104203",
+    "CIP:104203",
+    "DSM 19555",
+    "DSM:19555",
+    "JCM 9496",
+    "JCM:9496",
+    "NCTC 13053",
+    "NCTC:13053",
+    "VPI B5-21"
+   ]
+  },
+  "parent_taxid": "816",
+  "rank": "species",
+  "scientific_name": "Bacteroides stercoris",
+  "taxid": "46506"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "46506"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

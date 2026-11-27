@@ -1,0 +1,249 @@
+{
+ "habitats": "skin",
+ "label": "Janibacter indicus",
+ "n_declared": 11,
+ "n_failed_batches": 0,
+ "n_fetched": 11,
+ "n_listed": 11,
+ "n_pdb_excluded": 0,
+ "n_seq": 11,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 11,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Janibacter indicus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX107805.1",
+   "isolate_group": "Janibacter indicus|HR2-360",
+   "label": "Janibacter indicus",
+   "length": 1396,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1396,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d3f8750d3b0452164f23711b1bf9708d",
+   "strain_parsed": "HR2-360",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "PV224688.1",
+   "isolate_group": "Janibacter indicus|T31-84",
+   "label": "Janibacter indicus",
+   "length": 1388,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1388,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "effaec26217eb597e68415f500211294",
+   "strain_parsed": "T31-84",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "MK949091.1",
+   "isolate_group": "Janibacter indicus|BTIL5",
+   "label": "Janibacter indicus",
+   "length": 1325,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1325,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "574aa979c476df13ca7abcd3a57fc89b",
+   "strain_parsed": "BTIL5",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "MW711432.1",
+   "isolate_group": "Janibacter indicus|MAIDO-R10b-1",
+   "label": "Janibacter indicus",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "MR",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "03fe539bc835599dc94133ac79ddc6c9",
+   "strain_parsed": "MAIDO-R10b-1",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "MT214283.1",
+   "isolate_group": "Janibacter indicus|MF45",
+   "label": "Janibacter indicus",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "39a78e7b3ab46ac4cc03197520129409",
+   "strain_parsed": "MF45",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "MG996844.1",
+   "isolate_group": "Janibacter indicus|BMBLM3_2",
+   "label": "Janibacter indicus",
+   "length": 1398,
+   "qc": {
+    "ambiguous_bases": "DKMRSW",
+    "chimera_evaluated": false,
+    "length": 1398,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a3497dbdcb43a0b964efdf69842ab238",
+   "strain_parsed": "BMBLM3_2",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "MN310348.1",
+   "isolate_group": "Janibacter indicus|Gb23",
+   "label": "Janibacter indicus",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5787f650ff0ff4e3664310034b3afeb5",
+   "strain_parsed": "Gb23",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "NR_134061.1",
+   "isolate_group": "Janibacter indicus|0704P10-1",
+   "label": "Janibacter indicus",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f37d3546e43830721f821817fab1e34",
+   "strain_parsed": "0704P10-1",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "MK202351.1",
+   "isolate_group": "Janibacter indicus|VD-5",
+   "label": "Janibacter indicus",
+   "length": 1491,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1491,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d49daa81a6b980dad9eaeec90bf29ee3",
+   "strain_parsed": "VD-5",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "HM222655.1",
+   "isolate_group": "Janibacter indicus|0704P10-1",
+   "label": "Janibacter indicus",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6f37d3546e43830721f821817fab1e34",
+   "strain_parsed": "0704P10-1",
+   "strand": "+",
+   "taxid": "857417"
+  },
+  {
+   "accession": "MF948904.1",
+   "isolate_group": "Janibacter indicus|PSB199",
+   "label": "Janibacter indicus",
+   "length": 1385,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1385,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8b2e34928d03cda800a41b7e03e27beb",
+   "strain_parsed": "PSB199",
+   "strand": "+",
+   "taxid": "857417"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_857417.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "857417",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

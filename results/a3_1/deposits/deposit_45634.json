@@ -1,0 +1,1342 @@
+{
+ "habitats": "oral;skin",
+ "label": "Streptococcus cristatus",
+ "n_declared": 66,
+ "n_failed_batches": 0,
+ "n_fetched": 66,
+ "n_listed": 66,
+ "n_pdb_excluded": 0,
+ "n_seq": 66,
+ "n_seq_passing_6_4_evaluated_dimensions": 60,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 59,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 7,
+ "ncbi_name": "Streptococcus cristatus",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PX419810.1",
+   "isolate_group": "Streptococcus cristatus|30210",
+   "label": "Streptococcus cristatus",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74bba633568c30ed0b65992bf718f4c9",
+   "strain_parsed": "30210",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PX419804.1",
+   "isolate_group": "Streptococcus cristatus|30204",
+   "label": "Streptococcus cristatus",
+   "length": 1349,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1349,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d831e580bdef46db989e16796116f73f",
+   "strain_parsed": "30204",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PX419779.1",
+   "isolate_group": "Streptococcus cristatus|30176",
+   "label": "Streptococcus cristatus",
+   "length": 1407,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1407,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2ffd2d419a34e69eebd8cb348cb878d",
+   "strain_parsed": "30176",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PX419703.1",
+   "isolate_group": "Streptococcus cristatus|30099",
+   "label": "Streptococcus cristatus",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "db48b15827dfb556e609e48be27fa704",
+   "strain_parsed": "30099",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PX419692.1",
+   "isolate_group": "Streptococcus cristatus|30088",
+   "label": "Streptococcus cristatus",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "def1ba6fe0554a82f88c715809f99a61",
+   "strain_parsed": "30088",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PX419688.1",
+   "isolate_group": "Streptococcus cristatus|30084",
+   "label": "Streptococcus cristatus",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a0b030f780e7decc7fcc85b03a5a305e",
+   "strain_parsed": "30084",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PX419576.1",
+   "isolate_group": "Streptococcus cristatus|29972",
+   "label": "Streptococcus cristatus",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "878ac6a7398eac0f5ed87eb6e793c5c1",
+   "strain_parsed": "29972",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PP825471.1",
+   "isolate_group": "Streptococcus cristatus|HP24-2",
+   "label": "Streptococcus cristatus",
+   "length": 1288,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1288,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "420b529b4f63126f1ee545859010d0e4",
+   "strain_parsed": "HP24-2",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PP825460.1",
+   "isolate_group": "Streptococcus cristatus|HP23-4",
+   "label": "Streptococcus cristatus",
+   "length": 1279,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1279,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "68dc3a532a31a7ec011aca64b01f3b94",
+   "strain_parsed": "HP23-4",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PP825417.1",
+   "isolate_group": "Streptococcus cristatus|HP21-3",
+   "label": "Streptococcus cristatus",
+   "length": 1288,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1288,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b7578e1d600432e79f70eddfd822dc9",
+   "strain_parsed": "HP21-3",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "PP439958.1",
+   "isolate_group": "Streptococcus cristatus|CEMTC_1682",
+   "label": "Streptococcus cristatus",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ae189c086a51663ca0ee4fd4401893c8",
+   "strain_parsed": "CEMTC_1682",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "ON055601.1",
+   "isolate_group": "Streptococcus cristatus|RMB006",
+   "label": "Streptococcus cristatus",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b831ac9c82e87722f91e68bd56ed482",
+   "strain_parsed": "RMB006",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "ON055600.1",
+   "isolate_group": "Streptococcus cristatus|RMB005",
+   "label": "Streptococcus cristatus",
+   "length": 1387,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1387,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2c1ed52e1dbbc17076f3cf4d63cb234",
+   "strain_parsed": "RMB005",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "OL589537.1",
+   "isolate_group": "Streptococcus cristatus|M2SA1",
+   "label": "Streptococcus cristatus",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bd62069dd08b9a70a87afdc5d5a81d9",
+   "strain_parsed": "M2SA1",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MW730620.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 4021 (=ChDC P050-Tf7)",
+   "label": "Streptococcus cristatus",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a81b4de84bb6d421d0c00a7ce67c3e23",
+   "strain_parsed": "KCOM 4021 (=ChDC P050-Tf7)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MW541818.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 3565 (=JS471)",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "D",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "6411f9fc374d995bf4710b1901e5244c",
+   "strain_parsed": "KCOM 3565 (=JS471)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807834.1",
+   "isolate_group": "Streptococcus cristatus|112.2T",
+   "label": "Streptococcus cristatus",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "674a3cdc94b658d4a90470e08a37b7ac",
+   "strain_parsed": "112.2T",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807794.1",
+   "isolate_group": "Streptococcus cristatus|100.4T",
+   "label": "Streptococcus cristatus",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c06760c50a8cd3d4af0022b12a0f95b",
+   "strain_parsed": "100.4T",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807788.1",
+   "isolate_group": "Streptococcus cristatus|98.1T",
+   "label": "Streptococcus cristatus",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7e582171aadabfc5d5e389ae31a8f4aa",
+   "strain_parsed": "98.1T",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807787.1",
+   "isolate_group": "Streptococcus cristatus|96.2T",
+   "label": "Streptococcus cristatus",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "250fcc2eb9a0542ee5dd63d4cdcd0339",
+   "strain_parsed": "96.2T",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807658.1",
+   "isolate_group": "Streptococcus cristatus|35.2T",
+   "label": "Streptococcus cristatus",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4edae910691095e3e1e80333ffcfe35",
+   "strain_parsed": "35.2T",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807657.1",
+   "isolate_group": "Streptococcus cristatus|35.1T",
+   "label": "Streptococcus cristatus",
+   "length": 1402,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1402,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf6396b53129783545d65d5965ec322c",
+   "strain_parsed": "35.1T",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807439.1",
+   "isolate_group": "Streptococcus cristatus|429.2",
+   "label": "Streptococcus cristatus",
+   "length": 1381,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1381,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bdb16b8ca218f75768af46c0ceef1a40",
+   "strain_parsed": "429.2",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807438.1",
+   "isolate_group": "Streptococcus cristatus|429.1",
+   "label": "Streptococcus cristatus",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb75efbbc624f7054c82b526ad3c176b",
+   "strain_parsed": "429.1",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807379.1",
+   "isolate_group": "Streptococcus cristatus|387.1",
+   "label": "Streptococcus cristatus",
+   "length": 1374,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1374,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6a33716b310fd4959df2d5eae4d23a9d",
+   "strain_parsed": "387.1",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807378.1",
+   "isolate_group": "Streptococcus cristatus|386.4",
+   "label": "Streptococcus cristatus",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "819f280a58e8ac46f7f6fec6f28fde69",
+   "strain_parsed": "386.4",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807355.1",
+   "isolate_group": "Streptococcus cristatus|376.1",
+   "label": "Streptococcus cristatus",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "767d7a4a5f4e0e11e7f4aec40b77b055",
+   "strain_parsed": "376.1",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807339.1",
+   "isolate_group": "Streptococcus cristatus|367.2",
+   "label": "Streptococcus cristatus",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "13c7a267f754268f00d5a9bab697ee1f",
+   "strain_parsed": "367.2",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807266.1",
+   "isolate_group": "Streptococcus cristatus|319.2",
+   "label": "Streptococcus cristatus",
+   "length": 1311,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1311,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5cb4626bafe8d23abb194d995b28e390",
+   "strain_parsed": "319.2",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT807116.1",
+   "isolate_group": "Streptococcus cristatus|266.3",
+   "label": "Streptococcus cristatus",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "04c0ee67a031a955d36ed276f7f6e378",
+   "strain_parsed": "266.3",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MK330535.1",
+   "isolate_group": "Streptococcus cristatus|LMG 22279",
+   "label": "Streptococcus cristatus",
+   "length": 1280,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1280,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ade7a5e936faea2f7389d6b9dd9bc01",
+   "strain_parsed": "LMG 22279",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MK330521.1",
+   "isolate_group": "Streptococcus cristatus|3965_07",
+   "label": "Streptococcus cristatus",
+   "length": 1278,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1278,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e00b1a472a2fae92be84506a10f17b04",
+   "strain_parsed": "3965_07",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT678579.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2501 (= ChDC F236)",
+   "label": "Streptococcus cristatus",
+   "length": 1468,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1468,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2cd9bfac74cba40d73537751a5ca2e68",
+   "strain_parsed": "KCOM 2501 (= ChDC F236)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT534030.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 3422 (=JS390)",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "K",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "553680f7333975892737532bf62ec925",
+   "strain_parsed": "KCOM 3422 (=JS390)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT512125.1",
+   "isolate_group": "Streptococcus cristatus|5025",
+   "label": "Streptococcus cristatus",
+   "length": 1447,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1447,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fc1862e54fcf5e69c6849264bfcbaf1",
+   "strain_parsed": "5025",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT510241.1",
+   "isolate_group": "Streptococcus cristatus|5149",
+   "label": "Streptococcus cristatus",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bc9dc35d26360f88ad7eb51b61a33a2c",
+   "strain_parsed": "5149",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT489347.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2282",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6da9afcacf619728fd485a70548655df",
+   "strain_parsed": "KCOM 2282",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT482678.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2284 (= ChDC F42)",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a92d440e6611218a3a6fe7894abf5271",
+   "strain_parsed": "KCOM 2284 (= ChDC F42)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT482645.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2278 (= ChDC F36)",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6da9afcacf619728fd485a70548655df",
+   "strain_parsed": "KCOM 2278 (= ChDC F36)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT459272.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2160 (= ChDC B811)",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d71a922f86a7e04e8ce24ec04faa24b6",
+   "strain_parsed": "KCOM 2160 (= ChDC B811)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT459231.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2127 (= ChDC B778)",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c8aaebf264d43338d6a45adb8ea44b87",
+   "strain_parsed": "KCOM 2127 (= ChDC B778)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT436832.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2015 (= ChDC B99)",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed509ee8bf884f88475af279f907fd8e",
+   "strain_parsed": "KCOM 2015 (= ChDC B99)",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MT242495.1",
+   "isolate_group": "Streptococcus cristatus|KCOM 2967",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "78a7e44ca0a9ffa714f10bee62830184",
+   "strain_parsed": "KCOM 2967",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "NR_103943.1",
+   "isolate_group": "Streptococcus cristatus|NR_103943.1",
+   "label": "Streptococcus cristatus",
+   "length": 1556,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1556,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "7f39e52057e3ee8dc27040a5a0c6c600",
+   "strain_parsed": null,
+   "taxid": "45634"
+  },
+  {
+   "accession": "NR_116209.1",
+   "isolate_group": "Streptococcus cristatus|NR_116209.1",
+   "label": "Streptococcus cristatus",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "768aa53e59727b795b122a81906f9b0b",
+   "strain_parsed": null,
+   "taxid": "45634"
+  },
+  {
+   "accession": "NR_116204.1",
+   "isolate_group": "Streptococcus cristatus|NR_116204.1",
+   "label": "Streptococcus cristatus",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9bd62069dd08b9a70a87afdc5d5a81d9",
+   "strain_parsed": null,
+   "taxid": "45634"
+  },
+  {
+   "accession": "NR_115274.1",
+   "isolate_group": "Streptococcus cristatus|NR_115274.1",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f52e5f3b4cf2d66ed61723d828440267",
+   "strain_parsed": null,
+   "taxid": "45634"
+  },
+  {
+   "accession": "NR_112025.1",
+   "isolate_group": "Streptococcus cristatus|NCTC 12479",
+   "label": "Streptococcus cristatus",
+   "length": 1403,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1403,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fee9870ae47f564b8ccbbd02f2f00d4",
+   "strain_parsed": "NCTC 12479",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "NR_042771.1",
+   "isolate_group": "Streptococcus cristatus|NR_042771.1",
+   "label": "Streptococcus cristatus",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9cea396153ad6fe5a7c727ce561f32fe",
+   "strain_parsed": null,
+   "taxid": "45634"
+  },
+  {
+   "accession": "NR_029052.1",
+   "isolate_group": "Streptococcus cristatus|2-4",
+   "label": "Streptococcus cristatus",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58c210f79a359dda9528a47c6a00a013",
+   "strain_parsed": "2-4",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MH930437.1",
+   "isolate_group": "Streptococcus cristatus|LPB0219",
+   "label": "Streptococcus cristatus",
+   "length": 1351,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1351,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eb3d5ebeb9d28382026bf20611e13dca",
+   "strain_parsed": "LPB0219",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "MF578799.1",
+   "isolate_group": "Streptococcus cristatus|K39",
+   "label": "Streptococcus cristatus",
+   "length": 1406,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1406,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abe8a65ea3a63b12a199bb58f1da7d81",
+   "strain_parsed": "K39",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "KF933797.1",
+   "isolate_group": "Streptococcus cristatus|ChDC B687",
+   "label": "Streptococcus cristatus",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "16f7ba05bb1a1c187db8cbc320297ff6",
+   "strain_parsed": "ChDC B687",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "KF933778.1",
+   "isolate_group": "Streptococcus cristatus|ChDC B307",
+   "label": "Streptococcus cristatus",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1b1e1b6df971f687ccf1d544a59e0413",
+   "strain_parsed": "ChDC B307",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "KC589359.1",
+   "isolate_group": "Streptococcus cristatus|ChDC B689",
+   "label": "Streptococcus cristatus",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "edb298f4a4c5ca40a3f010855b8a61db",
+   "strain_parsed": "ChDC B689",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "KC589358.1",
+   "isolate_group": "Streptococcus cristatus|ChDC B685",
+   "label": "Streptococcus cristatus",
+   "length": 1327,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1327,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f700d5cb9a0836d055ae3300d4aa58d",
+   "strain_parsed": "ChDC B685",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "KC589349.1",
+   "isolate_group": "Streptococcus cristatus|ChDC B603",
+   "label": "Streptococcus cristatus",
+   "length": 1328,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1328,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10461301a69b7d62706403108ed20c3f",
+   "strain_parsed": "ChDC B603",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "AY281090.1",
+   "isolate_group": "Streptococcus cristatus|AY281090.1",
+   "label": "Streptococcus cristatus",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "ab49f3294f71cd06b3dd50e7ddb684b0",
+   "strain_parsed": null,
+   "taxid": "45634"
+  },
+  {
+   "accession": "AY584476.1",
+   "isolate_group": "Streptococcus cristatus|ATCC 51100",
+   "label": "Streptococcus cristatus",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f52e5f3b4cf2d66ed61723d828440267",
+   "strain_parsed": "ATCC 51100",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "AY188347.1",
+   "isolate_group": "Streptococcus cristatus|ATCC 51100",
+   "label": "Streptococcus cristatus",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9cea396153ad6fe5a7c727ce561f32fe",
+   "strain_parsed": "ATCC 51100",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "EU156767.1",
+   "isolate_group": "Streptococcus cristatus|CCUG 48365",
+   "label": "Streptococcus cristatus",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "768aa53e59727b795b122a81906f9b0b",
+   "strain_parsed": "CCUG 48365",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "EU156757.1",
+   "isolate_group": "Streptococcus cristatus|ATCC 51100",
+   "label": "Streptococcus cristatus",
+   "length": 1329,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1329,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bd62069dd08b9a70a87afdc5d5a81d9",
+   "strain_parsed": "ATCC 51100",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "GU561383.1",
+   "isolate_group": "Streptococcus cristatus|GumJ9",
+   "label": "Streptococcus cristatus",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "00003a82d121988b52519abc27fc9b28",
+   "strain_parsed": "GumJ9",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "GU470899.1",
+   "isolate_group": "Streptococcus cristatus|F0329",
+   "label": "Streptococcus cristatus",
+   "length": 1522,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1522,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57599379d1c380f09eebd84c65c718f8",
+   "strain_parsed": "F0329",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "GU907518.1",
+   "isolate_group": "Streptococcus cristatus|C122",
+   "label": "Streptococcus cristatus",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a8e28d821871d8bc4897a25dabdd28cc",
+   "strain_parsed": "C122",
+   "strand": "+",
+   "taxid": "45634"
+  },
+  {
+   "accession": "AY099095.1",
+   "isolate_group": "Streptococcus cristatus|AY099095.1",
+   "label": "Streptococcus cristatus",
+   "length": 1510,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1510,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "58c210f79a359dda9528a47c6a00a013",
+   "strain_parsed": null,
+   "taxid": "45634"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_45634.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "45634",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

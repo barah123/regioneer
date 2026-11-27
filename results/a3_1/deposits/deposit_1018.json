@@ -1,0 +1,575 @@
+{
+ "habitats": "oral",
+ "label": "Capnocytophaga ochracea",
+ "n_declared": 28,
+ "n_failed_batches": 0,
+ "n_fetched": 28,
+ "n_listed": 28,
+ "n_pdb_excluded": 0,
+ "n_seq": 28,
+ "n_seq_passing_6_4_evaluated_dimensions": 22,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 14,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 14,
+ "ncbi_name": "Capnocytophaga ochracea",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "ON724177.1",
+   "isolate_group": "Capnocytophaga ochracea|KCOM 2812 (= ChDC OSN10)",
+   "label": "Capnocytophaga ochracea",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "MSY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "ac7f8434c48a72aca6ff48682fdbaae2",
+   "strain_parsed": "KCOM 2812 (= ChDC OSN10)",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "MW541828.1",
+   "isolate_group": "Capnocytophaga ochracea|KCOM 3568 (=JS474)",
+   "label": "Capnocytophaga ochracea",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "146bfcae451223745f9da4da61b5ecf8",
+   "strain_parsed": "KCOM 3568 (=JS474)",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "MT318575.1",
+   "isolate_group": "Capnocytophaga ochracea|KCOM 3139 (=JS246)",
+   "label": "Capnocytophaga ochracea",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bbbb0e5ce3e648ca6c5645cb6d0d97e4",
+   "strain_parsed": "KCOM 3139 (=JS246)",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "MT269514.1",
+   "isolate_group": "Capnocytophaga ochracea|KCOM 3053 (=ChDC 26Pg2)",
+   "label": "Capnocytophaga ochracea",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3f1d6a5dd0f17d839165b097feffa629",
+   "strain_parsed": "KCOM 3053 (=ChDC 26Pg2)",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "MT242535.1",
+   "isolate_group": "Capnocytophaga ochracea|KCOM 1305",
+   "label": "Capnocytophaga ochracea",
+   "length": 1441,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1441,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0c90349fc936f9fee58be388df23564d",
+   "strain_parsed": "KCOM 1305",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "MT242525.1",
+   "isolate_group": "Capnocytophaga ochracea|KCOM 1298",
+   "label": "Capnocytophaga ochracea",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "KRY",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "3c2d09688d683f2663cec20eecd59765",
+   "strain_parsed": "KCOM 1298",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "NR_113563.1",
+   "isolate_group": "Capnocytophaga ochracea|JCM 12966",
+   "label": "Capnocytophaga ochracea",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "67fba8c5b44edf51ce52e86a49ca3d3d",
+   "strain_parsed": "JCM 12966",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "NR_074505.1",
+   "isolate_group": "Capnocytophaga ochracea|DSM 7271",
+   "label": "Capnocytophaga ochracea",
+   "length": 1509,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1509,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6fda45b81394fd2d5b751b223ba1749c",
+   "strain_parsed": "DSM 7271",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "NR_027581.1",
+   "isolate_group": "Capnocytophaga ochracea|DSM 7271",
+   "label": "Capnocytophaga ochracea",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a57313d378de6d354bb13fda9ff8bfdc",
+   "strain_parsed": "DSM 7271",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "KX096296.1",
+   "isolate_group": "Capnocytophaga ochracea|KX096296.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3428b3ac92a35c9b339f2716e25e3cd5",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "KX096293.1",
+   "isolate_group": "Capnocytophaga ochracea|KX096293.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bd829ab37df88b701aec9feba8ef0630",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "KX096292.1",
+   "isolate_group": "Capnocytophaga ochracea|KX096292.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5cbefa10f6fc71bcc9aea01f8bd7bb68",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "KX096286.1",
+   "isolate_group": "Capnocytophaga ochracea|KX096286.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1440,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1440,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f6619c624b14b1f84ae867ce7b388475",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "KX096280.1",
+   "isolate_group": "Capnocytophaga ochracea|KX096280.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "395dc8b3ca4f99c9b4c49272c0a1d8b9",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "KX096278.1",
+   "isolate_group": "Capnocytophaga ochracea|KX096278.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1443,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1443,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "21eb879c7bc6bd132d58955bf5628aa9",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "KX096270.1",
+   "isolate_group": "Capnocytophaga ochracea|KX096270.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c524d5af3846b02944e9e88f5a2d2640",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "LC107329.1",
+   "isolate_group": "Capnocytophaga ochracea|LC107329.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "114872e7f1b2dd8be4f81e8c142d02fa",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "AB671761.1",
+   "isolate_group": "Capnocytophaga ochracea|AB671761.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1477,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1477,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "67fba8c5b44edf51ce52e86a49ca3d3d",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "GU561330.1",
+   "isolate_group": "Capnocytophaga ochracea|ST21",
+   "label": "Capnocytophaga ochracea",
+   "length": 1345,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1345,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f5768344fa0147b998176db2e27c0a61",
+   "strain_parsed": "ST21",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "GU561329.1",
+   "isolate_group": "Capnocytophaga ochracea|AGU4",
+   "label": "Capnocytophaga ochracea",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e03f6de3144aaa0f80751b3b7b84803",
+   "strain_parsed": "AGU4",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "AF543298.1",
+   "isolate_group": "Capnocytophaga ochracea|ChDC OS48",
+   "label": "Capnocytophaga ochracea",
+   "length": 1476,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1476,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "599c98ef636faae55c8620a62df6a4cd",
+   "strain_parsed": "ChDC OS48",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "AF543292.1",
+   "isolate_group": "Capnocytophaga ochracea|ChDC OS42",
+   "label": "Capnocytophaga ochracea",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "820e759be41a011c00918e79a8a4c40c",
+   "strain_parsed": "ChDC OS42",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "FJ577260.2",
+   "isolate_group": "Capnocytophaga ochracea|F0287",
+   "label": "Capnocytophaga ochracea",
+   "length": 1490,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1490,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d72552e8a1b4126b58dcb83ec86c0293",
+   "strain_parsed": "F0287",
+   "strand": "+",
+   "taxid": "1018"
+  },
+  {
+   "accession": "U41350.1",
+   "isolate_group": "Capnocytophaga ochracea|U41350.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1455,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1455,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a57313d378de6d354bb13fda9ff8bfdc",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "U41354.1",
+   "isolate_group": "Capnocytophaga ochracea|U41354.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1459,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1459,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "cffcc8958445766724dd4659db39eb6b",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "U41353.1",
+   "isolate_group": "Capnocytophaga ochracea|U41353.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1457,
+   "qc": {
+    "ambiguous_bases": "NRY",
+    "chimera_evaluated": false,
+    "length": 1457,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "beb37f401c68287a6ccbac320d709d6b",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "U41351.1",
+   "isolate_group": "Capnocytophaga ochracea|U41351.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f559c626c6e8b9960e0cc2c0a5def8fe",
+   "strain_parsed": null,
+   "taxid": "1018"
+  },
+  {
+   "accession": "L14635.1",
+   "isolate_group": "Capnocytophaga ochracea|L14635.1",
+   "label": "Capnocytophaga ochracea",
+   "length": 1464,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1464,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0f83061e11dd66cbc7d31f8463719bd2",
+   "strain_parsed": null,
+   "taxid": "1018"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1018.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1018",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

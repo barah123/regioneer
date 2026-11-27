@@ -1,0 +1,167 @@
+{
+ "habitats": "adult_gut;infant_gut",
+ "label": "Hungatella hathewayi",
+ "n_declared": 7,
+ "n_failed_batches": 0,
+ "n_fetched": 7,
+ "n_listed": 7,
+ "n_pdb_excluded": 0,
+ "n_seq": 7,
+ "n_seq_passing_6_4_evaluated_dimensions": 4,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 5,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Hungatella hathewayi",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OM070363.2",
+   "isolate_group": "Hungatella hathewayi|N2-326",
+   "label": "Hungatella hathewayi",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "33b4e296e15e267ad3620c64a7f8b9ce",
+   "strain_parsed": "N2-326",
+   "strand": "+",
+   "taxid": "154046"
+  },
+  {
+   "accession": "MT903108.1",
+   "isolate_group": "Hungatella hathewayi|Seq_2-PN-K-D15-26",
+   "label": "Hungatella hathewayi",
+   "length": 1368,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1368,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "c6a423d9716a4448e3dc9ea37a805881",
+   "strain_parsed": "Seq_2-PN-K-D15-26",
+   "strand": "+",
+   "taxid": "154046"
+  },
+  {
+   "accession": "NR_036928.1",
+   "isolate_group": "Hungatella hathewayi|1313",
+   "label": "Hungatella hathewayi",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4a1edfa7220611befed825d1a7a62ce",
+   "strain_parsed": "1313",
+   "strand": "+",
+   "taxid": "154046"
+  },
+  {
+   "accession": "KU234408.1",
+   "isolate_group": "Hungatella hathewayi|R4",
+   "label": "Hungatella hathewayi",
+   "length": 1350,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1350,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "45c67f4618f3d9979a4a1843fd76ad5f",
+   "strain_parsed": "R4",
+   "strand": "+",
+   "taxid": "154046"
+  },
+  {
+   "accession": "HQ417162.1",
+   "isolate_group": "Hungatella hathewayi|RCGLD1",
+   "label": "Hungatella hathewayi",
+   "length": 1394,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1394,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "904d63a6de22380124fc67be90af35d7",
+   "strain_parsed": "RCGLD1",
+   "strand": "+",
+   "taxid": "154046"
+  },
+  {
+   "accession": "EF408243.1",
+   "isolate_group": "Hungatella hathewayi|EF408243.1",
+   "label": "Hungatella hathewayi",
+   "length": 1494,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1494,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3814930da67626fc699a92cf377e985b",
+   "strain_parsed": null,
+   "taxid": "154046"
+  },
+  {
+   "accession": "AY552788.2",
+   "isolate_group": "Hungatella hathewayi|AY552788.2",
+   "label": "Hungatella hathewayi",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c49a4e9f9a106313c3ce2ab1eef78416",
+   "strain_parsed": null,
+   "taxid": "154046"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_154046.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "154046",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

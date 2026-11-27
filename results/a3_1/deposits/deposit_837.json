@@ -1,0 +1,739 @@
+{
+ "habitats": "oral",
+ "label": "Porphyromonas gingivalis",
+ "n_declared": 36,
+ "n_failed_batches": 0,
+ "n_fetched": 36,
+ "n_listed": 36,
+ "n_pdb_excluded": 0,
+ "n_seq": 36,
+ "n_seq_passing_6_4_evaluated_dimensions": 32,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 26,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 10,
+ "ncbi_name": "Porphyromonas gingivalis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PQ757577.1",
+   "isolate_group": "Porphyromonas gingivalis|A7A1-28",
+   "label": "Porphyromonas gingivalis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "98c71412c72aa572c6aba65f10b666e7",
+   "strain_parsed": "A7A1-28",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "OR206493.1",
+   "isolate_group": "Porphyromonas gingivalis|LyG-2",
+   "label": "Porphyromonas gingivalis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cc6870b4bf5c373e3f31528ceda708dc",
+   "strain_parsed": "LyG-2",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "OR206492.1",
+   "isolate_group": "Porphyromonas gingivalis|LyG-1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1366,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1366,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8e57ea590ace985552e60eadc51bfd12",
+   "strain_parsed": "LyG-1",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "OR206419.1",
+   "isolate_group": "Porphyromonas gingivalis|LyEC01",
+   "label": "Porphyromonas gingivalis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9b5e8038db97feb8a728a52950269113",
+   "strain_parsed": "LyEC01",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "OP456623.1",
+   "isolate_group": "Porphyromonas gingivalis|DS2",
+   "label": "Porphyromonas gingivalis",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "659b2981c15252970f382ff264bcabb8",
+   "strain_parsed": "DS2",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "MT434761.1",
+   "isolate_group": "Porphyromonas gingivalis|KCOM 3188",
+   "label": "Porphyromonas gingivalis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ee35d3fbda0970f4468c482a817d6eb",
+   "strain_parsed": "KCOM 3188",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "MT433917.1",
+   "isolate_group": "Porphyromonas gingivalis|KCOM 3190 (=JS297)",
+   "label": "Porphyromonas gingivalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b29db9ba3bc615aedbd76fc87a10a19",
+   "strain_parsed": "KCOM 3190 (=JS297)",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "MT323063.1",
+   "isolate_group": "Porphyromonas gingivalis|KCOM 3153 (=JS260)",
+   "label": "Porphyromonas gingivalis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ee35d3fbda0970f4468c482a817d6eb",
+   "strain_parsed": "KCOM 3153 (=JS260)",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "MT312846.1",
+   "isolate_group": "Porphyromonas gingivalis|KCOM 3131 (=JS238)",
+   "label": "Porphyromonas gingivalis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c31e33343f28bf72e5f500bc364848ff",
+   "strain_parsed": "KCOM 3131 (=JS238)",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "MT256291.1",
+   "isolate_group": "Porphyromonas gingivalis|KCOM 3001 (=ChDC KB54)",
+   "label": "Porphyromonas gingivalis",
+   "length": 1454,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1454,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9cf7a8492911b7ff8f7f02c67f363be1",
+   "strain_parsed": "KCOM 3001 (=ChDC KB54)",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "MN044791.1",
+   "isolate_group": "Porphyromonas gingivalis|P.gingivalis6049",
+   "label": "Porphyromonas gingivalis",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c2af69021a8b2d6d3b2269f729318e5d",
+   "strain_parsed": "P.gingivalis6049",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "MN044790.1",
+   "isolate_group": "Porphyromonas gingivalis|P.gingivalis2381",
+   "label": "Porphyromonas gingivalis",
+   "length": 1392,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1392,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0f9803bad81bad0a976ae5791d2a164b",
+   "strain_parsed": "P.gingivalis2381",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "NR_119038.1",
+   "isolate_group": "Porphyromonas gingivalis|DSM 20709",
+   "label": "Porphyromonas gingivalis",
+   "length": 1453,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1453,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "858b8f11293f352302f0f1822a64bd44",
+   "strain_parsed": "DSM 20709",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "NR_114638.1",
+   "isolate_group": "Porphyromonas gingivalis|NR_114638.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "57bb1809639df0cfd17ebea3b2a00634",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "NR_114574.1",
+   "isolate_group": "Porphyromonas gingivalis|NR_114574.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8b35738704d7175db4ed77157b711b50",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "NR_113086.1",
+   "isolate_group": "Porphyromonas gingivalis|JCM 12257",
+   "label": "Porphyromonas gingivalis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9240d0870c980cd9c9db355caa0a12e2",
+   "strain_parsed": "JCM 12257",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "NR_074234.1",
+   "isolate_group": "Porphyromonas gingivalis|NR_074234.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9ed0c78c181a4bde854faa86b5ead45a",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "NR_040838.1",
+   "isolate_group": "Porphyromonas gingivalis|NR_040838.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "d794b9224365435c26b35352397df890",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "AB910743.1",
+   "isolate_group": "Porphyromonas gingivalis|AB910743.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "93bb496153b7953c8d91c1dd86662e01",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "AB547661.1",
+   "isolate_group": "Porphyromonas gingivalis|AB547661.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1481,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1481,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a9dc5cbe505027c43ba3643ada8776d9",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "AB547660.1",
+   "isolate_group": "Porphyromonas gingivalis|AB547660.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1493,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1493,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "9240d0870c980cd9c9db355caa0a12e2",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414820.1",
+   "isolate_group": "Porphyromonas gingivalis|30-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af65f74038956dca0f8f495e516e4699",
+   "strain_parsed": "30-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414819.1",
+   "isolate_group": "Porphyromonas gingivalis|29-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "Y",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "18d43ccc56b2d63f4edb5840c9bc85a4",
+   "strain_parsed": "29-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414818.1",
+   "isolate_group": "Porphyromonas gingivalis|28-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d700b3cd48f66dee0dbd69765ae02f32",
+   "strain_parsed": "28-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414817.1",
+   "isolate_group": "Porphyromonas gingivalis|27-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af65f74038956dca0f8f495e516e4699",
+   "strain_parsed": "27-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414816.1",
+   "isolate_group": "Porphyromonas gingivalis|26-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "af65f74038956dca0f8f495e516e4699",
+   "strain_parsed": "26-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414815.1",
+   "isolate_group": "Porphyromonas gingivalis|25-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "549bb901812db20a95047e4614e3628e",
+   "strain_parsed": "25-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414814.1",
+   "isolate_group": "Porphyromonas gingivalis|42-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d319b4feb0fd4e1da0b476f1629b9877",
+   "strain_parsed": "42-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414813.1",
+   "isolate_group": "Porphyromonas gingivalis|40-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d24030134d5dea323284396281c5164c",
+   "strain_parsed": "40-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414812.1",
+   "isolate_group": "Porphyromonas gingivalis|3-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "KY",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e6b22d851f9f57b8436042f8764fc02c",
+   "strain_parsed": "3-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414811.1",
+   "isolate_group": "Porphyromonas gingivalis|2-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a5530499b3bcb9539e2d4c0d52061bb0",
+   "strain_parsed": "2-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414810.1",
+   "isolate_group": "Porphyromonas gingivalis|1-PGI",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6600c4cc96887f966eb014c50459c532",
+   "strain_parsed": "1-PGI",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF414809.1",
+   "isolate_group": "Porphyromonas gingivalis|ATCC 33277",
+   "label": "Porphyromonas gingivalis",
+   "length": 1363,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1363,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "57bb1809639df0cfd17ebea3b2a00634",
+   "strain_parsed": "ATCC 33277",
+   "strand": "+",
+   "taxid": "837"
+  },
+  {
+   "accession": "AF287987.1",
+   "isolate_group": "Porphyromonas gingivalis|AF287987.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1450,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1450,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "b8f394d498b2ffc8bc1078962a1287f3",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "AF285870.1",
+   "isolate_group": "Porphyromonas gingivalis|AF285870.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8b35738704d7175db4ed77157b711b50",
+   "strain_parsed": null,
+   "taxid": "837"
+  },
+  {
+   "accession": "L16492.1",
+   "isolate_group": "Porphyromonas gingivalis|L16492.1",
+   "label": "Porphyromonas gingivalis",
+   "length": 1474,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1474,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "8395ccef494a17a79b7bc8e3e3f47d53",
+   "strain_parsed": null,
+   "taxid": "837"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_837.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "837",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

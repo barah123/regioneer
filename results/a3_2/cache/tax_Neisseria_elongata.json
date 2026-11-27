@@ -1,0 +1,99 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.595099
+  ],
+  [
+   "skin",
+   0.123016
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Neisseria elongata",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "495"
+   ],
+   "term": "Neisseria elongata"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Pseudomonadati; Pseudomonadota; Betaproteobacteria; Neisseriales; Neisseriaceae; Neisseria",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Pseudomonadati",
+    "rank": "kingdom",
+    "taxid": "3379134"
+   },
+   {
+    "name": "Pseudomonadota",
+    "rank": "phylum",
+    "taxid": "1224"
+   },
+   {
+    "name": "Betaproteobacteria",
+    "rank": "class",
+    "taxid": "28216"
+   },
+   {
+    "name": "Neisseriales",
+    "rank": "order",
+    "taxid": "206351"
+   },
+   {
+    "name": "Neisseriaceae",
+    "rank": "family",
+    "taxid": "481"
+   },
+   {
+    "name": "Neisseria",
+    "rank": "genus",
+    "taxid": "482"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Neisseria elongata Bovre and Holten 1970",
+    "ATCC 25295",
+    "ATCC:25295",
+    "BCCM/LMG:5124",
+    "CCUG 2043",
+    "CCUG 2130 A",
+    "CCUG:2043",
+    "CCUG:2130 A",
+    "CIP 72.27",
+    "CIP:72.27",
+    "LMG 5124",
+    "LMG:5124",
+    "NCTC 10660",
+    "NCTC:10660"
+   ]
+  },
+  "parent_taxid": "482",
+  "rank": "species",
+  "scientific_name": "Neisseria elongata",
+  "taxid": "495"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "495"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

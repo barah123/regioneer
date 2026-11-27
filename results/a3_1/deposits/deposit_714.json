@@ -1,0 +1,634 @@
+{
+ "habitats": "oral",
+ "label": "Aggregatibacter actinomycetemcomitans",
+ "n_declared": 31,
+ "n_failed_batches": 0,
+ "n_fetched": 31,
+ "n_listed": 31,
+ "n_pdb_excluded": 0,
+ "n_seq": 31,
+ "n_seq_passing_6_4_evaluated_dimensions": 24,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 16,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 15,
+ "ncbi_name": "Aggregatibacter actinomycetemcomitans",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ546063.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|KCOM 4837 (= JS616Aa)",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "285e6a5f70845836465b8fc41cb7cfac",
+   "strain_parsed": "KCOM 4837 (= JS616Aa)",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "OQ948140.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|Sdc_ortho25",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1420,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1420,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dfaa9601fad9af828ba702f1aec51bfe",
+   "strain_parsed": "Sdc_ortho25",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "OQ947776.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|Sdc_ortho14",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cdc6b61b4819fc05cca6beaba7e55cbf",
+   "strain_parsed": "Sdc_ortho14",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "NR_029171.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|277/49-50(8)",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e89cb55999c53a7509b69a677133f2bf",
+   "strain_parsed": "277/49-50(8)",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "MK270928.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|MM",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "da9b1c9c592e37e20f8ab84c7b6c2a9b",
+   "strain_parsed": "MM",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "AY362885.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ATCC 29523",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "22f99781d7e6e059da26a5a1c243fc3b",
+   "strain_parsed": "ATCC 29523",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "AY362884.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ATCC 43718",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1362,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1362,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a12d5d0cdb5f03d070139bc36b6f2eb3",
+   "strain_parsed": "ATCC 43718",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "LC383929.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|LC383929.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1462,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1462,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "089c56c0941fa69546c0bf706f5d014b",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "KX108928.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|IR-TUMS/BPG4",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "541d0e703e3a07e337a43341a6ebff73",
+   "strain_parsed": "IR-TUMS/BPG4",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "KF933763.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ChDC PV-A117",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "742e8e731b02889648319b7d444194de",
+   "strain_parsed": "ChDC PV-A117",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "KF933762.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ChDC PV-A115",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9fc95eacb22127102973ba938bd1a86c",
+   "strain_parsed": "ChDC PV-A115",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "KF933761.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ChDC PV-A110",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d6e37a837b79703d25e1aec134ee986",
+   "strain_parsed": "ChDC PV-A110",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "M75035.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|FDC Y4",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1482,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1482,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9cc48f8359c6d42a62bee0a4106b6f5",
+   "strain_parsed": "FDC Y4",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "M75036.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ATCC 29522",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1479,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1479,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "285eeb56a7b054582aef338a992772e0",
+   "strain_parsed": "ATCC 29522",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "M75037.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ATCC 29524",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1fc141498e82402d1d3d0816cb2d9fb",
+   "strain_parsed": "ATCC 29524",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "M75038.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ATCC 29523",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1480,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1480,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "2fa5b1598ef966984bade7330f2480eb",
+   "strain_parsed": "ATCC 29523",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "M75039.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|ATCC 33384",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1484,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1484,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "e89cb55999c53a7509b69a677133f2bf",
+   "strain_parsed": "ATCC 33384",
+   "strand": "+",
+   "taxid": "714"
+  },
+  {
+   "accession": "AB595137.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB595137.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "541d0e703e3a07e337a43341a6ebff73",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB595136.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB595136.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fc8620b006be1495463dcc32c8c4aa7e",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB558165.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB558165.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e3e17db2b8a91e97b4cd4b929d7116dd",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB548673.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB548673.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e3e17db2b8a91e97b4cd4b929d7116dd",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "GU413972.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|GU413972.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1513,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1513,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "f6d5d44ecbc210a59580a034f952bb2a",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB579014.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB579014.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bfe1d09d61ee9c669bc72d48aa486e12",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB579013.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB579013.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1533,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1533,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "bfe1d09d61ee9c669bc72d48aa486e12",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB512012.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB512012.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "923d75965827498cc425239d88e252ab",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB512011.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB512011.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1504,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1504,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "923d75965827498cc425239d88e252ab",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB512010.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB512010.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1534,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1534,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "058d256bc3c565992f931b6702dfe26c",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB512009.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB512009.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1534,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1534,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "92ca999c857e982b626966c52a9fc4be",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB512008.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB512008.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1534,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1534,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "78a6ef8622ac5d966d660a26646067a8",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AB512007.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AB512007.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1508,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1508,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "24bc1f253dc393b6a1c5d558ea38b520",
+   "strain_parsed": null,
+   "taxid": "714"
+  },
+  {
+   "accession": "AF224286.1",
+   "isolate_group": "Aggregatibacter actinomycetemcomitans|AF224286.1",
+   "label": "Aggregatibacter actinomycetemcomitans",
+   "length": 1534,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1534,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "c9cf3e28da4bd7f5a9e42ea4a3d8d6bc",
+   "strain_parsed": null,
+   "taxid": "714"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_714.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "714",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

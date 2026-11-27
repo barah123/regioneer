@@ -1,0 +1,92 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.165694
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Centipeda periodontii",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "82203"
+   ],
+   "term": "Centipeda periodontii"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Selenomonadales; Selenomonadaceae; Centipeda",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Selenomonadales",
+    "rank": "order",
+    "taxid": "909929"
+   },
+   {
+    "name": "Selenomonadaceae",
+    "rank": "family",
+    "taxid": "1843491"
+   },
+   {
+    "name": "Centipeda",
+    "rank": "genus",
+    "taxid": "82202"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Centipeda periodontii Lai et al. 1983",
+    "ATCC 35019",
+    "ATCC:35019",
+    "CCUG 44586",
+    "CCUG:44586",
+    "CIP 105322",
+    "CIP:105322",
+    "DSM 2778",
+    "DSM:2778",
+    "personal::LL2383",
+    "strain LL2383"
+   ]
+  },
+  "parent_taxid": "82202",
+  "rank": "species",
+  "scientific_name": "Centipeda periodontii",
+  "taxid": "82203"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "82203"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}

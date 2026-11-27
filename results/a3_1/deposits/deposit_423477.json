@@ -1,0 +1,469 @@
+{
+ "habitats": "oral",
+ "label": "Veillonella rogosae",
+ "n_declared": 22,
+ "n_failed_batches": 0,
+ "n_fetched": 22,
+ "n_listed": 22,
+ "n_pdb_excluded": 0,
+ "n_seq": 22,
+ "n_seq_passing_6_4_evaluated_dimensions": 21,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 22,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 0,
+ "ncbi_name": "Veillonella rogosae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "OM267728.1",
+   "isolate_group": "Veillonella rogosae|BFLJL1",
+   "label": "Veillonella rogosae",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "bf69b8c5b685eec0aa560b431253a700",
+   "strain_parsed": "BFLJL1",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MW433775.1",
+   "isolate_group": "Veillonella rogosae|KCOM 3468 (=ChDC P015-Td4)",
+   "label": "Veillonella rogosae",
+   "length": 1506,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1506,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5840782a9e02b8f82fcaf296cd42ebcb",
+   "strain_parsed": "KCOM 3468 (=ChDC P015-Td4)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT903185.1",
+   "isolate_group": "Veillonella rogosae|ban2_2PYGF_DE_D3_42-2",
+   "label": "Veillonella rogosae",
+   "length": 1296,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1296,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f133bae38cefa89f8c6daa0482aeb4e",
+   "strain_parsed": "ban2_2PYGF_DE_D3_42-2",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT678763.1",
+   "isolate_group": "Veillonella rogosae|KCOM 2524 (= ChDC F262)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "76efda8ccd98e833cbebbec591c09221",
+   "strain_parsed": "KCOM 2524 (= ChDC F262)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT658636.1",
+   "isolate_group": "Veillonella rogosae|KCOM 2405 (= ChDC F125)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d640f4a22e105dd66473017534fe8977",
+   "strain_parsed": "KCOM 2405 (= ChDC F125)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT658559.1",
+   "isolate_group": "Veillonella rogosae|KCOM 2346 (= ChDC PV-F57)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b98d0955003c212e3d320e2eaf54073b",
+   "strain_parsed": "KCOM 2346 (= ChDC PV-F57)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT498461.1",
+   "isolate_group": "Veillonella rogosae|KCOM 2316 (= ChDC PV-F11)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ca133fde1d4eba267a1a6090553da4c8",
+   "strain_parsed": "KCOM 2316 (= ChDC PV-F11)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT482686.1",
+   "isolate_group": "Veillonella rogosae|KCOM 2297 (= ChDC F55)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9f179d9c841bbbf86eb2702fd0f695de",
+   "strain_parsed": "KCOM 2297 (= ChDC F55)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT463501.1",
+   "isolate_group": "Veillonella rogosae|KCOM 2193 (= ChDC C1)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8f5580cc3ee45df58b0049d1d2c39244",
+   "strain_parsed": "KCOM 2193 (= ChDC C1)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT275685.1",
+   "isolate_group": "Veillonella rogosae|KCOM 1713 (= ChDC B426)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a052aa0460587b43e955c5fd5509e2f2",
+   "strain_parsed": "KCOM 1713 (= ChDC B426)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT269495.1",
+   "isolate_group": "Veillonella rogosae|KCOM 3043 (=ChDC 3Tf2)",
+   "label": "Veillonella rogosae",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d532eef0dfaba68dea04a5c76f44c6c2",
+   "strain_parsed": "KCOM 3043 (=ChDC 3Tf2)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT256193.1",
+   "isolate_group": "Veillonella rogosae|KCOM 2990 (=JS167)",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "406024f90ef341f1d67668f84fc91adc",
+   "strain_parsed": "KCOM 2990 (=JS167)",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT242537.1",
+   "isolate_group": "Veillonella rogosae|KCOM 1316",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4fb190211f5c05e75c57b87686cb98cc",
+   "strain_parsed": "KCOM 1316",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT233340.1",
+   "isolate_group": "Veillonella rogosae|KCOM 1052",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "77797900b3f67e93c6750b3803c885cd",
+   "strain_parsed": "KCOM 1052",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "MT233338.1",
+   "isolate_group": "Veillonella rogosae|KCOM 1048",
+   "label": "Veillonella rogosae",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "389ca04829115509357afd67d3d2a87a",
+   "strain_parsed": "KCOM 1048",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "NR_044091.1",
+   "isolate_group": "Veillonella rogosae|CF100",
+   "label": "Veillonella rogosae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d4cbe4c120abd069b85daff21a562b1",
+   "strain_parsed": "CF100",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "EF108448.1",
+   "isolate_group": "Veillonella rogosae|CF24",
+   "label": "Veillonella rogosae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6ea40c1278a4f03b15c2bb5a7baec084",
+   "strain_parsed": "CF24",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "EF108447.1",
+   "isolate_group": "Veillonella rogosae|CF88",
+   "label": "Veillonella rogosae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2422c391c1aebaf23166168a9ab62cd1",
+   "strain_parsed": "CF88",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "EF108446.1",
+   "isolate_group": "Veillonella rogosae|CF84",
+   "label": "Veillonella rogosae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9eea521d4adc46e36d8d789a6bf2d3ab",
+   "strain_parsed": "CF84",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "EF108445.1",
+   "isolate_group": "Veillonella rogosae|CF30",
+   "label": "Veillonella rogosae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d4cbe4c120abd069b85daff21a562b1",
+   "strain_parsed": "CF30",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "EF108444.1",
+   "isolate_group": "Veillonella rogosae|CF05",
+   "label": "Veillonella rogosae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ae7d1b91958067dcae67e4991b6e55d",
+   "strain_parsed": "CF05",
+   "strand": "+",
+   "taxid": "423477"
+  },
+  {
+   "accession": "EF108443.1",
+   "isolate_group": "Veillonella rogosae|CF100",
+   "label": "Veillonella rogosae",
+   "length": 1344,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1344,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1d4cbe4c120abd069b85daff21a562b1",
+   "strain_parsed": "CF100",
+   "strand": "+",
+   "taxid": "423477"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_423477.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "423477",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

@@ -1,0 +1,207 @@
+{
+ "habitats": "adult_gut",
+ "label": "Bacteroides salyersiae",
+ "n_declared": 9,
+ "n_failed_batches": 0,
+ "n_fetched": 9,
+ "n_listed": 9,
+ "n_pdb_excluded": 0,
+ "n_seq": 9,
+ "n_seq_passing_6_4_evaluated_dimensions": 9,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 7,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 2,
+ "ncbi_name": "Bacteroides salyersiae",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PV960322.1",
+   "isolate_group": "Bacteroides salyersiae|27730",
+   "label": "Bacteroides salyersiae",
+   "length": 1382,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1382,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9846f5fd69ce833a97592c6ec6e6ed13",
+   "strain_parsed": "27730",
+   "strand": "+",
+   "taxid": "291644"
+  },
+  {
+   "accession": "PV960321.1",
+   "isolate_group": "Bacteroides salyersiae|27728",
+   "label": "Bacteroides salyersiae",
+   "length": 1376,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1376,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "36f1fc5b29311efe8ad35bf3fcea5f72",
+   "strain_parsed": "27728",
+   "strand": "+",
+   "taxid": "291644"
+  },
+  {
+   "accession": "PV953769.1",
+   "isolate_group": "Bacteroides salyersiae|27522",
+   "label": "Bacteroides salyersiae",
+   "length": 1383,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1383,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ee021d81939e35366f5ee1436f266457",
+   "strain_parsed": "27522",
+   "strand": "+",
+   "taxid": "291644"
+  },
+  {
+   "accession": "PP978046.1",
+   "isolate_group": "Bacteroides salyersiae|CLA-JM-H4",
+   "label": "Bacteroides salyersiae",
+   "length": 1519,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1519,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3576b07987ce164126f0a54491ee3ff1",
+   "strain_parsed": "CLA-JM-H4",
+   "strand": "+",
+   "taxid": "291644"
+  },
+  {
+   "accession": "MT902976.1",
+   "isolate_group": "Bacteroides salyersiae|1BLK_dy_D2_22",
+   "label": "Bacteroides salyersiae",
+   "length": 1364,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1364,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d4d087021d3d1b709fce9ef82d37b95",
+   "strain_parsed": "1BLK_dy_D2_22",
+   "strand": "+",
+   "taxid": "291644"
+  },
+  {
+   "accession": "NR_112942.1",
+   "isolate_group": "Bacteroides salyersiae|JCM 12988",
+   "label": "Bacteroides salyersiae",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d76d394cf0bc6e3b70b0e99cdfa7bc2",
+   "strain_parsed": "JCM 12988",
+   "strand": "+",
+   "taxid": "291644"
+  },
+  {
+   "accession": "NR_043016.1",
+   "isolate_group": "Bacteroides salyersiae|WAL 10018",
+   "label": "Bacteroides salyersiae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa1a4f414729d99bafe4e2d739a6cbf6",
+   "strain_parsed": "WAL 10018",
+   "strand": "+",
+   "taxid": "291644"
+  },
+  {
+   "accession": "AB510707.1",
+   "isolate_group": "Bacteroides salyersiae|AB510707.1",
+   "label": "Bacteroides salyersiae",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "3d76d394cf0bc6e3b70b0e99cdfa7bc2",
+   "strain_parsed": null,
+   "taxid": "291644"
+  },
+  {
+   "accession": "AY608696.1",
+   "isolate_group": "Bacteroides salyersiae|AY608696.1",
+   "label": "Bacteroides salyersiae",
+   "length": 1419,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1419,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fa1a4f414729d99bafe4e2d739a6cbf6",
+   "strain_parsed": null,
+   "taxid": "291644"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_291644.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "291644",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

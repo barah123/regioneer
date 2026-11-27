@@ -1,0 +1,1944 @@
+{
+ "habitats": "adult_gut",
+ "label": "Ligilactobacillus ruminis",
+ "n_declared": 96,
+ "n_failed_batches": 0,
+ "n_fetched": 96,
+ "n_listed": 96,
+ "n_pdb_excluded": 0,
+ "n_seq": 96,
+ "n_seq_passing_6_4_evaluated_dimensions": 90,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 91,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Ligilactobacillus ruminis",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ611512.1",
+   "isolate_group": "Ligilactobacillus ruminis|35940",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1c4fe970a45c5e0e96820f22c90b4abc",
+   "strain_parsed": "35940",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ611486.1",
+   "isolate_group": "Ligilactobacillus ruminis|35237",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1430,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1430,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "37f41c49e3f5f4d7c5805e3b7dcd959a",
+   "strain_parsed": "35237",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ610782.1",
+   "isolate_group": "Ligilactobacillus ruminis|34238",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1428,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1428,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7cd916e30e1d6fbd23eaa19289cf4497",
+   "strain_parsed": "34238",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ610778.1",
+   "isolate_group": "Ligilactobacillus ruminis|34234",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7c84fbc241788021a328cd129561b77a",
+   "strain_parsed": "34234",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ567031.1",
+   "isolate_group": "Ligilactobacillus ruminis|34297",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "01fd25744da68182c0534035415d4c74",
+   "strain_parsed": "34297",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ566807.1",
+   "isolate_group": "Ligilactobacillus ruminis|32956",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1408,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1408,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0209e05eed5bbd2f83d5cd4a1bacfff5",
+   "strain_parsed": "32956",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ566637.1",
+   "isolate_group": "Ligilactobacillus ruminis|34166",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9c279bfb4455952529d187f5637c7a81",
+   "strain_parsed": "34166",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ566389.1",
+   "isolate_group": "Ligilactobacillus ruminis|33056",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "174035d7558e51eb85bf85f01e92620c",
+   "strain_parsed": "33056",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ565655.1",
+   "isolate_group": "Ligilactobacillus ruminis|32948",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1121539f533b870b583fe8ad84dca099",
+   "strain_parsed": "32948",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PZ543177.1",
+   "isolate_group": "Ligilactobacillus ruminis|31218",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1413,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1413,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a404d86c125e132cc75ffcef6ebf5c5",
+   "strain_parsed": "31218",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PV444214.1",
+   "isolate_group": "Ligilactobacillus ruminis|CACC960",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dae45c5e5e215c0cd6326bda4839d9b0",
+   "strain_parsed": "CACC960",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PV276509.1",
+   "isolate_group": "Ligilactobacillus ruminis|26791",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a5942505b3391c33129064b56aed8ec",
+   "strain_parsed": "26791",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PV276508.1",
+   "isolate_group": "Ligilactobacillus ruminis|26790",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1426,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1426,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "5580d65653bfd53c843c78e4f2737361",
+   "strain_parsed": "26790",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PV276507.1",
+   "isolate_group": "Ligilactobacillus ruminis|26789",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1427,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1427,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7a5942505b3391c33129064b56aed8ec",
+   "strain_parsed": "26789",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PV276505.1",
+   "isolate_group": "Ligilactobacillus ruminis|26787",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1425,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1425,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1f27e9c8f92e68b86f8630d7ff2067f7",
+   "strain_parsed": "26787",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PQ225920.1",
+   "isolate_group": "Ligilactobacillus ruminis|C3-BN-3-69",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "87d768e510bb4cda9d6d02393d7289ad",
+   "strain_parsed": "C3-BN-3-69",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PP319602.1",
+   "isolate_group": "Ligilactobacillus ruminis|SDSP07",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1526,
+   "qc": {
+    "ambiguous_bases": "RY",
+    "chimera_evaluated": false,
+    "length": 1526,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "f81b0e0cfade5d10fc353d0d34db017b",
+   "strain_parsed": "SDSP07",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "PP101291.1",
+   "isolate_group": "Ligilactobacillus ruminis|BBH 047",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1487,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1487,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c4d49b8f1cf553e8095ae97e0e36e836",
+   "strain_parsed": "BBH 047",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "OR554174.1",
+   "isolate_group": "Ligilactobacillus ruminis|NWAFU 1654",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1379,
+   "qc": {
+    "ambiguous_bases": "R",
+    "chimera_evaluated": false,
+    "length": 1379,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "4385f8df12bbf85a91763f91d0acfff5",
+   "strain_parsed": "NWAFU 1654",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "OR240771.1",
+   "isolate_group": "Ligilactobacillus ruminis|NWAFU 1582",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9ea0fc7d236868edfb7fd32bf76d6322",
+   "strain_parsed": "NWAFU 1582",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "OQ410226.1",
+   "isolate_group": "Ligilactobacillus ruminis|CACC888",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1483,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1483,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "90a40e2cdac2e39cbcbe586be8e3dc34",
+   "strain_parsed": "CACC888",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "OQ410225.1",
+   "isolate_group": "Ligilactobacillus ruminis|CACC881",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1375,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1375,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "71d4b24fa1d02cddf8cf06324bdff692",
+   "strain_parsed": "CACC881",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "NR_041611.1",
+   "isolate_group": "Ligilactobacillus ruminis|NBRC 102161",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2aea794a3338694df2fb0991d1c91740",
+   "strain_parsed": "NBRC 102161",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MZ930451.1",
+   "isolate_group": "Ligilactobacillus ruminis|08-4C05",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1500,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1500,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "923f3b4c9cf6d62ea0264924dae10395",
+   "strain_parsed": "08-4C05",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MZ930450.1",
+   "isolate_group": "Ligilactobacillus ruminis|08-4C04",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1489,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1489,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c25d3f7edfea120e9941c047c29f8c5c",
+   "strain_parsed": "08-4C04",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MZ930442.1",
+   "isolate_group": "Ligilactobacillus ruminis|08-2C04",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2bc4da7f09aacb13720d4f7550bb776c",
+   "strain_parsed": "08-2C04",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MW866596.1",
+   "isolate_group": "Ligilactobacillus ruminis|20174",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3829b2eabd15c33080b61c571a4ef734",
+   "strain_parsed": "20174",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT903051.1",
+   "isolate_group": "Ligilactobacillus ruminis|8-CBN-DE-D4-29",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1469,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1469,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "50e7c9fb08b94bae4b3ed1b6fb3da5a4",
+   "strain_parsed": "8-CBN-DE-D4-29",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT604906.1",
+   "isolate_group": "Ligilactobacillus ruminis|2496",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1461,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1461,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "26a389f58698f5e28d88c2fb91afbf2e",
+   "strain_parsed": "2496",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT584852.1",
+   "isolate_group": "Ligilactobacillus ruminis|7262",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1423,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1423,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e21cf32f120d0eadac4b6f3e7f44be8e",
+   "strain_parsed": "7262",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT539066.1",
+   "isolate_group": "Ligilactobacillus ruminis|8962",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa48f88a822d523abe695edba73955c7",
+   "strain_parsed": "8962",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT538957.1",
+   "isolate_group": "Ligilactobacillus ruminis|8271",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2b5a3b8ea130d3c0cecc39a02dd0ef83",
+   "strain_parsed": "8271",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT516130.1",
+   "isolate_group": "Ligilactobacillus ruminis|7526",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4bab454bad1248356a38ed52c20d4df8",
+   "strain_parsed": "7526",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT516057.1",
+   "isolate_group": "Ligilactobacillus ruminis|7261",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "031d323b38b2eb945d374f805cbf5aef",
+   "strain_parsed": "7261",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT512149.1",
+   "isolate_group": "Ligilactobacillus ruminis|5144",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1470,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1470,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "93f5524cc2122145d29367dbe6615abb",
+   "strain_parsed": "5144",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT512148.1",
+   "isolate_group": "Ligilactobacillus ruminis|5143",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e4b8e3beaf605aac441122c2dd7697d5",
+   "strain_parsed": "5143",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT510319.1",
+   "isolate_group": "Ligilactobacillus ruminis|5576",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c07395243235cbbc841db7aa3d5a9760",
+   "strain_parsed": "5576",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT464392.1",
+   "isolate_group": "Ligilactobacillus ruminis|8635",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0fbbe5bcaa1bad975aa320b92c18c25",
+   "strain_parsed": "8635",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT464391.1",
+   "isolate_group": "Ligilactobacillus ruminis|8634",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1432,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1432,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a1d8787f735b3e8d9cf6fbff0032c7ec",
+   "strain_parsed": "8634",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT464053.1",
+   "isolate_group": "Ligilactobacillus ruminis|7006",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ed223cce7c3e1ebe11479a6b60dd3edc",
+   "strain_parsed": "7006",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT463552.1",
+   "isolate_group": "Ligilactobacillus ruminis|5543",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1460,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1460,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8941b0ad5e8b28d880532f0d5c226787",
+   "strain_parsed": "5543",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT463484.1",
+   "isolate_group": "Ligilactobacillus ruminis|5526",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "abdb49fb2d01d4289c3c1dd653598e1f",
+   "strain_parsed": "5526",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT463479.1",
+   "isolate_group": "Ligilactobacillus ruminis|5502",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1471,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1471,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "985699e68c29f4cf7856285f9c771509",
+   "strain_parsed": "5502",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT463443.1",
+   "isolate_group": "Ligilactobacillus ruminis|5191",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "03967c34a76f6a74adee46230da64fa4",
+   "strain_parsed": "5191",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MT279664.1",
+   "isolate_group": "Ligilactobacillus ruminis|RSAA34",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9fb7fda4a406edb514e052e4413b1be",
+   "strain_parsed": "RSAA34",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MN894016.1",
+   "isolate_group": "Ligilactobacillus ruminis|LMRS5",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1434,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1434,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dbc10b31bc8dbf64b22f253212d9be77",
+   "strain_parsed": "LMRS5",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MN894015.1",
+   "isolate_group": "Ligilactobacillus ruminis|LMRS4",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1436,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1436,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "10e54f37284de642916b5b7aedb59448",
+   "strain_parsed": "LMRS4",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MN537535.1",
+   "isolate_group": "Ligilactobacillus ruminis|DSM 107447",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "25d34910f3766c3c04b2bc28d43227d4",
+   "strain_parsed": "DSM 107447",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MK002977.1",
+   "isolate_group": "Ligilactobacillus ruminis|LPB0236",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1370,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1370,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7b9247d57bd8fc38fc1d0b3be3c9bc22",
+   "strain_parsed": "LPB0236",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MH819631.1",
+   "isolate_group": "Ligilactobacillus ruminis|HBUAS54398",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "dd799bc139d05856cc387c55a30df8e1",
+   "strain_parsed": "HBUAS54398",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MH819607.1",
+   "isolate_group": "Ligilactobacillus ruminis|HBUAS54373",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "06286ca7f400eb89aa928d465f6976eb",
+   "strain_parsed": "HBUAS54373",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MH819592.1",
+   "isolate_group": "Ligilactobacillus ruminis|HBUAS54358",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62e39c4a6fa00f9846f4facb0d47aa23",
+   "strain_parsed": "HBUAS54358",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MH819566.1",
+   "isolate_group": "Ligilactobacillus ruminis|HBUAS54332",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1486,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1486,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d1bd6dedfc220037b1ca36bad44b1b6b",
+   "strain_parsed": "HBUAS54332",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MH734098.1",
+   "isolate_group": "Ligilactobacillus ruminis|LRGBGCD6",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1499,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1499,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b0a8a76f27d68ad621136d4405ec134c",
+   "strain_parsed": "LRGBGCD6",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MH701970.1",
+   "isolate_group": "Ligilactobacillus ruminis|HBUAS54181",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19244e4e66ae769f41e9d78dbfd4a677",
+   "strain_parsed": "HBUAS54181",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MH701909.1",
+   "isolate_group": "Ligilactobacillus ruminis|HBUAS54118",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "531b1acb65b268f7283bdcf275d891f8",
+   "strain_parsed": "HBUAS54118",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "MG685804.1",
+   "isolate_group": "Ligilactobacillus ruminis|08-4C01",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1488,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1488,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b6655ab6f88629b1964d194e13de0370",
+   "strain_parsed": "08-4C01",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "KX826967.1",
+   "isolate_group": "Ligilactobacillus ruminis|M1/34",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1514,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1514,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d95cdc43a033361df97942401d88252e",
+   "strain_parsed": "M1/34",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "KT221550.1",
+   "isolate_group": "Ligilactobacillus ruminis|18.1",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1424,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1424,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8784badcadff45eb36e8165b9ef41aa4",
+   "strain_parsed": "18.1",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "KT221545.1",
+   "isolate_group": "Ligilactobacillus ruminis|15.6",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1409,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1409,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3d48781b4dbf39a157de22f474e384bb",
+   "strain_parsed": "15.6",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "KT025580.1",
+   "isolate_group": "Ligilactobacillus ruminis|y1",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1466,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1466,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "18f3693ef61e4813bc910448880905a9",
+   "strain_parsed": "y1",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805662.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB044",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1581,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1581,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "8c851c1726dafabe663f60f77d79ac5e",
+   "strain_parsed": "IMAUFB044",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805661.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB043",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1579,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1579,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7d4945bcb9cd5b3bf711dd1384655623",
+   "strain_parsed": "IMAUFB043",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805660.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB042",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1578,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1578,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "72b492b8603968fb0444160bd5740fe9",
+   "strain_parsed": "IMAUFB042",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805656.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB037",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1582,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1582,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "1ae412eeaf9a2c022219d88e10f34862",
+   "strain_parsed": "IMAUFB037",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805651.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB032",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1583,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1583,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0bba05a90efbeee65c282afcc21e8f70",
+   "strain_parsed": "IMAUFB032",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805648.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB029",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1577,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1577,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d066d9e55d1d2486ab370ad70099f595",
+   "strain_parsed": "IMAUFB029",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805646.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB027",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1572,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1572,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0a51e86bbc7a1042fb4d8a61f582ada8",
+   "strain_parsed": "IMAUFB027",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805644.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB025",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1579,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1579,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1fc2d90ef6404a9609d961cc50ccc70",
+   "strain_parsed": "IMAUFB025",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805642.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB022",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1579,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1579,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "43c0caed0a57ac763841acbbab8b14de",
+   "strain_parsed": "IMAUFB022",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805639.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB019",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1581,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1581,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "c3c2521ef240e81598ce00b61c0a1467",
+   "strain_parsed": "IMAUFB019",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805638.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB018",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1570,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1570,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3b4523e9f379582c7abc5896264b7ac7",
+   "strain_parsed": "IMAUFB018",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805632.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB012",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1584,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1584,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "eec5f0cc3cf7e92440ca25e958b691ef",
+   "strain_parsed": "IMAUFB012",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805631.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB011",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1579,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1579,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "602514d5dd87b11e98f5cc49677cc828",
+   "strain_parsed": "IMAUFB011",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805630.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB010",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1578,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1578,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "66baac4c40ea94628f1636b5a69aa3d0",
+   "strain_parsed": "IMAUFB010",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805629.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB009",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1581,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1581,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "afa122b731fe2e7b5fe1baf69a8e1cb4",
+   "strain_parsed": "IMAUFB009",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805627.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB007",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1578,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1578,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fa27c79dfefcda9e2249e9a54bf0153f",
+   "strain_parsed": "IMAUFB007",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805626.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB006",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1581,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1581,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d2a8c41e9152c6563786cdf9f3ada926",
+   "strain_parsed": "IMAUFB006",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805625.2",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB005",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1582,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1582,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9cf8752be30f77395125d42332b15ebb",
+   "strain_parsed": "IMAUFB005",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "LC064897.1",
+   "isolate_group": "Ligilactobacillus ruminis|LC064897.1",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1465,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1465,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "53cef38c46e4421a6dcd6a6ad8b27561",
+   "strain_parsed": null,
+   "taxid": "1623"
+  },
+  {
+   "accession": "KP159619.1",
+   "isolate_group": "Ligilactobacillus ruminis|CCFM8418",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1421,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1421,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e422aa1fca3fb33d555189367c5b1579",
+   "strain_parsed": "CCFM8418",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "KP159618.1",
+   "isolate_group": "Ligilactobacillus ruminis|CCFM8417",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "81b98dfce6b82bd36f38908d513b892f",
+   "strain_parsed": "CCFM8417",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805665.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB047",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1473,
+   "qc": {
+    "ambiguous_bases": "KRS",
+    "chimera_evaluated": false,
+    "length": 1473,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "5b351b083a6efdbdfa9bf765af7fce28",
+   "strain_parsed": "IMAUFB047",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805659.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB041",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1597,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1597,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0ef20bdcf8d9357e1d1864eab5caee2c",
+   "strain_parsed": "IMAUFB041",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805653.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB034",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1598,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1598,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "467601e118b94eb9f78440b196963f07",
+   "strain_parsed": "IMAUFB034",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805652.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB033",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1525,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1525,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "2645657d7a485c35782c481ec0e58a59",
+   "strain_parsed": "IMAUFB033",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805649.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB030",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3fa9b1af5458552eaa5b3afd35df6cbc",
+   "strain_parsed": "IMAUFB030",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805641.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB021",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1472,
+   "qc": {
+    "ambiguous_bases": "KR",
+    "chimera_evaluated": false,
+    "length": 1472,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a393dbeb031a943898fa4574bed40f81",
+   "strain_parsed": "IMAUFB021",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805640.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB020",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "3cfe2fc8982677363b8ab7c577912d73",
+   "strain_parsed": "IMAUFB020",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805628.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB008",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1475,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1475,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b4bb00764be883e0a14d956ad06ceccb",
+   "strain_parsed": "IMAUFB008",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805624.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB004",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1583,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1583,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4c484566c54a0f9a2fd100d5002a1d07",
+   "strain_parsed": "IMAUFB004",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "JQ805623.1",
+   "isolate_group": "Ligilactobacillus ruminis|IMAUFB003",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1410,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1410,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "29e2592500125b44adc300bd9abe47ea",
+   "strain_parsed": "IMAUFB003",
+   "strand": "+",
+   "taxid": "1623"
+  },
+  {
+   "accession": "AB425926.1",
+   "isolate_group": "Ligilactobacillus ruminis|AB425926.1",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "e1b198b00c77931eed8e5fe5455c6c1c",
+   "strain_parsed": null,
+   "taxid": "1623"
+  },
+  {
+   "accession": "AB425920.1",
+   "isolate_group": "Ligilactobacillus ruminis|AB425920.1",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5584f3231c35b6d389f0af1f26d94c88",
+   "strain_parsed": null,
+   "taxid": "1623"
+  },
+  {
+   "accession": "AB425913.1",
+   "isolate_group": "Ligilactobacillus ruminis|AB425913.1",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1485,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1485,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "5584f3231c35b6d389f0af1f26d94c88",
+   "strain_parsed": null,
+   "taxid": "1623"
+  },
+  {
+   "accession": "M58828.1",
+   "isolate_group": "Ligilactobacillus ruminis|M58828.1",
+   "label": "Ligilactobacillus ruminis",
+   "length": 1567,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1567,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "unparsed",
+   "seq_md5": "a5a254e9e968c5705ef96fe674075ea9",
+   "strain_parsed": null,
+   "taxid": "1623"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_1623.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "1623",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

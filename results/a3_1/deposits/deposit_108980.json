@@ -1,0 +1,584 @@
+{
+ "habitats": "skin",
+ "label": "Acinetobacter ursingii",
+ "n_declared": 28,
+ "n_failed_batches": 0,
+ "n_fetched": 28,
+ "n_listed": 28,
+ "n_pdb_excluded": 0,
+ "n_seq": 28,
+ "n_seq_passing_6_4_evaluated_dimensions": 26,
+ "n_strand_flipped": 0,
+ "n_strand_plus": 23,
+ "n_strand_unresolved": 0,
+ "n_strand_unresolved_bookkeeping_corrected": "the original tracking line compared a version-suffixed accession against a version-stripped lookup dict and always failed, over-reporting every resolved record as unresolved; recomputed here directly from each record's own strand field",
+ "n_unparsed_strain": 5,
+ "ncbi_name": "Acinetobacter ursingii",
+ "oriented": true,
+ "query_term_tail": " AND \"16S ribosomal RNA\"[Title] AND 1200:1600[SLEN]",
+ "records": [
+  {
+   "accession": "PZ531652.1",
+   "isolate_group": "Acinetobacter ursingii|MD1",
+   "label": "Acinetobacter ursingii",
+   "length": 1336,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1336,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "58ee63180ac2dc8fc4925972c471c80f",
+   "strain_parsed": "MD1",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "PV953629.1",
+   "isolate_group": "Acinetobacter ursingii|2308-AIA17-9",
+   "label": "Acinetobacter ursingii",
+   "length": 1377,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1377,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "6c1fb86d0e40b4ad8cb21ee10b601e27",
+   "strain_parsed": "2308-AIA17-9",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "PQ248402.1",
+   "isolate_group": "Acinetobacter ursingii|31C2",
+   "label": "Acinetobacter ursingii",
+   "length": 1451,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1451,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "e1b92a1cace1f0db51ada4464a6d6585",
+   "strain_parsed": "31C2",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "PP859177.1",
+   "isolate_group": "Acinetobacter ursingii|St13",
+   "label": "Acinetobacter ursingii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9949002fed841ad2ada8788e528aacc",
+   "strain_parsed": "St13",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MZ339108.1",
+   "isolate_group": "Acinetobacter ursingii|0312MAR17Q7",
+   "label": "Acinetobacter ursingii",
+   "length": 1232,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1232,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "7036cbe243adb90b052f11ea600b53d1",
+   "strain_parsed": "0312MAR17Q7",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MT478044.1",
+   "isolate_group": "Acinetobacter ursingii|LUH3792",
+   "label": "Acinetobacter ursingii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9949002fed841ad2ada8788e528aacc",
+   "strain_parsed": "LUH3792",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MH972166.1",
+   "isolate_group": "Acinetobacter ursingii|DP3R2A15",
+   "label": "Acinetobacter ursingii",
+   "length": 1384,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1384,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "d6a36a4706bfbf353a3d222191e202d2",
+   "strain_parsed": "DP3R2A15",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "NR_025392.1",
+   "isolate_group": "Acinetobacter ursingii|LUH3792",
+   "label": "Acinetobacter ursingii",
+   "length": 1439,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1439,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f9949002fed841ad2ada8788e528aacc",
+   "strain_parsed": "LUH3792",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MH368426.1",
+   "isolate_group": "Acinetobacter ursingii|CX-110",
+   "label": "Acinetobacter ursingii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "0e0b7b7a8a18e881e8cae2721b808bb8",
+   "strain_parsed": "CX-110",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MH368423.1",
+   "isolate_group": "Acinetobacter ursingii|CX-107",
+   "label": "Acinetobacter ursingii",
+   "length": 1401,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1401,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "b1b7c6758b6600d47438e0cb6edd55c3",
+   "strain_parsed": "CX-107",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MH368409.1",
+   "isolate_group": "Acinetobacter ursingii|CX-92",
+   "label": "Acinetobacter ursingii",
+   "length": 1393,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1393,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "4466a2ab1b9a8e3eacb1bff273559eed",
+   "strain_parsed": "CX-92",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MH113156.1",
+   "isolate_group": "Acinetobacter ursingii|blaTEM-116",
+   "label": "Acinetobacter ursingii",
+   "length": 1561,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1561,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "a25e933aab6be682b9c2406ec88aaa4d",
+   "strain_parsed": "blaTEM-116",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MG738337.1",
+   "isolate_group": "Acinetobacter ursingii|2S4-2",
+   "label": "Acinetobacter ursingii",
+   "length": 1283,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1283,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "19195044341637583051711f71357c54",
+   "strain_parsed": "2S4-2",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "MF984402.1",
+   "isolate_group": "Acinetobacter ursingii|PAC.1",
+   "label": "Acinetobacter ursingii",
+   "length": 1276,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1276,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "ec0e58d102fe2f55ae2da74c3b28d70f",
+   "strain_parsed": "PAC.1",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "LC191977.1",
+   "isolate_group": "Acinetobacter ursingii|LC191977.1",
+   "label": "Acinetobacter ursingii",
+   "length": 1237,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1237,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0d3c9980ee8701eac77b078e58be579e",
+   "strain_parsed": null,
+   "taxid": "108980"
+  },
+  {
+   "accession": "JX134615.1",
+   "isolate_group": "Acinetobacter ursingii|Inb",
+   "label": "Acinetobacter ursingii",
+   "length": 1405,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1405,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "9bbecbfe93379c6c78e97573a5c2a60a",
+   "strain_parsed": "Inb",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "LC014147.1",
+   "isolate_group": "Acinetobacter ursingii|LC014147.1",
+   "label": "Acinetobacter ursingii",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "1d1ecc2938c47dac85193b91ed96cbee",
+   "strain_parsed": null,
+   "taxid": "108980"
+  },
+  {
+   "accession": "LC014146.1",
+   "isolate_group": "Acinetobacter ursingii|LC014146.1",
+   "label": "Acinetobacter ursingii",
+   "length": 1438,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1438,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "0bc778357551243a8d9badc0e5e3cef4",
+   "strain_parsed": null,
+   "taxid": "108980"
+  },
+  {
+   "accession": "LC014145.1",
+   "isolate_group": "Acinetobacter ursingii|LC014145.1",
+   "label": "Acinetobacter ursingii",
+   "length": 1437,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1437,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "fc15d5b66a2f69a013ea33228768b61a",
+   "strain_parsed": null,
+   "taxid": "108980"
+  },
+  {
+   "accession": "KM281506.1",
+   "isolate_group": "Acinetobacter ursingii|505",
+   "label": "Acinetobacter ursingii",
+   "length": 1391,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1391,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "fb0d45d7894554e3907d22eea906694e",
+   "strain_parsed": "505",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "KJ941194.1",
+   "isolate_group": "Acinetobacter ursingii|SL71",
+   "label": "Acinetobacter ursingii",
+   "length": 1357,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1357,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "74c25c0dd9bcfef6c330db916d0c7b07",
+   "strain_parsed": "SL71",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "KJ585679.1",
+   "isolate_group": "Acinetobacter ursingii|VTM2R94",
+   "label": "Acinetobacter ursingii",
+   "length": 1431,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1431,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "957af04837072af1de03c4dd77b3c137",
+   "strain_parsed": "VTM2R94",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "KJ585678.1",
+   "isolate_group": "Acinetobacter ursingii|VTM2R93",
+   "label": "Acinetobacter ursingii",
+   "length": 1400,
+   "qc": {
+    "ambiguous_bases": "W",
+    "chimera_evaluated": false,
+    "length": 1400,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "a2f2eaae415ba179ac0d2c1ae8012c4b",
+   "strain_parsed": "VTM2R93",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "KF676350.1",
+   "isolate_group": "Acinetobacter ursingii|WX",
+   "label": "Acinetobacter ursingii",
+   "length": 1429,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1429,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "cd083b1427c23e7b41e9c681c98d44f9",
+   "strain_parsed": "WX",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "AB859677.1",
+   "isolate_group": "Acinetobacter ursingii|AB859677.1",
+   "label": "Acinetobacter ursingii",
+   "length": 1501,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1501,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "unparsed",
+   "seq_md5": "47832877a5ff028edeb1d6232a1598ad",
+   "strain_parsed": null,
+   "taxid": "108980"
+  },
+  {
+   "accession": "JQ513819.1",
+   "isolate_group": "Acinetobacter ursingii|COR1",
+   "label": "Acinetobacter ursingii",
+   "length": 1389,
+   "qc": {
+    "ambiguous_bases": "N",
+    "chimera_evaluated": false,
+    "length": 1389,
+    "length_in_range": true,
+    "no_ambiguous_bases": false,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": false
+   },
+   "record_type": "genomic",
+   "seq_md5": "b98df98a65f3c52f3d03d950b37a0d7a",
+   "strain_parsed": "COR1",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "KC178577.1",
+   "isolate_group": "Acinetobacter ursingii|Cl-03",
+   "label": "Acinetobacter ursingii",
+   "length": 1503,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1503,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "f896e5f472a81796a433781d152c2355",
+   "strain_parsed": "Cl-03",
+   "strand": "+",
+   "taxid": "108980"
+  },
+  {
+   "accession": "HQ857761.1",
+   "isolate_group": "Acinetobacter ursingii|BJSS3",
+   "label": "Acinetobacter ursingii",
+   "length": 1442,
+   "qc": {
+    "ambiguous_bases": "",
+    "chimera_evaluated": false,
+    "length": 1442,
+    "length_in_range": true,
+    "no_ambiguous_bases": true,
+    "orientation_evaluated": false,
+    "passes_6_4_evaluated_dimensions": true
+   },
+   "record_type": "genomic",
+   "seq_md5": "62e807da1d546e99bce603e7999a3ee5",
+   "strain_parsed": "BJSS3",
+   "strand": "+",
+   "taxid": "108980"
+  }
+ ],
+ "retrieved": "2026-11-26",
+ "route": "NCBI nuccore, title-matched 16S ribosomal RNA deposits, 1200:1600[SLEN] (D43/D61's declared deposits_16s frame)",
+ "sequence_file": "seq_108980.fna.gz",
+ "status": "ok",
+ "status_detail": "",
+ "strand_unresolved_accessions": [],
+ "taxid": "108980",
+ "taxonomy_version": "NCBI taxonomy retrieved 2026-11-24 (DECISIONS.md D44)"
+}

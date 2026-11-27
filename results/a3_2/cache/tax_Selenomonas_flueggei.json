@@ -1,0 +1,92 @@
+{
+ "fetch_error": null,
+ "habitats": [
+  [
+   "oral",
+   0.366394
+  ]
+ ],
+ "hit_count": 1,
+ "label": "Selenomonas flueggei",
+ "matched_form": "exact",
+ "queries": [
+  {
+   "count": 1,
+   "form": "exact",
+   "idlist": [
+    "135080"
+   ],
+   "term": "Selenomonas flueggei"
+  }
+ ],
+ "record": {
+  "division": "Bacteria",
+  "lineage": "cellular organisms; Bacteria; Bacillati; Bacillota; Negativicutes; Selenomonadales; Selenomonadaceae; Centipeda",
+  "lineage_ranked": [
+   {
+    "name": "cellular organisms",
+    "rank": "cellular root",
+    "taxid": "131567"
+   },
+   {
+    "name": "Bacteria",
+    "rank": "domain",
+    "taxid": "2"
+   },
+   {
+    "name": "Bacillati",
+    "rank": "kingdom",
+    "taxid": "1783272"
+   },
+   {
+    "name": "Bacillota",
+    "rank": "phylum",
+    "taxid": "1239"
+   },
+   {
+    "name": "Negativicutes",
+    "rank": "class",
+    "taxid": "909932"
+   },
+   {
+    "name": "Selenomonadales",
+    "rank": "order",
+    "taxid": "909929"
+   },
+   {
+    "name": "Selenomonadaceae",
+    "rank": "family",
+    "taxid": "1843491"
+   },
+   {
+    "name": "Centipeda",
+    "rank": "genus",
+    "taxid": "82202"
+   }
+  ],
+  "other_names": {
+   "Name": [
+    "Centipeda flueggei (Moore et al. 1987) Heng and Kittelmann 2026",
+    "Selenomonas flueggei Moore et al. 1987",
+    "ATCC 43531",
+    "ATCC:43531",
+    "DSM 19720",
+    "DSM:19720",
+    "JCM 8544",
+    "JCM:8544"
+   ],
+   "Synonym": [
+    "Selenomonas flueggei"
+   ]
+  },
+  "parent_taxid": "82202",
+  "rank": "species",
+  "scientific_name": "Centipeda flueggei",
+  "taxid": "135080"
+ },
+ "retrieved": "2026-11-24",
+ "taxids": [
+  "135080"
+ ],
+ "taxonomy_source": "NCBI taxonomy via E-utilities"
+}
