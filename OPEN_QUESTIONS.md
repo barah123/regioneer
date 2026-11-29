@@ -921,6 +921,19 @@ Git's own content addressing sits underneath the file already, so the recorded d
 second independent layer rather than the only thing standing between the table and an
 undetected edit.
 
+**Correction, 27 November 2026 (the project lead's own words): the sentence above is false as
+written, and should be amended.** This project had no git repository at all until 27 November
+2026 — confirmed directly, not assumed, when the agent ran `git status` and got "fatal: not a
+git repository" the same day. At the time this rationale was written (24-25 November), the md5
+digest was **the only layer**, not a second independent one; there was no git history
+underneath it for anything to sit on top of. **The decision itself still stands** — md5
+remains adequate for its actual purpose, detecting accidental drift rather than defeating an
+adversary, and that argument does not depend on git existing. Only the stated justification was
+wrong. The claim is now true going forward, since this project is a git repository as of 27
+November 2026 (initial commit `6edf2d6`), which is one more reason the repository needed to
+exist regardless of this one sentence. This is recorded as a correction rather than a silent
+edit, per this project's own rule against superseding a prior record without saying so.
+
 The naming risk is handled separately and in code. The metadata records `digest_algorithm`
 beside `digest`, and `refusal_rule_frozen()` refuses to compare two digests taken under
 different algorithms, reporting the mismatch as a reason the rule is not frozen. So the label
@@ -946,6 +959,14 @@ Written as **D67**. The threat is accidental drift in a version-controlled file 
 tampering; no adversary exists in this project's threat model; `tools::md5sum` is in base R while
 sha256 needs an import against a deliberately fixed dependency list. It binds at the Stage 6
 freeze under D29, so nothing is recorded yet.
+
+**Two corrections, 27 November 2026.** First, "a version-controlled file" was also not yet true
+when this was written — the project had no git repository until 27 November; it is one now
+(initial commit `6edf2d6`, confirmed, not assumed). Second, "Written as D67" describes an
+intention that was never actually carried out: `DECISIONS.md` has no D67 entry, checked
+directly (`grep -n "D67" DECISIONS.md` returns nothing). This resolution's rationale lives only
+here, in Q17. Whether to add it to `DECISIONS.md` as an actual D67 is the project lead's call,
+not recorded as done until it is.
 
 ---
 
@@ -2015,19 +2036,77 @@ corrected code too: at `max_mismatch = 2` with **no** terminal policy, these sam
 amplify - so the terminal policy, not the global mismatch count, is what correctly keeps the
 verdict `no_usable_product`.
 
-**This is reported as a finding, not filed as a handled case.** A widely-used primer pair
+**This is reported as a finding, independently interesting, and explicitly not load-bearing for
+any verdict in the paper** - a framing correction from the version above. Checked directly: the
+six panels' neighbour- or target-side depth is independently below D61's gate regardless of
+PCR outcome (e.g. skin's *Cutibacterium modestum* has depth 3 against a required minimum of
+13), so their `insufficient_evidence` verdict is doubly anchored - it does not depend on
+whether the primer-mismatch question resolves one way or the other. A widely-used primer pair
 (Herlemann 2011 / 785R) failing on a specific genus (*Cutibacterium*, plus *Arachnia
 propionica*) because of a 3'-proximal mismatch, recurring independently in two separately
-extracted reference sources (complete genomes and standalone deposits), is exactly the
-assay-specific failure this tool exists to surface, and it is invisible to anyone who picks
-V3-V4 off a protocol sheet. It belongs in the results write-up, not the caveats section.
+extracted reference sources, is still exactly the assay-specific failure this tool exists to
+surface and belongs in the results write-up - but as a real observation about primer coverage
+against specific taxa, not as the reason those six panels are refused. That framing is stronger
+than the original, since it cannot be attacked as the parameter choice doing the work.
 
-**Not yet done:** writing the finding into a results document, and re-running the five-habitat
-pipeline's ispcr/resolve step under the declared sensitivity grid for V3-V4 across all panels
-(the verification above is scoped to the six already-known panels' 210 sequences, confirming
-the predicted outcome directly; it has not yet been run as a general parameter sweep over the
-whole store, which would be needed before claiming no OTHER panel's verdict depends on this
-choice).
+**The general sweep was run, in full, after the project lead's own critique of the first
+attempt to skip it.** A six-combination check confined to the six known panels' 210 sequences
+was not sufficient to license the general claim: an "upper-bound" shortcut (check only
+`max_mismatch={1,2}` with no terminal window, reasoning that a window only restricts further)
+was proposed and then shown to be invalid - the ambiguity ceiling is **not monotone** in the
+amplification set (adding a target-unique sequence raises it; adding one shared with a
+neighbour lowers it), so agreement at the two un-windowed endpoints does not prove agreement
+at a windowed setting in between. Checked, not merely accepted as a caveat: of 38,367 rows
+already amplified at `mismatch=0` in the deposits tier, exactly 1 flips to `multiple_products`
+at `mismatch=2`, confirming the non-monotonicity is real in this data, not only in principle.
+
+**The correct, non-inferred route:** `mismatch_positions()` was added to the engine (closing a
+real, pre-existing gap against protocol §8.2, which requires primer mismatches recorded by
+position - independent of needing it for this check), and one position-tagged scan per tier was
+run at `max_mismatch=2` (the superset of every other grid cell). Every other cell - mismatch 0,
+1, and both terminal windows (5 and 3) at each mismatch level - was derived as a validated
+**filter** over that one scan's recorded positions, not rescanned and not inferred: the filter
+logic was proven to reproduce the real, independently-scanned mismatch-0 and mismatch-1
+deposits results row for row (0 of 41,130 rows differed) before being trusted for the windowed
+cells, which have no independent scan to check against. Three rows (`multiple_products` at
+mismatch=2, all in deposits) could not be filtered and were resolved directly; all three are a
+clean single product at mismatch 0/1 under every window and `multiple_products` at mismatch=2
+under every window, so they add no complexity to the windowed comparison.
+
+**Result, both tiers, full grid, every cell run through the real `resolve()`/`abstain()`
+pipeline independently: zero verdict changes.** Mismatch {1, 2} crossed with terminal window
+{5, 3, none}, complete_genomes and deposits_16s, 795 panel-assay rows per cell - no cell differs
+from the `mismatch=0` baseline, anywhere. This closes the grid as **proven**, not inferred from
+endpoint agreement, which is the distinction the project lead's critique turned on.
+
+**The scattered 600-700 rows are their own small, honest finding, costing nothing to state.**
+Raising `max_mismatch` rescues roughly 600-700 of ~41,000-67,000 rows per mismatch level per
+tier, scattered across 34-45 distinct species per assay - not confined to *Cutibacterium*/
+*Arachnia*. Checked: these are ordinary, scattered single-base strain-level variants, not a
+second systematic primer defect (no shared position, no shared substitution, unlike the six
+panels' uniform case). None of them move any panel's verdict. Single-base primer-template
+mismatch at strain level is, on this evidence, ordinary rather than exceptional, and the engine
+is robust to it.
+
+**Three further defects found and fixed in the course of this verification, all now covered by
+tests:** (1) `resolve()` accepted a hand-built observations cache that skipped the
+`observation()` constructor, failing only deep inside `collisions_build()` on whichever panel
+happened to have real product - the third instance of this exact shape of defect (class
+stripped on combination, the earlier two being `assays_extract()`'s `rbindlist()` and the
+five-habitat runner's per-label cache). `resolve()` now refuses a bad cache entry at the door,
+naming which assay's entry is wrong. (2) `ispcr()` itself silently dropped the two new mismatch-
+position columns on their way out, reconstructing its row from a hardcoded column list - caught
+before a scan was wasted on it, not after. (3) a three-hour scan with no resume point is itself
+a standing risk independent of any one bug: `ispcr_scan.R` now writes one chunk per label,
+atomically, and skips completed labels on restart - smoke-tested end-to-end (launched, killed
+mid-run, relaunched, confirmed exact resume) before being trusted on the real runs, which
+completed cleanly, launched detached from this session via `caffeinate -i nohup ... & disown`
+(confirmed reparented to PID 1) after three prior attempts were killed mid-run by what looks
+like a session- or sleep-related interrupt rather than anything in the code.
+
+**Status: fully resolved, proven rather than caveated.** Scripts: `results/a3_1/ispcr_scan.R`
+(resumable, position-tagged scanner), `results/a3_1/q29_sweep_grid.R` (the validated-filter
+grid, run through the real pipeline). Data: `results/a3_1/ispcr_scan_{dep,cg}_mm2_pos.tsv`.
 
 ---
 

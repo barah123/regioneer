@@ -82,6 +82,25 @@ resolve <- function(pnl, assays, store, lower_bound = NULL, observations = NULL,
       cli::cli_abort(c("{.arg observations} has no entry for assay{?s}: {.val {absent}}.",
                        "i" = "A missing entry would silently become an unamplified panel."))
     }
+    # Checked AT THE DOOR, not discovered deep inside collisions_build() on whichever panel
+    # happens to be the first with real product on both sides. This is the third instance of
+    # the same class of defect - a hand-built cache that looks right (same column names, same
+    # row shape) but was never passed through observation()/ispcr() and so never got the
+    # <observation> class - after assays_extract()'s own rbindlist and this project's
+    # five-habitat runner. The first two were fixed by making the PRODUCERS preserve the class;
+    # this closes the remaining gap by making the CONSUMER refuse an uncredentialled cache
+    # immediately, naming which entry is wrong, rather than failing later with "Not an
+    # <observation>" and no indication of where that object came from.
+    bad_class <- nm[!vapply(nm, function(n) inherits(observations[[n]], "observation"), logical(1))]
+    if (length(bad_class)) {
+      cli::cli_abort(c(
+        "{.arg observations} entr{?y/ies} for assay{?s} {.val {bad_class}} {?is/are} not {.cls observation} \\
+         object{?s}.",
+        "i" = "Build the cache with {.fn ispcr}, {.fn ispcr_cache}, or {.fn observation} - never a bare \\
+               data.frame or data.table with the right-looking columns.",
+        "i" = "A same-shaped object that skipped the constructor silently fails later, inside \\
+               {.fn collisions_build}, with no indication of where it came from."))
+    }
   }
 
   pd <- panel_depth(pnl, store)

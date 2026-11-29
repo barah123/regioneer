@@ -124,6 +124,40 @@ iupac_matches <- function(oligo, target, max_mismatch = 0L, three_prime = NULL,
   TRUE
 }
 
+#' Where a degenerate oligo mismatches a concrete sequence
+#'
+#' Protocol section 8.2 requires primer mismatches to be recorded **by position**, not only
+#' counted. This reports which positions, in the real primer's own 5'-to-3' coordinate -
+#' correcting for `oligo_reverse_complemented` the same way [iupac_matches()] does for its
+#' terminal window, so a position reported here means the same thing whether the oligo was the
+#' forward primer as given or the reverse primer's reverse complement.
+#'
+#' @param oligo A primer sequence, 5' to 3', IUPAC allowed. May itself be a reverse complement;
+#'   see `oligo_reverse_complemented`.
+#' @param target A concrete sequence of the same length, A, C, G or T only.
+#' @param oligo_reverse_complemented Set `TRUE` when `oligo` is a reverse complement, so
+#'   returned positions are given in the real primer's own 5'-to-3' coordinate rather than the
+#'   search string's. See [iupac_matches()].
+#' @return An integer vector of 1-based mismatch positions in the real primer's own 5'-to-3'
+#'   coordinate, sorted ascending, empty if the match is exact.
+#' @export
+mismatch_positions <- function(oligo, target, oligo_reverse_complemented = FALSE) {
+  b <- check_oligo(oligo)
+  t <- strsplit(toupper(target), "", fixed = TRUE)[[1]]
+  if (length(t) != length(b)) {
+    cli::cli_abort("{.arg oligo} and {.arg target} must be the same length.")
+  }
+  if (any(!t %in% c("A", "C", "G", "T"))) {
+    cli::cli_abort(c("The target contains a non-concrete base.",
+                     "i" = "An ambiguous template base is not evidence and is never matched as a wildcard."))
+  }
+  codes <- iupac_codes()
+  hit <- vapply(seq_along(b), function(i) t[i] %in% codes[[b[i]]], logical(1))
+  pos <- which(!hit)
+  if (oligo_reverse_complemented) pos <- length(b) - pos + 1L
+  sort(pos)
+}
+
 #' IUPAC-aware reverse complement
 #'
 #' The reverse primer is reverse-complemented for template matching, per Stage 2.3 rule 7.

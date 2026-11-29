@@ -258,6 +258,24 @@ test_that("a cache that does not cover the panel is an error, not an unamplified
                        observations = list(works = bare)), "no species column")
 })
 
+test_that("a cache entry that looks right but skipped the observation constructor is refused at the door (Q29)", {
+  # Found 27 November 2026 in a hand-written analysis script, not the package: reading a flat
+  # TSV with fread() and split()-ing it by assay produces an object with every right-looking
+  # column, including species, but no <observation> class - because it never went through
+  # observation()/ispcr(). That used to surface only deep inside collisions_build(), on
+  # whichever panel happened to be the first with real product on both sides, as a bare "Not an
+  # <observation>" with no indication of which cache entry was the problem. This is the third
+  # instance of that shape of defect; resolve() now checks every entry's class itself, up front.
+  real <- ispcr_cache(mk_store(c("T", "N1"), c("G1", "G2"), c("T|S1", "N1|S1"),
+                               c("AAAACCCCGGGGTTTT", "TTTTGGGGCCCCAAAA")), list(A_WORKS))
+  fake <- as.data.frame(real[["works"]])          # every right column, no observation class
+  expect_false(inherits(fake, "observation"))
+  st <- mk_store(c("T", "N1"), c("G1", "G2"), c("T|S1", "N1|S1"),
+                c("AAAACCCCGGGGTTTT", "TTTTGGGGCCCCAAAA"))
+  expect_error(resolve(panel("T", "N1"), list(A_WORKS), st, observations = list(works = fake)),
+               "not.*observation")
+})
+
 test_that("combining per-label caches with rbindlist must not lose the observation class", {
   # The bug this guards: data.table::rbindlist() strips the `observation` S3 class, and the loss
   # is invisible until a panel with real amplification on both sides reaches collisions_build(),

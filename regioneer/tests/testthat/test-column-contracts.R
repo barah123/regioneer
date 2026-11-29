@@ -113,6 +113,32 @@ test_that("every contract is non-empty and has no duplicate within itself", {
 
 combiner_registry <- function() {
   list(
+    ispcr = function() {
+      # the base producer every other combiner ultimately wraps - if THIS ever stopped
+      # returning a classed <observation>, every combiner built on top of it would too, and
+      # this is the check that would actually catch it rather than one of its callers.
+      store <- reference_store(data.frame(
+        species = "Sp a", isolate_group = "Sp a|S1", genome = "G1",
+        seq = "AAAAAACGTACGTACAAAACCCCGGGGTTTTTTGCATTGCAAAAAA",
+        coords = "1-47", strand = "+", copy_id = "c1", provenance_tier = "A", source = "RefSeq",
+        retrieval_date = "2026-11-25", sequence_checksum = "x", taxonomy_version = "v1",
+        stringsAsFactors = FALSE))
+      a <- assay("T", "ACGTACGTAC", "TTGCATTGCA", read_layout = "SE", read_length = 500L,
+                min_merge_overlap = 0L)
+      ispcr(store, a)
+    },
+    ispcr_cache = function() {
+      # a named list of per-assay tables, not one combined table - checked per entry below
+      store <- reference_store(data.frame(
+        species = "Sp a", isolate_group = "Sp a|S1", genome = "G1",
+        seq = "AAAAAACGTACGTACAAAACCCCGGGGTTTTTTGCATTGCAAAAAA",
+        coords = "1-47", strand = "+", copy_id = "c1", provenance_tier = "A", source = "RefSeq",
+        retrieval_date = "2026-11-25", sequence_checksum = "x", taxonomy_version = "v1",
+        stringsAsFactors = FALSE))
+      a <- assay("T", "ACGTACGTAC", "TTGCATTGCA", read_layout = "SE", read_length = 500L,
+                min_merge_overlap = 0L)
+      ispcr_cache(store, list(a))[["T"]]
+    },
     assays_extract = function() {
       store <- reference_store(data.frame(
         species = "Sp a", isolate_group = "Sp a|S1", genome = "G1",

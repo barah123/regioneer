@@ -19,7 +19,7 @@ Published advice on which 16S region to sequence cannot be trusted as written, n
 paper got it wrong, but because the answer genuinely differs by body site, by which reference
 database is consulted, by which variant of an assay is run, and by which taxonomy version
 defines "the same organism." This project measured all four kinds of disagreement on the same
-20 organism panels, in one framework, and built the tool that computes the answer instead of
+265 D53 panels (234 distinct target species), in one framework, and built the tool that computes the answer instead of
 guessing it — or refuses, with a stated reason, when the reference data cannot support an
 answer at all.
 
@@ -61,8 +61,11 @@ it is not a new pivot.
 | vaginal | 0 / 0 (4 insufficient_evidence) | same | same |
 
 Source: `results/a3_1/tier_comparison.md`, §"The primary-tier headline"; raw rows in
-`results/a3_1/five_habitat_run_deposits.tsv`. The same 20 target organisms, run under one
-engine, give materially different resolvability profiles by habitat alone.
+`results/a3_1/five_habitat_run_deposits.tsv`. The same 265 panels (234 distinct target
+species), run under one engine, give materially different resolvability profiles by habitat
+alone. (The "20" figure belongs to the gLM predecessor study's development-block count, a
+different frame entirely - caught and corrected 28 November 2026 after appearing in an earlier
+draft of this plan.)
 
 ### 2. It differs by which reference database is consulted
 
@@ -149,15 +152,15 @@ object.
   question; the tool computes the answer directly from declared references rather than
   predicting it.
 - A single combined ceiling across both reference tiers. Deferred to Tier 2 (§2).
-- Any claim that this demonstrates non-transport in general, beyond the five habitats and 20
+- Any claim that this demonstrates non-transport in general, beyond the five habitats and 265
   panels actually run. Five is not "all habitats."
 
 ---
 
 ## Honest weaknesses to state in the paper
 
-1. Reference depth, taxonomy version, and assay choice were tested on the *same* 20 organism
-   panels across five habitats — not an independently sampled design across many more habitats
+1. Reference depth, taxonomy version, and assay choice were tested on the *same* 265 panels
+   across five habitats — not an independently sampled design across many more habitats
    or many more organisms.
 2. `deposits_16s` is declared primary on a structural (coverage) argument, not because it is
    known to be the more accurate reference source; D50's point that required depth does not

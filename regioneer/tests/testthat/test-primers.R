@@ -96,6 +96,28 @@ test_that("oligo_reverse_complemented keeps the 3' policy on the real primer's 3
                             oligo_reverse_complemented = TRUE))
 })
 
+test_that("mismatch_positions() reports the real primer's own 5'-to-3' coordinate (Q29, protocol 8.2)", {
+  # Protocol section 8.2 requires primer mismatches recorded by position. Exact match: empty.
+  expect_identical(mismatch_positions("ACGTACGTAC", "ACGTACGTAC"), integer(0))
+
+  # One mismatch at position 3, oligo given as-is (not reverse-complemented): reported as 3.
+  expect_identical(mismatch_positions("ACGTACGTAC", "ACCTACGTAC"), 3L)
+
+  # The same physical mismatch, but `oligo` is a reverse complement of a 10-nt real primer: a
+  # mismatch at revcomp position 3 is the real primer's position (10 - 3 + 1) = 8, mirroring
+  # iupac_matches()'s own end-swap for oligo_reverse_complemented.
+  rev <- "AAAAAAAAAT"                       # 10 nt, 3'-most base T
+  rc  <- reverse_complement(rev)
+  target <- rc
+  substr(target, 3, 3) <- ifelse(substr(rc, 3, 3) == "A", "C", "A")
+  expect_identical(mismatch_positions(rc, target, oligo_reverse_complemented = TRUE), 8L)
+
+  # Two mismatches report both positions, sorted.
+  expect_identical(mismatch_positions("ACGTACGTAC", "ACCTACCTAC"), c(3L, 7L))
+
+  expect_error(mismatch_positions("ACGT", "ACG"), "same length")
+})
+
 test_that("ispcr_one() applies the 3' policy to the reverse primer's real 3' end (Q29)", {
   fwd <- "GGGGGGGGGG"
   rev <- "AAAAAAAAAAAAAAAAAAAT"      # 3'-most base is the lone T

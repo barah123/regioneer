@@ -32,6 +32,37 @@ test_that("the insert excludes both primers and the amplicon length includes the
   expect_false(grepl(reverse_complement(R_PRIMER), r$insert, fixed = TRUE))
 })
 
+test_that("ispcr_one() records primer mismatches by position (protocol 8.2, Q29)", {
+  r <- ispcr_one(mk_template(), mk_assay())
+  expect_identical(r$forward_mismatch_positions, "")
+  expect_identical(r$reverse_mismatch_positions, "")
+
+  # One mismatch at the forward primer's own position 3 (1-based, 5'-to-3'), tolerated by
+  # raising max_mismatch so the product is still accepted and a position can be reported.
+  pre <- "AAAAA"
+  fwd_mismatched <- F_PRIMER
+  substr(fwd_mismatched, 3, 3) <- ifelse(substr(F_PRIMER, 3, 3) == "A", "C", "A")
+  tpl <- paste0(pre, fwd_mismatched, INSERT, reverse_complement(R_PRIMER), "TTTTT")
+  r2 <- ispcr_one(tpl, mk_assay(), max_mismatch = 1L)
+  expect_true(is.na(r2$failure_code))
+  expect_identical(r2$forward_mismatch_positions, "3")
+  expect_identical(r2$reverse_mismatch_positions, "")
+
+  # One mismatch at the reverse primer's own position 8 (1-based, 5'-to-3') - planted in the
+  # template's revcomp-embedded region, at the position that corresponds to real position 8
+  # after the end-swap mismatch_positions() applies for oligo_reverse_complemented = TRUE.
+  rc <- reverse_complement(R_PRIMER)
+  rc_mismatched <- rc
+  mm_at_rc_pos <- nchar(R_PRIMER) - 8L + 1L     # = 3
+  substr(rc_mismatched, mm_at_rc_pos, mm_at_rc_pos) <-
+    ifelse(substr(rc, mm_at_rc_pos, mm_at_rc_pos) == "A", "C", "A")
+  tpl3 <- paste0(pre, F_PRIMER, INSERT, rc_mismatched, "TTTTT")
+  r3 <- ispcr_one(tpl3, mk_assay(), max_mismatch = 1L)
+  expect_true(is.na(r3$failure_code))
+  expect_identical(r3$forward_mismatch_positions, "")
+  expect_identical(r3$reverse_mismatch_positions, "8")
+})
+
 test_that("the insert is the organism's sequence, not the experimenter's oligo", {
   # Same insert, a different primer pair: the scored insert must be identical. The flanks are
   # deliberately not homopolymers - a poly-G primer has a poly-C binding site, which matches at

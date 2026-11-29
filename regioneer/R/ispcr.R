@@ -66,13 +66,23 @@ ispcr_one <- function(template, asy, max_mismatch = 0L, three_prime = NULL,
   r_starts <- binding_sites(rev_rc, tpl, max_mismatch, three_prime,
                             oligo_reverse_complemented = TRUE)
 
+  # Protocol section 8.2: "record... primer mismatches by position" for every accepted
+  # product. Serialised as a semicolon-separated string of 1-based positions in the real
+  # primer's own 5'-to-3' coordinate ("" when exact), since this is a flat output column, not
+  # an in-memory structure only this function ever reads back.
+  mm_str <- function(oligo, tpl_substr, rc) {
+    paste(mismatch_positions(oligo, tpl_substr, oligo_reverse_complemented = rc), collapse = ";")
+  }
+
   res <- function(code = NA_character_, insert = NA_character_, amp_len = NA_integer_,
-                  n_products = 0L, f_start = NA_integer_, r_end = NA_integer_) {
+                  n_products = 0L, f_start = NA_integer_, r_end = NA_integer_,
+                  fwd_mm = NA_character_, rev_mm = NA_character_) {
     out <- data.table::data.table(
       assay = asy$name, failure_code = code, insert = insert,
       insert_length = if (is.na(insert)) NA_integer_ else nchar(insert),
       amplicon_length = amp_len, n_products = n_products,
-      forward_start = f_start, reverse_end = r_end)
+      forward_start = f_start, reverse_end = r_end,
+      forward_mismatch_positions = fwd_mm, reverse_mismatch_positions = rev_mm)
     set_unit(out, "template-assay")
   }
 
@@ -93,7 +103,9 @@ ispcr_one <- function(template, asy, max_mismatch = 0L, three_prime = NULL,
   if (!length(in_range)) {
     p <- prods[[which.min(vapply(prods, function(x) x$len, numeric(1)))]]
     return(res("ambiguous_length", amp_len = p$len, n_products = length(prods),
-               f_start = p$f, r_end = p$r))
+               f_start = p$f, r_end = p$r,
+               fwd_mm = mm_str(fwd, substr(tpl, p$f, p$f + fl - 1L), FALSE),
+               rev_mm = mm_str(rev_rc, substr(tpl, p$r - rl + 1L, p$r), TRUE)))
   }
   if (length(in_range) > 1L) {
     return(res("multiple_products", n_products = length(in_range)))
@@ -102,12 +114,14 @@ ispcr_one <- function(template, asy, max_mismatch = 0L, three_prime = NULL,
   p <- in_range[[1]]
   ins_start <- p$f + fl                               # rule 2: excise the primer-derived bases
   ins_end <- p$r - rl
+  fwd_mm <- mm_str(fwd, substr(tpl, p$f, p$f + fl - 1L), FALSE)
+  rev_mm <- mm_str(rev_rc, substr(tpl, p$r - rl + 1L, p$r), TRUE)
   if (ins_end < ins_start) {
     return(res("insert_not_covered", amp_len = p$len, n_products = 1L,
-               f_start = p$f, r_end = p$r))
+               f_start = p$f, r_end = p$r, fwd_mm = fwd_mm, rev_mm = rev_mm))
   }
   res(insert = substr(tpl, ins_start, ins_end), amp_len = p$len, n_products = 1L,
-      f_start = p$f, r_end = p$r)
+      f_start = p$f, r_end = p$r, fwd_mm = fwd_mm, rev_mm = rev_mm)
 }
 
 #' Does the read layout cover the insert
@@ -168,7 +182,9 @@ ispcr <- function(store, asy, max_mismatch = 0L, three_prime = NULL, trim = 0L,
                            species = d$species[i], assay = r$assay,
                            insert = r$insert, failure_code = r$failure_code,
                            insert_length = r$insert_length,
-                           amplicon_length = r$amplicon_length, n_products = r$n_products)
+                           amplicon_length = r$amplicon_length, n_products = r$n_products,
+                           forward_mismatch_positions = r$forward_mismatch_positions,
+                           reverse_mismatch_positions = r$reverse_mismatch_positions)
   })
   out <- data.table::rbindlist(rows)
   obs <- observation(out)
